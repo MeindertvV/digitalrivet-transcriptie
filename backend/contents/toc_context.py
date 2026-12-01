@@ -22,7 +22,8 @@ Examples
   python toc_context.py W05293 --out ~/.cache/toc_context/run --sheet
   python toc_context.py --list works.txt --parallel 3        # a book that has its outline is skipped (--redo)
 Run it as env -u ANTHROPIC_API_KEY CLAUDE_CLI=~/.local/bin/claude ...; at the subscription's usage
-limit the run stops asking, and run again it goes on where it stopped.
+limit the run stops asking, and run again it goes on where it stopped. With --via api it asks with the API key
+(ANTHROPIC_API_KEY, Haiku only); a kept answer is used whichever way it was asked.
 """
 
 import argparse
@@ -43,7 +44,8 @@ from lxml import etree
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common.via_claude import LIMIT_RE, UsageLimit, call  # noqa: E402
 from common.paths import CLAUDE_LOCAL, PROMPTS  # noqa: E402
-from common.llm import MODEL_HAIKU  # noqa: E402
+from common.llm import MODEL_HAIKU, cost_of  # noqa: E402
+from common import llm  # noqa: E402
 from contents import headings as T  # noqa: E402  (was toc_haiku: REFACTOR_PLAN.md steps 36 and 37)
 
 CLAUDE = Path(os.environ.get("CLAUDE_CLI") or CLAUDE_LOCAL)   # the native installer's place (common/paths.py)
@@ -67,6 +69,8 @@ SHORT = 0.6                 # share of a promised series below which the outline
 SHORT_MIN = 5               # members of a series from which that says something
 EMPTY = 0.5                 # share of a book's scans without an entry from which the outline is doubted
 EMPTY_MIN = 100             # scans from which that says something
+VIA = "claude"              # "claude": the command line, on the subscription; "api": the API key (--via api)
+MAX_TOKENS = 128000         # of an answer via the API (streamed): the thickest books of the 9 November run gave over 100,000
 LIMITED = threading.Event()   # the subscription's limit was reached: every later question fails at once
 LINE_NUMBER = re.compile(r"^(\d+) l\d+ ")
 NUMBER = re.compile(r"\b(?:[IVXLCDMJ]{1,8}|\d{1,4})\b", re.I)
@@ -187,6 +191,8 @@ def ask(prompt: Path, content: list[dict], raw: Path, key: str) -> dict:
     path = raw / f"{hashlib.sha256((system + chr(0) + key + MODEL + EFFORT).encode('utf-8')).hexdigest()[:20]}.json"
     if path.is_file():
         return json.loads(path.read_text(encoding="utf-8"))
+    if VIA == "api":
+        return asked_api(system, content, path)
     if LIMITED.is_set():
         raise UsageLimit("usage limit reached earlier in this run")
     # common/via_claude.call: no API key and no CLAUDE* in its environment (the subscription, and not as part of a
@@ -209,6 +215,120 @@ def ask(prompt: Path, content: list[dict], raw: Path, key: str) -> dict:
             "output": u.get("output_tokens") or 0, "seconds": (result.get("duration_ms") or 0) // 1000}
     path.write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
     return kept
+
+
+def client():
+    return llm.client(max_retries=5)
+
+
+def asked_api(system: str, content: list[dict], path: Path) -> dict:
+    """ask() via the API key: one streamed request to Haiku, kept at path like an answer of the command line. An
+    answer cut off at MAX_TOKENS is not kept (it would not parse)."""
+    t0 = dt.datetime.now()
+    with client().messages.stream(model=MODEL, max_tokens=MAX_TOKENS, system=system, output_config={"effort": EFFORT},
+                                  messages=[{"role": "user", "content": content}]) as st:
+        r = st.get_final_message()
+    body = "".join(b.text for b in r.content if b.type == "text")
+    if r.stop_reason == "max_tokens" or "{" not in body:
+        raise RuntimeError(f"api: answer {r.stop_reason}, {r.usage.output_tokens} tokens: {body[-200:]!r}")
+    get = lambda k: getattr(r.usage, k, None) or 0
+    kept = {"answer": json.loads(body[body.index("{"):body.rindex("}") + 1]), "cost": cost_of(MODEL, r.usage, False),
+            "input": get("input_tokens") + get("cache_creation_input_tokens") + get("cache_read_input_tokens"),
+            "output": get("output_tokens"), "seconds": (dt.datetime.now() - t0).seconds, "via": "api"}
+    path.write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
+    return kept
+
+
+LEADING = re.compile(r"^\W*([IVXLCDM]{1,8}|\d{1,4})\b\W", re.I)
+
+
+def page_lines(root) -> dict[int, list[str]]:
+    """The text of each printed line, per scan: {scan: [line 1, line 2, ...]}, as the outline counts them."""
+    out = {}
+    for page in root.iter("page"):
+        if page.get("n", "").isdigit():
+            out[int(page.get("n"))] = [" ".join("".join(l.itertext()).split()) for l in page.iter("l")]
+    return out
+
+
+def without_outline(data: Path) -> list[str]:
+    """The folders of data that hold a book.xml and no toc_context.json yet (--all)."""
+    return sorted(d.name for d in data.glob("W*") if (d / "book.xml").is_file() and not (d / OUT_NAME).is_file())
+
+
+FRONT_STARTS = ("praefat", "prefat", "prooem", "proœm", "proem", "dedicat", "epistol", "lector", "benevol", "beneuol",
+                "nobil", "illustr", "amplis", "generos", "reuer", "clariss", "sereniss", "potentiss", "magnific", "honorat",
+                "praestant", "prestant", "erudit", "doctiss", "spectatiss", "consultiss", "preface")
+FRONT_WORDS = {"ad", "dn", "domino", "dominis", "uiro", "uiris", "pio", "candido", "amico", "to"}
+
+
+def front(title: str) -> bool:
+    """Whether a title opens as front matter does: a dedication, a preface, an address to a person or the reader."""
+    first = next((w for w in map(T.folded, title.split()[:1]) if w), "")
+    return first in FRONT_WORDS or first.startswith(tuple(T.folded(x) for x in FRONT_STARTS))   # folded: f is s, v is u
+
+
+def unnested(toc: list[dict]) -> list[dict]:
+    """Front matter has no children: what the model put under an entry front() names, whose first child begins on a
+    later scan, comes up one level (Grynaeus: fifty theses under the dedication; Whitaker: Caput I under "Lectori S.").
+    A work's own title ("Ad Romanos ...") with its first chapter on the same scan keeps its children."""
+    for i, e in enumerate(toc):
+        kids = []
+        for x in toc[i + 1:]:
+            if x["level"] <= e["level"]:
+                break
+            kids.append(x)
+        if kids and front(e["title"]) and kids[0]["scan"] > e["scan"]:
+            up = min(x["level"] for x in kids) - e["level"]
+            for x in kids:
+                x["level"] -= up
+    return toc
+
+
+def whole(toc: list[dict], lines: dict[int, list[str]]) -> list[dict]:
+    """A title that ends where the sheet cut its last line (headings.CUT characters) gets the rest of that line: the
+    model can only copy what it was shown (Hospinianus, Caput XVII: "... non est: contradic")."""
+    for e in toc:
+        if not e.get("lines"):
+            continue
+        scan, n = e["lines"][-1]
+        page = lines.get(scan, [])
+        full = page[n - 1] if 1 <= n <= len(page) else ""
+        if len(full) <= T.CUT:
+            continue
+        shown = T.folded(full[:T.CUT].split()[-1]) if full[:T.CUT].split() else ""
+        last = e["title"].split()[-1] if e["title"].split() else ""
+        if shown and T.folded(last) == shown:
+            e["title"] = e["title"] + full[T.CUT:]
+    return toc
+
+
+def placed(toc: list[dict], lines: dict[int, list[str]]) -> list[dict]:
+    """The outline in the book's order, an entry found on a scan (line 0, no lines) given the line of that scan
+    where its first words stand, else its label's number as a word of its own (Leemann: "gnoscimus. XX."), on a
+    line no other entry has; not found, it stays at the top of the scan, after the entry it followed ("after":
+    (scan, line)), if that stands on the same scan."""
+    def key(e):
+        return (e["scan"], e["line"] if e["line"] else (e["after"][1] + 0.5 if e.get("after") and e["after"][0] == e["scan"] else 0))
+    for e in toc:
+        if e["line"] or e.get("lines"):
+            continue
+        taken = {x["line"] for x in toc if x["scan"] == e["scan"] and x["line"]}
+        fold = lambda t: [w for w in map(T.folded, t.split()) if w]
+        page = [(n, t) for n, t in enumerate(lines.get(e["scan"], []), 1) if n not in taken]
+        words = fold(e["title"])[:3]
+        m = LABELLED.search(e["title"]) or LEADING.search(e["title"])
+        num = re.compile(rf"(?<![a-z]){m.group(1).lower()}(?![a-z])") if m else None
+        hit = next((n for n, t in page if len(words) == 3 and fold(t)[:3] == words), None)
+        if hit is None and num:   # a line that begins with the number, else one that has it as a word
+            hit = next((n for n, t in page if num.match(t.lower().lstrip("([§ "))), None) or \
+                next((n for n, t in page if num.search(t.lower())), None)
+        if hit:
+            e["line"], e["lines"] = hit, [[e["scan"], hit]]
+    out = sorted(toc, key=key)
+    for e in out:
+        e.pop("after", None)
+    return out
 
 
 def numbers(text: str) -> set[str]:
@@ -309,7 +429,9 @@ def looked(wanted: list[dict], good: list[dict], cands: list[dict], scans, raw: 
         cost += reply["cost"]
         a = reply["answer"]
         if a.get("found") and a.get("scan") in pages and a.get("title"):
-            found.append({"scan": a["scan"], "line": 0, "lines": [], "level": min(T.LEVELS, max(1, int(w["level"] or 1))), "title": " ".join(a["title"].split())})
+            after = by_id.get(w.get("after"))
+            found.append({"scan": a["scan"], "line": 0, "lines": [], "level": min(T.LEVELS, max(1, int(w["level"] or 1))), "title": " ".join(a["title"].split()),
+                          **({"after": (after["scan"], after["n"])} if after else {})})
             notes.append(f"{w['title']!r} found on scan {a['scan']}")
         else:
             notes.append(f"{w['title']!r} not on scans {pages[0]}-{pages[-1]}")
@@ -378,7 +500,8 @@ def run(work: str, out: Path | None = None, only_sheet: bool = False, redo: bool
     scans = T.Scans(folder, xml)
     found, seen, cost = looked(wanted, good, cands, scans, raw, root.get("source", folder.name))
     scans.close()
-    toc = sorted(T.outline(good, cands) + found, key=lambda e: e["scan"])
+    lines = page_lines(root)
+    toc = unnested(whole(placed(T.outline(good, cands) + found, lines), lines))
     series = tally(answer, toc)
     why = doubted(series, toc, sum(1 for _ in root.iter("page")))
     result = {"work": folder.name, "made": dt.datetime.now().isoformat(timespec="seconds"), "model": MODEL,
@@ -395,14 +518,23 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("works", nargs="*", help="work ids (W03402)")
     ap.add_argument("--list", type=Path, help="a file with a work id per line")
+    ap.add_argument("--all", action="store_true", help="every book that has no outline yet (data/<work>/toc_context.json)")
+    ap.add_argument("--count", action="store_true", help="only say how many books have no outline yet, and ask nothing")
     ap.add_argument("--out", type=Path, help="write the answers and results here, not with the book")
     ap.add_argument("--sheet", action="store_true", help="only write the sheet, ask nothing")
     ap.add_argument("--parallel", type=int, default=3, help="books at once")
     ap.add_argument("--force", "--redo", dest="redo", action="store_true", help="also the books that have their outline already")
+    ap.add_argument("--via", choices=("claude", "api"), default="claude",
+                    help="claude: the command line on the subscription (the default); api: the API key, Haiku")
     args = ap.parse_args()
+    if args.count:
+        print(len(without_outline(T.DATA)))
+        return
+    global VIA
+    VIA = args.via
     if args.out:
         args.out.mkdir(parents=True, exist_ok=True)
-    works = args.works + (args.list.read_text().split() if args.list else [])
+    works = args.works + (args.list.read_text().split() if args.list else []) + (without_outline(T.DATA) if args.all else [])
 
     def one(w):
         try:

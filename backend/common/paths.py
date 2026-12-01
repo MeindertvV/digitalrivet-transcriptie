@@ -32,6 +32,8 @@ if os.environ.get("RAG_INDEX"):                      # elsewhere: the search ser
     RAG = Path(os.environ["RAG_INDEX"])
 # OCR layers made on the PC (ops/night/ocr_layers_pc.py) wait here until ops/night/ocr_layers.py takes them in
 OCR_INBOX = Path(os.environ.get("PRDL_OCR_INBOX", "/data/prdl/ocr_inbox"))
+# transcription/reread.py: a page read again waits here, beside its book, until it is judged the better reading
+REREAD = Path(os.environ.get("PRDL_REREAD", "/data/prdl/reread"))
 OPERA = Path("/data/prdl/opera_calvini")              # the Opera Calvini's own tree, outside the books (opera_calvini/)
 OPERA_PDFS = OPERA / "pdfs"                          # the tomes as scanned
 OPERA_DATA = OPERA / "data"                          # what the steps of opera_calvini/ make of them
@@ -40,9 +42,11 @@ OPERA_ALIGNED = OPERA_DATA / "al_blocks"             # align.py's out folder, wi
 OPERA_COMPARED = OPERA_DATA / "cmp_blocks"           # compare.py's out folder, as write_site.py read it
 OPERA_CHECK = OPERA_DATA / "check"                   # what holds of the scan check: oc_fixes.json, verdicts.json, confusions.json
 OPERA_CHOICE = OPERA_DATA / "check_choice"           # check_haiku.py run --choice: its items and results
+TCP_SRC = Path("/data/prdl/tcp/xml")                 # the EEBO-TCP texts as fetched (tcp_check/fetch.py): <TCP id>.xml
 REFERENCE_SRC = Path("/data/prdl/naslag/src")       # the reference works' scans as fetched (reference_works/fetch_pdfs.py)
 BIBLE_SRC = Path("/data/prdl/bijbel/src")           # the Bible's texts as fetched (bible_text/fetch.py)
 BIBLE_TEXT = FRONTEND / "data" / "bible"            # <book 0..65>/<chapter>.json: the verses in five versions (bible_text/build.py)
+BIBLE_BOOK_OVERRIDES = BACKEND / "contents" / "bible_books_overrides.tsv"   # a work's Bible books where the catalogue errs
 VERSIFICATION = BACKEND / "references" / "versification.json"   # the numberings, in the repo (bible_text/build.py --table)
 
 
@@ -92,6 +96,17 @@ def genre_answers() -> Path:
 def loci_answers() -> Path:
     """The locus Haiku read at each heading: subjects/loci_haiku.py writes it, the register reads it."""
     return library() / "loci_haiku.json"
+
+
+def rbo() -> Path:
+    """data/_library/rbo/: reformedbooksonline.com as subjects/rbo.py fetched it (raw/, its WordPress pages) and read
+    it (entries.json); the front page reads the entries. Not paid for, but the site changes: fetched again it is another."""
+    return library() / "rbo"
+
+
+def rbo_loci(home: Path = ROOT) -> Path:
+    """Which locus of the register each subject of reformedbooksonline.com is (subjects/rbo.py), by hand."""
+    return home / "backend" / "subjects" / "rbo_loci.tsv"
 
 
 def titlepages(root: Path = ROOT) -> Path:
