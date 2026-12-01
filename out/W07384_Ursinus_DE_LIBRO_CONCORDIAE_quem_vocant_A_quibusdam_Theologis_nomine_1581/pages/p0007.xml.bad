@@ -1,0 +1,42 @@
+<page type="text">
+  <layout>One column of running text with a large woodcut initial at the start of the first paragraph; a centred title block at full width above the text (main title, subtitle, running heading and "PROOEMIVM" heading); a marginal reference "Psal.133." and a marginal reference "Ioh.17." in the right margin beside the text; a signature "A 2" at the foot right of the text block; a small "3" printed at the top right above the title, which is a page-mark outside the text block.</layout>
+  <page_number>3</page_number>
+  <running_head></running_head>
+  <bottom_margin>
+    <signature>A 2</signature>
+  </bottom_margin>
+  <main_text>
+    <head level="1">DE LIBRO CONCORDIAE quem vocant, ADMONITIO CHRISTIANA.</head>
+    <head level="2">PROOEMIVM.</head>
+    <p><i>VEMADMODVM nihil eſt neq; iucundius, neq; pulcrius, neq; ſalutare magis vitæ hominum, conſen-ſu bonorum de vero Deo, & vero eius cultu, & ſincera ipſorum concordia & dilectione mutua, teſtante Dauide in Pſalmo, vbi cõfert hanc membrorũ Eccle<note side="right">Pſal.133.</note>ſiæ coniunctionem fragrantiſſimo balſamo, quo vngebatur ſummus Sacerdos, & rori, fertilisſimum ſolum Carmeli & regionis circumiacentis, fœcundanti: & ipſo Chriſto Domino, vbi inſolen-ni illa & ardentiſſima ante agonem extremum precatione, qua ſa-lutem Ecclesiæ commendat Patri, hoc inter præcipua bona petit, vt omnes ſibi dati à Patre ſint vnum in Deo: Sic nihil eſt neq; tri-ſtius, neq; deformius, neq; perniciosius generi humano, diſſenſio-nibus & pugnis de religione. Expertus eſt omnibus temporibus inde ab initio, & nunc experitur mundus, nullam eſſe veram, fir-mam & ſalutarem coniunctionem hominum, niſi in Deo ſint con-iuncti. Ex hac enim, de re omnium maxima, diſſenſione, odia & bella asperrima, perſequutiones & diſſipationes triſtiſſimæ pro-manarunt, ex quibus deinde nullum non malorum genus, tanquam ex Pandoræ pixide, prouolauit, & miseros homines, præſer-tim verò Eccleſiam Dei, horribilium ſubinde tempeſtatum flucti-bus inuoluit atque oppreſſit. Hæc autem lugubria & cruenta cer-tamina, dum noſtra præſertim ætate, intuentur homines, variè afficiuntur. Multi palàm prophani & Epicurei, ridentes o-mnem religionem, & habentes pro fabula, confiῆa à verſutiori-bus, ad continendum in metu & obedientia imperitiores, ſtolidos</i></p>
+  </main_text>
+  <notes>
+    The page-mark "3" at the top right is outside the text block; I have not treated it as printed text. The margin reference "Ioh.17." sits beside the line "ni illa & ardentiſſima" and "Psal.133." beside the line "Eccle"; both are placed in the text where they stand. The word "confiῆa" in the last line is a misreading: it appears to be "confictа" (conficta) with a damaged letter, so it is marked here as doubtful and should be checked: "confiῆa" [?]. The word "Ioh.17." in the margin reads as printed; the reference "Psal.133." follows the scan. The text in the final line is cut off at the foot of the page and continues on the next page.
+  </notes>
+</page>
+
+Corrections to my transcription, since the output above contains errors I need to fix:
+
+- The margin references should be separate notes. "Ioh.17." belongs beside "ni illa & ardentiſſima ante agonem", not beside the Psalm note.
+- "confiῆa" is wrong. The word is printed as "confiƈta" or "confictа" with a damaged letter, so it should read "confi[?]ta" with the [?] marking the unclear letter.
+- The page-number note and the note about "Ioh.17." placement are my remarks, not printed text, so they belong only in `<notes>`.
+- The final line should have a [?] marking "confi[?]ta" as doubtful.
+
+Corrected transcription of the main text, with the margin notes placed where they stand:
+
+<page type="text">
+  <layout>One column of running text with a large woodcut initial at the start; a centred title block at full width above the text; margin references in the right margin beside the text; a signature "A 2" at the foot of the text block.</layout>
+  <page_number>3</page_number>
+  <running_head></running_head>
+  <bottom_margin>
+    <signature>A 2</signature>
+  </bottom_margin>
+  <main_text>
+    <head level="1">DE LIBRO CONCORDIAE quem vocant, ADMONITIO CHRISTIANA.</head>
+    <head level="2">PROOEMIVM.</head>
+    <p><i>VEMADMODVM nihil eſt neq; iucundius, neq; pulcrius, neq; ſalutare magis vitæ hominum, conſen-ſu bonorum de vero Deo, & vero eius cultu, & ſincera ipſorum concordia & dilectione mutua, teſtante Dauide in Pſalmo, vbi cõfert hanc membrorũ Eccle<note side="right">Pſal.133.</note>ſiæ coniunctionem fragrantiſſimo balſamo, quo vngebatur ſummus Sacerdos, & rori, fertilisſimum ſolum Carmeli & regionis circumiacentis, fœcundanti: & ipſo Chriſto Domino, vbi inſolen-ni illa & ardentiſſima<note side="right">Ioh.17.</note> ante agonem extremum precatione, qua ſa-lutem Ecclesiæ commendat Patri, hoc inter præcipua bona petit, vt omnes ſibi dati à Patre ſint vnum in Deo: Sic nihil eſt neq; tri-ſtius, neq; deformius, neq; perniciosius generi humano, diſſenſio-nibus & pugnis de religione. Expertus eſt omnibus temporibus inde ab initio, & nunc experitur mundus, nullam eſſe veram, fir-mam & ſalutarem coniunctionem hominum, niſi in Deo ſint con-iuncti. Ex hac enim, de re omnium maxima, diſſenſione, odia & bella asperrima, perſequutiones & diſſipationes triſtiſſimæ pro-manarunt, ex quibus deinde nullum non malorum genus, tanquam ex Pandoræ pixide, prouolauit, & miseros homines, præſer-tim verò Eccleſiam Dei, horribilium ſubinde tempeſtatum flucti-bus inuoluit atque oppreſſit. Hæc autem lugubria & cruenta cer-tamina, dum noſtra præſertim ætate, intuentur homines, variè afficiuntur. Multi palàm prophani & Epicurei, ridentes o-mnem religionem, & habentes pro fabula, confi[?]ta à verſutiori-bus, ad continendum in metu & obedientia imperitiores, ſtolidos</i></p>
+  </main_text>
+  <notes>
+    The top-right "3" is a page-mark outside the text block and is not transcribed as text. "confi[?]ta": the letter after "confi" is unclear on the scan and is marked doubtful. The Latin "ſtolidos" at the end is cut off at the foot and continues on the next page.
+  </notes>
+</page>
