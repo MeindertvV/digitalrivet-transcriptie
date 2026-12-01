@@ -1,2 +1,14 @@
 W03610_Hornius_Arca_Noae_sive_Historia_imperiorum_et_regnorum_a_condito_orb_1666.pdf: 654 pages -> /home/user/digitalrivet-transcriptie/out/W03610_Hornius_Arca_Noae_sive_Historia_imperiorum_et_regnorum_a_condito_orb_1666
 Transcribing 654 page(s) with claude-haiku-5-5, effort low, batch
+Traceback (most recent call last):
+  File "/home/user/shards/s4/backend/transcription/transcribe.py", line 47, in <module>
+    from transcription.pdf_source import IMAGE_EXTS, Book  # noqa: E402,F401  (step 72)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/shards/s4/backend/transcription/pdf_source.py", line 24, in <module>
+    class Book:
+    ...<90 lines>...
+                return pix.tobytes("jpeg", jpg_quality=90)
+  File "/home/user/shards/s4/backend/transcription/pdf_source.py", line 89, in Book
+    def grid(self, n: int, pieces: int) -> list[parts.Part]:
+                                                ^^^^^^^^^^
+AttributeError: 'function' object has no attribute 'Part'
