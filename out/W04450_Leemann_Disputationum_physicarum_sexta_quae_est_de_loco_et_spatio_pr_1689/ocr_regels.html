@@ -1,0 +1,922 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689</h1>
+<p>28 scans met tekst, 28 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 797 regels vergeleken, gemiddelde overeenkomst 89%.</p>
+<div class=bar><i style='width:80.05018820577165%;background:var(--goed)' title='goed: 638'></i><i style='width:15.432873274780427%;background:var(--redelijk)' title='redelijk: 123'></i><i style='width:0.12547051442910917%;background:var(--afwijkend)' title='afwijkend: 1'></i><i style='width:4.391468005018821%;background:var(--geen)' title='geen: 35'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 638</span><span style='color:var(--redelijk)'>redelijk: 123</span><span style='color:var(--afwijkend)'>afwijkend: 1</span><span style='color:var(--geen)'>geen: 35</span><span>OCR-regels zonder transcriptie: 7</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=2' target=_blank>scan 2</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>DISPUTATIONUM <mark>PHYSICARUM</mark></td><td class=o>DISPUTATIONUM</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>2</td><td>SEXTA,</td><td class=o>SEXTA</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>quæ</mark> est</td><td class=o><mark>quse</mark> est</td><td class=s>86%</td></tr>
+<tr><td class=n>4</td><td>De</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>5</td><td>LOCO ET SPATIO</td><td class=o>LOCO ET SPATIO</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>PRIOR.</td><td class=o>PRIOR</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>Quam</mark></td><td class=o><mark>fluam</mark></td><td class=s>67%</td></tr>
+<tr class=geen><td class=n>8</td><td>Auspice Deo המקום שיתנך[?]</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>9</td><td>Sub <mark>Præsidio</mark></td><td class=o>Sub <mark>Prasidio</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>DN.</mark> SAMUELIS LEEMANNI,</td><td class=o>.SAMUELIS LEEMANNI</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>V.D.M. in</mark> Illustrissimo <mark>Bernatum Lycæo</mark> Professoris</td><td class=o>Illustrissimo <mark>BernatumLycseo</mark> Professoris</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>Philosophiæ Theoreticæ</mark> Ordinarij &amp; <mark>p.t.</mark></td><td class=o><mark>Theoretics</mark> Ordinarij &amp; <mark>p,</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>13</td><td>Rectoris Magnifici.</td><td class=o>Rectoris Magnifici <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>Publica συζητήσεως instituenda causâ</mark> exhibet</td><td class=o><mark>avfyrlaioji; inßituenda causa</mark> exhibet</td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>JOH. JACOBUS</mark> NÜSCHIKERUS,</td><td class=o>NÜSCHIKERUS</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>HELV. AROV.</mark></td><td class=o><mark>H E L v . A R o V.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>Phil. Stud.</td><td class=o>Phil <mark>.</mark> Stud.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Ad</mark> diem <mark>Febr.</mark> hora <mark>locoq;[?]</mark> solito.</td><td class=o>diem <mark>Tebr.</mark> hora <mark>loCOfy</mark> solito&gt;</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Ex</mark> Officina Typographica</td><td class=o>Officina Typographica</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>ILLUSTRISSIMÆ REIP.</mark> BERNENSIS.</td><td class=o><mark>Illustrissima .</mark> Bernensis</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Per Andream Hügenetum, 1689.</mark></td><td class=o><mark>AndrearaHugenetum</mark></td><td class=s>78%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=3' target=_blank>scan 3</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Amplissimo, Magnificentissimo, Sagô togaq;</mark> inclyto</td><td class=o><mark>Antplißimo, Magnificentißmo &gt; Sago togaf</mark> inclyto</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>2</td><td>Viro</td><td class=o>Viro</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>DN. <mark>NICOLAO DAXELHOFERO, Illustris-</mark></td><td class=o>Dn. <mark>NICOLAODAXELHOFERO</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>simæ Reip. Bernensis</mark> per Germanicam Ditionem <mark>Quæstoratu felicissimè</mark> nuper summo</td><td class=o>per Germanicam Ditionem <mark>Qgasstoratu felicissime</mark> nuper summo</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>5</td><td>cum <mark>applausu</mark> defuncto, nunc <mark>Tribunoplebis spectatissimo,</mark> meritissimo, ejusdemq; <mark>Præpotentis Bernatum Reipubl.</mark> nomine haud ita pridem ad <mark>Potentissimum Galliarum</mark> Regem</td><td class=o>cum <mark>applauso</mark> defuncto <mark>,</mark> nunc <mark>Tribuno plebis Ipectatissimo.</mark> meritissimo, ejusdemq; <mark>Pra&gt; potentisBernatum Reipubi</mark> ,nomine haud ita pridem ad <mark>PotentissimumGalbarum</mark> Regem</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>Delegato Consultissimo, Gravissimo, Dn. in <mark>Ũzingen</mark> Generosissimo, <mark>Archistratego stre-</mark></td><td class=o>Delegato Consultissimo, Gravissimo <mark>,</mark> Dn <mark>.</mark> in <mark>WillgkN</mark> Generosissimo, <mark>Archistratcgostrc-</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>7</td><td>nuissimo, Patriæ Nestori, Curiæ Catoni Civiumq; Lælio</td><td class=o>nuissimo, Patriae Nestori, Curiae Catoni Civiumq; Laelio</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Ut &amp; <mark>Prudentia,</mark> authoritate <mark>atq; virtute præstantissimis Viris,</mark></td><td class=o>Ut &amp; <mark>Trudentia ,</mark> authoritate <mark>atf virtuteprastantißimis Virist</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>DN. JOH. <mark>FRANCISCO ZEHENDERO,</mark></td><td class=o>Dn. JOH <mark>. FRANC1SCO</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>10</td><td>Reip. Bernensis <mark>Ducentûm</mark> Viro meritissimo, <mark>experientissimo,</mark> administratione Campi</td><td class=o>Reip. Bernenfis <mark>Ducentum</mark> Viro meritissimo, <mark>extferientissimo ,</mark> administratione Campi</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>Regii S. <mark>König feldæ laudatissimè</mark> nunc <mark>defungenti εὐεργέτῃ</mark> atque Fautori suo perpetim</td><td class=o>Regii S <mark>. Konig feldaelaudatissime</mark> nunc <mark>defringenti iUipyiTtt</mark> atque Fautori suo perpetim</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>12</td><td>colendo, amando.</td><td class=o>colendo <mark>,</mark> amando <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>DN. JOH. GEORGIO à WERT,</mark> ejusdem Splen-</td><td class=o><mark>Dn.J O H.GE O R G10 ä W E R T ,</mark> ejusdem Splen-</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>didissimæ</mark> Reipubl. <mark>Ducentûm</mark> Viro gravissimo, omni liberali <mark>doctrinâ</mark> politissimo, in-</td><td class=o><mark>didislimae</mark> Reipubl <mark>. Ducentum</mark> Viro gravissimo, omni liberali <mark>doctrina</mark> politissimo, in¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td>structissimo, Dn. in <mark>Dossen [?]</mark> / Hospiti suo beneficentissimo, <mark>Fautori ac</mark> Patrono suo magno</td><td class=o>structissimo, Dn <mark>,</mark> in <mark>Dosten</mark> / Hospiti suo beneficentissimo, <mark>Fautoriac</mark> Patrono suo magno</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>multis nominibus</mark> per totum vitæ demensum <mark>impensè</mark> colendo suspiciendo.</td><td class=o><mark>multisnominibus</mark> per totum vitae demensum <mark>impense</mark> colendo suspiciendo <mark>.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>DN. <mark>JOH. JACOBO HALLERO, Ducentûm</mark></td><td class=o>Dn. <mark>J O H. J A CO B O H A L L E R O , Ducentum</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>Viro itidem Dignissimo, Prudentissimo, Scribæ in <mark>Königsfelden</mark> Ordinario, suo <mark>è sacra</mark></td><td class=o>Viro itidem Dignissimo <mark>,</mark> Prudentissimo <mark>,</mark> Scribae in <mark>^ plUstsfcssieU</mark> Ordinario <mark>,</mark> suo <mark>e silera</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>19</td><td>Baptismatis unda Susceptori nunquam non colendo, honorando.</td><td class=o>Baptismatis unda Susceptori nunquam non colendo <mark>,</mark> honorando <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>Nec <mark>non Reverendis, Doctissimis Viris,</mark></td><td class=o>Nec <mark>nonReverendis - DoSlißimisViris,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>21</td><td>DN. <mark>SAMUELI</mark> HEMMANNO,</td><td class=o>Dn. <mark>S A M U E LI</mark> HEMMANNO,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>DN. JOHANNI</mark> HEMMANNO,</td><td class=o><mark>Dn.JOHANN !</mark> HEMMANNO, <mark>!</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>DN. DANIELI <mark>HEMMANNO,</mark></td><td class=o>Dn <mark>.</mark> DANIELI</td><td class=s>69%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>iis &amp; cocnaas suis</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>DN. JOHANNI</mark> HEMMANNO,</td><td class=o>HEMMANNO</td><td class=s>64%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>DN. SAMUELI <mark>HEMMANNO,</mark></td><td class=o>Dn <mark>.</mark> SAMUELI</td><td class=s>69%</td></tr>
+<tr class=geen><td class=n>26</td><td>Sacrorum hinc inde Dei eloquiorum in Ecclesia Patria Dispensatoribus ferventissimis, fidelissimis, Avunculis &amp; cognatis suis omni honoris &amp; obsequij genere æternum prosequendis, observandis.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>DN. JOHANNI VÖLKLINO,</mark> Ministro Verbi</td><td class=o><mark>V ö LK L1N O,</mark> Ministro Verbi.</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Dei Brugis ferventissimo,</mark> olim Præceptori fidelissimo, omnis virtutis ac pietatis cumulo</td><td class=o><mark>DeiBrugisferventissimo .</mark> olim Praeceptori fidelissimo, omnis virtutis ac pietatis cumulo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>ad aras usque devenerando.</td><td class=o>ad aras usque devenerando.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>30</td><td>Hæc studiorum suorum [illegible, ~8 letters] gratæ mentis τεκμήριον</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>31</td><td>&amp; debita <mark>observantiæ [illegible, ~9 letters] devotissimâ</mark> mente</td><td class=o>&amp; debita <mark>observantia Jwoflvnuu devotißimd</mark> mente</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>offert,</mark> dicat, consecrat</td><td class=o><mark>effert ,</mark> dicat <mark>,</mark> consecrat</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>Joh. Jacobus Nüschikerus,</mark> Stud. Phil. <mark>RESP.</mark></td><td class=o><mark>Joh.j acobus Nuschikerus,</mark> Stud, Phil. <mark>Res p.</mark></td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>DISPUTAT</mark></td><td class=o><mark>DISPUTATIONUM</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>LOC</mark></td><td class=o><mark>LOCO</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>[?]etiam Philosophi</mark></td><td class=o><mark>etiamPhilofophi</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>c</mark> in <mark>Philosophiæ</mark></td><td class=o>in <mark>Philosophia ?</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>stu</mark> fuerint, nihil sibi</td><td class=o>fuerint <mark>,</mark> nihil sibi</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>quàm quòd</mark> circa</td><td class=o><mark>quam quod</mark> circa</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>7</td><td>tradiderunt</td><td class=o>tradiderunt</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Philo à</mark> rei <mark>tàm</mark> difficilis</td><td class=o><mark>a</mark> rei <mark>tam</mark> difficilis</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>IONUM</mark> PHYSICARUM</td><td class=o>PHYSICARUM</td><td class=s>80%</td></tr>
+<tr class=geen><td class=n>10</td><td>SEXTA. De [illegible,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>~3 letters]O</mark> &amp; SPATIO</td><td class=o>&amp; SPATIO</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>12</td><td>PRIOR.</td><td class=o>PRIOR</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>Thesis I.</td><td class=o>Thesis I.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>Verunt</mark> &amp; <mark>olim</mark> &amp; nuper Philoso-</td><td class=o>&amp; <mark>oIim</mark> &amp; nuper Philoso¬</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>15</td><td>phi haud ignobiles, qui in <mark>Physicæ</mark></td><td class=o>phi haud ignobiles <mark>,</mark> qui in <mark>Physica?</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>generalis explicatione circa gene-</td><td class=o>generalis explicatione circa gene¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>raliores quasdam corporum natu-</td><td class=o>raliores quasdam corporum natu¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>ralium</mark> affectiones <mark>confessi sunt</mark></td><td class=o>affectiones</td><td class=s>55%</td></tr>
+<tr class=goed><td class=n>19</td><td>difficultates occurrere haud exigu-</td><td class=o>difficultates occurrere haud exigu¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>as: <mark>Præ aliis verò</mark> Loci, <mark>Motûs</mark> ac</td><td class=o>as <mark>: PrX alsis vero</mark> Loci <mark>, Motus</mark> ac</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Temporis natura obscurissima sem-</mark></td><td class=o><mark>Temporisnatura</mark></td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>22</td><td>per visa fuit, ita, ut <mark>nuperrimè</mark></td><td class=o>per visa fuit <mark>-</mark> ita <mark>-</mark> ut <mark>nuperrime</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>23</td><td>quidam haud incelebres post transactos</td><td class=o>quidam haud incelebres post transactos</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>udio</mark> plurimos annos, <mark>ingenuè</mark> confessi</td><td class=o><mark>studio</mark> plurimos annos <mark>, ingenue</mark> confessi</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>25</td><td>incertum magis &amp; obscurum videri,</td><td class=o>incertum magis &amp; obscurum videri <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>trium illorum naturam nobis hactenus</td><td class=o>trium illorum naturam nobis hactenus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>sophi.</mark> Sed ingenua horum confessio</td><td class=o><mark>Philosophi .</mark> Sed ingenua horum confessio</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>28</td><td>investigatione nos absterrere non de-</td><td class=o>investigatione nos absterrere non de-</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>bet, intercedit enim summa hujus investigationis <mark>cum</mark></td><td class=o>bet »intercedit enim summa hujus investigationis</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td>utilitate juncta necessitas, quæ <mark>causa est,</mark> cur ordinis <mark>à</mark> no-</td><td class=o>utilitate juncta necessitas <mark>,</mark> quae <mark>causaest,</mark> cur ordinis <mark>ä</mark> no¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td>bis constituti memores post explicata jam alia attributa</td><td class=o>bis constituti memores post explicata jam alia attributa</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>generaliora ad harum etiam affectionum corporearum</td><td class=o>generaliora ad harum etiam affectionum corporearum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>naturam <mark>eò</mark> accuratius investigandam <mark>accedamus, hac</mark></td><td class=o>naturam <mark>eo</mark> accuratius investigandam</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>6</td><td>quidem vice initium facturi ab investiganda <mark>Loci ac Spatij</mark></td><td class=o>quidem vice initium facturi ab investiganda <mark>LociacSpatij</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>natura, quam, <mark>quâ</mark> fieri poterit perspicuitate ac brevita-</td><td class=o>natura <mark>,</mark> quam <mark>, qua</mark> fieri poterit perspicuitate ac brevita¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>te explicaturi sumus.</td><td class=o>te explicaturi sumus.</td><td class=s>100%</td></tr>
+<tr><td class=n>9</td><td>II.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>10</td><td>Loci &amp; <mark>Spatij naturam eâdem operâ</mark> investigandam</td><td class=o>Loci &amp; <mark>Spatijnaturam eadem opera</mark> investigandam</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>11</td><td>censemus, quia <mark>hæc</mark> duo <mark>certò tantùm</mark> respectu, non au-</td><td class=o>censemus <mark>-</mark> quia <mark>hTc</mark> duo <mark>certo tantum</mark> respectu <mark>,</mark> non au¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>12</td><td>tem <mark>intrinsecùs</mark> differre demonstratu haud erit difficile:</td><td class=o>tem <mark>intrinsecus</mark> differre demonstratu haud erit difficile <mark>:</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>Omnem enim <mark>Locum</mark> Spatij aliquem conceptum <mark>invol-</mark></td><td class=o>Omnem enim <mark>Locnm</mark> Spatij aliquem conceptum</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>vere, unicuique</mark> ad ideas suas attendenti manifestum est,</td><td class=o><mark>vere,unicuique</mark> ad ideas suas attendenti manifestum est,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>unde qui vel <mark>maximè</mark> Locum <mark>à</mark> Spatio distinguunt, Spatij</td><td class=o>unde qui vel <mark>maxime</mark> Locum <mark>ä</mark> Spatio distinguunt <mark>,</mark> Spatij</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>generaliorem, Loci <mark>verò</mark> specialiorem formant conce-</td><td class=o>generaliorem <mark>,</mark> Loci <mark>vero</mark> specialiorem formant conce¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>ptum, dum Locum vocant <mark>Spatium corpore plenum &amp;</mark> vacuo</td><td class=o>ptum <mark>,</mark> dum Locum vocant <mark>Spatiumcorporeplenum Sc</mark> vacuo</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td>seu Inani contradistinguunt, quod <mark>spatium</mark> omni <mark>omninò</mark></td><td class=o>seu Inani contradistinguunt <mark>*</mark> quod <mark>Jpatium</mark> omni <mark>omnino</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>corpore destitutum</mark> vocant.</td><td class=o><mark>«orporedeßitutum</mark> vocant <mark>*</mark></td><td class=s>93%</td></tr>
+<tr class=geen><td class=n>20</td><td>III.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>21</td><td>Nobis <mark>tutiùs</mark> philosophaturis <mark>probè</mark> examinanda vi-</td><td class=o>Nobis <mark>tutius</mark> philosophaturis <mark>probe</mark> examinanda vi¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td>detur ea, quam de <mark>substantiâ corporeâ</mark> habemus, idea</td><td class=o>detur ea, quam de <mark>substantia corporea</mark> habemus <mark>,</mark> idea,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>cùm</mark> enim præcedente Disputatione Locum inter gene-</td><td class=o><mark>cum</mark> enim praecedente Disputatione Locum inter gene¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>rales corporum affectiones <mark>retulerimus,</mark> nihil nobis de eo</td><td class=o>rales corporum affectiones <mark>retulcrimus</mark> .nihil nobis de eo</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>affirmandum videtur,</mark> quod non <mark>optimè</mark> cum hac, quam</td><td class=o>&gt;quod non <mark>optime</mark> cum hac <mark>,</mark> quam</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>26</td><td>de corpore habemus, idea conveniat, nihil etiam negan-</td><td class=o>de corpore habemus <mark>,</mark> idea conveniat <mark>.</mark> nihil etiam negan¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>dum, quod in ea vel <mark>manifestè</mark> continetur, vel <mark>necessa-</mark></td><td class=o>dum <mark>,</mark> quod in ea vel <mark>manifeste</mark> continetur <mark>,</mark> vel <mark>necesta»</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>riâ consequentiâ</mark> ex ea deducitur. Corpus omne est ex-</td><td class=o><mark>ria consequentia</mark> ex ea deducitur <mark>.</mark> Corpus omne est ex¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>29</td><td>tensum in longum, latum &amp; profundum, <mark>extensionem</mark></td><td class=o>tensum in longum <mark>,</mark> latum &amp; profundum</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>30</td><td>enim <mark>quæcunque</mark> corporis idea involvit <mark>&amp; sublatâ</mark> exten-</td><td class=o>enim <mark>quascunque</mark> corporis idea involvit <mark>Lc sublata</mark> exten¬</td><td class=s>92%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>sione omnem</mark> corporis ideam perire necesse est; sed &amp;</td><td class=o><mark>fioneomnem</mark> corporis ideam perire necesse est <mark>;</mark> sed &amp;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>extensio involvitur in idea spatij, <mark>quæritur ergò,</mark> annon</td><td class=o>extensio involvitur in idea spatij <mark>» quariturergo ,</mark> annon</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>eadem <mark>hæc sit</mark> spatij <mark>quæ</mark> corporis idea.</td><td class=o>eadem <mark>hasc sic</mark> spatij <mark>quas</mark> corporis idea <mark>.</mark></td><td class=s>91%</td></tr>
+<tr><td class=n>4</td><td>IV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Ut verò</mark> hanc de Loco &amp; Spatio doctrinam <mark>distinctius</mark></td><td class=o><mark>U c vero</mark> hanc de Loco &amp; Spatio doctrinam <mark>distincti us</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>explicemus,</mark> ad sex sequentia, <mark>quæcunque</mark> dicturi sumus,</td><td class=o>»ad fex sequentia <mark>, quascunque</mark> dicturi fumus,</td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>capita revocabimus. 1. Annon</mark> eadem <mark>sit</mark> extensio spatij</td><td class=o><mark>explicemus</mark> eadem <mark>sic</mark> extenfio spatij</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>quæ corporis.</mark> 2. Quomodo corpus &amp; spatium differant.</td><td class=o><mark>r</mark> . Quomodo corpus &amp; spatium differant <mark>.</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>9</td><td>3. <mark>Quæ</mark> sit differentia Loci &amp; Spatij. 4. An spatium ali-</td><td class=o>3 <mark>. Quas</mark> sit differentia Loci &amp; Spatij. 4 <mark>.</mark> An spatium ali¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>quod esse queat omni <mark>omninò corpore vacuum. 5. An</mark></td><td class=o>quod esse queat omni <mark>omnino</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>11</td><td>duo corpora <mark>possint</mark> esse in eodem loco, vel, An unum</td><td class=o>duo corpora <mark>polline</mark> esse in eodem loco <mark>,</mark> vel <mark>,</mark> An unum</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>12</td><td>corpus possit esse in pluribus locis. <mark>6. An &amp; quomodo</mark></td><td class=o>corpus possit esse in pluribus locis.</td><td class=s>85%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Primum quodatcinec,non</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>13</td><td>spiritus sint in loco? <mark>Primum quod attinet, non alia sa-</mark></td><td class=o>spiritus sint in loco <mark>} ne</mark></td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>nè corporis extensi quàm</mark> spatij extensi idea nobis obversa-</td><td class=o><mark>ex-e-?/? quam</mark> spatij extenfi idea nobis obversa¬</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>15</td><td>tur; idea autem <mark>hæc, cùm</mark> nobis <mark>repræsentet</mark> substanti-</td><td class=o>tur <mark>;</mark> idea autem <mark>hasc , cum</mark> nobis <mark>reprasfencec</mark> substanti¬</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>am in longum, latum &amp; profundum <mark>extensam, &amp; cùm</mark></td><td class=o>am in longum <mark>,</mark> latum &amp; profundum</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>17</td><td>extensa <mark>quæ</mark> est substantia, eadem etiam <mark>sit</mark> impenetra-</td><td class=o>extensa <mark>quas</mark> est substantia <mark>,</mark> eadem etiam <mark>sic</mark> impenetra¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td>bilis, spatium autem <mark>à</mark> corpore extenso penetretur, ma-</td><td class=o>bilis <mark>,</mark> spatium autem <mark>a</mark> corpore extenso penetretur <mark>,</mark> ma¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>nifestum est, non aliam posse esse spatij <mark>quàm</mark> corporis</td><td class=o>nifestum est <mark>,</mark> non aliam posse esse spatij <mark>quam</mark> corporis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>extensionem, aliâs</mark> extensio una alteram penetraret: <mark>un-</mark></td><td class=o><mark>extensionem,alias</mark> extensio una alteram penetraret</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td>de <mark>sequitur, spatium à</mark> materia extensa <mark>intrinsecùs</mark> non</td><td class=o>de <mark>sequitur,spatium ä</mark> materia extensa <mark>intrinsecus</mark> non <mark>cC-</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>esse</mark> distinctum.</td><td class=o><mark>se</mark> distinctum <mark>.</mark></td><td class=s>92%</td></tr>
+<tr><td class=n>23</td><td>V.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Longè</mark> aliter hic philosophantur <mark>Epicuri</mark> sequaces</td><td class=o><mark>Longe</mark> aliter hic philosophantur <mark>Lpicuri</mark> sequaces</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Gassendus</mark> &amp; alij: quamvis <mark>enim spatium</mark> in idea sua exten-</td><td class=o><mark>Cajsendus</mark> &amp; alij <mark>:</mark> quamvis <mark>erixm/patium</mark> in idea sua exten¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>26</td><td>sionem involvere concedant, ne tamen spatium re <mark>ipsâ</mark></td><td class=o>sionem involvere concedant <mark>,</mark> ne tamen spatium re <mark>ipsa</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>&amp; intrinsecùs</mark> idem statuere cogantur <mark>cum materia seu</mark></td><td class=o><mark>Sc intrinsecus</mark> idem statuere cogantur</td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>substantia corporea,</mark> duplicem extensionem duplicem-</td><td class=o><mark>,</mark> duplicem extensionem duplicem <mark>-</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>29</td><td>que quantitatem agnoscere malunt, ita ut extensio alia</td><td class=o>que quantitatem agnoscere malunt <mark>,</mark> ita ut extensio alia</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>sit</mark> corporea &amp; materialis, alia <mark>verò</mark> incorporea &amp; immateria-</td><td class=o><mark>sic</mark> corporea &amp; materialis, alia <mark>vero</mark> incorporea &amp; immateria¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>31</td><td>lis, <mark>illa</mark> quidem impenetrabilis &amp; <mark>ideò</mark> corporibus propria.</td><td class=o>lis <mark>&gt; iUa</mark> quidem impenetrabilis &amp; <mark>ideo</mark> corporibus propria <mark>,</mark></td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>hac</mark> vero <mark>penetrabilis spatio</mark> tribuenda, quam ideo <mark>spatia-</mark></td><td class=o><mark>bdc</mark> vero <mark>penetrabilisspatio</mark> tribuenda <mark>,</mark> quam ideo <mark>Jpatid -</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>2</td><td>lem <mark>seu</mark> localem <mark>vocant: ita</mark> quantitatem etiam in corpoream</td><td class=o>lem <mark>leu</mark> localem <mark>vocanc : ica</mark> quantitatem etiam in corpoream</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>&amp;</mark> incorpoream &amp; utramque iterum <mark>in permanentem</mark> &amp; suc-</td><td class=o><mark>Lc</mark> incorpoream &amp; utramque iterum <mark>&#x27;\r\permanentem</mark> &amp; fuc~</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>4</td><td>cessivam distinguunt, &amp; quantitatem corpoream perma-</td><td class=o>ceßivAm distinguunt, &amp; quantitatem corpoream perma¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>nentem corpori, <mark>succesiivam</mark> motui, quantitatem incor-</td><td class=o>nentem corpori <mark>, successivam</mark> motui, quantitatem incor¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>poream permanentem</mark> spatio, <mark>succesiivam</mark> vero <mark>temporis</mark></td><td class=o>spatio, <mark>successivam</mark> vero <mark>tempore</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>7</td><td>tribuunt. <mark>Extensionem</mark> ergo corpoream corporibus tribuunt</td><td class=o>tribuunt <mark>. Extenßo-,um</mark> ergo corpoream corporibus tribuunt</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>8</td><td>particularibus, <mark>quae</mark> quotiescunque locum mutant, ex-</td><td class=o>particularibus <mark>, qua;</mark> quotiescunque locum mutant <mark>,</mark> ex¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>tensionem</mark> etiam in longum, latum &amp; profundum secum</td><td class=o><mark>tentionem</mark> etiam in longum <mark>,</mark> latum &amp; profundum fecum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>deferre statuunt, ita, ut succedentibus aliis &amp; aliis cor-</td><td class=o>deferre statuunt <mark>,</mark> ita <mark>,</mark> ut succedentibus alijs &amp; alijs cor¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>poribus alia &amp; alia <mark>semper</mark> succedat extensio: Spatialem</td><td class=o>poribus alia &amp; alia <mark>scmper</mark> succedat extensio <mark>:</mark> Spatialem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>vero <mark>extensionem spatio</mark> tribuunt, hoc est, <mark>talem</mark> longitu-</td><td class=o>vero <mark>extensionemspatio</mark> tribuunt <mark>,</mark> hoc est <mark>, calem</mark> longitu¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>dinem, latitudinem &amp; profunditatem <mark>quae</mark> semper ea-</td><td class=o>dinem <mark>,</mark> latitudinem &amp; profunditatem <mark>qua;</mark> semper ea¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>14</td><td>dem <mark>esse</mark> &amp; remanere censetur sive alia corpora succe-</td><td class=o>dem <mark>este</mark> &amp; remanere censetur sive alia corpora succe¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>dant <mark>sive</mark> nullum aliud succedat. Ex. Gr. Si omnis <mark>aër</mark> cu-</td><td class=o>dant <mark>si ve</mark> nullum aliud succedat <mark>,</mark> Ex <mark>.</mark> Gr <mark>.</mark> Si omnis <mark>aer</mark> cu¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>biculi alicujus annihilaretur, nec aliud corpus eo succe-</td><td class=o>biculi alicujus annihilaretur <mark>,</mark> nec aliud corpus eo succe¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>deret, &amp; parietes etiam eundem semper situm[?] retinerent:</td><td class=o>deret, &amp; parietes etiam eundem semper situm retinerent <mark>s</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>18</td><td>vel si Deus terram &amp; <mark>aërem</mark> usque ad <mark>Lunae</mark> coelum anni-</td><td class=o>vel si Deus terram &amp; <mark>aerem</mark> usque ad <mark>Luna ;</mark> coelum anni¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td>hilaret, nullo alio corpore succedente &amp; coelo manente</td><td class=o>hilaret <mark>,</mark> nullo alio corpore succedente &amp; coelo manente</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>in eo loco in quo nunc est, <mark>necessario</mark> remanere volunt</td><td class=o>in eo loco in quo nunc est <mark>, neceslario</mark> remanere volunt</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>distantiam quandam, <mark>intervallum</mark> &amp; intercapedinem,</td><td class=o>distantiam quandam &amp; intercapedinem <mark>,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>22</td><td>in qua concipiamus certam quandam <mark>longitudinem, dia-</mark></td><td class=o>in qua concipiamus certam quandam <mark>longitudinem,dia¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>metrum, centrum certasque hujus spatij partes &amp; regio-</td><td class=o>metrum <mark>»</mark> centrum certasque hujus spatij partes &amp; regio¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>nes, ita ut ab uno coeli</mark> puncto ad oppositum, eadem pla-</td><td class=o><mark>nes,ita utabunocoeli</mark> puncto ad oppositum <mark>,</mark> eadem pla-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>ne, quae</mark> ante terram <mark>&amp; aërem annihilatum</mark> ibi fuit, di-</td><td class=o><mark>n&amp; , qua;</mark> ante terram ibi fuit <mark>»</mark> di¬</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>26</td><td>stantia maneat.</td><td class=o>stantia maneat <mark>.</mark></td><td class=s>100%</td></tr>
+<tr><td class=n>27</td><td>VI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>28</td><td>Negant tamen <mark>praedicti</mark> Philosophi, <mark>spatialem</mark> hanc</td><td class=o>Negant tamen <mark>prodicti</mark> Philosophi <mark>Kfpatiakm</mark> hanc</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>29</td><td>extensionem <mark>esse</mark> aliquod Ens reale &amp; positivum agendi</td><td class=o>extensionem <mark>este</mark> aliquod Ens reale &amp; positivum agendi</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>30</td><td>patiendique capax, multo minus substantiam <mark>esse</mark> con-</td><td class=o>patiendique capax <mark>,</mark> multo minus substantiam <mark>este</mark> con¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td>cedunt similem vel Deo vel mentibus incorporeis, sed</td><td class=o>cedunt similem vel Deo vel mentibus incorporeis <mark>,</mark> sed</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>per eam puram <mark>intelligunt</mark> capacitatem recipiendi corpora</td><td class=o>per eam puram <mark>intelJigunt</mark> capacitatem recipiendi corpora</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td>vel <mark>nihil impediens, quò minus corpora</mark> ibi locari queant,</td><td class=o>vel <mark>nihilimpediens , quö minuscorpora</mark> ibi locari queant»</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td>nec tamen concedunt extensionem hanc <mark>merè</mark> esse ima-</td><td class=o>nec tamen concedunt extensionem hanc <mark>mere</mark> esse ima¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>4</td><td>ginariam &amp; chymericam, <mark>hoc enim de solo</mark> spatio quod</td><td class=o>ginariam &amp; chymericam <mark>&gt;hocenim desolo</mark> spatio quod</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>est extra mundum concedunt, illudque imaginarium</td><td class=o>est extra mundum concedunt <mark>,</mark> illudque imaginarium</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>vocant, quia ejus <mark>extensionem ad instar extensionis cor-</mark></td><td class=o>vocant, quia ejus <mark>extensionemad instarextensioniscor-</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>poreæ</mark> nobis imaginamur: <mark>Quòd</mark> si quis ex ijs <mark>quærat,</mark></td><td class=o><mark>porete</mark> nobis imaginamur <mark>: Quod</mark> si quis ex ijs <mark>quadrat»</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>8</td><td>An <mark>ergò</mark> spatium hoc sit <mark>planè</mark> nihil an <mark>verò</mark> sit aliquid,</td><td class=o>An <mark>ergo</mark> spatium hoc sit <mark>plane</mark> nihil an <mark>vero</mark> sit aliquid,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td>posterius asserunt: regerenti <mark>verò,</mark> an igitur substantia</td><td class=o>posterius asserunt <mark>:</mark> regerenti <mark>vero ,</mark> an igitur substantia</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>sit an <mark>accidens neutrum esse</mark> respondent, sed alias insti-</td><td class=o>sit an <mark>accidensneutrum este</mark> respondent <mark>,</mark> sed alias insti¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>tuunt Entium Categorias sive summa Entium genera,</td><td class=o>tuunt Entium Categorias sive summa Entium genera,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>cùm</mark> enim aliis omne Ens sit aut substantia aut accidens,</td><td class=o><mark>cum</mark> enim aliis omne Ens sit aut substantia aut accidens,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>hisce <mark>Philosophis omne</mark> Ens est aut substantia aut acci-</td><td class=o>hisce <mark>Philosophisomne</mark> Ens est aut substantia aut acci¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>dens <mark>aut utriusque</mark> vel locus vel <mark>tempus: quæ</mark> tamen po-</td><td class=o>dens <mark>aututriusque</mark> vel locus vel <mark>tempns : qu«</mark> tamen po¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>steriora duo</mark> Entium genera creatione opus non <mark>habuisse</mark></td><td class=o><mark>sterioraduo</mark> Entium genera creatione opus non <mark>habuisle</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>volunt, <mark>eò quòd</mark> si v. gr. inter plures <mark>globos medium</mark> ali-</td><td class=o>volunt <mark>, eoquod</mark> si v. gr <mark>.</mark> inter plures <mark>globosmedium</mark> ali¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>quem annihilaret Deus, spatium ibi <mark>existeret</mark> verum,</td><td class=o>quem annihilaret Deus <mark>,</mark> spatium ibi <mark>existerec</mark> verum,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td>quamvis non opus esset, ut Deus <mark>spatium</mark> illud crearet,</td><td class=o>quamvis non opus esset <mark>,</mark> ut Deus <mark>lpatium</mark> illud crearet,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>atque tale</mark> volunt fuisse spatium increatum ante creatio-</td><td class=o><mark>atquetale</mark> volunt fuisse spatium increatum ante creatio¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>nem <mark>hujus mundi, taleque</mark> adhuc <mark>extra mundum</mark> statuunt</td><td class=o>nem <mark>hujusmundi,taleque</mark> adhuc <mark>extramundum</mark> statuunt</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>spatium infinitum, in quo Deus plures adhuc, si vellet,</td><td class=o>spatium infinitum <mark>,</mark> in quo Deus plures adhuc, si vellet»</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>mundos <mark>creare posset.</mark></td><td class=o>mundos <mark>creareposset.</mark></td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>23</td><td>VII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Verùm</mark> quod pace tantorum Philosophorum di-</td><td class=o><mark>Verum</mark> quod pace tantorum Philosophorum di¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td>ctum esto, <mark>parùm</mark> philosophica, quin <mark>imò</mark> absurda est</td><td class=o>ctum esto <mark>, parum</mark> philosophica, quin <mark>imo</mark> absurda est</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>hæc</mark> de Spatio Philosophia: nam <mark>1.[?]</mark> extensionem fingunt</td><td class=o><mark>hxc</mark> de Spatio Philosophia <mark>:</mark> nam <mark>i.</mark> extensionem fingunt</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>27</td><td>incorpoream, immaterialem &amp; penetrabilem, at <mark>verò</mark></td><td class=o>incorpoream <mark>,</mark> immaterialem &amp;: penetrabilem <mark>,</mark> at <mark>vero</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>extensio</mark> incorporea &amp; immaterialis contradictionem</td><td class=o><mark>excensio</mark> incorporea &amp; immaterialis contradictionem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>involvit, quicquid enim</mark> extensum est, corpus est: nec</td><td class=o><mark>involvit,quicquidenim</mark> extensum est <mark>,</mark> corpus est <mark>:</mark> nec</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>etiam penetrabilis est <mark>extensio spatij</mark> ab extensione <mark>corporis</mark></td><td class=o>etiam penetrabilis est <mark>extensofpatij</mark> ab extensione <mark>eorporu</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>31</td><td>quod est in spatio, <mark>cùm</mark> una <mark>eademque sit</mark> utriusque <mark>spa-</mark></td><td class=o>quod est in spatio <mark>, cum</mark> una <mark>eademquesic</mark> utriusque</td><td class=s>92%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=9' target=_blank>scan 9</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>tij sc. &amp; corporis <mark>extensio.</mark> 2. <mark>Spatio quantitatem tribuunt</mark></td><td class=o>tij fc <mark>.</mark> &amp; corporis <mark>cxtenßo</mark> »?4- <mark>&amp; tempori :illi quidem/w</mark></td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>incorpoream quemadmodum <mark>&amp; temporiilli quidem</mark></td><td class=o>incorpoream quemadmodum</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>permanentem,</mark> huic vero successivam; cum tamen nulla nobis sit</td><td class=o><mark>nentem ,</mark> huic vero fucceßivam <mark>;</mark> cum tamen nulla nobis sit</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>quantitatis incorporeae</mark> idea, nisi vel ejus <mark>quae perfectionis</mark> di-</td><td class=o><mark>incorporea</mark> idea <mark>,</mark> nisi vel ejus <mark>c\u&amp;perfeffionis</mark> di¬</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>5</td><td>citur &amp; virtutis, vel <mark>ejus quae discreta</mark> vocatur &amp; ex rerum</td><td class=o>citur &amp; virtutis, vel <mark>ejusquT di/creta</mark> vocatur &amp; ex rerum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>multitudine resultat, rebus non minus incorporeis quam</td><td class=o>multitudine resultat <mark>,</mark> rebus non minus incorporeis quam</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>corporeis conveniens: Temporis</mark> autem, qualis <mark>conveniat</mark></td><td class=o><mark>: ÜE/s -v</mark> autem <mark>,</mark> qualis <mark>conveniar</mark></td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>8</td><td>quantitas <mark>suo</mark> loco videbimus.</td><td class=o>quantitas <mark>fu6</mark> loco videbimus <mark>.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>VIII.</mark></td><td class=o><mark>VI Ii.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>3. Extensione <mark>corporis loco</mark> mota <mark>extensionem spatij</mark> re-</td><td class=o><mark>z</mark> . Extensione <mark>corporislozo</mark> mota <mark>extensionemspatij</mark> re¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td>manere statuunt; cum tamen quemadmodum corpus</td><td class=o>manere statuunt <mark>;</mark> cum tamen quemadmodum corpus</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>quod loco movetur, <mark>extensionem suam secum aufert,</mark></td><td class=o>quod loco movetur <mark>» extensio¬</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>13</td><td>ita corpus etiam quod huic abeunti succedit, <mark>extensio-</mark></td><td class=o>ita corpus etiam quod huic abeunti succedit</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>14</td><td>nem suam secum afferat, ita ut eadem <mark>semper sit spatij</mark> &amp;</td><td class=o>nem suam fecum afferat <mark>,</mark> ita ut eadem <mark>feroper sicspatij</mark> &amp;</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td>corporis, quod est in spatio <mark>extensio;</mark> falsum <mark>ergo est aëre</mark></td><td class=o>corporis, quod est in spatio <mark>extenso ;</mark> falsum</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>16</td><td>in cubiculo annihilato <mark>&amp; nullo</mark> alio corpore succedente</td><td class=o>in cubiculo annihilato <mark>Lenullo</mark> alio corpore succedente</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>interjectum</mark> remanere spatium &amp; parietes eundem sem-</td><td class=o>remanere spatium &amp; parietes eundem sem-</td><td class=s>86%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>terra &amp; acre usque ad</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>18</td><td>per retinere situm: <mark>vel annihilata terrâ &amp; aëre usque ad</mark></td><td class=o>per retinere situm <mark>: velannihilatä</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>lunæ;coelum,</mark> concavitatem fore extensam quidem sed</td><td class=o><mark>luna^coelum ,</mark> concavitatem fore extensam quidem sed</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>omni corpore vacuam, ubi enim <mark>manet distantia, ubi</mark></td><td class=o>omni corpore vacuam <mark>,</mark> ubi enim <mark>, ibi substantiam</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>extensio interjecta, <mark>ibi substantiam</mark> quoque extensam</td><td class=o>extensio interjecta quoque extensam</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>22</td><td>interjacere <mark>necesse</mark> est, ea enim, inter <mark>quæ</mark> nihil interja-</td><td class=o>interjacere <mark>neceste</mark> est <mark>,</mark> ea enim <mark>,</mark> inter <mark>qua?</mark> nihil interja¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>cet, se</mark> invicem contingunt nec amplius distare possunt:</td><td class=o><mark>cet,se</mark> invicem contingunt nec amplius distare possunt <mark>:</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>quemadmodum</mark> ergo <mark>in</mark> vesica exeunte <mark>aëre</mark> latera vesi-</td><td class=o>ergo <mark>:n</mark> vesica exeunte <mark>aäre</mark> latera vesi-</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>cæ se invicem contingunt,</mark> ita parietes cubiculi vel op-</td><td class=o><mark>quemadmodum ,</mark> ita parietes cubiculi vel op¬</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>positæ</mark> cœli partes ad se invicem accederent, si annihila-</td><td class=o><mark>posita?</mark> coeli partes ad se invicem accederent <mark>,</mark> si annihila¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>27</td><td>to <mark>aëre</mark> nullum aliud corpus succederet.</td><td class=o>to <mark>aere</mark> nullum aliud corpus succederet <mark>.</mark></td><td class=s>97%</td></tr>
+<tr><td class=n>28</td><td>IX.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>Regerunt</mark> quidem <mark>1. Vesicæ</mark> latera <mark>ad se invicem</mark></td><td class=o>quidem <mark>i. Vesica?</mark> latera</td><td class=s>63%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>accedere</mark> ob externam externi <mark>aëris</mark> pressionem, qualis</td><td class=o><mark>Secedere</mark> ob externam externi <mark>aeris</mark> pressionem <mark>,</mark> qualis</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>2</td><td>pressio in <mark>Lunæ cœlo supponi</mark> nequeat. 2. <mark>Nec existen-</mark></td><td class=o>pressio in <mark>Luna ? coelosupponi</mark> nequeat .</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>3</td><td>tiam unius corporis dependere ab existentia alterius cor-</td><td class=o>tiam unius corporis dependere ab existentia alterius cor¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>poris, &amp; proinde nec existentiam concavitatis depende-</td><td class=o>poris <mark>,</mark> &amp; proinde nec existentiam concavitatis depende¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>re ab existentia <mark>aëris,</mark> ita ut cœlum possit manere con-</td><td class=o>re ab existentia <mark>aeris ,</mark> ita ut coelum possit manere con¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>cavum, etiamsi <mark>aër</mark> annihiletur. <mark>Sed ℛ. ad</mark> 1. <mark>Quam-</mark></td><td class=o>cavum <mark>»</mark> etiamsi <mark>aer</mark> annihiletur .</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>vis nihil <mark>esset</mark> quod <mark>extra Lunæ</mark> cœlum ejus latera</td><td class=o>vis nihil <mark>extra eslet</mark> quod <mark>Lunte</mark> coelum ejus latera</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>comprimeret,</mark> ut in vesica <mark>aër</mark> ejus latera comprimit,</td><td class=o><mark>»</mark> ut in vesica <mark>aer</mark> ejus latera comprimit <mark>,</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>9</td><td>nihil tamen esset, <mark>quod</mark> oppositas illas cœli <mark>partes</mark></td><td class=o>nihil tamen esset <mark>,</mark> oppositas illas coeli <mark>parces</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>amplius distenderet, <mark>vel distentas retineret.</mark> Resp.</td><td class=o>amplius distenderet Resp <mark>.</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>11</td><td>ad 2. Quamvis existentia unius corporis ab existentia al-</td><td class=o>ad 2. Quamvis existentia unius corporis ab existentia al¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>terius corporis sit independens <mark>distantia tamen omnis</mark></td><td class=o>terius corporis sit independens</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>cum sit relativa <mark>&amp; ἐκ τῶν πρός τι[?],</mark> duos requirit terminos</td><td class=o>cum sit relativa <mark>Lc ix. 7cop 7rpo$ 7i 3</mark> duos requirit terminos</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>14</td><td>per aliquid interjectum disterminatos, impossibile enim</td><td class=o>per aliquid interjectum disterminatos <mark>,</mark> impossibile enim</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>est ea distare inter <mark>quæ</mark> nihil <mark>interest.</mark></td><td class=o>est ea distare inter <mark>qu®</mark> nihil <mark>incerest.</mark></td><td class=s>94%</td></tr>
+<tr><td class=n>16</td><td>X.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>17</td><td>Hic autem recurrere velle ad potentiam Dei sum-</td><td class=o>Hic autem recurrere velle ad potentiam Dei sum¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>mam, quâ</mark> possit ejusmodi distantiam <mark>servare, etiamsi</mark> nul-</td><td class=o><mark>mam,qua</mark> possit ejusmodi distantiam <mark>servare,etiamsi</mark> nul¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>lum succedat corpus aliud,</mark> est statuere, ea etiam <mark>posse</mark></td><td class=o><mark>»</mark> est statuere <mark>,</mark> ea etiam <mark>poste</mark></td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Deum, quæ contradictionem</mark> implicant, nam ut nihilum</td><td class=o><mark>lum succedat corpus aliud</mark> implicant <mark>,</mark> nam ut nihilum</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>21</td><td>sit extensum, ut ea, inter <mark>quæ</mark> nihil interjacet, <mark>à</mark> se invi-</td><td class=o>sit extensum <mark>,</mark> ut ea <mark>,</mark> inter <mark>qu®</mark> nihil interjacet <mark>, ä</mark> se invi¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td>cem distent, <mark>æque</mark> absurdum <mark>est ac</mark> contradictionem <mark>in-</mark></td><td class=o>cem distent <mark>, ®que</mark> absurdum <mark>estac</mark> contradictionem</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td>volvit in conceptu nostro, ac si vellemus montem con-</td><td class=o>volvit in conceptu nostro <mark>,</mark> ac si vellemus montem con¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>cipere sine valle vel vallem sine monte, <mark>Deum autem</mark></td><td class=o>cipere sine valle vel vallem sine monte</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>velle facere ea, <mark>quæ</mark> contradictionem <mark>implicant, nec</mark></td><td class=o>velle facere ea <mark>implicant » qua?</mark> contradictionem</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>26</td><td>Scriptura nobis revelat, nec natura docet, an autem ea</td><td class=o>Scriptura nobis revelat <mark>,</mark> nec natura docet <mark>,</mark> an autem ea</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>possit facere per potentiam suam infinitam, nostrum non</td><td class=o>possit facere per potentiam suam infinitam »nostrum non</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>est determinare, qui, cum finiti simus, omnes <mark>potentiæ</mark></td><td class=o>est determinare <mark>,</mark> qui <mark>,</mark> cum finiti simus <mark>»</mark> omnes <mark>potenti ®</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>divinæ, quæ</mark> infinita est, recessus non novimus. <mark>Si ve-</mark></td><td class=o><mark>divina ? ,qua ?</mark> infinita est <mark>,</mark> recessus non novimus <mark>. Sive¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>rò</mark> quæras, an <mark>ergò</mark> Deus non possit ullam <mark>substantiæ</mark> cor-</td><td class=o><mark>ro</mark> quaeras <mark>,</mark> an <mark>ergo</mark> Deus non possit ullam <mark>substanti ®</mark> cor¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>poreæ</mark> ac <mark>mundanæ</mark> partem <mark>destruere &amp;</mark> annihilare? <mark>Re-</mark></td><td class=o><mark>pore ®</mark> ac <mark>mundana ?</mark> partem <mark>destruereSc</mark> annihilare</td><td class=s>89%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>spondeo, nullum nobis esse ejusmodi annihilationis <mark>in</mark></td><td class=o>spondeo ,nullum nobis esse ejusmodi annihilationis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td>mundo exemplum, nec ullam in mente nostra ideam:</td><td class=o>mundo exemplum <mark>,</mark> nec ullam in mente nostra ideam <mark>:</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>equidem <mark>quòd</mark> Deus totum hunc mundum, <mark>quem crea-</mark></td><td class=o>equidem <mark>quod</mark> Deus totum hunc mundum</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>4</td><td>vit, annihilare <mark>posset conscij</mark> fumus, sed ita tamen, ut</td><td class=o>vit <mark>,</mark> annihilare <mark>postit consci j</mark> fumus <mark>,</mark> sed ita tamen <mark>,</mark> ut</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>nullum</mark> post eum annihilatum <mark>remansurum esset spa-</mark></td><td class=o><mark>»ullum</mark> post eum annihilatum</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>6</td><td>tium: <mark>quomodò</mark> vero <mark>substantiae</mark> illius <mark>indefinitae,</mark> qualis</td><td class=o>tium <mark>: quomodo</mark> vero <mark>substantia?</mark> illius <mark>indefinita</mark> ?,qualis</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td>nobis in mundi idea <mark>repraesentatur, pars</mark> aliqua annihilari</td><td class=o>nobis in mundi idea <mark>repra ?fentatur,pars</mark> aliqua annihilari</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>8</td><td>queat nullo alio corpore in ejus locum creato, hactenus</td><td class=o>queat nullo alio corpore in ejus locum creato <mark>,</mark> hactenus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>ex ea, quam de mundo habemus, idea, perspicere non</td><td class=o>ex ea <mark>,</mark> quam de mundo habemus <mark>,</mark> idea <mark>,</mark> perspicere non</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>licet.</td><td class=o>licet <mark>.</mark></td><td class=s>100%</td></tr>
+<tr><td class=n>11</td><td>XI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>12</td><td>4. Id quidem <mark>rectè</mark> statuunt praedicti Philosophi,</td><td class=o><mark>4</mark> . Id quidem <mark>recte</mark> statuunt praedicti Philosophi <mark>,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>quòd</mark> spatium non <mark>sit substantia</mark> similis vel Deo vel men-</td><td class=o><mark>quod</mark> spatium non <mark>sitsubstantia</mark> similis vel Deo vel men¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td>tibus incorporeis, merito enim exploditur illa Derodonis</td><td class=o>tibus incorporeis <mark>,</mark> merito enim exploditur illa Derodonis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>&amp; aliorum de Spatio Philosophia, <mark>qui spatium</mark> ab immensi-</td><td class=o>&amp; aliorum de Spatio Philosophia <mark>, qui{patiunt</mark> ab immensi¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>tate divina non distinguunt, <mark>imò</mark> ipsum volunt <mark>esse Deum,</mark></td><td class=o>tate divina non distinguunt <mark>, imo</mark> ipsum volunt <mark>esseBeumy</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>quamvis ijs praeiverint ipsi Judaei, quibus מקום h. e. Lo-</mark></td><td class=o><mark>quamvisijs pradverintipsiTudari,quibus</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>cus,</mark> vel cum articulo <mark>המקום</mark> dicitur Deus; nec enim ul-</td><td class=o><mark>cuiy</mark> vel cum articulo <mark>r —npnn</mark> dicitur Deus <mark>;</mark> nec enim ul¬</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>19</td><td>lum haec sententia vel in natura vel in Scriptura funda-</td><td class=o>lum haec sententia vel in natura vel in Scriptura funda¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>mentum habet; nam si <mark>quae spatio</mark> tribuitur immensitas,</td><td class=o>mentum habet <mark>;</mark> nam si <mark>qua: s &gt;atio</mark> tribuitur immensitas <mark>,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>ea <mark>longè</mark> alia est, <mark>quàm</mark> Dei, cujus <mark>essentia</mark> spiritualis pla-</td><td class=o>ea <mark>longe</mark> alia est, <mark>quam</mark> Dei <mark>,</mark> cujus <mark>eslentia</mark> spiritualis pla¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>nè</mark> per ejusmodi diffusionem vel extensionem concipi</td><td class=o><mark>ne</mark> per ejusmodi diffusionem vel extensionem concipi</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>nec potest nec debet: nec infinita Dei essentia cum</td><td class=o>nec potest nec debet <mark>:</mark> nec infinita Dei effentia cum <mark>lpa-</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>spatio</mark> indefinito est confundenda: <mark>Spatium autem aeternum</mark></td><td class=o><mark>cio</mark> indefinito est confundenda</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>25</td><td>fingere <mark>est fingere</mark> ens aliquod, quod <mark>à</mark> Deo <mark>sit indepen-</mark></td><td class=o>fingere <mark>estfingere</mark> ens aliquod <mark>,</mark> quod <mark>ä</mark> Deo <mark>sic indepcn -</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>dens; Spatium fingere ante mundum <mark>vel extra mun-</mark></td><td class=o>dens <mark>;</mark> Spatium fingere ante mundum</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>27</td><td>dum, est vim facere ideis, <mark>cùm</mark> quicquid ut extensum</td><td class=o>dum <mark>,</mark> est vim facere ideis <mark>, cum</mark> quicquid ut extensum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>concipimus, corpus sit, ad mundi hujus universitatem,</td><td class=o>concipimus <mark>,</mark> corpus sit, ad mundi hujus universitatem <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>quae omnem extensionem</mark> complectitur, referendum.</td><td class=o>complectitur <mark>,</mark> referendum <mark>.</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>30</td><td>Dum vero Scriptura <mark>asserit, nos</mark> in <mark>Deo</mark> vivere, moveri &amp;</td><td class=o>Dum vero Scriptura <mark>afferic,nos</mark> in <mark>Beo</mark> vivere <mark>,</mark> moveri &amp;•</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>esse.</mark> Act. 17 28. nostram <mark>à</mark> Deo in omnibus dependenti-</td><td class=o><mark>ejp.</mark> Act. 17. 28. nostram <mark>a</mark> Deo in omnibus dependenti¬</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>32</td><td>am summamque <mark>ejus in</mark> nobis efficaciam notat, <mark>ita</mark> ut sine</td><td class=o>am summamque <mark>ejusin</mark> nobis efficaciam notat <mark>, ica</mark> ut sine</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Deo nec vivere, nec moveri, nec esse <mark>possimus, nullô</mark></td><td class=o>Deo nec vivere <mark>,</mark> nec moveri <mark>,</mark> nec esse <mark>possimus,nullo</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td>vero <mark>modô</mark> nos in Deo <mark>subjectivè,</mark> ut in spatio aliquo,</td><td class=o>vero <mark>modo</mark> nos in Deo <mark>subjective ,</mark> ut in spatio aliquo <mark>,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>3</td><td>moveri &amp; esse statuit. Spatium ergo substantiam <mark>esse con-</mark></td><td class=o>moveri &amp; esse statuit <mark>.</mark> Spatium ergo substantiam <mark>essecon¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>cedimus, sed ab</mark> extensione corporis non distinctam, pe-</td><td class=o><mark>»scdab</mark> extensione corporis non distinctam <mark>,</mark> pe¬</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>5</td><td>netrabile <mark>esse</mark> spatium fatemur, sed sine dimensionum</td><td class=o>netrabile <mark>este</mark> spatium fatemur <mark>,</mark> sed sine dimensionum</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>penetratione, cùm</mark> eadem sit spatij <mark>quæ</mark> corporis <mark>extensio.</mark></td><td class=o>eadem sit spatij <mark>qute</mark> corporis <mark>exten -</mark></td><td class=s>75%</td></tr>
+<tr class=geen><td class=n>7</td><td>XII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>§.</mark> Sed ut ad priores redeamus Philosophos, absur-</td><td class=o>Sed ut ad priores redeamus Philosophos <mark>,</mark> absur¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>dè</mark> etiam statuunt ijdem, <mark>quòd spatium</mark> non <mark>sit</mark> reale quid</td><td class=o><mark>de</mark> etiam statuunt ijdem <mark>» quo &amp;fpatium</mark> non <mark>sic</mark> reale quid</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>10</td><td>&amp; positivum agendi patiendique capax, &amp; <mark>quòd</mark> tamen</td><td class=o>&amp; positivum agendi patiendique capax <mark>,</mark> &amp; <mark>quod</mark> tamen</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>non sit purum nihil, sed aliquid, quod tamen nec sub-</td><td class=o>non sit purum nihil <mark>,</mark> sed aliquid <mark>,</mark> quod tamen nec sub¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>stantia sit nec accidens, sed ens aliquod <mark>increatum à</mark> sub-</td><td class=o>stantia sit nec accidens <mark>»</mark> sed ens aliquod <mark>iacreatum ä</mark> sub¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>stantia &amp; accidente distinctum, nec corporeum nec spi-</td><td class=o>stantia &amp; accidente distinctum <mark>,</mark> nec corporeum nec spi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>rituale, quale <mark>ens olim</mark> ante mundum extitisse &amp; nunc</td><td class=o>rituale <mark>,</mark> quale <mark>ensolim</mark> ante mundum extitisse &amp; nunc</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>etiam extra mundum <mark>existere statuunt. Nam α. cùm</mark></td><td class=o>etiam extra mundum</td><td class=s>58%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>entia non sint multiplicanda <mark>citra necessitatem, cur hi</mark></td><td class=o>entia non sint multiplicanda</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>novam constituunt</mark> entium categoriam? <mark>β. nullum est</mark></td><td class=o>entium categoriam</td><td class=s>55%</td></tr>
+<tr class=goed><td class=n>18</td><td>ens increatum præter Deum. <mark>γ.</mark> ut nullum fuit spatium</td><td class=o>ens increatum praeter Deum <mark>. y .</mark> ut nullum fuit spatium</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>ante mundum, ita nullum nunc est extra mundum, <mark>ut</mark></td><td class=o>ante mundum <mark>,</mark> ita nullum nunc est extra mundum</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>modò</mark> ostendimus in thesi præcedente: <mark>Spatia enim</mark> ima-</td><td class=o><mark>modo</mark> ostendimus in thesi praecedente <mark>: Spatiaraim</mark> ima¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>21</td><td>ginaria aut merum sunt mentis imaginantis figmentum,</td><td class=o>ginaria aut merum sunt mentis imaginantis figmentum <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>aut ut extensum quid ad extensionis universitatem perti-</td><td class=o>aut ut extensum quid ad extensionis universitatem perti¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>nent. δ.</mark> quod facit, ut corpora <mark>à</mark> se invicem distent,</td><td class=o>quod facit <mark>,</mark> ut corpora <mark>ä</mark> se invicem distent <mark>,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>24</td><td>quodq; varia corpora recipere aptum <mark>est, non</mark> omni agen-</td><td class=o>quodq <mark>;</mark> varia corpora recipere aptum <mark>est,non</mark> omni agen¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>di patiendique vi destitutum esse oportet. <mark>ε. quomodò</mark></td><td class=o>di patiendique vi destitutum esse oportet <mark>, t. quomodo</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>26</td><td>id, quod nihil est reale ac positivum, suas potest habere</td><td class=o>id <mark>,</mark> quod nihil est reale ac positivum <mark>,</mark> suas potest habere</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>partes</mark> ac regiones distinctas &amp; oppositas? <mark>quomodò</mark> sua</td><td class=o><mark>parces</mark> ac regiones distinctas &amp; oppositas <mark>? quomodo</mark> sua</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>potest habere attributa?</mark> nam quod nihil est, nulla quo-</td><td class=o><mark>?</mark> nam quod nihil est <mark>,</mark> nulla quo¬</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>29</td><td>que ut habeat attributa realia ac positiva <mark>necesse est.</mark> Non</td><td class=o>que ut habeat attributa realia ac positiva <mark>necesseest.</mark> Non</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>tamen accidens</mark> est spatium, quia <mark>à</mark> corpore <mark>est insepara-</mark></td><td class=o><mark>tamenaccidens</mark> est spatium <mark>,</mark> quia <mark>ä</mark> corpore <mark>estinsepara -</mark></td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>bile,</mark> nec corpus dari potest, quod non in spatio suo con-</td><td class=o><mark>bik ,</mark> nec corpus dari potest <mark>,</mark> quod non in spatio suo con¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td>tineatur; substantia <mark>ergò,</mark> ut sit, necesse est, non tamen</td><td class=o>tineatur <mark>;</mark> substantia <mark>ergo ,</mark> ut sit <mark>,</mark> necesse est <mark>,</mark> non tamen</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td>spiritualis, ut ante visum, sed corporea, ut Thesi IV.</td><td class=o>spiritualis <mark>,</mark> ut ante visum <mark>,</mark> sed corporea <mark>,</mark> ut Thesi IV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>ostendimus.</td><td class=o>ostendimus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>XIII.</td><td class=o>XIII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Tria tamen sunt, <mark>quæ</mark> impedire videntur, <mark>quò</mark> mi-</td><td class=o>Tria tamen sunt <mark>. qu ®</mark> impedire videntur <mark>, quo</mark> mi¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>nùs</mark> Spatium vel Locus <mark>intrinsecè</mark> idem <mark>censeri queat</mark> cum</td><td class=o><mark>nus</mark> Spatium vel Locus <mark>intrinsece</mark> idem <mark>censeriqueat</mark> cum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>8</td><td>substantia corporea; sc. <mark>1.</mark> quia Locus est immobilis; nec</td><td class=o>substantia corporea <mark>;</mark> sc. <mark>i.</mark> quia Locus est immobilis <mark>;</mark> nec</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>9</td><td>enim corpore moto ipse quoque <mark>Locus vel</mark> Spatium move-</td><td class=o>enim corpore moto ipse quoque <mark>Locusvel</mark> Spatium move¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>tur, alias corpus quod moveretur, locum non mutaret.</td><td class=o>tur <mark>,</mark> alias corpus quod moveretur <mark>,</mark> locum non mutaret,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>2. <mark>quia</mark> Locus est incorporeus, alias <mark>duæ substantiæ</mark> corpo-</td><td class=o><mark>r</mark> . <mark>qui*</mark> Locus est incorporeus <mark>,</mark> alias <mark>du® substanti ®</mark> corpo¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>reæ</mark> vel duo corpora simul essent in eodem loco. 3. quia</td><td class=o><mark>re ®</mark> vel duo corpora simul essent in eodem loco . <mark>z.</mark> quia</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>Locus <mark>est penetrabilis,</mark> a corpore <mark>scilicet locato, cum tamen</mark></td><td class=o>Locus <mark>Q^tpenetrabilis ,</mark> a corpore</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>14</td><td>substantia corporea ab alia sit impenetrabilis. Sed quod</td><td class=o>substantia corporea ab alia sit impenetrabilis <mark>.</mark> Sed quod</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>15</td><td>primum attinet, verum quidem est, corpora dum moven-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>16</td><td>tur, suum mutare locum, unde &amp; loco moveri dicun-</td><td class=o>tur <mark>,</mark> suum mutare locum <mark>,</mark> unde &amp; loco moveri dicun¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>tur: <mark>ita ut omninò</mark> locus sit immobilis, sed is, quem res</td><td class=o>tur <mark>: itaut omnino</mark> locus sit immobilis <mark>,</mark> sed is <mark>,</mark> quem res</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>quæ</mark> loco movetur, <mark>secum non</mark> sumit, sed relinquit; hic</td><td class=o><mark>qu®</mark> loco movetur <mark>- fecumnon</mark> sumit <mark>&gt;</mark> sed relinquit <mark>;</mark> hic</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>autem locus certum duntaxat inter alia corpora situm</td><td class=o>autem locus certum duntaxat inter alia corpora situm</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>notat, ita ut hujus loci mutatio situs <mark>tantùm sit</mark> mutatio,</td><td class=o>notat <mark>,</mark> ita ut hujus loci mutatio situs <mark>tantum iit</mark> mutatio,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td>&amp; corpus interea idem semper spatium eundemque lo-</td><td class=o>&amp; corpus interea idem semper spatium eundemque lo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>cum internum occupet; <mark>nullò ergò modò</mark> sequitur, cor-</td><td class=o>cum internum occupet <mark>; nullo ergo modo</mark> sequitur, cor¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td>porum motorum extensionem <mark>à spatij</mark> vel loci extensio-</td><td class=o>porum motorum extensionem <mark>ajpatij</mark> vel loci extensio¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td>ne <mark>intrinsecùs</mark> distinctam <mark>esse.</mark></td><td class=o>ne <mark>intrinsecus</mark> distinctam <mark>este.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>25</td><td>XIV.</td><td class=o>XIV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Nec est, <mark>quòd</mark> dicas, corpora moveri posse, etiamsi</td><td class=o>Nec est, <mark>quod</mark> dicas <mark>,</mark> corpora moveri posse, etiamsi</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>suum inter</mark> alia corpora situm non mutent, e. g. rotam in</td><td class=o><mark>suuminter</mark> alia corpora situm non mutent <mark>,</mark> e <mark>.</mark> g. rotam in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>eodem semper loco manentem circa axem suum ita</td><td class=o>eodem semper loco manentem circa axem suum ita</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>posse moveri,</mark> ut suum inter vicina corpora situm non</td><td class=o><mark>possemoveri ,</mark> ut suum inter vicina corpora situm non</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>mutet, &amp; tamen moveri per <mark>spatium aliquod</mark> extensum,</td><td class=o>mutet <mark>,</mark> &amp; tamen moveri per <mark>spatiumaliquod</mark> extensum,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>quod ab extensione <mark>rotæ necessariò</mark> distinguatur, <mark>cùm</mark></td><td class=o>quod ab extensione <mark>rot ® necessario</mark> distinguatur <mark>, cum</mark></td><td class=s>93%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>alia <mark>sit</mark> extensio <mark>quæ</mark> movetur, alia <mark>verò</mark> ea, per quam</td><td class=o>alia <mark>sic</mark> extensio <mark>qua?</mark> movetur <mark>,</mark> alia <mark>vero</mark> ea <mark>»</mark> per quam</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>movetur.</mark> Resp. Rota enim, <mark>quæ</mark> circa axem suum ro-</td><td class=o>Resp. Rota enim, <mark>qua?</mark> circa axem suum ro¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>tatur, loco</mark> suo non <mark>movetur, si</mark> ejus, ut tota est &amp; indi-</td><td class=o><mark>tatur,loco</mark> suo non <mark>movetur,si</mark> ejus <mark>,</mark> ut tota est &amp; indi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>vidua,</mark> inter vicina corpora situm respiciamus: Sed mo-</td><td class=o><mark>visa,</mark> inter vicina corpora situm respiciamus <mark>:</mark> Sed mo¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>5</td><td>vetur tamen eadem, si <mark>singulæ</mark> ejus partes consideren-</td><td class=o>vetur tamen eadem <mark>,</mark> si <mark>singulte</mark> ejus partes consideren¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>tur, cum <mark>quæ</mark> nunc inferior <mark>rotæ</mark> pars est, mox superior</td><td class=o>tur, cum <mark>qua;</mark> nunc inferior <mark>rotte</mark> pars est, mox superior</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td>&amp; mox iterum inferior evadat, ejusque partes notis qui-</td><td class=o>&amp; mox iterum inferior evadat, ejusque partes notis qui¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>busdam &amp; characteribus <mark>distinctæ modò</mark> his <mark>modò</mark> illis</td><td class=o>busdam &amp; characteribus <mark>distincta: modo</mark> his <mark>modo</mark> illis</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td>corporibus vicinis respondeant, iisque propiores exi-</td><td class=o>corporibus vicinis respondeant <mark>,</mark> iisque propiores exi-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>stant.</mark> Non <mark>ideò</mark> ergo <mark>rotæ</mark> extensio <mark>intrinsecùs</mark> di-</td><td class=o>Non <mark>ideo</mark> ergo <mark>rota;</mark> extensio <mark>intrinsecus</mark> di¬</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>11</td><td>stincta est <mark>à spatij</mark> per quod movetur extensione, quam-</td><td class=o>stincta est <mark>ä Jpatij</mark> per quod movetur extensione <mark>,</mark> quam¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>vis <mark>hæc</mark> immobilis censeatur; illa enim <mark>spatij</mark> extensio</td><td class=o>vis <mark>ha;c</mark> immobilis censeatur <mark>;</mark> illa enim <mark>fpdtij</mark> extensio</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td>non aliter immobilis censetur quam quatenus eadem</td><td class=o>non aliter immobilis censetur quam quatenus eadem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>semper <mark>respicit corpora</mark> vicina, <mark>quæ</mark> tanquam quiescen-</td><td class=o>semper <mark>respicitcorpora</mark> vicina <mark>, qua;</mark> tanquam quiescen¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>15</td><td>tia vel immota spectantur, ita ut immobilitas illa proprie</td><td class=o>tia vel immota spectantur, ita ut immobilitas illa proprie</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>potiùs</mark> corporibus vicinis <mark>quàm</mark> spatio <mark>sit</mark> tribuenda.</td><td class=o><mark>potius</mark> corporibus vicinis <mark>quam</mark> spatio <mark>sic</mark> tribuenda.</td><td class=s>93%</td></tr>
+<tr><td class=n>17</td><td>XV.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Quæ secundò &amp; tertiò</mark> loco thesi <mark>XIII. allata fue-</mark></td><td class=o><mark>Quk secundo Sc tertio</mark> loco thesi <mark>Xlll</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>19</td><td>runt contra assertam <mark>à</mark> nobis <mark>spatij</mark> cum corpore identita-</td><td class=o>runt contra assertam <mark>ä</mark> nobis <mark>(patij</mark> cum corpore identita¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td>tem, ea in antecedentibus jam satis explicata &amp; refu-</td><td class=o>tem <mark>,</mark> ea in antecedentibus jam fatis explicata &amp; refu¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>tata fuerunt: ex abundanti tamen hic observamus ac</td><td class=o>tata fuerunt <mark>:</mark> ex abundanti <mark>-</mark> tamen hic observamus ac</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>identidem inculcamus, absurdum quidem <mark>esse, duo</mark> cor-</td><td class=o>identidem inculcamus, absurdum quidem <mark>esse,duo</mark> cor¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>pora simul esse in eodem loco, ut in seq. demonstrabi-</td><td class=o>pora simul esse in eodem loco <mark>,</mark> ut in seq. demonstrabi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>mus, nec <mark>ideò</mark> tamen locum esse incorporeum statuen-</td><td class=o>mus, nec <mark>ideo</mark> tamen locum esse incorporeum statuen¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>dum, sufficit enim Loci extensionem <mark>à</mark> Corporis locati</td><td class=o>dum <mark>,</mark> sufficit enim Loci extensionem <mark>ä</mark> Corporis locati</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td>extensione non esse distinctam; &amp; ita nulla etiam erit</td><td class=o>extensione non esse distinctam <mark>;</mark> &amp; ita nulla etiam erit</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>extensionum penetratio, nec dicendum <mark>est, Corpus esse</mark></td><td class=o>extensionum penetratio, nec dicendum <mark>est,Corpus este</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>in corpore, etiamsi spatij extensio ab extensione corpo-</td><td class=o>in corpore, etiamsi spatij extensio ab extensione corpo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>ris distincta non <mark>sit, cùm</mark> Corpus <mark>in spatio</mark> vel loco esse di-</td><td class=o>ris distincta non <mark>sic, cum</mark> Corpus <mark>inßjdtio</mark> vel loco esse di¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>30</td><td>catur non <mark>tàm</mark> respectu extensionis, <mark>quæ &amp;</mark> Spatio &amp;</td><td class=o>catur non <mark>tam</mark> respectu extensionis, <mark>qua; Sc</mark> Spatio &amp;</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>31</td><td>Corpori locato communis est, <mark>quàm</mark> respectu magni-</td><td class=o>Corpori locato communis est <mark>, quam</mark> respectu magni¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>32</td><td>tudinis, <mark>figuræ</mark> &amp; situs inter alia corpora, <mark>quæ tria præ-</mark></td><td class=o>tudinis <mark>, figura;</mark> &amp; situs inter alia corpora <mark>, qutetria pra</mark></td><td class=s>96%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>ter extensionem etiam in <mark>Spatij alicujus</mark> particularis Idea</td><td class=o>ter extensionem etiam in <mark>Spatijälicujus</mark> particularis Idea</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>involvuntur;</mark> ita ut in loco <mark>esse</mark> nihil aliud sit, <mark>quàm</mark> cer-</td><td class=o><mark>;</mark> ita ut in loco <mark>ejje</mark> nihil aliud sit, <mark>quam</mark> cer¬</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>3</td><td>tam inter alia corpora magnitudinem <mark>figuram</mark> &amp; situm ob-</td><td class=o>tam inter alia corpora magnitudinem <mark>jiguram</mark> &amp; situm ob¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>tinere; Corpus autem magnum <mark>vel parvum occupare</mark></td><td class=o>tinere <mark>;</mark> Corpus autem magnum</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>5</td><td>spatium dicatur, <mark>cùm</mark> magnam, vel parvam molis <mark>suae</mark></td><td class=o>spatium dicatur <mark>, cura</mark> magnam vel parvam molis <mark>sus</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>extensionem inter circumambientia <mark>corpora possidet.</mark></td><td class=o>extensionem inter circumambientia</td><td class=s>81%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>corpora poslidet .</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=goed><td class=n>7</td><td>XVI.</td><td class=o>XVI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Ut clarius adhuc ea, <mark>quæ</mark> diximus, <mark>intelligamus,</mark></td><td class=o>Ut clarius adhuc ea- <mark>qus</mark> diximus <mark>, intelligämus ,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td>supponamus Deum hujus mundi materiam <mark>creasse ex-</mark></td><td class=o>supponamus Deum hujus mundi materiam</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>tensam in longum,</mark> latum &amp; profundum <mark>&amp; quidem in</mark></td><td class=o><mark>»</mark> latum &amp; profundum</td><td class=s>57%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>indefinitum:</mark> materia <mark>hæc</mark> sine dubio suas habebit par-</td><td class=o>materia <mark>hsc</mark> sine dubio suas habebit par¬</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>12</td><td>tes, quarum una sit extra aliam, extensum enim est quod</td><td class=o>tes» quarum una sit extra aliam <mark>,</mark> extensum enim est quod</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>partes habet extra partes: ubicunque ergo ejusmodi ex-</td><td class=o>partes habet extra partes <mark>:</mark> ubicunque ergo ejusmodi ex¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>tensionem concipimus, ibi tales etiam <mark>materiæ</mark> partes <mark>à</mark></td><td class=o>tensionem concipimus <mark>,</mark> ibi tales etiam <mark>materia ;</mark> partes <mark>a</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>nobis <mark>sunt concipiendæ; quòd</mark> si autem <mark>hæc</mark> materia</td><td class=o>nobis <mark>fune concipienda ; quod</mark> si autem <mark>hsc</mark> materia</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>16</td><td>concipiatur <mark>ut</mark> moles <mark>quædam</mark> omni motu destituta, par-</td><td class=o>concipiatur <mark>iit</mark> moles <mark>quadam</mark> omni motu destituta <mark>,</mark> par¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>17</td><td>tes quidem ejus alias extra alias sitas concipimus, sed ut</td><td class=o>tes quidem ejus alias extra alias sitas concipimus <mark>,</mark> sed ut</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>spatium aliquod ab hac materia distinctum, <mark>vel totam</mark></td><td class=o>spatium aliquod ab hac materia distinctum</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>19</td><td>materiam, vel singulas ejus partes contineat, nullo modo</td><td class=o>materiam <mark>,</mark> vel singulas ejus partes contineat <mark>,</mark> nullo modo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>necessarium concipimus; supponamus deinde hujus ma-</td><td class=o>necessarium concipimus <mark>;</mark> supponamus deinde hujus ma¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>teriæ</mark> partes variis motibus inter se moveri, ita, ut <mark>aliæ</mark></td><td class=o><mark>teris</mark> partes variis motibus inter se moveri <mark>,</mark> ita <mark>,</mark> ut <mark>alis</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>22</td><td>partes alias partes expellant &amp; loco moveant; <mark>hac ratio-</mark></td><td class=o>partes alias partes expellant &amp; loco moveant</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>23</td><td>ne partium quidem inter alias situm mutari percipimus,</td><td class=o>ne partium quidem inter alias situm mutari percipimus <mark>»</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>sed spatium aliquod <mark>à</mark> materia distinctum, in quo <mark>illæ</mark></td><td class=o>sed spatium aliquod <mark>a</mark> materia distinctum <mark>,</mark> in quo <mark>ilis</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>materiæ</mark> partes moveantur, <mark>necessarium</mark> esse non perci-</td><td class=o>partes moveantur <mark>, necesiarium</mark> esse non perci¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>26</td><td>pimus.</td><td class=o>pimus <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>XVII.</td><td class=o>XVII</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>Origo erroris illius, quo ab ineunte <mark>ætate</mark> extensio-</td><td class=o>Origo erroris illius, quo ab ineunte <mark>state</mark> extenfio-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>29</td><td>nem <mark>Corporis</mark> ab extensione Spatij distinximus <mark>&amp; ob quem</mark></td><td class=o>nem <mark>CorporU</mark> ab extenfione Spatij distinximus</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>30</td><td>multi adhuc <mark>quæcunque confingere quàm nobiscum</mark></td><td class=o>multi adhuc <mark>quscunque</mark></td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>31</td><td>sentire <mark>malunt, inde</mark> deducenda <mark>videtur, quòd</mark> ab ineunte</td><td class=o>sentire <mark>malunt,inde</mark> deducenda <mark>videtur,quod</mark> ab ineunte</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>ætate</mark> secundum <mark>sensus tantùm</mark> judicare assueti, ibi, ubi</td><td class=o><mark>state</mark> secundum <mark>sensustantum</mark> judicare assueti <mark>,</mark> ibi <mark>,</mark> ubi</td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>nihil sensibile, nihil etiam reale <mark>existere</mark> judicavimus,</td><td class=o>nihil sensibile <mark>,</mark> nihil etiam reale <mark>exiliere</mark> judicavimus <mark>,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td>nec ullum existimavimus <mark>esse corpus,</mark> quod non aliquem</td><td class=o>nec ullum existimavimus <mark>essecorpus ,</mark> quod non aliquem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>nostrorum sensuum, <mark>præcipuè verò</mark> tactum <mark>afficeret; hinc</mark></td><td class=o>nostrorum sensuum <mark>&gt;pra?cipue vero</mark> tactum <mark>afficeretjhinc</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td>factum ut <mark>aërem</mark> &amp; totum illud spatium <mark>à</mark> terra ad cœ-</td><td class=o>factum ut <mark>afcrem</mark> &amp; totum illud spatium <mark>ä</mark> terra ad coe¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>5</td><td>lum, quod <mark>ut</mark> extensum <mark>tantùm à</mark> nobis deprehendeba-</td><td class=o>lum <mark>,</mark> quod <mark>üt</mark> extensum <mark>tantum ä</mark> nobis deprehendeba¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>6</td><td>tur, spatium judicaverimus omni corpore vacuum, quia</td><td class=o>tur <mark>,</mark> spatium judicaverimus omni corpore vacuum <mark>,</mark> quia</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>tamen lapsu temporis</mark> alia &amp; alia corpora sensum assi-</td><td class=o>alia &amp; alia corpora sensum affi¬</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>8</td><td>cientia in eo spatio, in quo antea nihil sensibile depre-</td><td class=o>cientia in eo spatio <mark>,</mark> in quo antea nihil sensibile depre¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>hendimus, occurrebant, corpora <mark>hæc à</mark> spatio illo di-</td><td class=o>hendimus <mark>,</mark> occurrebant <mark>,</mark> corpora <mark>ha?c ä</mark> spatio illo di¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td>stinguere coepimus atque aliam plane esse spatij illius</td><td class=o>stinguere coepimus atque aliam plane esse spatij illius</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>quàm</mark> corporum ibi locatorum <mark>naturam judicavimus,</mark></td><td class=o><mark>quam</mark> corporum ibi locatorum</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>eò quòd hæc</mark> spatio jam constituto insuper accesserint.</td><td class=o><mark>eo quod ha?c</mark> spatio jam Constituto insuper accesserint <mark>.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>13</td><td>Sed si ratione &amp; intellectu <mark>æque maturè</mark> ac sensibus usi</td><td class=o>Sed si ratione &amp; intellectu <mark>« que mature</mark> ac sensibus usi</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>fuissemus, observatu facile <mark>fuisset,</mark> extensionem omnem</td><td class=o>fuissemus, observatu facile <mark>fuislet,</mark> extensionem omnem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>non posse non esse realem, nec spatium dari posse omni</td><td class=o>non posse non esse realem <mark>,</mark> nec spatium dari posse omni</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>corpore destitutum, sicque <mark>facilè</mark> etiam judicavissemus</td><td class=o>corpore destitutum <mark>,</mark> sicque <mark>facile</mark> etiam judicavissemus</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>non aliam <mark>posse esse spatij quàm</mark> corporis extensionem.</td><td class=o>non aliam <mark>posseessespatij quam</mark> corporis extensionem <mark>.</mark></td><td class=s>98%</td></tr>
+<tr class=geen><td class=n>18</td><td>XVIII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>19</td><td>Fatemur tamen, ut <mark>ad secundum,</mark> quod nobis propo-</td><td class=o>Fatemur tamen <mark>,</mark> ut <mark>adsecundum,</mark> quod nobis propo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>fuimus tractationis <mark>nostræ</mark> caput transeamus, aliquam <mark>esse</mark></td><td class=o>suimus tractationis <mark>nostra ?</mark> caput transeamus <mark>,</mark> aliquam <mark>ese</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>inter Spatium &amp; <mark>Corpus</mark> quod est in spatio, differentiam, sed</td><td class=o>inter Spatium &amp; <mark>Corpm</mark> quod est in spatio, differentiam, sed</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>minimè</mark> realem: <mark>Verùm rationis tantùm</mark> hoc <mark>esse discri-</mark></td><td class=o><mark>minime</mark> realem <mark>.* Verum rationü tantum</mark> hoc <mark>essediscri¬</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>23</td><td>men, in nostro <mark>scil.</mark> concipiendi modo fundatum perten-</td><td class=o>men <mark>,</mark> in nostro <mark>scii,</mark> concipiendi modo fundatum perten¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>dimus: Extensionem <mark>enim spatij ut</mark> communem spectamus &amp;</td><td class=o>dimus <mark>:</mark> Extenfionem <mark>enimJpatij\\t</mark> communem spectamus &amp;</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>genericam, quæ</mark> proinde non mutatur mutatis corporibus</td><td class=o><mark>genericam^qua?</mark> proinde non mutatur mutatis corporibus</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>26</td><td>singularibus, sed una eademque <mark>manet, modò</mark> sit ejusdem</td><td class=o>singularibus <mark>,</mark> sed una eademque <mark>manet,modo</mark> sit ejusdem</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>magnitudinis</mark> &amp; <mark>figuræ</mark> eundemque semper situm servet</td><td class=o>&amp; <mark>figura?</mark> eundemque semper situm servet</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>28</td><td>inter externa <mark>corpora, per quæ</mark> spatium illud <mark>determi-</mark></td><td class=o>inter externa <mark>corpora,per qua?</mark> spatium illud</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>29</td><td>namus: sed extensionem <mark>corporis quod</mark> in spatio esse dici-</td><td class=o>namus <mark>:</mark> sed extensionem <mark>eorporis quöd</mark> in spatio esse dici¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>30</td><td>mus, <mark>ut singularem</mark> spectamus &amp; individuam ac proinde</td><td class=o>mus <mark>, ütsingularem</mark> spectamus &amp; individuam ac proinde</td><td class=s>98%</td></tr>
+<tr class=geen><td class=n>31</td><td>mutabilem vel mobilem quotiescunque corpus illud</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>32</td><td>mutatur vel loco movetur. <mark>Exemplo sit lapis aliquis,</mark></td><td class=o>mutatur vel loco movetur <mark>.</mark></td><td class=s>66%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=17' target=_blank>scan 17</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>qui si <mark>è</mark> spatio vel <mark>loco suo in quo est summoveatur, ejus</mark></td><td class=o>qui fi <mark>e</mark> spatio vel <mark>locosaoinquoeslsummoveatur</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>2</td><td>etiam extensionem inde sublatam judicamus, utpote ipsi</td><td class=o>etiam extensionem inde sublatam judicamus <mark>,</mark> utpote ipsi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>singularem <mark>&amp;</mark> ab eo inseparabilem; interea tamen exten-</td><td class=o>singularem <mark>Lc</mark> ab eo inseparabilem <mark>;</mark> interea tamen exten¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>4</td><td>sionem spatij, in quo lapis <mark>erat, unam</mark> eandemque <mark>semper</mark></td><td class=o>sionem spatij, in quo lapis <mark>erat,unam</mark> eandemque <mark>scmper</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>remanere <mark>arbitramur, quavis</mark> jam locus ille <mark>ligno vel aquâ</mark></td><td class=o>remanere <mark>arbitramur,qua vis</mark> jam locus ille <mark>lignovelaquä</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>vel <mark>aere</mark> vel aliis corporibus extensis <mark>successivè</mark> implea-</td><td class=o>vel <mark>a iere</mark> vel aliis corporibus extensis <mark>successive</mark> implea¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td>tur, <mark>modò</mark> eandem semper magnitudinem <mark>eundemque</mark></td><td class=o>tur <mark>, modo</mark> eandem semper magnitudinem</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>8</td><td>inter externa corpora, <mark>quæ</mark> spatium illud determinant,</td><td class=o>inter externa corpora <mark>- quX</mark> spatium illud determinant <mark>,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td>situm obtineat.</td><td class=o>situm obtineat <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>10</td><td>XIX.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Quemadmodum ergò</mark> in Physicis materia prima</td><td class=o><mark>ergo</mark> in Physicis materia prima</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>intrinsecùs</mark> non differt <mark>à</mark> materia <mark>secunda</mark> horum vel illo-</td><td class=o><mark>intrinsecus</mark> non differt <mark>ä</mark> materia <mark>ficunda</mark> horum vel illo¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>13</td><td>rum corporum v. g. auri, argenti, lapidis, &amp;c. ita extensio</td><td class=o>rum corporum v <mark>.</mark> g. auri <mark>-</mark> argenti <mark>,</mark> lapidis, &amp;c. ita extenfio</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>generica spatij</mark> ab extensione singulari corporis locati intrin-</td><td class=o><mark>genericaspatij</mark> ab extenfione fingulari corporis locati intrin¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>secùs non differt, gradus</mark> enim essentiales Metaphysici,</td><td class=o>enim essentiales Metaphysici <mark>,</mark></td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>16</td><td>quales sunt generis, speciei <mark>&amp;</mark> individui, inter se non di-</td><td class=o>quales sunt generis <mark>,</mark> speciei <mark>&amp;c</mark> individui <mark>,</mark> inter se non di¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>17</td><td>stinguuntur, ita ut inter naturam generis vel speciei &amp;</td><td class=o>stinguuntur <mark>,</mark> ita ut inter naturam generis vel speciei &amp;</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>inter naturam individui</mark> non realis sed rationis <mark>tantùm</mark></td><td class=o>non realis sed rationis <mark>tantum</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>19</td><td>distinctio locum habeat, sic e. g. animal &amp; equus sunt in</td><td class=o>distinctio locum habeat <mark>,</mark> sic e. g. animal &amp; equus sunt in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>Bucephalo, animal &amp; homo in Petro, nec inter animal,</td><td class=o>Bucephalo <mark>,</mark> animal &amp; homo in Petro <mark>,</mark> nec inter animal <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>equum &amp; Bucephalum, vel inter animal, hominem &amp;</td><td class=o>equum &amp; Bucephalum <mark>,</mark> vel inter animal <mark>,</mark> hominem &amp;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>Petrum realis sed rationis <mark>tantùm</mark> est distinctio: <mark>quem-</mark></td><td class=o>Petrum realis sed rationis <mark>tantum</mark> est distinctio</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td>admodum <mark>ergò</mark> sublatis omnibus individuis ipsa quoque</td><td class=o>admodum <mark>ergo</mark> sublatis omnibus individuis ipsa quoque</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>species &amp; genus tolleretur[?], ita sublatis omnibus corpo-</td><td class=o>species &amp; genus tolleretur <mark>,</mark> ita sublatis omnibus corpo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>ribus singularibus ipsa quoque tollerentur[?] <mark>spatia; sed</mark></td><td class=o>ribus singularibus ipsa quoque tollerentur</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>sublato <mark>unô</mark> corpore spatium manere <mark>censetur, modò</mark></td><td class=o>sublato <mark>uno</mark> corpore spatium manere</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>27</td><td>aliud corpus in ejus locum succedat, quemadmodum</td><td class=o>aliud corpus in ejus locum succedat <mark>,</mark> quemadmodum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>pereunte</mark> individuo species remanere censetur, <mark>modò</mark></td><td class=o>individuo species remanere censetur <mark>, modo</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>29</td><td>adhuc alia ejusdem speciei individua supersint.</td><td class=o>adhuc alia ejusdem speciei individua supersint <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>Quemadmodum ergò</mark> species in individuis, ita &amp;</td><td class=o><mark>ergo</mark> species in individuis <mark>,</mark> ita &amp;</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>31</td><td>corpus dicitur <mark>esse</mark> in Spatio: sine ulla tamen dimensionum</td><td class=o>corpus dicitur <mark>efje</mark> in Spatio <mark>:</mark> sine ulla tamen dimensionum</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=18' target=_blank>scan 18</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>penetratione, <mark>quæ tùm</mark> demum locum habet, <mark>cùm</mark> duo</td><td class=o>penetratione <mark>, qua; tiim</mark> demum locum habet <mark>, cirm</mark> duo</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>2</td><td>sunt <mark>extensa</mark> realiter distincta: at Corpus <mark>&amp;</mark> Spatium non</td><td class=o>sunt <mark>excensa</mark> realiter distincta <mark>:</mark> at Corpus <mark>8t</mark> Spatium non</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>aliter <mark>differunt quàm ut</mark> singulare <mark>&amp;</mark> universale: nec est,</td><td class=o>aliter <mark>disterunt quam uc</mark> singulare <mark>Sc</mark> universale <mark>-,</mark> nec est,</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>quòd</mark> dicas, rem unam non <mark>posse</mark> esse in se ipsa, <mark>at</mark> corpus</td><td class=o><mark>quod</mark> dicas <mark>,</mark> rem unam non <mark>poste</mark> esse in se ipsa, <mark>ac</mark> corpus</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>5</td><td>esse in spatio: vel distinguendum esse inter continens &amp;</td><td class=o>esse in spatio <mark>:</mark> vel distinguendum esse inter continens &amp;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>contentum, inter spatium quod <mark>continet</mark> corpus <mark>&amp;</mark> inter</td><td class=o>contentum <mark>»</mark> inter spatium quod <mark>concinet</mark> corpus <mark>St</mark> inter</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td>corpus quod in spatio continetur; nam ejusmodi phra-</td><td class=o>corpus quod in spatio continetur <mark>;</mark> nam ejusmodi phra¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>ses non <mark>semper</mark> sunt <mark>accuratæ</mark> nec realem statim distin-</td><td class=o>ses non <mark>fernper</mark> sunt <mark>accurata;</mark> nec realem statim distin¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>9</td><td>ctionem involvunt: nam &amp; partes omnes simul <mark>sumptæ</mark></td><td class=o>ctionem involvunt <mark>:</mark> nam &amp; partes omnes simul <mark>sumpcs</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td>dicuntur <mark>esse</mark> in toto vel contineri in toto, &amp; tamen idem</td><td class=o>dicuntur <mark>es</mark> in toto vel contineri in toto, &amp; tamen idem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>prorsus sunt quod totum: <mark>ita</mark> &amp; mundus ab iis omnibus,</td><td class=o>prorsus sunt quod totum <mark>: lea</mark> &amp; mundus ab iis omnibus <mark>,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>quæ sunt</mark> in <mark>mundo realiter</mark> non <mark>differt:</mark> &amp; quemadmo-</td><td class=o><mark>quasm . t</mark> in <mark>mundorealiter</mark> non <mark>distere :</mark> &amp; quemadmo¬</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>13</td><td>dum materia <mark>universè</mark> spectata idem est quod corpus in</td><td class=o>dum materia <mark>universe</mark> spectata idem est quod corpus in</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td>genere, licet concipiatur ut aliquid ex quo corpus hoc</td><td class=o>genere <mark>,</mark> licet concipiatur ut aliquid ex quo corpus hoc</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>aut illud existat, ita</mark> spatium re ipsa non <mark>differt à</mark> corpore</td><td class=o><mark>autilludexistat,ita</mark> spatium re ipsa non <mark>dissere ä</mark> corpore</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>in <mark>genere, quamvis</mark> consideretur ut aliquid, <mark>in quo corpus</mark></td><td class=o>in <mark>genere,quamvis</mark> consideretur ut aliquid <mark>tin quocorpus</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>17</td><td>hoc <mark>aut</mark> illud existat.</td><td class=o>hoc <mark>auc</mark> illud existat.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>18</td><td>XXI.</td><td class=o>XXI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Si regeras, majorem tamen inter <mark>spatium &amp;</mark> corpus</td><td class=o>Si regeras <mark>,</mark> majorem tamen inter <mark>IpatiumSt</mark> corpus</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>spatio contentum debere esse differentiam <mark>quàm</mark> inter</td><td class=o>spatio contentum debere esse differentiam <mark>quam</mark> inter</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>genus &amp; <mark>individuum, inter</mark> materiam &amp; corpus, inter</td><td class=o>genus &amp; <mark>individuum,inter</mark> materiam &amp; corpus <mark>,</mark> inter <mark>co¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>totum</mark> ac partes, <mark>eò quòd</mark> corpus non <mark>possit</mark> deserere suam</td><td class=o><mark>cum</mark> ac partes <mark>, eo quod</mark> corpus non <mark>postit</mark> deserere suam</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>materiam, nec</mark> individuum suum abdicare <mark>genus, nec</mark> par-</td><td class=o><mark>maceriam,nec</mark> individuum suum abdicare <mark>genus,nec</mark> par¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>tes</mark> relinquere totum suum, quemadmodum corpus spa-</td><td class=o><mark>ces</mark> relinquere totum suum <mark>,</mark> quemadmodum corpus spa¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>tium suum deserit, <mark>ut</mark> nihilominus tamen idem maneat</td><td class=o>tium suum deserit <mark>, uc</mark> nihilominus tamen idem maneat</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td>corpus, &amp; idem etiam maneat spatium: ℞. sublatis corpo-</td><td class=o>corpus, &amp; idem etiam maneat spatium : sublatis corpo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>ribus tolli quoque corpora; nullum ergo corpus <mark>absolutè</mark></td><td class=o>ribus tolli quoque corpora <mark>;</mark> nullum ergo corpus <mark>absolute</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>loquendo relinquit spatium suum h.e. extensum esse de-</td><td class=o>loquendo relinquit spatium suum h.e. extensum esse de-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>sinit: sed</mark> quoties locum <mark>mutant,</mark> desinit habere eundem in-</td><td class=o><mark>sinitised</mark> quoties locum <mark>mur</mark> desinit habere eundem in¬</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>30</td><td>ter corpora circumstantia <mark>si[illegible,</mark> ~3 <mark>letters],</mark> per <mark>quæ</mark> ejus locum de-</td><td class=o>ter corpora circumstantia <mark>ff</mark> ... <mark>,</mark> per <mark>qua;</mark> ejus locum de¬</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>31</td><td>terminamus: ita ut proprie loquendo corpora spatia sua</td><td class=o>terminamus <mark>r</mark> ita ut proprie loquendo corpora spatia sua</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>32</td><td>secum afferant <mark>&amp; auferant:</mark> spatium ergo vel locum <mark>ali-</mark></td><td class=o>fecum afferant <mark>Stauferant :</mark> spatium ergo vel locum <mark>aii,-</mark></td><td class=s>96%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=19' target=_blank>scan 19</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>quem <mark>deserere</mark> dicitur <mark>corpus, cùm</mark> suam inter <mark>alia corpo-</mark></td><td class=o>quem <mark>deseref e</mark> dicitur <mark>corpus,cum</mark> suam inter <mark>alie eorpt ^</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>2</td><td>ra <mark>magnitudinem,</mark> figuram &amp; situm non servat.</td><td class=o>ra <mark>magnitudi *cm .</mark> figuram &amp; fitum non servat <mark>.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>3</td><td>XXII.</td><td class=o>XXII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>Hactenus <mark>promiscuè</mark> nunc Spatij nunc Loci mentio-</td><td class=o>Hactenus <mark>promiscue</mark> nunc Spatij nunc Loci mentio¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>nem fecimus, videndum nunc <mark>tertiò</mark> loco: Annon tamen</td><td class=o>nem fecimus, videndum nunc <mark>tertio</mark> loco <mark>:</mark> Annon tamen</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>quædam</mark> sit inter Locum &amp; Spatium differentia ac distin-</td><td class=o><mark>quasdam</mark> sit inter Locum &amp; Spatium differentia ac distin¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td>ctio? <mark>Locus latissimè</mark> sumptus vel communis <mark>est vel</mark> proprius:</td><td class=o>ctio <mark>? Locui latissime</mark> sumptus vel communis <mark>estvel</mark> proprius:</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>8</td><td>Communis vocatur ille, in quo plura corpora <mark>simul esse</mark></td><td class=o>Communis vocatur ille <mark>,</mark> in quo plura corpora</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>possunt, cujusmodi</mark> est mare respectu piscium; Locus au-</td><td class=o><mark>possunt,cujus modi</mark> est mare respectu piscium <mark>;</mark> Locus au¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>tem <mark>proprius est is,</mark> in quo unum tantum corpus contineri</td><td class=o>tem <mark>prepnm estis,</mark> in quo unum tantum corpus contineri</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>potest:</mark> hujus distinctionis respectu aliud dicitur <mark>esse in loco,</mark></td><td class=o>’hujus distinctionis respectu aliud dicitur <mark>effeinlocot</mark></td><td class=s>93%</td></tr>
+<tr class=geen><td class=n>12</td><td>aliud replere locum: vinum est in cella ut in loco suo, sed</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>13</td><td>vinum cellam non replet: distinguendæ hic sunt <mark>phrases</mark></td><td class=o>vinum cellam non replet <mark>:</mark> distinguendae hic sunt <mark>phrase»</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>14</td><td>populares <mark>à</mark> philosophicis <mark>&amp; accuratioribus</mark> loquendi mo-</td><td class=o>populares <mark>ä</mark> philosophicis <mark>Staccuratioribus</mark> loquendi mo¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td>dis; <mark>accuratè</mark> enim loquendo <mark>Locus proprius</mark> unicuiq; cor-</td><td class=o>dis; <mark>accurate</mark> enim loquendo <mark>Locusproprius</mark> unicuiq <mark>;</mark> cor-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>pori unus</mark> tantum est tribuendus, isq; <mark>solus à</mark> Physico pro-</td><td class=o><mark>poriunus</mark> tantum est tribuendus <mark>,</mark> isq; <mark>solusa</mark> Physico pro¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>prie consideratur &amp; in Internum <mark>&amp;</mark> Externum distinguitur:</td><td class=o>prie consideratur &amp; in Internum <mark>St</mark> Externum distinguitur <mark>:</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Locus</mark> internus corpori essentialis est <mark>&amp; intimus, estq; ipsissi-</mark></td><td class=o><mark>Loctis</mark> internus corpori essentialis est <mark>5c intimus,estq</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>mum spatium</mark> sive trina illa dimensio <mark>&amp; extensio in lon-</mark></td><td class=o><mark>tnum Jpatium</mark> sive trina illa dimensio</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>gum, latum &amp; profundum à</mark> substantia corporea intrin-</td><td class=o><mark>ä</mark> substantia corporea intrin¬</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>21</td><td>secus non distincta, ita ut hic locus omnibus corporibus</td><td class=o>secus non distincta ,ita ut hic locus omnibus corporibus</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>totiquè</mark> etiam mundo conveniat: <mark>quamvis enim mun-</mark></td><td class=o><mark>totique</mark> etiam mundo conveniat</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>23</td><td>di hujus in indefinitum extensi vel totius universi nul-</td><td class=o>di hujus in indefinitum extensi vel totius universi nul¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td>lum inter alia corpora <mark>ambientia situm, nullamque</mark></td><td class=o>lum inter alia corpora</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>25</td><td>ejus concipiamus superficiem, suum tamen occupat</td><td class=o>ejus concipiamus superficiem <mark>,</mark> suum tamen occupat</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>spatium <mark>&amp;</mark> locum internum, qui revera immobilis est,</td><td class=o>spatium <mark>St</mark> locum internum <mark>,</mark> qui revera immobilis est,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>cùm</mark> corpus locum hunc nunquam deserat, nunquam</td><td class=o><mark>cum</mark> corpus locum hunc nunquam deferat <mark>,</mark> nunquam</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>28</td><td>mutet, sive moveatur sive quiescat.</td><td class=o>mutet <mark>,</mark> sive moveatur sive quiescat.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>29</td><td>XXIII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=afwijkend><td class=n>30</td><td><mark>Cùm</mark> vero corpora <mark>particularia in hoc mundo</mark></td><td class=o><mark>Cum</mark> vero corpora</td><td class=s>52%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>suum quandoque locum</mark> vel spatium mutare <mark>dicun-</mark></td><td class=o>vel spatium mutare</td><td class=s>58%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=20' target=_blank>scan 20</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>tur,</mark> de Loco &amp; <mark>spatio</mark> externo <mark>hæc sunt intelligenda,</mark></td><td class=o><mark>eur ,</mark> de Loco &amp; <mark>statio</mark> externo <mark>ha?c fune intelligendai</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>2</td><td>ubi <mark>præter</mark> extensionem <mark>certam</mark> etiam magnitudinem</td><td class=o>ubi <mark>pr*ter</mark> extensionem <mark>ceream</mark> etiam magnitudinem</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>figuram &amp; inter alia corpora <mark>situm designamus; ita ta-</mark></td><td class=o>figuram &amp; inter alia corpora</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>4</td><td>men ut <mark>quædam</mark> adhuc inter Locum <mark>&amp;</mark> Spatium diffe-</td><td class=o>men ut <mark>qusedam</mark> adhuc inter Locum <mark>tk</mark> Spatium diffe¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>5</td><td>rentia existat: <mark>cùm</mark> Locus magis expresse situm desi-</td><td class=o>rentia existat <mark>: cum</mark> Locus magis expresse situm desi¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>gnet, <mark>quàm</mark> magnitudinem &amp; figuram, Spatium autem</td><td class=o>gnet <mark>, quam</mark> magnitudinem &amp; figuram <mark>-</mark> Spatium autem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td>magis expresse magnitudinem <mark>&amp;</mark> figuram <mark>quàm situm</mark></td><td class=o>magis expresse magnitudinem <mark>Sc</mark> figuram <mark>quam ficum</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>8</td><td>determinet: Ita enim frequenter rem unam in alte-</td><td class=o>determinet <mark>:</mark> Ita enim frequenter rem unam in alte¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>rius locum succedere dicimus, quamvis non <mark>sit</mark> accu-</td><td class=o>rius locum succedere dicimus, quamvis non <mark>sic</mark> accu¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>rate ejusdem magnitudinis aut <mark>figuræ;</mark> sed negamus</td><td class=o>rate ejusdem magnitudinis aut <mark>figura: ;</mark> sed negamus</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>11</td><td>tamen illam idem occupare spatium nisi ejusdem sic</td><td class=o>tamen illam idem occupare spatium nisi ejusdem sic</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>magnitudinis aut <mark>figuræ. e. g. pumilio in locum gi-</mark></td><td class=o>magnitudinis aut <mark>figura:,</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>13</td><td>gantis, lapis minor in locum majoris lapidis succe-</td><td class=o>gantis <mark>,</mark> lapis minor in locum majoris lapidis succe¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>dere dicitur, quamvis non sit ejusdem magnitudinis</td><td class=o>dere dicitur <mark>,</mark> quamvis non sit ejusdem magnitudinis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>aut <mark>figuræ, modò</mark> eundem inter vicina corpora situm</td><td class=o>aut <mark>figura: , modo</mark> eundem inter vicina corpora situm</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>obtineat, qui quotiescunque mutatur, locus mutari di-</td><td class=o>obtineat <mark>,</mark> qui quotiescunque mutatur <mark>,</mark> locus mutari di¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>citur, quamvis eadem figura &amp; magnitudo perma-</td><td class=o>citur <mark>,</mark> quamvis eadem <mark>,</mark> figura &amp; magnitudo perma¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>neat, <mark>quæ</mark> si mutetur, spatium mutatur, quamvis res in</td><td class=o>neat, <mark>qua:</mark> si mutetur, spatium mutatur <mark>,</mark> quamvis res in</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>19</td><td>eodem <mark>semper</mark> loco perseveret, quia <mark>cùm</mark> demum <mark>e. g.</mark></td><td class=o>eodem <mark>scmper</mark> loco perseveret, (quia <mark>tum</mark> demum <mark>e.g.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>20</td><td>lapis idem dicitur occupare spatium, quod alius lapis</td><td class=o>lapis idem dicitur occupare spatium <mark>»</mark> quod alius lapis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>occupavit, <mark>cùm</mark> ejusdem plane cum priore lapide ma-</td><td class=o>occupavit, <mark>cum</mark> ejusdem plane cum priore lapide ma¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>gnitudinis est &amp; <mark>figuræ.</mark></td><td class=o>gnitudinis est &amp; <mark>figura:.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>XXIV.</td><td class=o>XXIV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>Res <mark>ergò</mark> dicitur esse in hoc vel <mark>illo spatio</mark> aut hunc</td><td class=o>Res <mark>ergo</mark> dicitur esse in hoc vel <mark>illostatio</mark> aut hunc</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>25</td><td>vel illum implere locum, <mark>cùm</mark> illam hujus vel illius</td><td class=o>vel illum implere locum <mark>, cum</mark> illam hujus vel illius</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>determinatæ</mark> magnitudinis &amp; <mark>figuræ</mark> esse designamus;</td><td class=o><mark>determinat *</mark> magnitudinis &amp; <mark>figura:</mark> esse designamus;</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td>sed in hoc vel <mark>illo</mark> loco eandem <mark>esse</mark> dicimus, <mark>cùm</mark> illam</td><td class=o>sed in hoc vel <mark>Ulo</mark> loco eandem <mark>este</mark> dicimus, <mark>cum</mark> illam</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>28</td><td>hunc vel illum inter res alias situm obtinere dicimus;</td><td class=o>hunc vel illum inter res alias situm obtinere dicimus;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>ita ut <mark>Locus hic</mark> externus, secundum quem motus <mark>localis</mark></td><td class=o>ita ut <mark>Locushic</mark> externus, secundum quem motus <mark>loealit</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>30</td><td>fieri proprie dicitur, nihil aliud sit <mark>quàm</mark> certus inter</td><td class=o>fieri proprie dicitur <mark>,</mark> nihil aliud sit <mark>quam</mark> certus inter</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>alia corpora situs.</mark> Hunc autem inter alia corpora <mark>situm</mark></td><td class=o>Hunc autem inter alia corpora</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>32</td><td>variis modis determinare possumus pro alio atque alio</td><td class=o>variis modis determinare possumus pro alio atque alio</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=21' target=_blank>scan 21</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>respectu: vel enim <mark>respicimus</mark> ad corpora contigua,</td><td class=o>respectu <mark>:</mark> vel enim <mark>respicimu*</mark> ad corpora contigua»</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>2</td><td>hoc est, ad <mark>proximè</mark> ambientia, &amp; sic cujusque corporis</td><td class=o>hoc est: <mark>.</mark> ad <mark>proxime</mark> ambientia <mark>,</mark> &amp; sic cujusque corporis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td>locus <mark>totalis,</mark> proximus <mark>&amp;</mark> proprius non nisi unicus est;</td><td class=o>locus <mark>totalU ,</mark> proximus <mark>Sc</mark> proprius non nisi unicus est;</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>quamvis loci partiales possint</mark> esse varij, exemplo sic ar-</td><td class=o><mark>quamvisloci partialesposiint</mark> esse varij <mark>,</mark> exemplo sic ar¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>bor, cujus radices tellure, truncus aquis, rami <mark>aëre</mark> cir-</td><td class=o>bor, cujus radices tellure <mark>,</mark> truncus aquis <mark>,</mark> rami <mark>afcre</mark> cir¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td>cumdati sunt; vel respicimus ad corpora remota, quo-</td><td class=o>cumdati sunt <mark>;</mark> vel respicimus ad corpora remota, quo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>rum <mark>varietas cùm sit</mark> magna, &amp; distantia pariter nunc</td><td class=o>rum <mark>varietascüm sic</mark> magna <mark>,</mark> &amp; distantia pariter nunc</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>8</td><td>longior nunc brevior, hinc uni corpori varius locus</td><td class=o>longior nunc brevior <mark>,</mark> hinc uni corpori varius locus</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>remotus &amp; communis <mark>adscribi</mark> potest. <mark>Ita vinum di-</mark></td><td class=o>remotus &amp; communis <mark>sdscribi</mark> potest.</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>10</td><td>cimus esse in dolio, in cella, in urbe, in Helvetia, <mark>in Eu-</mark></td><td class=o>cimus esse in dolio, in cella, in urbe, in Helvetia <mark>. inEu-</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>ropa, in terra, &amp;c.</mark> Atque sic etiam diverso habito re-</td><td class=o>Atque sic etiam diverso habito re¬</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>12</td><td>spectu res eadem eodem tempore locum mutare vel</td><td class=o>spectu res eadem eodem tempore locum mutare vel</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>non mutare dici potest;</mark> Ex. gr. Si quis in urbe obam-</td><td class=o>Ex <mark>.</mark> gr <mark>.</mark> Si quis in urbe obam¬</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>14</td><td>bulat, locum quidem mutat, si urbis illius <mark>partes</mark> re-</td><td class=o>bulat, locum quidem mutat <mark>,</mark> si urbis illius <mark>parces</mark> re¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>spiciat, at</mark> locum non mutat, <mark>quòd</mark> pedem extra ur-</td><td class=o><mark>spicia c , ac</mark> locum non mutat <mark>, quod</mark> pedem extra ur¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>16</td><td>bem non extulerit.</td><td class=o>bem non extulerit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>XXIV.</td><td class=o>XXIV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Ut ergò determinemus,</mark> an Corpus aliquod lo-</td><td class=o><mark>»</mark> an Corpus aliquod lo¬</td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>19</td><td>cum mutet nec ne, respiciendum nobis est ad corpora</td><td class=o>cum mutet nec ne <mark>,</mark> respiciendum nobis est ad corpora</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>vicina, <mark>quæ</mark> tanquam quiescentia &amp; immota <mark>à</mark> nobis spe-</td><td class=o>vicina <mark>. qua?</mark> tanquam quiescentia &amp; immota <mark>a</mark> nobis spe¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>21</td><td>ctanda sunt. E. g. <mark>cùm</mark> liber aliquis <mark>à</mark> mensa aufertur,</td><td class=o>ctanda sunt. E <mark>.</mark> g. <mark>cum</mark> liber aliquis <mark>ä</mark> mensa aufertur,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td>non mensam sed librum locum mutare dicimus, quia</td><td class=o>non mensam sed librum locum mutare dicimus <mark>,</mark> quia</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>liber ab omnibus partibus vicinis, <mark>quæ</mark> ut quiescentes</td><td class=o>liber ab omnibus partibus vicinis, <mark>quX</mark> ut quiescentes</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>24</td><td>spectantur, simul separatur; sed mensa eidem adhuc</td><td class=o>spectantur <mark>,</mark> simul separatur; sed mensa eidem adhuc</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>insistit corpori quiescenti, <mark>&amp; inter eosdem parietes,</mark></td><td class=o>insistit corpori quiescenti <mark>,</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>26</td><td>qui ut quiescentes spectantur, consistit, quamvis men-</td><td class=o>qui ut quiescentes spectantur <mark>,</mark> consistit, quamvis men¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>sa librum non amplius vicinum habeat: ita si palus a-</td><td class=o>sa librum non amplius vicinum habeat <mark>i</mark> ita si palus a-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>28</td><td>liquis <mark>terræ</mark> infigatur in fluvio <mark>celerrimè</mark> fluente, sic</td><td class=o>liquis <mark>terra;</mark> infigatur in fluvio <mark>celerrime</mark> fluente <mark>,</mark> sic</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>29</td><td>ut nulla pali pars supra aquam emineat, vel si turris</td><td class=o>ut nulla pali pars supra aquam emineat <mark>,</mark> vel si turris</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>aëri</mark> ventis agitato sit <mark>expósita,</mark> locum tamen nec pa-</td><td class=o><mark>aeri</mark> ventis agitato sit <mark>exposita ,</mark> locum tamen nec pa¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>31</td><td>lus nec turris mutare dicitur, quamvis interea tota</td><td class=o>lus nec turris mutare dicitur <mark>,</mark> quamvis interea tota</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>aqua <mark>celerrimè</mark> decurrat, totusque <mark>aër</mark> turrim ambiens <mark>mu-</mark></td><td class=o>aqua <mark>celerrime</mark> decurrat <mark>,</mark> totusque <mark>akr</mark> turrim ambiens</td><td class=s>93%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=22' target=_blank>scan 22</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>tetur,</mark> quia utrumque corpus <mark>terræ, quæ</mark> ut quies-</td><td class=o><mark>mutetur ,</mark> quia utrumque corpus <mark>tcrrse , qurs</mark> ut quies¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>2</td><td>cens <mark>spectatur,</mark> firmiter adhuc insistit, &amp; eundem in-</td><td class=o>cens <mark>(pectatur *</mark> firmiter adhuc insistit <mark>,</mark> &amp; eundem in¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>ter litora,</mark> arbores, montes aliaque corpora circum-</td><td class=o><mark>»</mark> arbores <mark>,</mark> montes aliaque corpora circum¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>4</td><td>stantia, <mark>quæ</mark> ut quiescentia spectantur, situm adhuc</td><td class=o>stantia <mark>, qua?</mark> ut quiescentia spectantur <mark>,</mark> situm adhuc</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>retinet. Imò</mark> ut res aliqua eundem retinere locum di-</td><td class=o><mark>Imo</mark> ut res aliqua eundem retinere locum di¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>6</td><td>catur, ne quidem <mark>necessarium</mark> est, ut corpora illa,</td><td class=o>catur <mark>,</mark> ne quidem <mark>neceslarium</mark> est <mark>,</mark> ut corpora illa*</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>quæ</mark> ut quiescentia spectantur, revera semper quies-</td><td class=o><mark>qua?</mark> ut quiescentia spectantur <mark>,</mark> revera semper quies»</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>cant,</mark> sufficit enim, si ut talia <mark>à</mark> nobis considerentur:</td><td class=o><mark>eant,</mark> sufficit enim <mark>,</mark> si ut talia <mark>ä</mark> nobis considerentur <mark>:</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td>ita enim <mark>cùm</mark> homo in navi obambulans locum mu-</td><td class=o>ita enim <mark>cum</mark> homo in navi obambulans locum mu¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td>tare dicitur, navis ut quiescens spectatur, <mark>quamvis</mark></td><td class=o>tare dicitur <mark>,</mark> navis ut quiescens spectatur <mark>,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>11</td><td>interea plenis velis remisque agitata <mark>celerrimè</mark> mo-</td><td class=o>interea plenis velis remisque agitata <mark>celerrime</mark> mo¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>veatur.</td><td class=o>veatur*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>XXV.</td><td class=o>XXV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Ita <mark>ergò</mark> nobis quidem non cogitantibus Corpo-</td><td class=o>Ita <mark>ergo</mark> nobis quidem non cogitantibus Corpo¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>ra suum obtinent locum h. e. certam inter alia corpo-</td><td class=o>ra suum obtinent locum h. e. certam inter alia corpo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>ra situm, sed illorum locorum determinatio <mark>à</mark> nostro</td><td class=o>ra situm <mark>»</mark> sed illorum locorum determinatio <mark>ä</mark> nostro</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>considerandi</mark> modo dependet; ita enim prout ad diver-</td><td class=o><mark>confidcrdndi</mark> modo dependet <mark>;</mark> ita enim prout ad diver¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td>sa respicimus corpora, dicere possumus, eandem rem</td><td class=o>sa respicimus corpora <mark>-</mark> dicere possumus <mark>,</mark> eandem rem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>eodem tempore locum mutare &amp; non mutare; <mark>ut</mark></td><td class=o>eodem tempore locum mutare &amp; non mutare <mark>;</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>cùm</mark> navis in mari provehitur, qui sedet in puppi,</td><td class=o><mark>cum</mark> navis in mari provehitur, <mark>,</mark> qui sedet in puppi,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>21</td><td>semper manet in uno eodemque loco, si ratio habea-</td><td class=o>semper manet in uno eodemque loco <mark>,</mark> si ratio habea¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>tur partium navis, inter quas eundem semper situm</td><td class=o>tur partium navis <mark>,</mark> inter quas eundem semper situm</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>servat:</mark> ille idem tamen <mark>assiduè</mark> locum mutat, <mark>si ra-</mark></td><td class=o>ille idem tamen <mark>assidue</mark> locum mutat <mark>,</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>24</td><td>tio litorum habeatur, quoniam <mark>assiduè</mark> ab unis rece-</td><td class=o>tio litorum habeatur <mark>,</mark> quoniam <mark>astidue</mark> ab unis rece¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>25</td><td>dit &amp; ad alia accedit; quodsi jam <mark>præterea</mark> suppone-</td><td class=o>dit &amp; ad alia accedit <mark>;</mark> quodsi jam <mark>pracerea</mark> suppone¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>26</td><td>remus, terram moveri tantumque <mark>præcisè</mark> procedere</td><td class=o>remus <mark>*</mark> terram moveri tantumque <mark>praecise</mark> procedere</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td>ab Occidente <mark>versùs</mark> Orientem, quantum navis inte-</td><td class=o>ab Occidente <mark>versus</mark> Orientem <mark>»</mark> quantum navis Inte¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>rim ex Oriente in Occidentem promovetur, rursus</td><td class=o>rim ex Oriente in Occidentem promovetur <mark>,</mark> rursus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>ille qui sedet in puppi locum suum non mutare di-</td><td class=o>ille qui sedet in puppi locum suum non mutare di¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>cendus esset, quia sic <mark>nempè</mark> loci determinationem</td><td class=o>cendus esset <mark>,</mark> quia sic <mark>nempe</mark> loci determinationem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td>ab immotis quibusdam cœli punctis desumeremus:</td><td class=o>ab immotis quibusdam coeli punctis desumeremus:</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=23' target=_blank>scan 23</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>quodsi</mark> vero <mark>nullum</mark> in universo daretur punctum</td><td class=o><mark>quödss</mark> vero <mark>null um</mark> in universo daretur punctum</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td>immotum, sed omnia <mark>certo</mark> sensu moverentur, con-</td><td class=o>immotum <mark>,</mark> sed omnia <mark>cereo</mark> sensu moverentur <mark>.</mark> con¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>cludendum nobis esset, <mark>nullum esse</mark> permanentem ul-</td><td class=o>cludendum nobis esset <mark>, nüllüm esle</mark> permanentem ul¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>4</td><td>lius rei locum nisi quatenus <mark>à</mark> cogitatione nostra de-</td><td class=o>lius rei locum nisi quatenus <mark>a</mark> cogitatione nostra de¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>terminatur.</td><td class=o>terminatur <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>XXVI.</td><td class=o>XXVI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Et</mark> tamen inter <mark>loci</mark> proprietates praecipua poni-</td><td class=o><mark>Ee</mark> tamen inter <mark>loti</mark> proprietates praecipua poni¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>8</td><td>tur, <mark>quòd sit</mark> immobilis, juxta vulgarem illam Loci defi-</td><td class=o>tur, <mark>quod sic</mark> immobilis <mark>,</mark> juxta vulgarem illam Loci defi¬</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>nitionem, quâ</mark> cum Aristotele Locum definiunt: <mark>Τὸ τοῦ</mark></td><td class=o><mark>» qua</mark> cum Aristotele Locum definiunt <mark>: % ru</mark></td><td class=s>77%</td></tr>
+<tr class=geen><td class=n>10</td><td>περιέχοντ[?]ος πέρας ἀκίνητον πρῶτον[?]. Cujus definitionis sen-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>11</td><td>sum &amp; examen ut breviter adhuc subjungamus, nota-</td><td class=o>sum &amp; examen ut breviter adhuc subjungamus <mark>,</mark> nota¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>mus 1. <mark>Τὸ πέρας[?]</mark> ab aliis <mark>superficiem,</mark> ab aliis terminum</td><td class=o>mus <mark>i.</mark> % <mark>moeni</mark> ab aliis <mark>fitperficiem ,</mark> ab aliis terminum</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>13</td><td>vel extremum verti, ita ut alij Locum definiant <mark>superfi-</mark></td><td class=o>vel extremum verti <mark>.</mark> ita ut alij; Locum definiant <mark>faperß-</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>ciem</mark> corporis ambientis <mark>immobilem primam:</mark> alij extremum</td><td class=o><mark>dem</mark> corporis ambientis <mark>immobilemprimam:</mark> alij extremum</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>corporis continentis immobile <mark>primum. 2. Obscuram esse</mark></td><td class=o>corporis continentis immobile <mark>primam</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>16</td><td>hanc Loci definitionem, unde tot in scholis de hac de-</td><td class=o>hanc Loci definitionem <mark>,</mark> unde tot in scholis de hac de¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>finitione Disputationes; <mark>cùm non tantum disputent,</mark></td><td class=o>finitione Disputationes</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>quae</mark> superficies <mark>hîc sit intelligenda,</mark> convexane corpo-</td><td class=o><mark>qua;</mark> superficies <mark>hic sic intelligenrfa,</mark> convexane corpo¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>19</td><td>ris quod est in loco, an concava corporis ambientis;</td><td class=o>ris quod est in loco <mark>,</mark> an concava corporis ambientis,&#x27;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>sed de hac ipsa corporis ambientis superficie concava,</td><td class=o>sed de hac ipsa corporis ambientis superficie concava,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>quam locum <mark>esse</mark> plerique statuunt Peripatetici, multa</td><td class=o>quam locum <mark>este</mark> plerique statuunt Peripatetici <mark>»</mark> multa</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>adhuc ipsis sit controversia.</td><td class=o>adhuc ipsis sit controversia.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>XXVII.</mark></td><td class=o><mark>XXVI V</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Praecipuè verò</mark> aqua ipsis <mark>haeret</mark> in ostendenda</td><td class=o><mark>Pracipub vero</mark> aqua ipsis <mark>haree</mark> in ostendenda</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>25</td><td>hujus superficiei immobilitate; Immobilem enim sta-</td><td class=o>hujus superficiei immobilitate <mark>;</mark> Immobilem enim sta¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>tuendum <mark>esse</mark> locum negare non audent, <mark>eò quòd</mark> si</td><td class=o>tuendum <mark>esle</mark> locum negare non audent <mark>, eo quod</mark> si</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>27</td><td>locus <mark>esset</mark> mobilis ita <mark>ut posset</mark> vel sequi locatum, <mark>dum</mark></td><td class=o>locus <mark>eslec</mark> mobilis ita <mark>uc poslec</mark> vel sequi locatum, <mark>düm</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>28</td><td>id moveretur, vel locatum, dum id immotum con-</td><td class=o>id moveretur <mark>,</mark> vel locatum <mark>,</mark> dum id immotum con¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>sisteret, deserere, tunc fieri <mark>posset, ut quippiam</mark> mo-</td><td class=o>sisteret <mark>,</mark> deserere <mark>,</mark> tunc fieri <mark>poslec , m qmppiara</mark> mo¬</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>30</td><td>veretur quod tamen non mutaret locum, vel <mark>ut</mark> quip-</td><td class=o>veretur quod tamen non mutaret locum <mark>,</mark> vel <mark>uc</mark> quip-</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=24' target=_blank>scan 24</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>piam <mark>mutaret</mark> locum quod <mark>tamen</mark> maneret</td><td class=o>piam <mark>mutares</mark> locum quod <mark>rames</mark> maneret</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>immobile,</mark> quorum <mark>utrumque</mark> est absurdum. <mark>Hinc ut locum</mark></td><td class=o><mark>lc ,</mark> quorum <mark>uerumque</mark> est: absurdum.</td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>ostendant immobilem, <mark>in omnes partes se vertunt,</mark></td><td class=o>ostendant immobilem <mark>, ia</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>alij</mark> enim ad partes quasdam hujus universi immobi-</td><td class=o><mark>©lij</mark> enim ad partes quasdam hujus universi immobi¬</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>les recurrunt, <mark>ut</mark> ad polos mundi, <mark>circa quos coelum</mark></td><td class=o>les recurrunt <mark>, üt</mark> ad polos mundi <mark>,</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>6</td><td>vertitur: <mark>alij</mark> ad terram ipsam, <mark>quae sit</mark> immobilis,</td><td class=o>vertitur <mark>: ali)</mark> ad terram ipsam <mark>. qute sic</mark> immobilis <mark>»</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>7</td><td>aut ad alia puncta penitus immota confugiunt; <mark>alij</mark></td><td class=o>aut ad alia puncta penitus immota confugiunt <mark>; ali)</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>ut</mark> loci immobilitatem tueantur, ad nescio quas im-</td><td class=o><mark>oc</mark> loci immobilitatem tueantur <mark>y</mark> ad nescio quas im¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td>mensitatis <mark>Divinae</mark> partes <mark>confugiunt adeo</mark> ut res sit in</td><td class=o>mensitatis <mark>Divina?</mark> partes <mark>confugiunt,adeo</mark> ut res sit in</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>10</td><td>certo loco, eo quod parti cuidam Divinae immensi-</td><td class=o>certo loco <mark>,</mark> eo quod parti cuidam Divinae immensi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>tatis virtuali <mark>respondeat, quam</mark> ab alia diversam sin-</td><td class=o>tatis virtuali <mark>respondeat,quam</mark> ab alia diversam fin¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>gunt.</td><td class=o>gunt <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>XXVIII.</mark></td><td class=o><mark>XXVItt</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>14</td><td>Ne ergo &amp; nos inextricabilibus ejusmodi diffi-</td><td class=o>Ne ergo &amp; nos inextricabilibus ejusmodi diffi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>culcatibus[?]</mark> implicemur, obscuram <mark>hanc</mark> Loci definitio-</td><td class=o><mark>cultatibus</mark> implicemur <mark>,</mark> obscuram <mark>ihanc</mark> Loci definitio¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td>nem, <mark>quae</mark> sola Aristotelis authoritate se commendat,</td><td class=o>nem <mark>, quT</mark> sola Aristotelis authoritate se commendat,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td>merito rejicimus, cum &amp; eo, quo vulgo explicatur</td><td class=o>merito rejicimus <mark>,</mark> cum &amp; eo <mark>,</mark> quo vulgo explicatur</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>sensu, falsa <mark>sit:</mark> Admitti tamen facile potest definitio-</td><td class=o>sensu <mark>,</mark> falsa <mark>sic :</mark> Admitti tamen facile potest definitio¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>nis hujus sensus <mark>a Recentioribus</mark> indicatus, quo <mark>per su-</mark></td><td class=o>nis hujus sensus <mark>ä Recendoribus</mark> indicatus, quo <mark>persu¬</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>20</td><td>perficiem non <mark>intelligunt</mark> ullam corporis ambientis par-</td><td class=o>perficiem non <mark>intelligunc</mark> ullam corporis ambientis par¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>tem, sed solum terminum, qui medius est inter ipsum</td><td class=o>tem <mark>,</mark> sed solum terminum <mark>,</mark> qui medius est inter ipsum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>corpus ambiens <mark>&amp;</mark> id quod ambitur, quique nihil aliud</td><td class=o>corpus ambiens <mark>Sc</mark> id quod ambitur <mark>,</mark> quique nihil aliud</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td>est quam modus; vel superficiem <mark>intelligunt in</mark> com-</td><td class=o>est quam modus <mark>;</mark> vel superficiem <mark>intelliguncin</mark> com¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>muni, <mark>quae</mark> non <mark>sit</mark> pars unius corporis magis quam</td><td class=o>muni <mark>, quL</mark> non <mark>sic</mark> pars unius corporis magis quam</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>25</td><td>alterius, sed eadem semper <mark>esse</mark> censeatur, cum reci-</td><td class=o>alterius, sed eadem semper <mark>este</mark> censeatur, cum reci¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>net eandem magnitudinem <mark>&amp; figuram; nam etsi sic</mark></td><td class=o>net eandem magnitudinem</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>27</td><td>vel maxime omne corpus ambiens cum sua superficie</td><td class=o>vel maxime omne corpus ambiens cum sua superficie</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>mutetur, <mark>non ideo</mark> tamen res quam ambit, locum mu-</td><td class=o>mutetur <mark>, nonideö</mark> tamen res quam ambit <mark>,</mark> locum mu <mark>-</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>29</td><td>tare existimatur, modo eundem <mark>interim situm</mark> ser-</td><td class=o>tare existimatur <mark>»</mark> modo eundem <mark>incerim sirum</mark> ser¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>30</td><td>vet, inter <mark>illa</mark> externa, <mark>quae</mark> tanquam immobilia spe-</td><td class=o>vet <mark>,</mark> inter <mark>ilia</mark> externa <mark>, qu*</mark> tanquam immobilia spe¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>31</td><td>ctantur.</td><td class=o>ctantur <mark>.</mark></td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=25' target=_blank>scan 25</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>XXIX.</td><td class=o>XXIX <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Ut ergò</mark> immobilis <mark>censeatur ejusmodi</mark> locus, re-</td><td class=o><mark>tle ergo</mark> immobilis <mark>censeaturejusmodi</mark> locus re¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td>ferendus est vel ad corpus aliquod contiguum, quod</td><td class=o>ferendus est vel ad corpus aliquod contiguum <mark>,</mark> quod</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>ut immobile spectatur, vel ad aliud aliquod corpus</td><td class=o>ut immobile spectatur, vel ad aliud aliquod corpus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>immotum quod cum loco illo eodem intutu intueri</td><td class=o>immotum quod cum loco illo eodem intutu intueri</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>possumus, vel ad utrumque simul. <mark>e. g. turris in aëre</mark></td><td class=o>possumus <mark>-</mark> vel ad utrumque simul <mark>.</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>à vento</mark> agitata manet in eodem loco immobili, quia</td><td class=o><mark>re avento</mark> agitata manet in eodem loco immobili <mark>,</mark> quia</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>8</td><td>eidem <mark>terræ, quæ</mark> ut quiescens spectatur, semper in-</td><td class=o>eidem <mark>terra , quar</mark> ut quiescens spectatur, semper in¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>9</td><td>sistit &amp; eundem inter alia corpora vicina, quamvis non</td><td class=o>sistit &amp; eundem inter alia corpora vicina <mark>,</mark> quamvis non</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>contigua, situm retinet; sic navis in unam partem <mark>à</mark></td><td class=o>contigua <mark>,</mark> situm retinet <mark>;</mark> sic navis in unam partem <mark>a</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>fluminis</mark> lapsu &amp; in contrariam <mark>à</mark> vento æqualiter im-</td><td class=o><mark>sturninis</mark> lapsu &amp; in contrariam <mark>a</mark> vento aequaliter im¬</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>pulsa,</mark> in eodem semper remanere <mark>loco censetur.</mark></td><td class=o>in eodem semper remanere</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>13</td><td>quamvis omnis superficies ambiens mutetur, quia su-</td><td class=o>quamvis omnis superficies ambiens mutetur <mark>,</mark> quia su¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>um inter ripas situm non mutat: sed aqua in vase ali-</td><td class=o>um inter ripas situm non mutat <mark>:</mark> sed aqua in vase ali¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>quo conclusa &amp;</mark> ita in <mark>aëre</mark> delata non magis locum</td><td class=o><mark>&amp;c</mark> ita in <mark>aere</mark> delata non magis locum</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>16</td><td>mutat, <mark>quàm</mark> homo in navigio <mark>celerrimè</mark> moto quies-</td><td class=o>mutat <mark>, quam</mark> homo in navigio <mark>celerrime</mark> moto quies,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>cens &amp; dormiens suum inter navigij latera situm</td><td class=o>cens &amp; dormiens suum inter navigij latera situm</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>mutat.</td><td class=o>mutat.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>XXX.</td><td class=o>XXX <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Atquè</mark> hæc de Loci <mark>&amp; Spatij</mark> differentia observasse</td><td class=o><mark>Atque</mark> haec de Loci <mark>hcSpatij</mark> disserentia observasse</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>sufficiat; <mark>undè facilè</mark> est concludere. 1. <mark>Nullum par-</mark></td><td class=o>sufficiat <mark>5 unde facile</mark> est concludere ,</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>22</td><td>ticulare esse corpus quod non suo contineatur loco.</td><td class=o>ticulare esse corpus quod non suo contineatur loco.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>2. Cœlum supremum proprie non esse in loco, <mark>eô</mark></td><td class=o><mark>2</mark> . Coelum supremum proprie non esse in loco <mark>, eo</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>quòd</mark> nulla habeat corpora ambientia, ita ut frustra</td><td class=o><mark>quod</mark> nulla habeat corpora ambientia <mark>,</mark> ita ut frustra</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>Thales Locum Maximum, <mark>imò</mark> mundo majorem di-</td><td class=o>Thales Locum Maximum <mark>, imo</mark> mundo majorem di¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td>xerit, <mark>eô quòd</mark> mundum ipsum complectatur, <mark>cùm</mark> enim</td><td class=o>xerit <mark>, eo quod</mark> mundum ipsum complectatur <mark>, cum</mark> enim</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>27</td><td>mundus nullum ad corpora ambientia vel vicina re-</td><td class=o>mundus nullum ad corpora ambientia vel vicina re¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>spectum nec certum inter ea situm habeat, locus ei</td><td class=o>spectum nec certum inter ea situm habeat, locus ei</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>29</td><td>externus assignari nequit. <mark>3. Locum esse locato corpo-</mark></td><td class=o>externus assignari nequit.</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>30</td><td>ri æqualem; quamvis enim nonnulli <mark>hìc</mark> inter locum</td><td class=o>ri aequalem <mark>;</mark> quamvis enim nonnulli <mark>hic</mark> inter locum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td>ambientem &amp; sustinentem distinguant, <mark>illumque</mark> lo-</td><td class=o>ambientem &amp; sustinentem distinguant <mark>» iliumque</mark> lo¬</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=26' target=_blank>scan 26</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>cato æqualem,</mark> hunc <mark>verò</mark> immobilem dicant, non <mark>vi-</mark></td><td class=o><mark>caso »qualem -</mark> hunc <mark>vero</mark> immobilem dicant <mark>f</mark> non <mark>vl-</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>detur</mark> tamen ulla inter locum etiam sustinentem pro-</td><td class=o><mark>cjecur</mark> tamen ulla inter locum etiam sustinentem pro-</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>prium</mark> &amp; inter locatum <mark>posse esse inæqualitas, cùm hæc</mark></td><td class=o><mark>priiim</mark> &amp; inter locatum <mark>poste esteinaequalitas , cumha ?c</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>4</td><td>majorem vel minorem diceret extensionem; <mark>at eadem</mark></td><td class=o>majorem vel minorem diceret extensionem <mark>; ateadem</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>cùm</mark> sit Loci <mark>quæ</mark> corporis extensio, nulla hic locum</td><td class=o><mark>cum</mark> sit Loci <mark>qua?</mark> corporis extensio <mark>»</mark> nulla hic locum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>habere potest <mark>inæqualitas.</mark></td><td class=o>habere potest <mark>intequaiitas.</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>XXXI.</mark></td><td class=o><mark>XXXr .</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>4.</mark> Locum <mark>esse à</mark> corpore locato separabilem,</td><td class=o>Locum <mark>este a</mark> corpore locato separabilem,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td>non <mark>quòd</mark> loci extensio ab extensione corporis locati</td><td class=o>non <mark>quod</mark> loci extensio ab extensione corporis locati</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>separari queat, sed <mark>quòd</mark> corpus quod jam in hoc loco</td><td class=o>separari queat, sed <mark>quod</mark> corpus quod jam in hoc loco</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>est, situm suum inter <mark>hæc</mark> corpora mutare atque ita</td><td class=o>est <mark>,</mark> situm suum inter <mark>hxc</mark> corpora mutare atque ita</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>viciniam illam deserere, aliudque corpus in eandem</td><td class=o>viciniam illam deserere <mark>,</mark> aliudque corpus in eandem</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>succedere queat.</mark> 5. Nullum <mark>esse</mark> locum vel spatium</td><td class=o>5. Nullum <mark>este</mark> locum vel spatium</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>ob omni corpore vacuum. <mark>6. Corpus unum non pos-</mark></td><td class=o>ob omni corpore vacuum,</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>15</td><td>se <mark>esse</mark> in pluribus locis, <mark>nec plura</mark> corpora in uno eo-</td><td class=o>se <mark>este</mark> in pluribus locis <mark>, necplura</mark> corpora in uno eo-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>demque loco.</mark> 7. Spiritus proprie non esse in loco.</td><td class=o>7. Spiritus proprie non esse in loco»</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>17</td><td>Sed de tribus hisce Corollariis <mark>sequenti Dispu-</mark></td><td class=o>Sed de tribus hisce Corollariis <mark>sequentiDispu¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>ta-tatione prolixiùs</mark> agere <mark>fert</mark></td><td class=o><mark>tatione prolixius</mark> agere <mark>fere</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>19</td><td>animus.</td><td class=o>animus.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=27' target=_blank>scan 27</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Chorus <mark>T</mark></td><td class=o>Chorus</td><td class=s>92%</td></tr>
+<tr><td class=n>2</td><td>I.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>Oda</mark> Hebraica, ad <mark>mod</mark></td><td class=o>Hebraica <mark>,</mark> ad <mark>modum</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>R. Aben Tybbon <mark>[?]</mark></td><td class=o>R. Aben Tybbon <mark>p»nyon</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>adjec</mark></td><td class=o><mark>adjecic.</mark></td><td class=s>83%</td></tr>
+<tr class=geen><td class=n>6</td><td>[illegible, ~6 letters] נוש יכך [?]</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>7</td><td>Per <mark>Ten</mark></td><td class=o>Per</td><td class=s>67%</td></tr>
+<tr class=geen><td class=n>8</td><td>[illegible, ~6 letters] שיעו כקו׳ [?]</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>9</td><td>לכו חזו נריב בפעלתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>10</td><td>כי לכך חוגגים בחמדתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>11</td><td>מרעך תמיר חקירתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>12</td><td>יש חפצך נחל כקנאתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>13</td><td>אתם כנסרת יר מיוחסתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>14</td><td>בככי תספר חוא בסוכתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>15</td><td>נאכר דכש ערב בטובתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>16</td><td>נמליא וקור נריםושועתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>17</td><td>שופר ותקעו בו תהלתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>18</td><td>קחורת לאפלטון וכר כתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>19</td><td>הוי חול לטינא הוי טפיכתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>20</td><td>אר יעקוב עמך וברכתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>21</td><td>רכונך אתך וסיעתו</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>22</td><td>rilinguis.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>lum</mark> Carminis, quod</td><td class=o>Carminis <mark>.</mark> quod</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>24</td><td>Majemonidis libro <mark>ad</mark></td><td class=o>Majemonidis libro</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>25</td><td>calcem <mark>it.</mark></td><td class=o>calcem</td><td class=s>86%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>nioipo bv vnan mvv</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>26</td><td>לו יעק nuram רנו כל</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>27</td><td>לשון ופועל יש שליח לב ומאמר הראה ואך חוך ילך לעיון רב פלוסופי עשות דברים על מקומות גוף קברו אבלים כל ותסתירו ויתי ולא יצבא לשמח כשל רשמחר נא מארנגו[?] נחנו רבש שמחר בסלינו ער רקויש ירא[?] תחי פיך שיש מנצר ואת בעת חזר יתמר אפיקורוס וארסטו כשר יתללד וישר לב רנו בקוי כר ושיעו נא</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=28' target=_blank>scan 28</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>apyctXioVi -M yutoxapot puXtJtovtq.</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>fisartf gAizauaJie</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>1</td><td>II. ΜΟΛΠΗ ΕΠΙΚΗ ΕΠΑΙΝΕΤΙΚΗ.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>2</td><td>Δειτ&#x27; ἐνὶ χροΐ νειαρῷ τὸν ἀ[?]μνόρα [?]θύμον Φοῖτα ἐξεπάσαντ&#x27; ἔργον Διὸς Εὐρυόπαο. Τοὶ κόπῳ ἔσκε πολύς, καὶ κήδεα σε βαρυώπια, Ἔργον τ&#x27; ἀρχαλέον, καὶ γυιόκοροι μελεδῶνες. Στήσειαν μάλα ἔν, μὴ παύσαο σπωδάσαντες, Μὴ ἰδ&#x27; εὐφάσπε· κήδη δ&#x27; ὑπνίκαο πάντα. Κινδυνώδες τε, κακόντας εὐξείσας, καὶ οἴσεις. Ζηλῷ δ&#x27; ἀνθρώποισιν οἰζυρῆσιν ἅπασιν Δυσπελασμῷ, κακοχαρτῷ ὁμαρτήσει συλεγῶσις[?]. Καὶ τότε δὴ φορὸς ὄλυμπον ἀπὸ χθονὸς ἀρυοσλείης Λυκοῖσιν Φαρέεσσι καλυψάμεν χέα καλὸν Ἴξεαι ἀθανάτων μετὰ φύλον, δῶμα τε λαμπρόν. Νῦν δ&#x27; ἀεισάμενοι παιήονα μέλπετε κῦδει. Καὶ μῆσαν ἑλικωνίαδες πλείσσαν ἀοιδαῖς Ἀἴδ&#x27; ἑλικῶν ἔχησιν ὄρος μέγα τε ζάθεόν τε, Πάντες τ&#x27; ἀμφαγαπάομοι κ&#x27; ἐείπες ἐταῖροι Σύμμαχοί σε στέφως ἄνθεσιν εἰαρίνοισιν, Σοὶ γε δὴ κόσμον ἐφαρμώσει θεὰ πάλλας Ἀθήνη.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04450_Leemann_Disputationum_physicarum_sexta_quae_est_de_loco_et_spatio_pr_1689.pdf#page=29' target=_blank>scan 29</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>III.</td><td class=o>III.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>Oda Latina.</td><td class=o>Oda Latina.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>3</td><td>[?]Εὐκτικὴ</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Dicolos</mark> Distrophos.</td><td class=o><mark>Dkolos</mark> Distrophos.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>5</td><td>Imitans Tertiam libri primi Hor. <mark>quâ</mark></td><td class=o>Imitans Tertiam libri primi Hor. <mark>qua</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>suum</mark> navi <mark>Virgilium</mark> Athenas vehenti <mark>precatur</mark></td><td class=o>navi <mark>Vifgilium</mark> Athenas vehenti <mark>precatus</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td>incolumitatem.</td><td class=o>incolumitatem <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Non</mark> te <mark>Diva potens</mark> Cypri,</td><td class=o><mark>Jsf on</mark> Te <mark>Divzpotens</mark> Cypri,</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>Non fratres <mark>Helenae lucida sidera,</mark></td><td class=o>Non fratres <mark>Hcicnxlucida ßdera,</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Ventorumve regat pater,</mark></td><td class=o><mark>Ventorumve.regat pacer,</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Nec tantùm Zephyri lenia flabra</mark> te</td><td class=o><mark>NectanthmT .cphyti leniaßabra</mark> te</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>12</td><td>Nec grati quoq; Japygis</td><td class=o>Nec grati quoq2 Japygis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Vectent, fictitium</mark> aut auxilium Deum.</td><td class=o><mark>Vellent , fiflitium</mark> aut auxilium Deum*</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>המקום</mark> juvet hic Deus</td><td class=o><mark>i— iipnn</mark> iuvet hic Deus</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Pectus</mark> quiq; habitat, <mark>qui studia</mark> excolit</td><td class=o><mark>Felstu</mark> quiq, habitat <mark>, quifludia</mark> excolit</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>Recte, sancto</mark> animo, pie,</td><td class=o><mark>Reife,fanilo</mark> animo, pie,</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>17</td><td>Robur detq; animo, ac excutiat <mark>metum;</mark></td><td class=o>Robur detq} animo, ac excutiat <mark>metumJ</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Rostrorum inq;</mark> Loco Locum</td><td class=o><mark>Roßrorum incp</mark> Loco Locum</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>19</td><td>Dabis <mark>tum explicitum,</mark> ut Philosophus cupit.</td><td class=o>Dabis <mark>tumexplicitum ,</mark> ut Philosophus cupit.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Quae</mark> pauca <mark>[?]ἀκεραίως &amp; εἰλικρινῶς</mark> Ornatissimo Dn. Resp.</td><td class=o><mark>Qu$</mark> pauca <mark>diapcuasSc &amp;XmpivZs</mark> Ornatissimo Dn <mark>.</mark> Resp <mark>.</mark></td><td class=s>58%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>ceu</mark> animi dimidio mei repo-</td><td class=o>animi dimidio mei repo¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>22</td><td>nere voluit</td><td class=o>nere voluit</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>SAMUEL REX,</mark> Sc. <mark>Phil.</mark></td><td class=o><mark>S A M U E L R E X ,</mark> Sc.</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>24</td><td>FINIS</td><td class=o>FINIS</td><td class=s>100%</td></tr>
+</table></section>
