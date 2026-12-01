@@ -18,6 +18,11 @@ repair_book() mends a book.xml in place, in this order:
    lines at the top of the next page, before the text goes on, are the running head the model took for a heading
    (moved to <running_head>), unless the page's catchword names the heading rather than the text that goes on.
    A heading inside a page between the halves: left.
+5. cut words inside a line, before 3 so that an f in the joined word is mended too (30-11: "ad passiones pa-rare"; 15,032 in 174 of 250 random works): the hyphen of a printed
+   line end that stayed inside a line, where the model merged lines or the page had no OCR layer to split it into
+   printed lines (lines="none"). It goes when the two halves together are a word and not both halves words (on a Latin
+   page: Whitaker), or when the book has the joined word twice or more elsewhere (di-cit, Eze-chiel). Not before a
+   capital (non-Dei, Archi-Episcopus), not between digits, not at the end of a line.
 The text of a line is otherwise unchanged: what it changes keeps every letter, so a translation still fits its block
 (translation/blocks.near).
 
@@ -31,7 +36,7 @@ import re
 import xml.etree.ElementTree as ET
 from collections import Counter
 
-from common.bookfile import line_markup
+from common.bookfile import letters as fold, line_markup
 from common.lexicon import known, norm
 
 LATIN_SHARE = 0.6         # a page is Latin when this share of its words of 3 letters or more is known
@@ -39,7 +44,8 @@ LATIN_MIN_WORDS = 5       # fewer words than this: too few to tell, no long s th
 WORD = re.compile(r"[^\W\d_]+")
 ENTITY = re.compile(r"&([a-zA-Z]{2,8});")
 HYPHENS = "-¬⸗=\xad"
-KINDS = ("entity", "soft_hyphen", "long_s", "cut", "cut_page", "running_head")
+KINDS = ("entity", "soft_hyphen", "long_s", "cut", "cut_page", "running_head", "cut_inline")
+INLINE = re.compile(r"(?<![\w-])([^\W\d_]+)-([^\W\d_]+)(?![\w-])")
 
 
 # ------------------------------------------------------------------ the text nodes of a line
@@ -240,6 +246,36 @@ def _cuts(book, count: Counter):
         count["cut" if page2 is page else "cut_page"] += 1
 
 
+# ------------------------------------------------------------------ 5: cut words inside a line
+
+def book_words(book) -> Counter:
+    """fold() of the words of the main text, without the ones with a hyphen in them."""
+    return Counter(fold(w) for l in book.iterfind(".//main_text/l") for w in "".join(l.itertext()).split()
+                   if "-" not in w)
+
+
+def _inline_line(l, words: Counter, latin: bool) -> int:
+    """Take out the hyphen of a printed line end inside the line (see the module's doc); a word over a tag is left."""
+    n = 0
+
+    def one(m):
+        nonlocal n
+        a, b = m.group(1), m.group(2)
+        whole = a + b
+        if not b[0].islower() or len(whole) < 4:
+            return m.group(0)
+        if words[fold(whole)] >= 2 or (latin and not (known(a) and known(b))
+                                        and (known(whole) or long_s_word(whole) is not None)):
+            n += 1
+            return whole
+        return m.group(0)
+    for nd in _nodes(l):
+        t = _get(nd)
+        if "-" in t:
+            _set(nd, INLINE.sub(one, t))
+    return n
+
+
 # ------------------------------------------------------------------ the book
 
 def repair_book(book: ET.Element, changes: list | None = None) -> Counter:
@@ -251,6 +287,13 @@ def repair_book(book: ET.Element, changes: list | None = None) -> Counter:
     for _, l in lines:
         count["entity"] += _entities(l)
         count["soft_hyphen"] += _soft_hyphens(l)
+    words = book_words(book)
+    for page in book.iter("page"):
+        page_lines = list(page.iterfind("main_text/l"))
+        if page_lines:
+            latin = _is_latin(page_lines)
+            for l in page_lines:
+                count["cut_inline"] += _inline_line(l, words, latin)
     s = "ſ" if _uses_long_s(book) else "s"
     for page in book.iter("page"):
         page_lines = list(page.iterfind("main_text/l"))
