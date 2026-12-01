@@ -26,6 +26,9 @@ An answer is checked per unit: the good units are kept and only the others are a
 A unit with Chinese, Japanese, Korean, Indic or any other non-Latin script is rejected as well;
 Greek and Hebrew are allowed, for the quotations the prompt keeps in square brackets.
 
+How to translate and which words to use follow the Synopsis Purioris Theologiae (Brill 2014-2016): see
+translation/prompt.py, prompts/translate.txt and prompts/glossary_<lang>.txt.
+
 The prompt describes the book from its folder name (W06290_Author_Title_1634), or from
 <book folder>/about.txt if that exists.
 
@@ -123,6 +126,7 @@ def about(book_dir: Path) -> str:
     return f"{m.group(1)}, {m.group(2).replace('_', ' ')} ({m.group(3)})" if m else book_dir.name.replace("_", " ")
 
 
+from translation.prompt import filled  # noqa: E402
 from translation.store import Store  # noqa: E402  (step 79)
 from translation.run import (SENTENCE_END, Run, build_params, complete, custom_id, prompt_sha, run_batch,  # noqa: E402,F401
                              run_sync, running_heads, split_up, tail_words, too_long_for_gonka, translate_long,
@@ -204,9 +208,7 @@ def main():
         if not key:
             sys.exit("ANTHROPIC_API_KEY is not set (see transcribe.py for how to set it).")
         client = llm.client(workspace, max_retries=5)
-    fill = lambda s: s.replace("{language}", language).replace("{about}", about(args.book_dir))
-    glossary = (args.glossary or PROMPTS / f"glossary_{args.lang}.txt").read_text(encoding="utf-8")
-    system = fill(args.prompt.read_text(encoding="utf-8")).replace("{glossary}", glossary)
+    system = filled(args.prompt, args.lang, about(args.book_dir), args.glossary)
     run.prompt_sha = prompt_sha(system)
 
     todo = [n - 1 for n in parse_pages(args.groups, len(groups))]
@@ -222,7 +224,7 @@ def main():
         heads = [t for t in running_heads(book_xml) if t not in store.running_heads]
         if heads:
             found, model = translate_running_heads(
-                client, args, fill((PROMPTS / "running_heads.txt").read_text(encoding="utf-8")), heads)
+                client, args, filled(PROMPTS / "running_heads.txt", args.lang, about(args.book_dir), args.glossary), heads)
             with store.lock:
                 store.running_heads.update(found)
                 store.models.add(model)

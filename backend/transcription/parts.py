@@ -27,6 +27,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # backend/: common/ and the other stages
+import pymupdf  # noqa: E402
 from common import lineboxes  # noqa: E402  (gutters, norm)
 from transcription import layout_check  # noqa: E402
 
@@ -146,6 +147,224 @@ def gap_across(rows, height: float) -> float:
             best, y = y0 - reach, (y0 + reach) / 2
         reach = max(reach, y1)
     return y
+
+
+GRID_ZOOM = 2.0       # pixels per PDF point when grid() looks at the ink
+GRID_DARKER = 30      # grey levels below the paper (the page's median) that count as ink
+GRID_BORDER = 0.5     # share of ink that makes a row or column of pixels the scan's dark border, not print
+GRID_BLOCK = 3       # a white band across this many times the usual white between two lines ends the columns
+GRID_BALANCE = 0.6    # the narrower column is at least this share of the wider
+GRID_WHITE = 0.01     # share of the page's width: a white strip this wide ends a column (inside one there is none)
+GRID_INNER = 0.1      # share of a column's width at its outer side that does not count for a white row
+GRID_HAS = 0.04       # share of the rows with ink that makes a column of pixels part of the print (W06344: 6 to 25%)
+GRID_FRAME = 0.3      # share that makes it an ornament down the side of the sheet (W06344: 33 to 36%)
+GRID_LINE = 12        # points: at most a line of a heading; a boundary moves no further than this to find white
+GRID_RULE = 25        # points of ink straight down that make a rule, not a letter (lines of small print may touch)
+GRID_EDGE = 0.02      # share of the page's width a block's left edge may lie from the column's and be the column
+GRID_SAME = 0.6       # share of the columns' gutter a block's white must have to be the columns still
+GRID_STRIPS = 12      # strips of the page in which the gutter is looked for
+GRID_REACH = 0.12     # share of a column's height a cut may move from its even place to find white
+
+
+def _ink(page):
+    """The page as a 2-D array of booleans (True: ink), at GRID_ZOOM, without the scan's dark border."""
+    import numpy as np
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(GRID_ZOOM, GRID_ZOOM), colorspace=pymupdf.csGRAY, alpha=False)
+    gray = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width)
+    ink = gray < np.median(gray) - GRID_DARKER   # against the paper: a faded column of a microfilm is grey, not black
+    ink[ink.mean(axis=1) > GRID_BORDER, :] = False
+    ink[:, ink.mean(axis=0) > GRID_BORDER] = False
+    # a printed rule down the gutter (W06344, at the top of its columns) is no letter: ink that runs down further
+    # than a few lines of small print is left out
+    long = int(GRID_RULE * GRID_ZOOM)
+    near = ink.copy()                     # a rule on a microfilm wavers a pixel: look at three columns at a time
+    near[:, 1:] |= ink[:, :-1]
+    near[:, :-1] |= ink[:, 1:]
+    for x in range(ink.shape[1]):
+        col = np.flatnonzero(np.diff(np.concatenate(([0], near[:, x].view(np.int8), [0]))))
+        for a, b in zip(col[::2], col[1::2]):
+            if b - a > long:
+                ink[a:b, max(x - 1, 0):x + 2] = False
+    return ink
+
+
+def _gutter(ink):
+    """The gutter between two columns, measured strip by strip as the middle of the widest white with ink on both
+    sides, near the middle of the page: (the strips' heights, the gutter's x in each, its width in each), or None."""
+    import numpy as np
+    h, w = ink.shape
+    lo, hi = int(w * 0.3), int(w * 0.7)
+    found = []
+    for k in range(GRID_STRIPS):
+        a, b = int(h * (0.2 + 0.65 * k / GRID_STRIPS)), int(h * (0.2 + 0.65 * (k + 1) / GRID_STRIPS))
+        free = ~ink[a:b, lo:hi].any(axis=0)
+        run, best, at = 0, 0, None
+        for x, f in enumerate(free):
+            if f:
+                run += 1
+            else:   # a run that reaches the band's edge is a margin, not a gutter
+                if run > best and x - run > 0:
+                    best, at = run, lo + x - (run + 1) // 2
+                run = 0
+        if at is not None and best >= 2:
+            found.append(((a + b) / 2, at, best))
+    if len(found) < GRID_STRIPS * 0.6:
+        return None
+    ys, xs, runs = (np.array([f[k] for f in found]) for k in range(3))
+    keep = np.abs(xs - np.median(xs)) < 0.03 * w   # a strip whose widest white is elsewhere (a column's end) says nothing
+    if keep.sum() < GRID_STRIPS * 0.6:
+        return None
+    ys, xs, runs = ys[keep], xs[keep], runs[keep]
+    # each the median of it and its neighbours (a strip that met a space in a heading), followed from strip to strip:
+    # a sheet askew, and a white widened where a rule stood
+    xs = np.array([np.median(xs[max(k - 1, 0):k + 2]) for k in range(len(xs))])
+    return ys, xs, runs
+
+
+def grid(page, pieces: int) -> list[Part]:
+    """A plano of two columns in small print in pieces (owner, 30-11, on W06344): what runs over the whole width
+    above the columns, each column cut across into `pieces` of about the same height (left before right), and
+    what runs over the whole width below them. Found in the ink of the scan, for a page whose OCR layer is too poor
+    for plan(). A microfilmed sheet lies a little askew (W06344: the gutter moves 8 pt from top to foot), so the
+    gutter is measured in strips and followed from strip to strip, each piece cut on it where the piece is; a cut
+    across falls on the row of least ink near its even place. Everything that is measured by the row looks only
+    between the outer edges of the two columns: the ornaments down the sides of a sheet and the edges of the other
+    leaves of a bound volume are no print of this page. [] if no gutter runs down the middle of the page."""
+    import numpy as np
+    ink = _ink(page)
+    h, w = ink.shape
+    g = _gutter(ink)
+    if g is None:
+        return []
+    ys, xs, runs = g
+
+    def gx(y) -> int:
+        return int(round(float(np.interp(y, ys, xs))))
+
+    # the columns' outer edges: from the gutter out over the column to the first white strip
+    body = slice(int(h * 0.2), int(h * 0.85))
+    frac = ink[body].mean(axis=0)
+    has = frac > GRID_HAS
+    mid, white = gx(h / 2), max(int(w * GRID_WHITE), 2)
+
+    def edge(step: int) -> int:
+        x = mid + step
+        while 0 <= x < w and not has[x]:   # across the gutter to the column's first ink
+            x += step
+        last = x
+        while 0 <= x < w and abs(x - last) <= white:
+            if has[x]:
+                last = x
+            x += step
+        return min(max(last, 0), w - 1)
+    xl, xr = edge(-1), edge(1)
+    while xr > mid and frac[xr] > GRID_FRAME:   # an ornament down the side of the sheet, close to the print
+        xr -= 1
+    while xl < mid and frac[xl] > GRID_FRAME:
+        xl += 1
+    while xr > mid and not has[xr]:
+        xr -= 1
+    while xl < mid and not has[xl]:
+        xl += 1
+    left_w, right_w = mid - xl, xr - mid
+    if min(left_w, right_w) <= 0 or min(left_w, right_w) < GRID_BALANCE * max(left_w, right_w):
+        return []   # two columns are about as wide; spaces that happen to stand under each other leave a strip
+    # a row is white or not between the columns' outer edges less a tenth of each column: an ornament down the side
+    # of the sheet stands close to the print, and a short last line begins at the left edge, well inside that
+    il, ir = xl + int(GRID_INNER * left_w), xr - int(GRID_INNER * right_w)
+    text = ink[:, xl:xr + 1]
+    inked = ink[:, il:ir + 1].any(axis=1)
+    rows = np.flatnonzero(inked)
+    if not len(rows):
+        return []
+
+    # the columns: the longest run of rows without ink on the gutter
+    across = np.array([ink[y, max(gx(y) - 1, 0):gx(y) + 2].any() for y in range(h)])
+    best, start, y0c, y1c = 0, None, 0, 0
+    for y in range(h + 1):
+        free = y < h and not across[y]
+        if free and start is None:
+            start = y
+        elif not free and start is not None:
+            if y - start > best:
+                best, y0c, y1c = y - start, start, y
+            start = None
+    height = rows[-1] - rows[0]
+    if best < 0.4 * height:
+        return []
+    line = int(GRID_LINE * GRID_ZOOM)
+    if 0 < y0c and inked[y0c - 1]:   # begun in the middle of a line (a space on the gutter): that line goes above
+        wh = [y for y in range(y0c, min(y0c + line, y1c)) if not inked[y]]
+        y0c = wh[0] if wh else y0c   # small print without white between its lines: leave it
+    if y1c < h and inked[y1c]:       # and one the end runs into goes below
+        wh = [y for y in range(max(y1c - line, y0c), y1c) if not inked[y]]
+        y1c = wh[-1] if wh else y1c
+    col_rows = np.flatnonzero(inked[y0c:y1c]) + y0c
+    if not len(col_rows):
+        return []
+    y0c, y1c = int(col_rows[0]), int(col_rows[-1]) + 1
+
+    # the columns are one block of lines: a white band much wider than between two lines parts off what is above
+    # or below them, unless it begins at the column's left edge with the gutter's white in it (the last lines, FINIS)
+    gaps, start = [], None
+    for y in range(y0c, y1c + 1):
+        if y < y1c and not inked[y]:
+            start = y if start is None else start
+        elif start is not None:
+            gaps.append((start, y))
+            start = None
+    if gaps:
+        wide = max(GRID_BLOCK * float(np.median([b - a for a, b in gaps])), 4)
+        edges = [y0c] + [y for a, b in gaps if b - a > wide for y in (a, b)] + [y1c]
+        blocks = list(zip(edges[::2], edges[1::2]))
+        main = max(range(len(blocks)), key=lambda k: blocks[k][1] - blocks[k][0])
+        gutter = float(np.median(runs))
+
+        def left_edge(a: int, b: int) -> float:
+            found = np.flatnonzero(text[a:b, :gx((a + b) / 2) - xl].any(axis=0))
+            return float(np.percentile(found, 2)) if len(found) else float(w)
+
+        def columns_too(a: int, b: int) -> bool:
+            x = gx((a + b) / 2)
+            free = ~ink[a:b].any(axis=0)
+            l, r = x, x
+            while l > 0 and free[l - 1]:
+                l -= 1
+            while r < w - 1 and free[r + 1]:
+                r += 1
+            return bool(free[x] and r - l + 1 >= GRID_SAME * gutter
+                        and abs(left_edge(a, b) - left_edge(*blocks[main])) <= GRID_EDGE * w)
+        first = last = main
+        while first > 0 and columns_too(*blocks[first - 1]):
+            first -= 1
+        while last < len(blocks) - 1 and columns_too(*blocks[last + 1]):
+            last += 1
+        y0c, y1c = blocks[first][0], blocks[last][1]
+    if y1c - y0c < 0.4 * height:
+        return []
+
+    z = GRID_ZOOM
+    W, H = page.rect.width, page.rect.height
+    out = []
+    if y0c - rows[0] > 3:
+        out.append(Part((0.0, 0.0, W, (y0c - 1) / z)))
+    for side in ("left", "right"):
+        per_row = np.array([ink[y, xl:gx(y)].sum() if side == "left" else ink[y, gx(y) + 1:xr + 1].sum()
+                            for y in range(h)])
+        cuts, room = [y0c], int((y1c - y0c) * GRID_REACH)
+        for k in range(1, pieces):
+            even = y0c + (y1c - y0c) * k // pieces
+            near = range(max(even - room, cuts[-1] + 1), min(even + room, y1c))
+            if near:
+                cuts.append(min(near, key=lambda y: (per_row[y], abs(y - even))))
+        cuts.append(y1c)
+        for a, b in zip(cuts, cuts[1:]):
+            gg = [gx(a), gx(b)]
+            clip = (0.0, a / z, (max(gg) + 1) / z, b / z) if side == "left" else ((min(gg) - 1) / z, a / z, W, b / z)
+            out.append(Part(clip))
+    if rows[-1] - y1c > 3:
+        out.append(Part((0.0, y1c / z, W, H)))
+    return out
 
 
 def plan(page) -> list[Part]:

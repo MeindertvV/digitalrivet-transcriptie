@@ -31,6 +31,7 @@ from common.paths import DATA, PROMPTS, refuse_foreign  # noqa: E402
 from common.works import ids_of  # noqa: E402
 from common.llm import cost_of  # noqa: E402
 from translation.translate import LANGUAGES, about, foreign_script  # noqa: E402
+from translation.prompt import filled  # noqa: E402
 
 BACKEND = Path(__file__).resolve().parents[1]
 EDITIONS = BACKEND.parent / "frontend" / "data" / "editions"
@@ -66,10 +67,7 @@ def do_work(client, args, book_dir: Path, wid: str, lang: str) -> tuple[int, int
     todo = [t for t in latin_titles(wid) if t not in have]
     if not todo or args.dry:
         return len(todo), 0, 0.0
-    language = LANGUAGES[lang]
-    glossary = (PROMPTS / f"glossary_{lang}.txt").read_text(encoding="utf-8")
-    system = (PROMPTS / "translate_toc.txt").read_text(encoding="utf-8").replace("{language}", language) \
-        .replace("{about}", about(book_dir)).replace("{glossary}", glossary)
+    system = filled(PROMPTS / "translate_toc.txt", lang, about(book_dir))
     cost = 0.0
     for k in range(0, len(todo), CHUNK):
         found, c = ask(client, args.via, system, todo[k:k + CHUNK])
