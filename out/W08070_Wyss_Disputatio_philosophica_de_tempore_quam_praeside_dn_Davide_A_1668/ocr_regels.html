@@ -1,0 +1,571 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668</h1>
+<p>16 scans met tekst, 16 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 485 regels vergeleken, gemiddelde overeenkomst 90%.</p>
+<div class=bar><i style='width:77.73195876288659%;background:var(--goed)' title='goed: 377'></i><i style='width:20.0%;background:var(--redelijk)' title='redelijk: 97'></i><i style='width:0.20618556701030927%;background:var(--afwijkend)' title='afwijkend: 1'></i><i style='width:2.0618556701030926%;background:var(--geen)' title='geen: 10'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 377</span><span style='color:var(--redelijk)'>redelijk: 97</span><span style='color:var(--afwijkend)'>afwijkend: 1</span><span style='color:var(--geen)'>geen: 10</span><span>OCR-regels zonder transcriptie: 4</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=2' target=_blank>scan 2</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>DISPUTATIO</mark> PHILOSOPHICA</td><td class=o>PHILOSOPHICA</td><td class=s>71%</td></tr>
+<tr><td class=n>2</td><td>De</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>3</td><td>TEMPORE,</td><td class=o>TEMPORE</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>Quam auspiciis Divinis,</td><td class=o>Quam auspiciis Divinis <mark>&gt;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Præside</mark> Clarissimo Viro</td><td class=o><mark>Prasside</mark> Clarissimo Viro</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>DN. DAVIDE</mark> ALBINO</td><td class=o>ALBINO</td><td class=s>60%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>solidioris</mark> Philosophiæ in illustri <mark>Bernatū Lycæo</mark></td><td class=o>Philosophiae in illustri <mark>Bernatü</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Professore</mark> acutissi <mark>mo, Præceptore</mark> suo <mark>nun-</mark></td><td class=o><mark>Profestore</mark> acutiffi <mark>mo,Praeceptore</mark> suo</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>quàm</mark> non observando.</td><td class=o><mark>quam</mark> non observando <mark>.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td>Ventilandam &amp; pro virili propugnandam</td><td class=o>Ventilandam &amp; pro virili propugnandam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>exponit.</td><td class=o>exponit.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>JACOBUS</mark> TRIBOLETUS</td><td class=o>TRIBOLETUS</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>HBern.</mark> Phil. Stud.</td><td class=o>Phil. Stud.</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>14</td><td>Die 21. Novembr. horis <mark>locoq;[?] solitis.</mark></td><td class=o>Die 21. Novembr. horis <mark>loco%solitis*</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>Excudebat <mark>ILLUTRISSIMÆ REIPUBLICÆ</mark></td><td class=o>Excudebat <mark>® ILLUTRISSIMj REIPUBLICiE</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>BERNENSIS TYPOGRAPHUS,</mark></td><td class=o><mark>TyPOGRAPHUSj</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>17</td><td>Georgius Sonnleitnerus.</td><td class=o>Georgius Sonnleitnerus <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>MDCLVIII.</td><td class=o>MDCLVIII</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=3' target=_blank>scan 3</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Amplissimis, Consultissimis, Doctrina,</mark> Autho-</td><td class=o><mark>ttAmphßtmiS) Confaltißtmis , DoBr &#x27;wa,</mark> Autho*</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>ritate, pietate, generisq; splendore praestantissimis</mark></td><td class=o><mark>ut ate,pietate,gener ücpßlendore fraßantißimis</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>3</td><td>Viris ac Dominis.</td><td class=o>Viris ac Dominis»</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Dn. ANTHONIO à GRAFFENRIED, illustrissimæ Bern.</mark></td><td class=o><mark>* ÄNTHONIO äGRAFFENRIE B,illustrissimaeBern»</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>5</td><td>Reip. Consuli gravissimo, Cognato <mark>&amp;</mark> Patrono suo <mark>ad</mark></td><td class=o>Reip. Consuli gravissimo, Cognato <mark>&amp;c</mark> Patrono suo</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>aras usquè</mark> devenerando.</td><td class=o><mark>usque</mark> devenerando.</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Dn. ANTHONIO TILLIERO,</mark> quoad ditionem Roma-</td><td class=o><mark>. ÄNTHONIO IERO ,</mark> quoad ditionem Roma¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>8</td><td>nicam <mark>Exquæstori dignissimo Nobilissimo,</mark> Patrono suo</td><td class=o>nicam <mark>ExquaestoridignissimoNobilissimo,</mark> Patrono suo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>filiali</mark> amore identidem prosequendo.</td><td class=o>amore identidem prosequendo.</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Dn.</mark> CHRISTOPHORO <mark>à</mark> GRAFFENRIED, Tribuno</td><td class=o><mark>.</mark> CHRISTOPHORO <mark>a</mark> GRAFFENRIED <mark>,</mark> Tribuno</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>11</td><td>plebis spectatissimo cognato <mark>suo perpetim suspiciendo.</mark></td><td class=o>plebis spectatissimo cognato <mark>suoperpetimsuspicienda .</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Dn.</mark> RODOLPHO JENNERO, Senatori <mark>prudentissimo</mark></td><td class=o><mark>.</mark> RODOLPHO JENNERO <mark>,</mark> Senatori <mark>ptudentissimo</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>13</td><td>Cognato suo debito honore afficiendo.</td><td class=o>Cognato suo debito honore afficiendo.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>UT ET</td><td class=o>Ut Et</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>Pietatis eruditionisque laude clarissimis Dominis. <mark>Spectabilis</mark></td><td class=o>Pietatis eruditionisque laude clarissimis Dominis <mark>. Spectabili</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Dn.</mark> Decano, Dn. Pastoribus vigilantissimis; Magnifico Domino</td><td class=o>Decano, Dn <mark>.</mark> Pastoribus vigilantissimis; Magnifico Domino</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>Rectori, Dn. Professoribus solertissimis, Dn. Gymnasiarchæ</td><td class=o>Rectori <mark>,</mark> Dn <mark>.</mark> Professoribus solertissimis <mark>,</mark> Dn <mark>.</mark> Gymnasiarchae</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>doctissimo, Dn. Mecœnatibus</mark> suis <mark>officiosissime</mark> observandis.</td><td class=o><mark>ctissimo,DN, Meccenatibus</mark> suis <mark>officiossime</mark> observandis.</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>QUIN</mark> ETIAM</td><td class=o>Etiam</td><td class=s>71%</td></tr>
+<tr class=geen><td class=n>20</td><td>Doctissimo praestantissimo,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Dn. JOH.</mark> DAVIDI <mark>WILHELMI, Medicinæ</mark> Doctori</td><td class=o><mark>.</mark> DAVIDI <mark>AVILHELMI , Medicin»</mark> Doctori</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>dignissimo peritissimo avunculo</mark> suo jugiter colendo.</td><td class=o><mark>dignissimoperitissimoavunculo</mark> suo jugiter colendo.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>Insuper <mark>praestantissimis viris,</mark></td><td class=o>Insuper <mark>praßantißimü viri? ,</mark></td><td class=s>87%</td></tr>
+<tr class=geen><td class=n>24</td><td>Dn. RODOLPHO TRIBOLETO, ducentumviro</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>meritissimo, cognato suo</mark> digne honorando</td><td class=o><mark>tissimojcognarosuo</mark> digne honorando</td><td class=s>90%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>uic ^&quot; Konitz verbidivini</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>Dn. JOHANNI HALLERO,</mark></td><td class=o><mark>! HALLERO,J</mark></td><td class=s>58%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>DAN . SYDENSTlCKEROfjPraceptodsuofiddifllmonX</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>27</td><td>Dn. DAN. SYDENSTICKERO,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Dn. JOHANNI KOLERO,</mark> cognato <mark>suo plurimùm hono-</mark></td><td class=o><mark>J O H AN NI K O L E R O,</mark> cognato <mark>sua plurimum hoao</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>29</td><td>rando Tutori fidissimo.</td><td class=o>rando Tutori fidissimo.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>Hæce studiorum suorum</mark> primitias <mark>degustandas humiliter</mark> offert.</td><td class=o><mark>ttasceßudwum(mutn</mark> primitias <mark>degustanda&amp;humilime</mark> offert.</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>31</td><td>JAC. <mark>TRIBOLETUS. Resp.</mark></td><td class=o>Jac <mark>, Txibqletus</mark></td><td class=s>73%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>DISPUTATIO</mark> PHILOSOPHICA</td><td class=o>PHILOSOPHICA</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>De</mark> TEMPORE</td><td class=o>TEMPORE</td><td class=s>88%</td></tr>
+<tr class=geen><td class=n>3</td><td>Thesis I.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>DE</mark> re ago difficili quando de tempore</td><td class=o><mark>[j E</mark> re ago difficili quando de tempore</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>ago, quanquam</mark> enim in tempore ver-</td><td class=o>enim in tempore ver¬</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>6</td><td>semur omnes, sunt tamen vel ex ce-</td><td class=o>semur omnes <mark>,</mark> sunt tamen vel ex ce-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>lebrioribus naturae</mark> scrutatoribus, qui</td><td class=o><mark>natur «</mark> scrutatoribus <mark>,</mark> qui</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>8</td><td>quid tempus sit se <mark>nescire ingenuè fa-</mark></td><td class=o>quid tempus sit se <mark>nescireingenue</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td>tentur. Quae ingenuitas commenda-</td><td class=o>tentur <mark>.</mark> Quae ingenuitas commenda¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>bilis est quando ex veri est amore na-</td><td class=o>bilis est quando ex veri est amore na¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>ta; Quanquam</mark> inde scientia <mark>parùm</mark></td><td class=o>inde scientia <mark>parum</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>12</td><td>proficiat.</td><td class=o>proficiat <mark>.</mark></td><td class=s>100%</td></tr>
+<tr><td class=n>13</td><td>II.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>Tempus est</mark> duratio <mark>creaturae, quantùm</mark> numero <mark>motùs</mark></td><td class=o>duratio <mark>creaturae,quantüm</mark> numero <mark>mo¬</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>solaris est</mark> admensa.</td><td class=o>admensa <mark>.</mark></td><td class=s>58%</td></tr>
+<tr class=goed><td class=n>16</td><td>III.</td><td class=o>III <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Duratio est</mark> res <mark>quatenùs esse perseverat,</mark> ut de <mark>duratione</mark></td><td class=o>res <mark>quatenus este perleverat ,</mark> ut de <mark>dura -</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>cogitandum</mark> non fit quin simul cogitemus de re quae <mark>durat,</mark></td><td class=o>non sit quin simul cogitemus de re quae</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>&amp;</mark> quicunque <mark>ruspati</mark> sunt quid <mark>duratio effet,</mark> de <mark>duratione</mark></td><td class=o>quicunque <mark>rulpati</mark> sunt quid <mark>du ratio estet,</mark> de <mark>du -</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>distinctè cogitârunt</mark> nunquam quando <mark>unà</mark> de re <mark>cogitare, quae</mark></td><td class=o>nunquam quando <mark>una</mark> de re <mark>cogitarunt</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>durat, noluerunt. <mark>Duratio enim non est res à re</mark></td><td class=o>durat <mark>,</mark> noluerunt</td><td class=s>55%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>durante</mark> distincta, neque est rei durantis modus,</td><td class=o>distincta <mark>,</mark> neque est rei durantis modus <mark>,</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>cessante enim duratione</mark> cessat res ipsa, quae durare <mark>dicitur;</mark></td><td class=o><mark>enimduratione</mark> cessat res ipsa <mark>,</mark> quae durare <mark>dici¬</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>imò</mark> durationis cessatio est ipsissimae rei cessatio.</td><td class=o>durationis cessatio est ipsissimae rei cessatio.</td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr><td class=n>1</td><td>IV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>2</td><td>Male <mark>admodùm</mark> philosophatur <mark>D. Derodon,</mark> quando</td><td class=o>Male <mark>admodum</mark> philosophatur <mark>D.Derodon ,</mark> quando</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>durationem <mark>à</mark> re durante re ipsa distinguere volens, <mark>primò</mark></td><td class=o>durationem <mark>ä</mark> re durante re ipsa distinguere volens <mark>, primo</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>ita argumentatur,</mark> Duratio Petri est <mark>ab existentia Petri se-</mark></td><td class=o><mark>,</mark> Duratio Petri est <mark>abexistentia</mark></td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>5</td><td>parabilis; <mark>cùm</mark> Petrus, qui heri <mark>extitit,</mark> potuerit <mark>mori ut</mark></td><td class=o>parabilis <mark>; cüm</mark> Petrus <mark>,</mark> qui heri <mark>extitir ,</mark> potuerit</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>hodiè</mark> non duret amplius; Quo casu duratio ab existentia</td><td class=o><mark>hodie</mark> non duret amplius <mark>;</mark> Quo casu duratio ab existentia</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td>est separata. Addit postea, nisi duratio Petri ab existen-</td><td class=o>est separata. Addit postea <mark>,</mark> nisi duratio Petri ab existen¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>tia Petri re ipsa distincta esset, Petrus non posset existere</td><td class=o>tia Petri re ipsa distincta esset <mark>,</mark> Petrus non posset existere</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>quin hodiè duret.</mark> Resp. <mark>α.</mark> Si duratio ita ab existentia</td><td class=o>Resp <mark>. a.</mark> Si duratio ita ab existentia</td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>separabilis esset <mark>ut duratione pereunte Petrus adhuc exi-</mark></td><td class=o>separabilis esset <mark>utduratione</mark></td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>11</td><td>stat, realis distinctio inter existentiam &amp; durationem <mark>inde</mark></td><td class=o>stat, realis distinctio inter existentiam &amp; durationem</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>nondum probaretur, sed <mark>tantùm</mark> distinctio modalis, ut</td><td class=o>nondum probaretur <mark>,</mark> sed <mark>tantum</mark> distinctio modalis <mark>,</mark> ut</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>duratio <mark>existentiæ</mark> fieret modus. At <mark>verò</mark> duratio perire</td><td class=o>duratio <mark>existentia?</mark> fieret modus <mark>.</mark> At <mark>vero</mark> duratio perire</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>non potest quin &amp; existentia pereat; <mark>Ergò</mark> inter duratio-</td><td class=o>non potest quin &amp; existentia pereat <mark>; Ergo</mark> inter duratio¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>nem &amp; existentiam ne quidem est distinctio modalis. Ut</td><td class=o>nem &amp; existentiam ne quidem est distinctio modalis <mark>.</mark> Ut</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>qui de duratione cogitat de re existente <mark>unà</mark> cogitare ne-</td><td class=o>qui de duratione cogitat de re existente <mark>una</mark> cogitare ne-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>cesse habeat. Etiam existere creatura non potest quin</td><td class=o>cesse habeat <mark>.</mark> Etiam existere creatura non potest quin</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>duret; Omnis enim creatura quæ <mark>existit, existit</mark> in tempo-</td><td class=o>duret <mark>;</mark> Omnis enim creatura quae <mark>existit,existit</mark> in tempo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>re; Atqui nullum est tempus quod non <mark>suas, ut</mark> postea pro-</td><td class=o>re <mark>;</mark> Atqui nullum est tempus quod non <mark>suas,ut</mark> postea pro¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>babimus, habeat partes. Ergò</mark> creatura nulla <mark>existit, quæ</mark></td><td class=o><mark>Ergo</mark> creatura nulla <mark>existit,quae</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>21</td><td>non cum aliqua mora existat, ficq; duret. <mark>β.</mark> Si in <mark>viri</mark></td><td class=o>non cum aliqua mora existat <mark>,</mark> sicq; duret <mark>, /3.</mark> Si in <mark>vsri</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td>argumento vel ulla esset probandi <mark>vis, admittendum foret</mark></td><td class=o>argumento vel ulla esset probandi <mark>vis,admittendum</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td>quod existentia reapse distinguatur <mark>à</mark> se ipsa: Existentia</td><td class=o>quod existentia reapse distinguatur <mark>ä</mark> se ipsa <mark>:</mark> Existentia</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>enim <mark>rosæ, quæ</mark> heri fuit, non <mark>necessariò</mark> hodie quoq; est.</td><td class=o>enim <mark>roste, quas</mark> heri fuit <mark>,</mark> non <mark>necestariö</mark> hodie quoq <mark>;</mark> est.</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>γ. Confundit</mark> vir cum <mark>duratione tempus, hodierna enim</mark></td><td class=o>vir cum <mark>durationetempus y . Confundit sed durationem</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>duratio non <mark>tantùm durationem sed durationem</mark> men-</td><td class=o>duratio non <mark>tantum</mark> men¬</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>27</td><td>suratam notat, <mark>quæ</mark> tempus est.</td><td class=o>suratam notat <mark>, qua?</mark> tempus est.</td><td class=s>98%</td></tr>
+<tr><td class=n>28</td><td>V.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>Secundò argumentatur</mark> ita; Petrus, qui hodie <mark>durat,</mark></td><td class=o><mark>V. durat ,</mark> ita <mark>;</mark> Petrus <mark>,</mark> qui hodie</td><td class=s>69%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Secundo argumentatur</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=goed><td class=n>30</td><td>est indifferens ad durandum vel non durandum cras;</td><td class=o>est indifferens ad durandum vel non durandum cras;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>Atqui nihil est indifferens ad se ipsum. <mark>Resp. Quem-</mark></td><td class=o>Atqui nihil est indifferens ad se ipsum <mark>.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>32</td><td>admodum</td><td class=o>admodum</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>admodûm</mark> Petrus, qui hodie est, potest <mark>cras vel durare</mark></td><td class=o><mark>admodum</mark> Petrus <mark>,</mark> qui hodie est <mark>,</mark> potest <mark>crasveldurare</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>vel</mark> non durare; Ita idem Petrus, potest cras esse Petrus <mark>vel</mark></td><td class=o>non durare <mark>;</mark> Ita idem Petrus <mark>,</mark> potest cras esse Petrus</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>non</mark> Petrus; quis hinc concluserit Petrum <mark>â</mark> se ipso <mark>distingui</mark></td><td class=o>Petrus <mark>;</mark> quis hinc concluserit Petrum <mark>ä</mark> se ipso <mark>di¬</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>tanquàm</mark> rem <mark>â</mark> re <mark>?</mark> Et profecto Petrus definit</td><td class=o>rem <mark>a</mark> re <mark>i</mark> Et profecto Petrus desinit</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>esse</mark> Petrus <mark>quamprimùm</mark> duratio ejus cessat.</td><td class=o>Petrus <mark>quamprimum</mark> duratio ejus cessat.</td><td class=s>91%</td></tr>
+<tr><td class=n>6</td><td>VI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Tertiò</mark> argumentatur <mark>hôc modo;</mark> voluntas Dei de</td><td class=o><mark>Tertio</mark> argumentatur <mark>;</mark> voluntas Dei de</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>creando</mark> Petro <mark>hôc</mark> momento temporis <mark>potiùs quàm</mark> alio</td><td class=o>Petro <mark>hoc</mark> momento temporis <mark>potius quam</mark> alio</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>9</td><td>occupata est circa rem, <mark>quæ</mark> distincta est &amp; <mark>â</mark> Petro &amp; <mark>â</mark></td><td class=o>occupata est circa rem <mark>, quL</mark> distincta est &amp; <mark>a</mark> Petro &amp; <mark>a</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>10</td><td>momento temporis; est enim utriusque conjunctio, <mark>quæ</mark></td><td class=o>momento temporis <mark>;</mark> est enim utriusque conjunctio <mark>, quas</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>separabilis est abutraq; &amp; consequenter distincta. <mark>Ergò duratio,</mark></td><td class=o>separabilis est abutraq <mark>;</mark> &amp; consequenter distincta <mark>. Ergo</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>12</td><td>quæ in illa conjunctione consistit, est distincta</td><td class=o><mark>,</mark> quae in illa conjunctione consistit <mark>,</mark> est distincta</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>&amp; â</mark> Petro &amp; <mark>â</mark> temporis momento. Resp. <mark>α. â</mark> rebus</td><td class=o>Petro &amp; <mark>a</mark> temporis momento <mark>.</mark> Resp. <mark>a. a</mark> rebus</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>14</td><td>conjunctis conjunctio non differt ut res <mark>â</mark> re sed ut <mark>â</mark> re</td><td class=o>conjunctis conjunctio non differt ut res <mark>a</mark> re sed ut <mark>a</mark> re</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td>modus. <mark>β.</mark> Nego durationem consistere in <mark>conjunctione</mark></td><td class=o>modus <mark>. /3.</mark> Nego durationem consistere in <mark>conjunctio¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>rei</mark> existentis cum hoc vel illo temporis momento; Ita</td><td class=o>existentis cum hoc vel illo temporis momento <mark>i</mark> Ita</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>enim</mark> tempus est, quatenus tempus est affectio <mark>creaturarum.</mark></td><td class=o>tempus est <mark>,</mark> quatenus tempus est affectio <mark>creatura¬</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>18</td><td>Duratio <mark>verò, quomodo â</mark> tempore <mark>distinguitur, præter</mark></td><td class=o>Duratio <mark>vero,quomodo a</mark> tempore <mark>distinguitur,praj -</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>existentiæ tractumnihil</mark> habet. <mark>γ.</mark> Ubi <mark>distinctæ occurrunt</mark></td><td class=o><mark>existentiaatractumnihil</mark> habet <mark>, y.</mark> Ubi <mark>distinct ^ occur¬</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>res, ibi</mark> aliæ ab alijs separari possunt; Atqui implicat</td><td class=o><mark>res,ibi</mark> aliae ab alijs separari possunt <mark>;</mark> Atqui implicat</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>contra</mark> dictionem <mark>quòd quanquàm</mark> Petrus existat; Et</td><td class=o>dictionem <mark>quod quanquäm</mark> Petrus existat <mark>;</mark> Et</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>instans</mark> existat; Petrus tamen in illo instanti non existat.</td><td class=o>existat <mark>;</mark> Petrus tamen in illo instanti non existat.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>23</td><td>VII.</td><td class=o>VII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Quartò argumentatur</mark> ita; creatio &amp; conservatio sunt</td><td class=o>ita <mark>;</mark> creatio &amp; conservatio sunt</td><td class=s>75%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Qttario argumentatur</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>duæ</mark> actiones reapse distinctæ; habent proinde <mark>effectus</mark></td><td class=o>actiones re-apse distinctae <mark>;</mark> habent proinde</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>26</td><td>distinctos. At <mark>verò</mark> effectus creationis est existentia; con-</td><td class=o>distinctos <mark>.</mark> At <mark>vero</mark> effectus creationis est existentia <mark>;</mark> con¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td>fervationis <mark>verò</mark> duratio. Ergo. Resp. <mark>α.</mark> Creationis &amp;</td><td class=o>servationis <mark>vero</mark> duratio <mark>.</mark> Ergo <mark>.</mark> Resp <mark>. a .</mark> Creationis &amp;</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>conservationis distinctio non re sed cogitatione <mark>tantùm</mark></td><td class=o>conservationis distinctio non re sed cogitatione <mark>tantum</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>constat;</mark> Creatione enim fieri rem ex nihilo cogitamus,</td><td class=o>Creatione enim fieri rem ex nihilo cogitamus <mark>,</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>quæ ante non</mark> fuit; conservatione <mark>verò</mark> rem ex nihilo <mark>prodire</mark></td><td class=o><mark>quaeanrenon</mark> fuit <mark>;</mark> conservatione <mark>vero</mark> rem ex nihilo <mark>pro¬</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>intelligimus,</mark> quæ ante jam fuit. Sciendum <mark>enim quòd</mark></td><td class=o><mark>ujtelligimus ,</mark> quae ante jam fuit <mark>.</mark> Sciendum <mark>A quod</mark></td><td class=s>89%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>quod creaturæ per</mark> singula momenta, si conservatio <mark>exclu-</mark></td><td class=o>’singula momenta <mark>,</mark> si conservatio <mark>exesu-»</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>datur, sint nihil; <mark>Ergò</mark> conservatione <mark>per singula mo-</mark></td><td class=o>datur <mark>,</mark> sint nihil <mark>; Ergo</mark> conservatione</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>3</td><td>menta ex nihilo prodeunt <mark>creaturæ. β.</mark> Fateor quod cre-</td><td class=o>menta ex nihilo prodeunt <mark>creatur * . ß.</mark> Fateor quod cre¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td>atione fiat existentia, conservatione <mark>verò</mark> duratio; <mark>Hinc</mark></td><td class=o>atione fiat existentia <mark>,</mark> conservatione <mark>vero</mark> duratio</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>tamen <mark>non efficitur quòd existentia à duratione distingua-</mark></td><td class=o>tamen <mark>nonefficitutquödexistentiaaduratione</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>6</td><td>tur ut res <mark>à</mark> re, sed <mark>tantùm quòd</mark> ratione distinguantur,</td><td class=o>tur ut res <mark>a</mark> re <mark>,</mark> sed <mark>tantum quod</mark> ratione distinguantur <mark>,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>7</td><td>quod lubens concedo. <mark>Quòd verò</mark> ratione <mark>tantùm</mark> distin-</td><td class=o>quod lubens concedo <mark>. Quod vero</mark> ratione <mark>tantum</mark> distin¬</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>guantur probatur</mark> vel inde quia duratio non <mark>aliâ</mark> produ-</td><td class=o>vel inde quia duratio non <mark>alia</mark> produ¬</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>9</td><td>citur <mark>viâ quàm existentiæ</mark> conservatione. <mark>γ. Parùm</mark> reli-</td><td class=o>citur <mark>via quam existenti *</mark> conservatione <mark>, y. Parum</mark> reli¬</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>giosè</mark> de divina conservatione <mark>vir sentit, quando ejus opus</mark></td><td class=o><mark>giose</mark> de divina conservatione</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>11</td><td>non substantias sed substantiarum <mark>tantùm</mark> accidens facit,</td><td class=o>non substantias sed substantiarum <mark>tantum</mark> accidens facit <mark>,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>quod putat esse durationem.</td><td class=o>quod putat esse durationem <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>VIII.</td><td class=o>VIII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Duratio vel est Dei, vel creaturarum; <mark>Prior ita est</mark></td><td class=o>Duratio vel est Dei <mark>,</mark> vel creaturarum</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>15</td><td>necessaria, ut implicet contradictionem <mark>Deum cessare</mark></td><td class=o>necessaria <mark>,</mark> ut implicet contradictionem</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>esse. Ergò</mark> duratio est de Dei <mark>essentiâ; Cùm</mark> enim Dei</td><td class=o><mark>Ergo</mark> duratio est de Dei <mark>essentia ; Cum</mark> enim Dei</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>17</td><td>essentia sit infinitæ perfectionis, <mark>sicque</mark> omnes <mark>omninò</mark></td><td class=o>essentia sit infinitae perfectionis <mark>, sieque</mark> omnes <mark>omnino</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>ad eam pertineant</mark> perfectiones; Duratio, quæ perfectio</td><td class=o>perfectiones <mark>;</mark> Duratio <mark>,</mark> quae perfectio</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>est, non</mark> potest non ad eam quoque pertinere.</td><td class=o><mark>est,non</mark> potest non ad eam quoque pertinere <mark>.</mark></td><td class=s>100%</td></tr>
+<tr><td class=n>20</td><td>IX.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>21</td><td>Hinc <mark>necessariò</mark> efficitur <mark>quòd</mark> Deus suæ durationis</td><td class=o>Hinc <mark>necestario</mark> efficitur <mark>quod</mark> Deus suae durationis</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>neque principium</mark> habeat neque finem sit habiturus. Si</td><td class=o>habeat neque finem sit habiturus <mark>.</mark> Si</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>enim semel</mark> non extitisset vel non extiturus <mark>esset;</mark> De</td><td class=o><mark>(emel</mark> non extitisset vel non extiturus <mark>enim</mark> De</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>24</td><td>ejus essentia duratio <mark>non esset; Cùm</mark> essentia rerum,</td><td class=o>ejus essentia duratio essentia rerum <mark>,</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>25</td><td>saltem simplicium, consistat in indivisibili.</td><td class=o>saltem simplicium <mark>,</mark> consistat in indivisibili <mark>.</mark></td><td class=s>100%</td></tr>
+<tr><td class=n>26</td><td>X.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>27</td><td>Inde efficitur quoque <mark>quòd</mark> Deus sit <mark>quodammodò</mark></td><td class=o>Inde efficitur quoque <mark>quod</mark> Deus sit <mark>quodammodo</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>causa conservans sui ipsius; Nulla enim est res in cujus</td><td class=o>causa conservans fui ipsius <mark>;</mark> Nulla enim est res in cujus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>causam conservantem non liceat inquirere; Vel si non</td><td class=o>causam conservantem non liceat inquirere <mark>;</mark> Vel si non</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>habet, cur <mark>illâ</mark> non indigeat postulare. <mark>Idq;</mark> fit quoniam</td><td class=o>habet <mark>,</mark> cur <mark>illd</mark> non indigeat postulare <mark>, ldq ;</mark> fit quoniam</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>31</td><td>ex eo quod res extitit non sequitur &amp; nunc <mark>exister,</mark> vel</td><td class=o>ex eo quod res extitit non sequitur &amp; nunc <mark>exiliere ,</mark> vel</td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>ex <mark>eo quòd nunc existit non sequitur rem porrò esse, ex-</mark></td><td class=o><mark>non sequitor rem porro efle</mark> ex-</td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>tituram;</mark> Atqui Deus causam, <mark>à</mark> qua <mark>conservetur, non ha-</mark></td><td class=o><mark>rituram ;</mark> Atqui Deus causam, <mark>ä</mark> qua <mark>conletvetur,non</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>3</td><td>bet; <mark>In</mark> Deo enim tam in exhausta est essentiæ perfectio,</td><td class=o>bet <mark>i ln</mark> Deo enim tam in exhausta est essentiae perfectio <mark>,</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>4</td><td>ut nullius unquam ope egeat ut conservetur; <mark>Ergò sui</mark></td><td class=o>ut nullius unquam ope egeat ut confervetur</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>ipsius est quodammodo</mark> Causa conservatrix. Nec negante</td><td class=o>Causa conservatrix <mark>.</mark> Nec negante</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>tantùm sensu</mark> sed ajente <mark>maximè</mark> id intelligas; <mark>Cùm</mark></td><td class=o><mark>tantum feniu</mark> sed ajente <mark>maxime</mark> id intelligas <mark>;</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td>enim Dei inexhausta perfectio sit res affirmans, idcirco</td><td class=o>enim Dei inexhausta perfectio sit res affirmans <mark>,</mark> idcirco</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>dicendum</mark> est <mark>quòd</mark> causa, ob quam Deus causa conser-</td><td class=o>est <mark>quod</mark> causa <mark>,</mark> ob quam Deus causa conser¬</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>9</td><td>vatrice non indiget, sit res quoque affirmans. Nec rege-</td><td class=o>vatrice non indiget <mark>,</mark> sit res quoque affirmans .Nec rege¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>ras quod causa, quæ facit ut Deus postquam <mark>extitit nunc</mark></td><td class=o>ras quod causa, quae facit ut Deus postquam <mark>extititnunc</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>existat; vel <mark>postquàm</mark> existit extiturus <mark>porrò</mark> sit, videatur</td><td class=o>existat <mark>;</mark> vel <mark>postquam</mark> existit extiturus <mark>porro</mark> sit, videatur</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>esse,</mark> quia nulla causa supervenire potest quæ eum destru-</td><td class=o><mark>elfe,</mark> quia nulla causa supervenire potest quae eum destru¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>at. Sic enim nihil quodammodo <mark>causa esset rei, quod est</mark></td><td class=o>at. Sic enim nihil quodammodo</td><td class=s>71%</td></tr>
+<tr class=geen><td class=n>14</td><td>absurdum.</td><td class=o></td><td class=s>geen</td></tr>
+<tr><td class=n>15</td><td>XI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>16</td><td>Duratio <mark>verò</mark> creaturarum ita est indifferens ut earum</td><td class=o>Duratio <mark>vero</mark> creaturarum ita est indifferens ut earum</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>nulla sit quæ <mark>necessariò duraverit, duret vel sit duratura:</mark></td><td class=o>nulla sit quae <mark>necessario duraverit,duret</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>18</td><td>Non <mark>quòd</mark> cum rei <mark>creatæ existentia</mark> duratio non <mark>sit neces-</mark></td><td class=o>Non <mark>quod</mark> cum rei <mark>creataeexistentia</mark> duratio non <mark>fitnecek</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>sariò</mark> conjuncta; <mark>Cùm</mark> enim duratio &amp; existentia ratione</td><td class=o><mark>sario</mark> conjuncta <mark>; Cum</mark> enim duratio &amp; existentia ratione</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>tantùm</mark> differant, una absque altera esse non potest. Sed</td><td class=o><mark>tantum</mark> differant <mark>,</mark> una absque altera esse non potest <mark>.</mark> Sed</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>quemmadmodùm</mark> nullius creaturæ existentia est neces-</td><td class=o>nullius creaturae existentia est neces¬</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>22</td><td>saria; Ita nullius quoque creaturæ <mark>necessaria</mark> est duratio.</td><td class=o>saria; Ita nullius quoque creaturae <mark>neceflaria</mark> est duratio <mark>*</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>XII.</td><td class=o>XII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td>Nec quævis duratio <mark>tempus est; Sed ea duntaxat</mark></td><td class=o>Nec quaevis duratio</td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>25</td><td>quæ est mensurata; ita ut Dei duratio vocari tempus neu-</td><td class=o>quae est mensurata <mark>;</mark> ita ut Dei duratio vocari tempus neu-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>tiquam possit; <mark>Cùm</mark> enim Duratio Dei infinita <mark>sit, men-</mark></td><td class=o>tiquam poffit <mark>; Cum</mark> enim Duratio Dei infinita <mark>sit,men¬</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>surari utique non potest;</mark> Nec dicas Dei <mark>durationem</mark></td><td class=o>Nec dicas Dei <mark>du rationem</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>mensurari æternitate;</mark> æternitas enim Dei durationem</td><td class=o><mark>surari utique non potest ; ;</mark> aeternitas enim Dei durationem</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>adeò</mark> non metitur ut eam <mark>contrà</mark> immensam esse arguat.</td><td class=o><mark>adeo</mark> non metitur ut eam <mark>contra</mark> immensam esse arguat <mark>.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>30</td><td>Et de infiniti natura est comprehensionis <mark>repugnantia.</mark></td><td class=o>Et de infiniti natura est comprehensionis</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>31</td><td>XIII.</td><td class=o>XIII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>Mensura <mark>verò</mark> durationis est motus solis; <mark>Tum quia</mark></td><td class=o>Mensura <mark>vero</mark> durationis est motus solis <mark>;</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>33</td><td><mark>sol omnium gentium</mark> oculis <mark>proflat,</mark> ut ejus motus fami-</td><td class=o><mark>genuum</mark> oculis <mark>prostat »</mark> ut ejus motus fami¬</td><td class=s>82%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=9' target=_blank>scan 9</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>liaris admodum omnibus fit, &amp; consequenter mensurae</td><td class=o>liaris admodum omnibus sit <mark>»</mark> &amp; consequenter mensurae</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>usum praebere possit; Tum quia ejus motus maxime est</td><td class=o>usum praebere possit <mark>;</mark> Tum quia ejus motus maxime est</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>aequabilis.</td><td class=o>aequabilis.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>XIV.</td><td class=o>XIV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Neque motus solis rerum manifestat durationem,</td><td class=o>Neque motus solis rerum manifestat durationem <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>quin fit numeratus.</mark> Ita fi dicam, vixit annum; sensus</td><td class=o>Ita si dicam, vixit annum <mark>;</mark> sensus</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>est, tamdiu</mark> vixit quamdiu 365. conversiones solis durant.</td><td class=o><mark>est,tamdiu</mark> vixit quamdiu 565. conversiones solis durant <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Si vero dicam, <mark>vixit horam;</mark> sensus est, vixit tamdiu quam</td><td class=o>Si vero dicam, <mark>vixithoram ;</mark> sensus est, vixit tamdiu quam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>diu vicesima quarta pars motus solaris circa terram durat.</td><td class=o>diu vicesima quarta pars motus solaris circa terram durat.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>Ut quamquam in omni tempore numerum esse motus</td><td class=o>Ut quamquam in omni tempore numerum esse motus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>concedam, neutiquam tamen cum Peripateticis faciam,</td><td class=o>concedam <mark>,</mark> neutiquam tamen cum Peripateticis faciam,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>qui motum, per cujus numerum definiunt tempus, in re</td><td class=o>qui motum <mark>,</mark> per cujus numerum definiunt tempus <mark>,</mark> in re</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>quae tempori subest, collocant</td><td class=o>quae tempori subest, collocant</td><td class=s>100%</td></tr>
+<tr><td class=n>14</td><td>XV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>15</td><td>Motu horologiorum <mark>clepsydrarum, &amp;c.</mark> rerum duratio-</td><td class=o>Motu horologiorum <mark>clepsydrarum,&amp;c.</mark> rerum duratio¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>nem dimetiri quoq; solemus; sed machinae sunt motum</td><td class=o>nem dimetiri quoq <mark>;</mark> solemus; sed machinae sunt motum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>folarem adumbrantes; Hinc fit ut horologia, quando</td><td class=o>solarem adumbrantes <mark>;</mark> Hinc fit ut horologia <mark>,</mark> quando</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>delirant, ex observatione motus solaris remedia habeant.</td><td class=o>delirant <mark>,</mark> ex observatione motus solaris remedia habeant <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>XVI.</td><td class=o>XVI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>Conspicuum inde fit quod tempus, quomodo <mark>â</mark></td><td class=o>Conspicuum inde sit quod tempus <mark>,</mark> quomodo <mark>a</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>21</td><td>duratione distinguitur, non fit opus naturae sed rationis;</td><td class=o>duratione distinguitur, non sit opus naturae sed rationis <mark>;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>Tempus enim absque computatione existere non potest;</td><td class=o>Tempus enim absque computatione existere non potest;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>atqui computatio opus est solius rationis.</td><td class=o>atqui computatio opus est solius rationis.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>XVII.</td><td class=o>XVII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>Et quanquam quarto demum die sol fuerit conditus,</td><td class=o>Et quanquam quarto demum die sol fuerit conditus,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>solis tamen motus non definit esse <mark>durationis</mark> mensura.</td><td class=o>solis tamen motus non desinit esse <mark>ducationis</mark> mensura.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>α.</mark> Quia circumgyratio lucis <mark>primigeniae loco</mark> motus fo-</td><td class=o><mark>a,</mark> Quia circumgyratio lucis <mark>primigeniasloco</mark> motus so¬</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>lis fuit; &amp; desiit quamprimum <mark>sol splendere incepit,</mark></td><td class=o>lis fuit <mark>;</mark> &amp; desiit quamprimum</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>29</td><td>quomodo Domino cedere <mark>vicarius solet. β.</mark> Quanta fue-</td><td class=o>quomodo Domino cedere <mark>vicariussolet, ß.</mark> Quanta sue¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>rit</mark> lucis primigeniae <mark>&amp;</mark> consequenter trium dierum pri-</td><td class=o><mark>nt</mark> lucis primigeniae <mark>8c</mark> consequenter trium dierum pri¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>31</td><td>morum <mark>duratio</mark> ex solo solis motu constat.</td><td class=o>morum <mark>ducatio</mark> ex solo solis motu constat.</td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>XVIII.</td><td class=o>XVIII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Quanquàm</mark> etiam quinque dies integri &amp; aliquota</td><td class=o><mark>Quanquäm</mark> etiam quinque dies integri &amp; aliquota</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>sexti <mark>effluxerint, antequam existeret homo, qui metir-</mark></td><td class=o>sexti <mark>effluxerint,antequam</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>i</mark> posset rerum durationes; Tempus tamen jam fuisse pro-</td><td class=o>posset rerum durationes <mark>j</mark> Tempus tamen jam fuisse pro«</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>nuntio; Quia de durationibus rerum, quæ extiterunt ante</td><td class=o>nuntio; Quia de durationibus rerum .quae extiterunt ante</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>hominem, cogitare non possum quin de eis cogitem ut</td><td class=o>hominem <mark>,</mark> cogitare non possum quin de eis cogitem ut</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>mensuratis; cogitare sane de <mark>ijs aliter</mark> non possum <mark>quàm</mark></td><td class=o>mensuratis; cogitare sane de <mark>ijsaiiter</mark> non possum <mark>quam</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>quomodò</mark> de eis <mark>Sacra Scriptura</mark> loquitur, absque qua <mark>nec</mark></td><td class=o><mark>■quomodo</mark> de eis <mark>SacraScriptura</mark> loquitur, absque qua <mark>neo</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>9</td><td>quicquam mihi de eis constaret; atqui Script. Sac. de eis</td><td class=o>quicquam mihi de eis constaret <mark>;</mark> atqui Script. Sac. de eis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>loquitur ut mensuratis. <mark>Ergò.</mark></td><td class=o>loquitur ut mensuratis. <mark>Ergo.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>XIX.</td><td class=o>XIX <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>Difficultas etiam moveri potest de tempore <mark>Josuæ,</mark></td><td class=o>Difficultas etiam moveri potest de tempore <mark>Josur ,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>quò</mark> sol stetit <mark>quanquàm</mark> tempus fluxerit; <mark>quomodò ergò</mark></td><td class=o><mark>quö</mark> sol stetit <mark>quanquam</mark> tempus fluxerit; <mark>quomodo ergo</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td>temporis ratio consistit in supputatione durationis juxta</td><td class=o>temporis ratio consistit in supputatione durationis juxta</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>motum <mark>solis?</mark> Resp. Inspicienda erant vel horologia vel</td><td class=o>motum <mark>solisi</mark> Resp. Inspicienda erant vel horologia vel</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>16</td><td>clepsydræ, quæ ad motum solis adumbrandum erant in-</td><td class=o>clepsydrae, quae ad motum solis adumbrandum erant in¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>structæ; ut <mark>accuratè</mark> loquendo comparatio <mark>stationis cum</mark></td><td class=o>structae <mark>;</mark> ut <mark>accurate</mark> loquendo comparatio <mark>stationiscum</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td>priore motu <mark>solis instituenda</mark> fuerit.</td><td class=o>priore motu <mark>solisinstituenda</mark> fuerit.</td><td class=s>100%</td></tr>
+<tr><td class=n>19</td><td>XX.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>20</td><td>Nec nos vexat difficultas <mark>quòd</mark> motus solis tempore</td><td class=o>Nec nos vexat difficultas <mark>quod</mark> motus solis tempore</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>destitui videatur, quando tempus <mark>à</mark> nobis statuitur esse</td><td class=o>destitui videatur <mark>,</mark> quando tempus <mark>ä</mark> nobis statuitur esse</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>duratio rerum motui solis numerato attemperata. Resp.</td><td class=o>duratio rerum motui solis numerato attemperata <mark>.</mark> Resp.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>Enim quemadmodùm</mark> motus non dicitur moveri; ita</td><td class=o>motus non dicitur moveri <mark>;</mark> ita</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>24</td><td>neque tempus dicitur <mark>esse</mark> in tempore vel mensura men-</td><td class=o>neque tempus dicitur <mark>este</mark> in tempore vel mensura men¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>surari. Nec nocet <mark>quòd</mark> solis motus, <mark>quò</mark> convertitur cir-</td><td class=o>surari. Nec nocet <mark>quod</mark> solis motus, <mark>quo</mark> convertitur cir¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>26</td><td>ca <mark>terrâ, 24.</mark> horis numerari soleat sicque mensurari videa-</td><td class=o>ca <mark>terra,24</mark> -horis numerari soleat sicque mensurari videa¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td>tur; Mensura enim notior est <mark>mensuratò;</mark> Atqui duratio</td><td class=o>tur <mark>;</mark> Mensura enim notior est <mark>mensurato;</mark> Atqui duratio</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>24. horarum non est <mark>notior sed contrà</mark> ignotior duratione</td><td class=o>24. horarum non est <mark>notiorsed contra</mark> ignotior duratione</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>motûs, quò</mark> sol convertitur circa terram; <mark>Per horam</mark></td><td class=o><mark>motus , qu6</mark> sol convertitur circa terram <mark>;</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>30</td><td>enim intelligimus <mark>durationem vicesimæ</mark> quartæ partis mo-</td><td class=o>enim intelligimus <mark>duratione vicesima ?</mark> quartae partis mo«</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>tûs</mark> solaris diurni; de qua <mark>portione, quanta</mark> fit, <mark>sanè</mark> consta-</td><td class=o><mark>tus</mark> solaris diurni <mark>;</mark> de qua <mark>portione,quanta</mark> sit <mark>, sane</mark> consta¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>32</td><td>re nobis non potest quin de <mark>motûs</mark> solaris diurni magni-</td><td class=o>re nobis non potest quin de <mark>motus</mark> solaris diurni magni-</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=afwijkend><td class=n>1</td><td><mark>tudine prius constet.</mark> Unde concludimus <mark>quod motus</mark></td><td class=o>Unde concludimus <mark>priüs coystet . quöd motür</mark></td><td class=s>54%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>solaris</mark> duratio genuina fit durationum mensura, quippe</td><td class=o>duratio genuina sit durationum mensura <mark>»</mark> quippe</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>aliena durationemenfurari</mark> repugnat.</td><td class=o><mark>duratione mensurari</mark> repugnat <mark>*</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>4</td><td>XXI.</td><td class=o>XXI <mark>*</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Quanquam</mark> sol moveretur <mark>velociusauttardius</mark> quam</td><td class=o>sol moveretur <mark>velocius äuttardius</mark> quam</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>moveri solet, tempus</mark> tamen propterea neque velocius</td><td class=o><mark>solettempus</mark> tamen propterea neque velocius</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>neque</mark> tardius <mark>flueret.</mark> Sed E. G. Quando <mark>sol du-</mark></td><td class=o>tardius <mark>fluerer »</mark> Sed <mark>sol du¬</mark> E. G <mark>*</mark> Quando</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>plo</mark> celerius moveretur quam moveri solet, spatium</td><td class=o>celerius moveretur <mark>plo</mark> quam moveri solet <mark>,</mark> spatium</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td>duorum dierum æquipararetur uni nostro; Ut hoc <mark>respectu</mark></td><td class=o>duorum dierum aequipararetur uni nostro <mark>;</mark> Ut hoc <mark>re¬</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td>de tempore perinde fit ac, E. G. de panno, qui</td><td class=o>de tempore perinde sit ac» E <mark>.</mark> G. de panno <mark>,</mark> qui</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>longior</mark> esse non æstimatur quando mensuris pluribus</td><td class=o>esse non aestimatur quando mensuris pluribus</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>sed</mark> brevioribus, <mark>quàm</mark> quando paucioribus sed <mark>longioribus</mark></td><td class=o>brevioribus <mark>, quam</mark> quando paucioribus sed <mark>longio¬</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>13</td><td>est mensuratus, quomodo in diversis regionibus <mark>diversæ</mark></td><td class=o>est mensuratus <mark>,</mark> quomodo in diversis regionibus <mark>di¬</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>14</td><td>sunt <mark>mensuræ.</mark> Ut <mark>verò</mark> hoc recte intelligatur <mark>ob-</mark></td><td class=o>sunt <mark>mensuras.</mark> Ut <mark>vero</mark> hoc recte intelligatur</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>15</td><td>fervandum est quod apud Philosophos &amp; vulgum vocis</td><td class=o>servandum est quod apud Philosophos &amp; vulgum vocis</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>temporis</mark> duplex occurrat significatio; Aliquando enim</td><td class=o>duplex occurrat <mark>temporis</mark> significatio <mark>;</mark> Aliquando enim</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>17</td><td>significat ipsam durationum mensuram; Ut quando <mark>dicunt;</mark></td><td class=o>significat ipsam durationum mensuram <mark>;</mark> Ut quando <mark>di¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td>Ubiq; terrarum idem est tempus. Sensus profecto</td><td class=o>Ubiq <mark>;</mark> terrarum idem est tempus <mark>*</mark> Sensus profecto</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>alius</mark> esse non potest <mark>quam quod</mark> eodem <mark>solis motu</mark> alij <mark>populi</mark></td><td class=o>esse non potest <mark>quäm quöd</mark> eodem <mark>solismotu</mark> alij <mark>po¬</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>suarum rerum, quo nos nostrarum, <mark>mensuramus</mark></td><td class=o>suarum rerum <mark>mensura¬</mark> quo. nos nostrarum</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>21</td><td>durationem: ut eadem motus solaris <mark>portione, qua</mark></td><td class=o>durationem <mark>:</mark> ut eadem motus solaris <mark>portione,qua</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>ego</mark> durationem hujus <mark>meæ</mark> fcriptionis metior, alius in</td><td class=o>durationem hujus <mark>meas</mark> scriptionis metior <mark>,</mark> alius in</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Æthiopia</mark> fui prandij metiri durationem <mark>possit.</mark> Hæc fi-</td><td class=o><mark>/Ethiopia</mark> fui prandij metiri durationem Haec si¬</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>gnificatio temporis</mark> fi retineatur, negari non potest quin</td><td class=o><mark>possit.</mark> si retineatur <mark>,</mark> negari non potest quin</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>tempus</mark> flueret celerius quando celerius moveretur sol</td><td class=o>flueret celerius quando celerius moveretur sol</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>quàm</mark> moveri soleat. Aliquando vero tepus significat <mark>ipsam</mark></td><td class=o>moveri soleat <mark>.</mark> Aliquando vero tepus significat <mark>ipsant</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>rei durationequatenus</mark> solis motu numerato est <mark>mensurata;</mark></td><td class=o><mark>duratione quatenus</mark> solis motu numerato est <mark>mensura¬</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Hocq; sensu accipiunt, quando aliud esse tempus floris,</mark></td><td class=o><mark>Hocqtsensuaccipiunt,quando</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>aliud</mark> equi <mark>esse</mark> dicunt. Ita tempus <mark>ubiquè</mark> terrarum non</td><td class=o>equi <mark>este</mark> dicunt <mark>.</mark> Ita tempus <mark>ubique</mark> terrarum non</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>est</mark> idem, sed tam varium est <mark>quàm</mark> varia est creaturarum</td><td class=o>idem <mark>,</mark> sed tam varium est <mark>quam</mark> varia est creaturarum</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>31</td><td>duratio; affectio enim est creaturarum, proinde <mark>tàm varia</mark></td><td class=o>duratio <mark>;</mark> affectio enim est creaturarum <mark>,</mark> proinde <mark>tam va¬</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>est quàm multæ sunt creaturæ.</mark> Hocq; <mark>sensu sumptum</mark></td><td class=o><mark>quam multas suntcreatura ?.</mark> Hocq <mark>; sensusumptum</mark></td><td class=s>90%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>tempus celeritatis vel tarditatis majores gradus non ad-</td><td class=o>tempus celeritatis vel tarditatis majores gradus non ad¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>mitteret <mark>quanquàm</mark> sol <mark>solitò</mark> celerius vel tardius move-</td><td class=o>mitteret <mark>quanqudm</mark> sol <mark>solito</mark> celerius vel tardius move¬</td><td class=s>96%</td></tr>
+<tr class=geen><td class=n>3</td><td>retur.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>4</td><td>XXII.</td><td class=o>XXII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Hinc <mark>quoquè</mark> patet <mark>quòd</mark> Peripatetici male statuant</td><td class=o>Hinc <mark>quoque</mark> patet <mark>quod</mark> Peripatetici male statuant</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>eas tantùm</mark> res in tempore, proprie loquendo, esse, in</td><td class=o><mark>tas tantum</mark> res in tempore <mark>,</mark> proprie loquendo <mark>,</mark> esse <mark>,</mark> in</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td>quibus motus est; Neq; enim <mark>profectò</mark> intelligimus in cre-</td><td class=o>quibus motus est; Neq <mark>;</mark> enim <mark>profecto</mark> intelligimus in cre¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>aturis motis aliam esse durationem <mark>quàm</mark> in creaturis non</td><td class=o>aturis motis aliam esse durationem <mark>quam</mark> in creaturis non</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>motis, ut patet ex eo, quòd</mark> si duo corpora, unum <mark>tardè</mark></td><td class=o>si duo corpora <mark>,</mark> unum <mark>tarde</mark></td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>10</td><td>alterum celeriter per horam moveatur, non plus tem-</td><td class=o>alterum celeriter per horam moveatur <mark>,</mark> non plus tem¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>poris in uno <mark>quàm in altero numeramus, etsi multò plus</mark></td><td class=o>poris in uno <mark>quam inaltero</mark></td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>12</td><td>sit <mark>motùs</mark> in celeriter moto.</td><td class=o>sit <mark>motus</mark> in celeriter moto <mark>.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>XXIII.</td><td class=o>XXIII</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Causam erroris unam esse puto, <mark>quòd tantùm</mark> crea-</td><td class=o>Causam erroris unam esse puto <mark>, quod tantum</mark> crea¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td>turas, quæ ortui &amp; interitui sunt <mark>obnoxiæ, in</mark> tempore esse</td><td class=o>turas <mark>,</mark> quae ortui &amp; interitui sunt <mark>obnoxiae,in</mark> tempore esse</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>volunt. Et quia, <mark>quæ oriuntur</mark> &amp; <mark>intereunt, continua mu-</mark></td><td class=o>volunt <mark>.</mark> Et quia <mark>, quaeoriuntur</mark> &amp; <mark>intereunt,continua</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>tatione <mark>à</mark> principio ad suum finem properant; <mark>Hinc quoq;</mark></td><td class=o>tatione <mark>a</mark> principio ad suum finem properant <mark>; Hincquo ^ ;</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>volunt tempori tantùm</mark> eas creaturas esse obnoxias quæ</td><td class=o>eas creaturas esse obnoxias quae</td><td class=s>75%</td></tr>
+<tr class=geen><td class=n>19</td><td>continuo sunt in motu.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>20</td><td>XXIV.</td><td class=o>XXIV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>Aliam deinde erroris causam <mark>esse</mark> puto, quia in omni</td><td class=o>Aliam deinde erroris causam <mark>este</mark> puto <mark>,</mark> quia in omni</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>tempore est quantitas</mark> ut formulæ loquendi <mark>indicant;</mark></td><td class=o><mark>indicant ;</mark> ut formulae loquendi</td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>23</td><td>Tempus longum; Tempus breve; Quanta est vitæ tuæ du-</td><td class=o>Tempus longum <mark>;</mark> Tempus breve <mark>;</mark> Quanta est vitae tuae du-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>ratio? Et <mark>cùm</mark> tempus sit res fluens concluseruntinde,</td><td class=o>ratio <mark>?</mark> Et <mark>cum</mark> tempus sit res fluens concluseruntinde</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>in rebus, quibus tribuitur <mark>tempus, debere esse motum,</mark></td><td class=o>in rebus <mark>,</mark> quibus tribuitur</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>26</td><td>quia alia quantitas, quæ fluat, non datur <mark>quàm</mark> quæ est</td><td class=o>quia alia quantitas <mark>,</mark> quae fluat <mark>,</mark> non datur <mark>quam</mark> quae est</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>motus.</mark> Sed scire debebant <mark>quòd</mark> motus, <mark>quanquàm in</mark></td><td class=o>Sed scire debebant <mark>quod</mark> motus <mark>, quanqudm ia</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>28</td><td>omni occurrat tempore, non <mark>necessariò</mark> collocandus sit</td><td class=o>omni occurrat tempore <mark>,</mark> non <mark>necessario</mark> collocandus sit</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>in creatura, cui tribuitur tempus; satis enim est fieri mo-</td><td class=o>in creatura <mark>,</mark> cui tribuitur tempus <mark>;</mark> fatis enim est fieri mo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>tum in sole, cui creaturarum admetimur <mark>durationem,</mark></td><td class=o>tum in sole <mark>,</mark> cui creaturarum admetimur</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>31</td><td>sive moveantur sive quiescant.</td><td class=o>sive moveantur sive quiescant <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>XXV.</td><td class=o>XXV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>Neq;</mark> cum illis facimus, qui creaturas, quæ <mark>nunquàm</mark></td><td class=o><mark>Nefy</mark> cum illis facimus <mark>,</mark> qui creaturas <mark>,</mark> quae <mark>nunquam</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>34</td><td>sunt desituræ, tempori <mark>eximunt; quanquàm enim ex ma-</mark></td><td class=o>sunt desiturae, tempori</td><td class=s>63%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>culis folarib» <mark>constet quòd sol aliquandò</mark> sit interiturus, ut</td><td class=o>culis solarib’ <mark>constet&#x27;quödjsolaliquando</mark> sit interiturus <mark>,</mark> ut</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>ad metiendum</mark> rerum nunquam <mark>perituraru m</mark> durationem</td><td class=o><mark>admetiendum</mark> rerum nunquam <mark>periturarum</mark> durationem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>applicari <mark>aliquandò</mark> non poterit; Tamen earum duratio,</td><td class=o>applicari <mark>aliquando</mark> non poterit <mark>j</mark> Tamen earum duratio <mark>,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>4</td><td>quantum præterijt, solis motu mensurari potest, &amp; men-</td><td class=o>quantum praeterijt <mark>»</mark> solis motu mensurari potest <mark>,</mark> &amp; men¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>surari poterit</mark> quamdiu sol durabit. <mark>Ita Henochi vitam</mark></td><td class=o><mark>suraripoterit</mark> quamdiu sol durabit <mark>.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>6</td><td>365. annorum fuisse Scriptura memorat, <mark>quanquàm</mark> ejus</td><td class=o><mark>36J</mark> . annorum fuisse Scriptura memorat <mark>, quanquam</mark> ejus</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td>vita desierit nunquam, neq; sit desitura <mark>unquàm.</mark></td><td class=o>vita desierit nunquam, neq <mark>;</mark> sit desitura <mark>unquam.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td>XXVI.</td><td class=o>XXVI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>Neq; cum illis loquimur qui tempus non esse motum,</td><td class=o>Neq <mark>;</mark> cum illis loquimur qui tempus non esse motum <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>sed motu cognosci volunt. Duratio enim, quando motu</td><td class=o>sed motu cognosci volunt. Duratio enim <mark>,</mark> quando motu</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>non est mensurata, tempus non est, sed duratio <mark>tantùm;</mark></td><td class=o>non est mensurata, tempus non est <mark>,</mark> sed duratio <mark>tantum ;</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>Ita ut extra supputationem tempus sit nullum.</td><td class=o>Ita ut extra supputationem tempus sit nullum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>XXVII.</td><td class=o>XXVII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Motus ad temporis conceptum <mark>adeò</mark> est necessarius,</td><td class=o>Motus ad temporis conceptum <mark>adeo</mark> est necessarius,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>ut ubi motus numeratur nullus, temporis nulla locum ha-</td><td class=o>ut ubi motus numeratur nullus <mark>,</mark> temporis nulla locum ha¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>beat notio;</mark> Hinc dormientibus, quia rerum mutatio-</td><td class=o>Hinc dormientibus <mark>,</mark> quia rerum mutatio¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>17</td><td>nes non observant, nullum est tempus. <mark>Quò spectat</mark></td><td class=o>nes non observant <mark>,</mark> nullum est tempus <mark>.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>18</td><td>Plinij fabula, quam Diog. <mark>Laërtij</mark> verbis recito; <mark>Missus</mark></td><td class=o>Plinij fabula <mark>,</mark> quam Diog. <mark>Laertij</mark> verbis recito <mark>; Mistus</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>(scil.</mark> Epimenides) <mark>aliquandò à</mark> patre ut ovem rure de-</td><td class=o><mark>( scii.</mark> Epimenides) <mark>aliquando a</mark> patre ut ovem rure de¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>20</td><td>ferret, meridiano tempore divertit ex itinere, atq; in spe-</td><td class=o>ferret <mark>,</mark> meridiano tempore divertit ex itinere <mark>,</mark> atq; in spe-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>lunca</mark> 57. annos perpetuos obdormivit. <mark>Dehinc somno</mark></td><td class=o><mark>Munca 57</mark> . annos perpetuos obdormivit <mark>.</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>22</td><td>excitatus, quærebat ovem; putabat enim se <mark>parùm</mark> ob-</td><td class=o>excitatus <mark>,</mark> quaerebat ovem <mark>;</mark> putabat enim se <mark>parum</mark> ob¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>dormiisse, quam <mark>cùm</mark> non <mark>invenisset, in</mark> agrum revertitur.</td><td class=o>dormiisse <mark>,</mark> quam <mark>cum</mark> non <mark>invenisset,in</mark> agrum revertitur <mark>.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Quum verò</mark> rerum omnium faciem immutatam cerne-</td><td class=o><mark>Q .ium vero</mark> rerum omnium faciem immutatam cerne¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>25</td><td>ret, agrumq; in alterius jus concessisse, stupore attoni-</td><td class=o>ret <mark>,</mark> agrumq <mark>;</mark> in alterius jus concessisse <mark>,</mark> stupore attoni¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>tus <mark>&amp;</mark> dubius <mark>redijt in</mark> oppidum. Ibi quum domum suam</td><td class=o>tus <mark>A</mark> dubius <mark>redijtin</mark> oppidum <mark>.</mark> Ibi quum domum suam</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>27</td><td>vellet ingredi, quisnam esset interrogatus, vixque agnitus</td><td class=o>vellet ingredi, quisnam esset interrogatus <mark>,</mark> vixque agnitus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>à</mark> juniore fratre jam vetulo, omnem ex illo didicit rei ve-</td><td class=o><mark>a</mark> juniore fratre jam vetulo, omnem ex illo didicit rei ve¬</td><td class=s>98%</td></tr>
+<tr class=geen><td class=n>29</td><td>ritatem.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>30</td><td>XXVIII.</td><td class=o>XXVIII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>Hinc ratio redditur quare <mark>mœstis</mark> tempus diutur-</td><td class=o>Hinc ratio redditur quare <mark>mcestis</mark> tempus diutur¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>32</td><td>num videatur, at lætis breve; Id enim fit quia illi singula</td><td class=o>num videatur, at laetis breve <mark>;</mark> Id enim fit quia illi singula</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td>quasi <mark>motûs</mark> momenta observant, hi <mark>verò</mark> motum <mark>parùm</mark></td><td class=o>quasi <mark>m &gt;tus</mark> momenta observant, hi <mark>vero</mark> motum <mark>parum</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>34</td><td>numerant; Unde illi plus temporis hi minus habent.</td><td class=o>numerant <mark>;</mark> Unde illi plus temporis hi minus habent <mark>.</mark></td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>XXIX.</td><td class=o>XXIX <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Fieri quidem</mark> potest, ut rei mutationes <mark>observantes</mark></td><td class=o><mark>observantes</mark> potest <mark>,</mark> ut rei mutationes <mark>Fieri quidem</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>3</td><td>scire <mark>possimus, quòd</mark> diu vel <mark>parùm</mark> duraverit, <mark>quanquàm</mark></td><td class=o>scire <mark>postimus , quod</mark> diu vel <mark>parum</mark> duraverit <mark>, quanquäm</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>4</td><td>ad externam mensuram non respiciamus. <mark>Ita qui è le-</mark></td><td class=o>ad externam mensuram non respiciamus <mark>.</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>5</td><td>cto surrexit, postea preces suas ad Deum fudit, insuper</td><td class=o>cto furrexit <mark>,</mark> postea preces suas ad Deum fudit <mark>,</mark> insuper</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>alios instituit, mox scripsit, deinceps fuit meditatus, jam</td><td class=o>alios instituit <mark>,</mark> mox scripsit, deinceps fuit meditatus <mark>,</mark> jam</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>legit, tandem</mark> egreditur in <mark>forum, ex foro reversus cum</mark></td><td class=o>egreditur in <mark>forum,exforo</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>vicinis sermonem</mark> habuit, is scire quidem potest <mark>quòd</mark></td><td class=o>habuit <mark>,</mark> is scire quidem potest <mark>quod</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>9</td><td>multum temporis <mark>præterfluxerit,</mark> ex quo diurnos tracta-</td><td class=o>multum temporis <mark>prieterfluxerit ,</mark> ex quo diurnos tracta¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>vit labores, <mark>quanquàm</mark> ad horologium <mark>non respiciat; No-</mark></td><td class=o>vit labores <mark>,quanquäm</mark> ad horologium</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>11</td><td>tionem tamen temporis distinctam non habet, quia ac-</td><td class=o>tionem tamen temporis distinctam non habet <mark>,</mark> quia ac¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>curatè diurnorum</mark> suorum laborum durationem definire</td><td class=o>suorum laborum durationem definire</td><td class=s>81%</td></tr>
+<tr class=geen><td class=n>13</td><td>non potest.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>14</td><td>XXX.</td><td class=o>XXX <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Quanquàm etiam</mark> rerum mutationes ita numerem,</td><td class=o><mark>’</mark> rerum mutationes ita numerem <mark>,</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>16</td><td>ut ex ijs mensura sit <mark>quâ</mark> vel hujus vel illius rei durationem</td><td class=o>ut ex ijs mensura sit <mark>qua</mark> vel hujus vel illius rei durationem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>metiar; ex ijs tamen, nisi ad motum solis sint <mark>instructæ,</mark></td><td class=o>metiar <mark>;</mark> ex ijs tamen <mark>,</mark> nisi ad motum solis sint <mark>instructa ?,</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>18</td><td>tempus non est <mark>nosse</mark> nisi qualicunque modo.</td><td class=o>tempus non est <mark>nolle</mark> nisi qualicunque modo <mark>.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>19</td><td>XXXI.</td><td class=o>XXXI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Distinguenda</mark> etiam <mark>probè</mark> est durationis mensura <mark>à</mark></td><td class=o>etiam <mark>probe</mark> est durationis mensura <mark>a</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>temporis conjectura; ita concionator, <mark>qui ex sermone,</mark></td><td class=o>temporis conjectura <mark>;</mark> ita concionator</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>quem ad populum habuit, lassus</mark> est factus, <mark>lassitudinem</mark></td><td class=o><mark>habuit,Iastiis</mark> est factus <mark>, lastitudinem</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>23</td><td>habere potest pro longioris temporis, <mark>quò</mark> est conciona-</td><td class=o>habere potest pro longioris temporis <mark>,quö</mark> est conciona <mark>-</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>tus, conjectura; mensura verò durationis</mark> est clepsydra</td><td class=o>est clepsydra <mark>; mensura vero durationis</mark></td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>25</td><td>ad quam concionatur.</td><td class=o>ad quam concionatur <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>XXXII.</td><td class=o>XXXII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>Tempus vel est præteritum vel <mark>præsens vel</mark> futurum.</td><td class=o>Tempus vel est praeteritum vel <mark>praesensvel</mark> futurum <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>XXXIII.</td><td class=o>XXXIII</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>Quæstio acriter</mark> disceptatur inter Philosophos an tem-</td><td class=o><mark>Quaestioacriter</mark> disceptatur inter Philosophos an tem <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>pus præsens fit tempus.</mark> Respondent Peripatetici <mark>tem-</mark></td><td class=o><mark>tem¬</mark> Respondent Peripatetici</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>31</td><td>pus præsens non <mark>esse</mark> tempus, sed partium <mark>temporis</mark> dun-</td><td class=o>pus praesens non <mark>este</mark> tempus <mark>,</mark> sed partium <mark>remporis</mark> dun <mark>.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>32</td><td>taxat copulam. Nos <mark>verò</mark> sentimus quod tempus præsens</td><td class=o>taxat copulam <mark>»</mark> Nos <mark>vero</mark> sentimus quod tempus praesens</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>omninò</mark> fit tempus sequentibus moti <mark>rationibus: Una est,</mark></td><td class=o><mark>omnino</mark> sit tempus sequentibus moti <mark>rationihus quia</mark></td><td class=s>89%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>quia tempus alias effet non ens; <mark>cùm</mark> enim ejus partes</td><td class=o>quia tempus alias esset non ens <mark>; cum</mark> enim ejus partes</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>nunquam</mark> existerent, sed aliæ <mark>extitissent, aliæ futuræ</mark> ef-</td><td class=o>existerent <mark>,</mark> sed <mark>alias extitissent ,</mark> aliae <mark>futuras</mark> es¬</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>sent, ipsum totum, quod</mark> tempus est, <mark>existeret</mark> nunquam.</td><td class=o>tempus est, <mark>exilieret</mark> nunquam <mark>.</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>Novi <mark>quòd respondeant, tempus ob rationem allatam non</mark></td><td class=o>Novi <mark>quöd respondeant,tempus</mark></td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>esse ens permanens, <mark>sed propterea non desinere esse ens</mark></td><td class=o>esse ens permanens <mark>, sedpropterea</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>6</td><td>fucceffivum, entium <mark>verò</mark> fucceffivorum hanc esse natu-</td><td class=o>successivum, entium <mark>vero</mark> successivorum hanc esse natu¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>ram, ut</mark> partes <mark>aliæ præterierint, aliæ</mark> sint <mark>futuræ, nullæ verò</mark></td><td class=o><mark>ram,ut</mark> partes <mark>alite praeterierint,aliae</mark> sint <mark>futurae^nuliae vero</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>præfentes. Verùm</mark> regero <mark>quòd</mark> ratio <mark>à</mark> nobis allata non</td><td class=o>regero <mark>quod</mark> ratio <mark>a</mark> nobis allata non</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>tantùm</mark> tempori sed omnibus entibus <mark>fucceffivis veras</mark> par-</td><td class=o><mark>tantum</mark> tempori sed omnibus entibus <mark>successivisveras</mark> par¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>tes præfentes esse probet.</mark> Alia ratio <mark>est, quia</mark> si tempus</td><td class=o>Alia ratio <mark>est,quia</mark> si tempus</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>præfens non</mark> effet tempus, tunc neq; præteritum, neq; su-</td><td class=o><mark>praesensnon</mark> esset tempus <mark>,</mark> tunc neq <mark>;</mark> praeteritum <mark>,</mark> neq <mark>;</mark> fu¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>turum tempus effet tempus. Confeq. probatur <mark>indè quòd</mark></td><td class=o>turum tempus esset tempus <mark>.</mark> Conseq <mark>.</mark> probatur</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>13</td><td>omnes partes temporis præteriti aliquando <mark>fuerunt præ-</mark></td><td class=o>omnes partes temporis praeteriti aliquando</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>14</td><td>fentes; &amp; omnes partes temporis futuri aliquando <mark>erunt</mark></td><td class=o>sentes <mark>;</mark> &amp; omnes partes temporis futuri aliquando</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>15</td><td>præfentes. Alia deinde ratio <mark>est, quia aliàs</mark> creaturæ nun-</td><td class=o>praesentes. Alia deinde ratio <mark>est,quia alias</mark> creaturae nun <mark>-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>quà</mark> existerent; Creatura enim, quæ nullo tempore existit</td><td class=o><mark>quä</mark> existerent <mark>;</mark> Creatura enim <mark>,</mark> quae nullo tempore existit</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>nunquàm</mark> existit; atqui omnes creaturæ existunt tempore</td><td class=o><mark>nunquam</mark> existit <mark>;</mark> atqui omnes creaturae existunt tempore</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td>præfenti. Alia deniq; <mark>est, quòd</mark> nemo hominum intelligere</td><td class=o>praesenti. Alia deniq <mark>; est,quöd</mark> nemo hominum intelligere</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>potest, quo modò</mark> tempus præfens partes <mark>teporis copulare</mark></td><td class=o><mark>potest,quo modo</mark> tempus praesens partes <mark>teporiscopulare</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>possit, quanquàm</mark> teporis ipsum non fit pars. Ut hoc in loco</td><td class=o>teporis ipsum non fit pars <mark>.</mark> Ut hoc in loco</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>Peripatetici <mark>philosophentur absq; ideis, ficq; idolis, quæ</mark></td><td class=o>Peripatetici <mark>philosophenturabsq</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>quanquàm</mark> mente sint destituta, utuntur <mark>tamen</mark> sermone,</td><td class=o><mark>quanquäm</mark> mente sint destituta <mark>,</mark> utuntur <mark>jtamen</mark> sermone <mark>,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>23</td><td>sint similes facti. Interim fateor, <mark>quòd</mark> tempus <mark>præfens co-</mark></td><td class=o>sint similes facti <mark>.</mark> Interim fateor <mark>, quod</mark> tempus <mark>praesensco¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>pula partium temporis sit; <mark>cùm</mark> partem temporis præte-</td><td class=o>pula partium temporis sit <mark>; cum</mark> partem temporis praete¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>ritam &amp; futuram</mark> ita copulet ut unum fiant tempus; si</td><td class=o>ita copulet ut unum fiant tempus <mark>;</mark> si</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>26</td><td>enim vel semel tempus desineret esse tempus, quod præ-</td><td class=o>enim vel semel tempus desineret esse tempus <mark>,</mark> quod prae-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>terijt, aliud foret tempus; &amp; futurum tempus foret quoq;</td><td class=o>terijt <mark>,</mark> aliud foret tempus <mark>;</mark> &amp; futurum tempus foret quoq <mark>;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>aliud tempus, <mark>cùm</mark> tempus sit continuum. Tempore <mark>verò</mark></td><td class=o>aliud tempus <mark>, cum</mark> tempus sit continuum <mark>.</mark> Tempore <mark>vero</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>29</td><td>præfenti copulari temporis partes, nec temporis partem</td><td class=o>praesenti copulari temporis partes <mark>,</mark> nec temporis partem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>esse tempus præfens, id <mark>verò</mark> ideam in intellectu humano</td><td class=o>esse tempus praesens, id <mark>vero</mark> ideam in intellectu humano</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td>habet nullam.</td><td class=o>habet nullam <mark>.</mark></td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>XXXIV.</td><td class=o>XXXIV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>Falsum est <mark>quòd</mark> tempus praesens sit indivisibile; sic</td><td class=o>Falsum est <mark>qubd</mark> tempus praesens sit indivisibile <mark>;</mark> sic</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>enim idem corpus posset eodem tempore <mark>esse in pluribus</mark></td><td class=o>enim idem corpus posset eodem tempore</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>locis. Quod</mark> sic probo; Corpus, quod velociter fertur</td><td class=o>sic probo <mark>j</mark> Corpus <mark>,</mark> quod velociter fertur</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>eo tempore, quò corpus</mark> aliud fertur <mark>tardè,</mark> ulterius mo-</td><td class=o><mark>» quo cprpus</mark> aliud fertur <mark>tarde ,</mark> ulterius mo.</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>6</td><td>vetur <mark>quàm corpus</mark> tardum; Atqui <mark>quandò</mark> moventur,</td><td class=o>vetur <mark>quäm corpüs</mark> tardum <mark>;</mark> Atqui <mark>quando</mark> moventur <mark>,</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>7</td><td>moventur tempore praesenti; Inde fiet <mark>necessariò</mark> ut cor-</td><td class=o>moventur tempore praesenti <mark>;</mark> Inde fiet <mark>necessario</mark> ut cor <mark>-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>pus, quod velocius fertur, tempore indivisibili in pluribus</td><td class=o>pus, quod velocius fertur <mark>,</mark> tempore indivisibili in pluribus</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>sit locis. Respondet</mark> D. Derodon, tardiorem <mark>motum</mark></td><td class=o>D <mark>.</mark> Derodon <mark>.</mark> tardiorem</td><td class=s>61%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>morulis esse interfectum. <mark>Verum Resp. α[?]. Motum omnes</mark></td><td class=o>morulis esse intersectum</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>11</td><td>Philosophi habent pro continuo <mark>β.</mark> Ostendere <mark>D. Dero-</mark></td><td class=o>Philosophi habent pro continuo <mark>ß.</mark> Ostendere</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>12</td><td>don nunquam poterit causam, quae in tardius propulso</td><td class=o>don nunquam poterit causam <mark>,</mark> quae in tardius propulso</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>globo post morulam excitet novum motum. <mark>γ.</mark> Nulla sic</td><td class=o>globo post morulam excitet novum motum <mark>, y *</mark> Nulla sic</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td>erit major vel minor motus Velocitas, si rei veritatem</td><td class=o>erit major vel minor motus Velocitas <mark>,</mark> si rei veritatem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>respicias, sed tantum ad sensum; <mark>cùm</mark> in indivisibilibus</td><td class=o>respicias <mark>,</mark> sed tantum ad sensum <mark>; cüm</mark> in indivisibilibus</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>major vel minor</mark> celeritas sive tarditas locum <mark>habere</mark></td><td class=o><mark>habere</mark> celeritas sive tarditas locum</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>non possit, ut patet attendenti; <mark>Sicque cochlea non tar-</mark></td><td class=o>non possit, ut patet attendenti</td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>dius, <mark>secundùm</mark> rei veritatem <mark>movetur quàm Cervus</mark></td><td class=o>dius <mark>, secundum</mark> rei veritatem</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>quandò</mark> volare videtur.</td><td class=o><mark>quando</mark> volare videtur <mark>.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>XXXV.</td><td class=o>XXXV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>Statuoque <mark>quòd</mark> tempus <mark>praesens sit</mark> divisibile in inde-</td><td class=o>Statuoque <mark>quod</mark> tempus <mark>praesenssit</mark> divisibile in inde¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>finitum, quemadmodùm</mark> motus augeri potest in inde-</td><td class=o>motus augeri potest in inde¬</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>finitum.</mark> Regeris, si tempus praesens partes habet, illae</td><td class=o>Regeris <mark>,</mark> si tempus praesens partes habet <mark>,</mark> illae</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>24</td><td>vel sunt praeteritae vel futurae vel praesentes; <mark>At partes</mark></td><td class=o>vel sunt praeteritae vel suturae vel praesentes <mark>;</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>temporis praesentis</mark> non sunt praeteritae, quia illae sunt par-</td><td class=o>non sunt praeteritae <mark>,</mark> quia illae sunt par¬</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>tes temporis</mark> praeteriti; Neque sunt futurae, quia tem-</td><td class=o><mark>temporispraeientis</mark> praeteriti <mark>;</mark> Neque sunt futurae, quia tem¬</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>27</td><td>poris partes sunt futuri, neque sunt praesentes; sic enim</td><td class=o>poris partes sunt futuri <mark>,</mark> neque sunt praesentes sic enim</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>omnes <mark>existerent unà,</mark> quod est absurdum <mark>cùm</mark> tempus</td><td class=o>omnes <mark>existercnc una ,</mark> quod est absurdum <mark>cum</mark> tempus</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>29</td><td>sit essentia liter successivum, ubi partes <mark>necessariò</mark> aliae post</td><td class=o>sit essentia liter successivum, ubi partes <mark>necssario</mark> aliae post,</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>aliae</mark> existunt. Resp. per tempus <mark>praesens intelligimus</mark></td><td class=o><mark>alias</mark> existunt <mark>.</mark> Resp. per tempus</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>31</td><td>quod designare possumus; Nec quicquam aliud <mark>intell-</mark></td><td class=o>quod designare possumus <mark>;</mark> Nec quicquam aliud <mark>intelh -</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>igere</mark> debemus, <mark>cùm</mark> tempus nullum obvium sit nisi nu-</td><td class=o><mark>gcre</mark> debemus <mark>, cum</mark> tempus nullum obvium sit nisi nu¬</td><td class=s>94%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08070_Wyss_Disputatio_philosophica_de_tempore_quam_praeside_dn_Davide_A_1668.pdf#page=17' target=_blank>scan 17</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>meranti, fi quæras an suas habeat partes? Resp. Qua-</td><td class=o>meranti <mark>,</mark> fi quaeras an suas habeat partes <mark>?</mark> Resp. Qua¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>tenus <mark>motus est,</mark> partes habet in indefinitum divisibiles;</td><td class=o>tenus <mark>morus estj</mark> partes habet in indefinitum divisibiles <mark>;</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Quatenùs</mark> tempus est, partes habet nullas; <mark>Cùm</mark> enim</td><td class=o><mark>Quatenus</mark> tempus est <mark>,</mark> partes habet nullas <mark>; Cum</mark> enim</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>4</td><td>sint <mark>indefinitæ</mark> &amp; velocius <mark>transseant quàm</mark> vel earum una</td><td class=o>sint <mark>indefinit*</mark> &amp; velocius <mark>transeant quam</mark> vel earum una</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>5</td><td>numerari possit, ad tempus neutiquam spectant. <mark>Sic</mark></td><td class=o>numerari possit, ad tempus neutiquam spectant.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>quoque pessundedimus D. Derodonis fundamentum</td><td class=o>quoque pessundedimus D. Derodonis fundamentum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>cui <mark>multas absurditates inniti</mark> facit; Ut videre est in ejus</td><td class=o>cui <mark>multasabsurditatesinniti</mark> facit <mark>;</mark> Ut videre est in ejus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>disputatione alias subtili de atomis.</td><td class=o>disputatione alias subtili de atomis.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>XXXVI.</td><td class=o>XXXVI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>In Summa beatitudine tempus locum non habet;</td><td class=o>In Summa beatitudine tempus locum non habet <mark>;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>tùm</mark> quia motus <mark>solis diei</mark> adjungit noctem <mark>quæ</mark> hominem</td><td class=o><mark>tum</mark> quia motus <mark>solisdiei</mark> adjungit noctem <mark>qu*</mark> hominem</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>excæcat, larvâ suâ terret, impingere</mark> in <mark>offendicula facit</mark> &amp;c</td><td class=o><mark>excaecat,larvä suä terrer,impingere</mark> in <mark>offendiculafacit</mark> &amp;c</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>quæ summè</mark> beato evenire repugnat. <mark>Tùm quia cum</mark></td><td class=o><mark>qua? summe</mark> beato evenire repugnat <mark>.</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>14</td><td>summa beatitudine summa <mark>conjuncta est</mark> lætitia, <mark>quæ</mark> so-</td><td class=o>summa beatitudine summa <mark>co*junctaest</mark> laetitia, <mark>qu*</mark> so¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>lis motum numerare est nescia.</td><td class=o>lis motum numerare est nescia.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>XXXVII</td><td class=o>XXXVII</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>Ex <mark>superiùs</mark> dictis patet <mark>quòd</mark> in tempore nulla sit</td><td class=o>Ex <mark>superius</mark> dictis patet <mark>quöd</mark> in tempore nulla sit</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>efficacia. Cùm</mark> enim numerus potissimum, <mark>qui mo-</mark></td><td class=o><mark>Cum</mark> enim numerus potissimum <mark>,</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>19</td><td>dus est cogitandi, tempus faciat; quis in <mark>tempore, quâ</mark></td><td class=o>dus est cogitandi <mark>,</mark> tempus faciat <mark>;</mark> quis in <mark>tempore,qua</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td>tempus est, vim ad operandum inveniet?</td><td class=o>tempus est, vim ad operandum inveniet?</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>XXXVIII.</td><td class=o>XXXVIII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>Mundus citius vel tardius creari non potuit <mark>quàm</mark> creatus</td><td class=o>Mundus citius vel tardius creari non potuit <mark>quam</mark> creatus</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>fuit; Quoniam enim tempus mundo</mark> neque citius neque tar-</td><td class=o>neque citius neque tar¬</td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>diùs</mark> nasci potuit, efficitur inde <mark>quòd</mark> mundus, si citius vel tardius</td><td class=o><mark>dius</mark> nasci potuit <mark>,</mark> efficitur inde <mark>quod</mark> mundus <mark>,</mark> si citius vel tardius</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>25</td><td>conditus fuisset <mark>quàm</mark> conditus fuit, se ipso citius vel <mark>tardiùs</mark> fuisset</td><td class=o>conditus fuisset <mark>quam</mark> conditus fuit, se ipso citius vel <mark>rardifis</mark> fuisset</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>26</td><td>factus; Atqui utrumq; est absurdum. Fieri tamen potuisset ut <mark>quandiu</mark></td><td class=o>factus <mark>;</mark> Atqui utrumq; est absurdum. Fieri tamen potuisset ut <mark>quan-</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td>mundus communi calculo 5630. annos duraverit, decies ta-</td><td class=o><mark>quäm</mark> mundus communi calculo <mark>5630</mark> . annos duraverit, decies ta¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>men mille annos jam duravisset. Jd quod factum esset si homines,</td><td class=o>men mille annos jam duravisset. Jd quod factum esset si homines <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>animalia, <mark>herbæ,</mark> arbores &amp; quæcunq; hodie existunt vel <mark>fiunt, quin-</mark></td><td class=o>animalia <mark>,herb?,</mark> arbores &amp; quaecunq; hodie exiftunt vel <mark>fiunt,quin¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>30</td><td>quies mille annis <mark>tardiùs exilterent</mark> vel fierent <mark>quàm</mark> existant vel</td><td class=o>quies mille annis <mark>tardius existerent</mark> vel fierent <mark>quam</mark> existant vel</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>31</td><td>fiant, ficq; qui hodie existimus decies mille annos numerare posse-</td><td class=o>fiant, sicq; qui hodie existimus decies mille annos numerare posse¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>mus. Sic <mark>verò</mark> mundus non <mark>citiùs</mark> factus fuisset <mark>quàm</mark> factus est; sed</td><td class=o>mus. Sic <mark>vero</mark> mundus non <mark>citius</mark> factus fuisset <mark>quam</mark> factus est; sed</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>33</td><td>quæ hodie existunt vel fiunt, <mark>tardiùs</mark> existerent &amp; fierent <mark>quàm</mark> exi-</td><td class=o>quae hodie existunt vel fiunt, <mark>tardius</mark> existerent &amp; fierent <mark>quam</mark> exi¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>34</td><td>stant &amp; fiant. <mark>Quanquàm</mark> ordine retrogrado numeranti <mark>mundus</mark></td><td class=o>stant &amp; fiant. <mark>Quanquam</mark> ordine retrogrado numeranti</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>35</td><td><mark>citiùs factus</mark> fuisset <mark>quàm</mark> factus est.</td><td class=o><mark>citius faAus</mark> fuisset <mark>quam</mark> factus est,</td><td class=s>89%</td></tr>
+<tr class=geen><td class=n>36</td><td>FINIS.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
