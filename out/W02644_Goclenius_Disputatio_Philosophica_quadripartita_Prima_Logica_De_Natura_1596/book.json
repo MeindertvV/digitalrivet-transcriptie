@@ -1,0 +1,802 @@
+{
+ "source": "W02644_Goclenius_Disputatio_Philosophica_quadripartita_Prima_Logica_De_Natura_1596.pdf",
+ "pages": [
+  {
+   "n": 1,
+   "type": "title",
+   "model": "subscription/claude-haiku-5-5",
+   "lines": [
+    {
+     "n": null,
+     "text": "<i>Disputatio</i> Philosophica quadripartita.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "<i>Prima Logica:</i>",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "DE NATURA RELATORUM.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "<i>Secunda Psychologica, de quæstione:</i>",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "CUR ACCRETIO IN ADULTIS CESSET.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "<i>Tertia Ethica:</i>",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "AN IGNORANTIA EXCUSET PECCATUM.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "<i>Quarta Historica & Physica:</i>",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "AN IRIS FUERIT ANTE DILUVIUM.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "<i>ad cuius subiectas theses,</i>",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "JUVANTE DEO, ET MUSIS FAVENTIBUS:",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "PRAESIDE CLARISSI-",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "MO ET ACUTISSIMO VIRO, Dn.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "M. RODOLPHO GOCLENIO, ΤΡΟΠΟΥ ΠΑΙΔΕΙΑΣ",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "in illustri Academia Marpurgensi Professore ordinario, publicè",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "<i>κατὰ τὸ δυνατὸν</i> respondere conabitur",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "LUDOVICUS VIETOR BIDEN-",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "<i>capensis</i> Hassus.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "<i>Marpurgi, typis Pauli Egenolphi. 1596.</i>",
+     "heading": 0
+    }
+   ],
+   "notes": "The Greek on the line \"ΤΡΟΠΟΥ ΠΑΙΔΕΙΑΣ\" is printed in capitals with accents; the second Greek phrase \"κατὰ τὸ δυνατὸν\" is set in small type and is only partly legible, so its accents may be imperfect. The handwritten \"6.\" at the top right and the show-through text from the reverse side are not transcribed. The woodcut ornament carries no printed words, apart from a small inscription on its band that is too small to read reliably."
+  },
+  {
+   "n": 2,
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "warnings": [
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
+    }
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "CLARISSIMIS, CONSULTISSIMIS, virtute, doctrina, rerumq; usu praestantissimis viris ac Dominis:",
+     "heading": 1,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "Dn. Eustachio Ulnero, J. U. Licentiato clarissimo.",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "Dn. Ludovico Gilhausen, J. U. Doctori celeberrimo.",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "Dn. M. Isaaco Gilhausen, Generosi Domini Hans Ernst, Comitis à Solms junioris, informatori::",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "Nec non",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "Dn. Johanni Streithoff, civi Francobergensi.",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "Dn. affinibus & patronis suis perpetuo gratitudinis & debitæ observantiæ studio unicè colendis.",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "IN",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "Amicitiæ pignus,",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "Studiorum testimonium,",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "Debitæ observantiæ monumentum & grati animi τεκμή-ριον.",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "Hanc suam disputationem Philosophicam",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "dedicat & offert:",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "RESPONDENS.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "notes": "The handwritten shelf mark at the top left, the handwritten number at the bottom, and the library stamp were left out as not printed. The Greek word at the line end is hyphenated as printed; the last part of the Greek word is set on the following line and is only partly legible in the scan. The Greek is transcribed from the scan and should be checked. The page is set in a mixed roman and italic type; \"Nec non\" and \"IN\" are in larger type, and \"RESPONDENS.\" is in small capitals."
+  },
+  {
+   "n": 3,
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "warnings": [
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
+    }
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "Theses Logica, DE RELATIS.",
+     "heading": 1,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "THESIS I.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "<i>INter argumenta Logica inventionis, usu & dignitate non postremum est argumentum Relatorum.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "<i>2. Placet itaq;, quae de hoc nobis ab emunctioris naris Logicis traduntur praecepta, in nonnullarum thesium pugnam contrahere, & Philosophiae studiosis sub incudem rationis vocandas proponere.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "<i>3. Cùm verò sit duplex relatorum natura, altera in consensione, altera in dissensione, distinctè de utraq; nobis agendum est. Ac primùm de relatis, quatenus sunt consentanea.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "<i>4. Relata sunt argumenta inter se sic consentanea, ut alterum constet è mutua alterius affectione.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "<i>5. Alterum illud propriè correlatum dicitur.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "<i>6. Aristoteles in categoria relationis sic definit: Relata sunt, quibus hoc ipsum est esse, ad aliud se habere.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "<i>7. Ad eorum naturam perfectius intelligendam haec traduntur regulae, quae sunt tanquam consectaria, quae è tradita relatorum definitione deducuntur.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "<i>8. Prima regula est. Relata sunt simul natura & tempore, ἅμα τῇ φύ-σει ἢ χρόνῳ [?] ut pater & filius. Quamobrem id verò? Resp. Quia cum essentia eorum sit posita in mutua relatione, uno existente profectò necesse est alterum existere.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "<i>9. At hoc valdè absonum est, inquiat aliquis, docere, patrem & filium simul esse natura, ideoq; etiam tempore. Centum annis Abrahamus superavit Isaacum, quomodo hîc verum esse potest, quod dicitur: Relata esse simul?</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 12,
+     "text": "<i>10. Resp. Confundis ea quae distinguenda sunt. Abrahamus consideratur bifariam, primò ut ens absolutum, in quantum est homo. Deinde ut ens relativum, quatenus est pater, quod pater est respectu filij sui est,</i>",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "qui si",
+   "notes": "Greek in thesis 8 is transcribed from a small, slightly blurred print; the accents and the second word (\"ἢ\") are doubtful and marked [?]. The Greek line break in \"φύ-σει\" keeps the printed hyphen. Whole page is set in italic, so paragraphs are wrapped in italic. Small symbols before \"Ac\" (thesis 3) and before \"Alterum\" (thesis 5) look like printed marks rather than letters and are not transcribed. Paragraph numbers are printed inside the text lines and are kept as printed. The line \"10.\" paragraph continues on the next page with the catchword \"qui si\"."
+  },
+  {
+   "n": 4,
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "warnings": [
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
+    }
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "<i>qui si non esset, nec Abrahamus pater esset.</i>",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "<i>11. Multa scibilia existunt actu, quorum nondum est ulla scientia, novus orbis seu America semper extitit, quamdiu hic mundus extitit, & paulo plus seculo elapsum est, ex quo illa orbis pars primum cognita est, & nostris hominibus patefacta.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "<i>12. Scibile autem & scientiam esse, vere relata esse mihi inficias non ibis.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "<i>13. R. Ne sit quidem a linea me depelles. Scibile & scientia sunt simul tempore, dummodo utrumq; utrobiq; eodem modo sumatur, ita ut non alterum accipiatur actu, alterum potentia, ut in objectione sumptum est.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "<i>14. Secunda relatorum regula est. Omnia relata sunt ἀντίστροφα[?], id est, terminorum convertibilium, ita pater est filii pater, & filius est patris filius.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "<i>15. III. Regula. Altero relatorum distincte cognito, alterum quoq; distincte cognoscitur, id quod ex inductione liquet. Si distincte cognosco aliquem ut patrem, necesse est ut filium quoq; distincte cognoscam.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "<i>16. Recte igitur vulgo dicitur: Relatorum eadem est scientia.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "<i>17. Si vero confuse cognoscimus relatum, correlatum distincte cognoscere non possumus, idq; similiter verum esse liquet in omnibus vere & proprie dictis relatis.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "<i>18. At quaenam est huius regulae ratio? R. Quia unius essentia est alterius essentia, quo fit etiam ut unum per alterum definiatur.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "<i>19. Ac propter eam essentiae communionem verum est, quod dicitur: Relato posito necesse est poni correlatum, & destructo altero, neutrum superest.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "<i>20. Hactenus relata consideravimus, ut habent symbolum consensus & ius civium in argumentis consentaneis, nunc de iisdem in quantum habent symbolum dissensionis, differendum est.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 12,
+     "text": "<i>21. Relata sunt contraria, quorum unum uni ita opponitur, ut tamen aliàs consensio inter ea esse possit.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 13,
+     "text": "<i>22. Et in hac contrarietatis consideratione proprie appellantur relative opposita.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 14,
+     "text": "<i>23. Definitionis ratio manifesta est, est enim primò dissensio, & qui-</i>",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "dem",
+   "notes": "Whole page is italic; all text is set in italics. The Greek word in paragraph 14 is uncertain and marked [?]. The catchword \"dem\" is printed at the lower right, not in the text. No page number or running head is printed. The top line is a continuation from the previous page."
+  },
+  {
+   "n": 5,
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "warnings": [
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
+    }
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "dem ejusmodi dissensio hic, quae appellatur contrarietas, quae facit ut relatum de correlato affirmatiue pradicari non possit: ita filius non est pater, emptor non est venditor.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "24. Excipitur hic ἄχρονος[?] seu inusitata, mirabiliter singularis, & singulariter mirabilis, voluit esse creaturam qui est creator, Augustinus de sermone Domini.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "25. Gratia unionis tamen hic creator & creatura ut diversa in concreto considerari possunt, cùm creator sit Christus secundum Deitatem, creatura secundum humanitatem.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "26. Deinde contrarietatis quaedam remissio, quae res distinguit hoc argumentum à reliquis argumentorum speciebus, in quibus contrarietas est, ut infesta maximè, ita & perpetua.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "27. At nulla omninò hic videtur esse contrarietas, quod ita probo: contrarietas est inter duo, contraria enim sunt quorum unum uni tantùm opponitur. At Scylurus pater non uni filio, sed 8o.[?] filijs relatè opponitur.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "28. R. Relatum opponitur uni correlato, etiamsi autem illud in multas, ut ita dicam, partes secetur, & tanquam arbor in multos ramos diffundatur, regula tamen sua veritas sarta tecta manet.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "29. Καὶ ταῦτα περὶ τῶν πρὸς τὴν διπλῆν[?] ἐκείνων σχέσεως διὰ βραχέων[?] εἰρήσθω[?].",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "QUÆSTIO PSYCHOLOGICA. DE ACCRETIONE, Quamobrem in adultis cessét.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "I. Cùm multa res in Physiologia nequaquam satis explicari possunt, tum perdifficilis & obscura est de Accretione quaestio, quamobrem ea in adultis cessat.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "2. De qua tam varia sunt Physicorum tamq; discrepantes sententia, ut vel illa sola magno argumento nobis esse debeant, mentem in superfi-cie contemplationis haerentem, ad penetralia naturae neutiquam per-tingere.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "3. Cùm tamen illa ad aliquam nostri, id est, humanae naturae cognitio-nem, non pulcherrima modo sed maximè necessaria sit, placuit paucis de illa disserere, & collatis cum Physiologia studiosis sententijs, ecquid in hos",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "in hos",
+   "notes": "The Greek in 24 and 29 is blurred; readings are best guesses and marked [?]. The \"8o.\" in 27 may be \"So.\" or \"8o.\" Mark ⌣ before \"Augustinus\" in 24 looks like an ornament or sign, not text, so I left it out. The heading \"QUÆSTIO PSYCHOLOGICA\" is set in small capitals above a larger title, and I have combined them into one head."
+  },
+  {
+   "n": 6,
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "warnings": [
+    {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: 17. Con-"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
+    }
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "in hoc argumento vero magis consentaneum sit, indagare.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "4. Disputationis autem nostræ status hic est: Cur animalia non semper augeantur, cum semper nutriantur, cur ut thesin ad hypothesin transferamus, in homine adolescentia terminum egresso, accretio cessat, cum facultas γεννητικὴ[?] in eo non deficiat.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "5. Quæstio hæc non est otiosa, etenim omnino, manente eadem causa eundem effectum manere oportere videtur. Animam esse causam efficientem accretionis, calorem naturalem causa huius organon esse, ὁμολο-γουμένως receptum est.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "6. Qui fit igitur, quòd juvenis non perinde augeatur ut puer?",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "7. Id nobis demonstrandum est, quo facto, nihil erit quod ad argumenti huius cognitionem desideretur.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "8. Plerique omnes a causa finali accretionis in natura quæstionis proposita λύσιν[?] sumunt. Viventia in principio suæ generationis quantitatem parvam & minutam necessario sortiuntur.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "9. At nisi debitam consequantur quantitatem, futurum ajunt ut ad obeundas actiones naturales sint inepta, speciesq; rerum deficiant.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "10. Cui malo ut occurreret natura, accretionem datam esse, cujus beneficio ad debitam quaq; quantitatem perducerentur.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "11. Ubi autem quantitatem convenientem secundum suam quaq; animata speciem consecuta sint, mirum non esse accretionem deficere: Imò si natura decreta attendamus, necessarium omnino esse, ut acquisita perfecta quantitate accretio cesset[?].",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "12. Natura enim nihil facit frustrà, sed finem in agendo sibi habet propositum, qui si nullus est, naturæ quoq; nulla est actio.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "13. Ita quidam hanc quæstionem explicant, quorum sententiam nos quoq; approbamus, verum ut explicatio sit luculentior, dispiciendum[?] fuerit, an alia quoq; hujus rei sit causa.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 12,
+     "text": "14. Ea videtur esse ipsum subjectum, quod accretionis non est ἀναλογικὸν[?].",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 13,
+     "text": "15. Quamobrem vero? pars princeps corporis, quæ augetur, & ad cujus incrementum crescit corpus, secundum omnes dimensiones, sunt ossa.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 14,
+     "text": "16. Cum igitur ossa sint solida facta, ut extendi amplius non possint, & verò accretio nisi per extensionem fieri non possit, hinc adeò sequitur, in juventute accretionem necessario cessare.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "17. Con-",
+   "notes": "Greek words in paragraphs 4, 5, 8 and 14 are doubtful at the marked points; the scan is faint there. \"dispiciendum\" in paragraph 13 is uncertain. \"cesset\" in paragraph 11 is uncertain. \"quaq;\" in paragraphs 10 and 11 is read as printed. No marginal notes, running head, page number or signature are printed. Faint show-through from the reverse page on the right is not transcribed."
+  },
+  {
+   "n": 7,
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "warnings": [
+    {
+     "type": "merged_lines",
+     "text": "1 line(s) contain several printed lines merged together (longest 389 chars, median 105); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
+    }
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "17. Consolidantur enim & durefiunt offa à calore naturali & excellenti.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "18. Tantum igitur abest, ut argumentum hoc à collatione imparium desumptum aliquid valeat, ut potius sic colligendum sit, calor naturalis in juvene non ut in puero, remissus est, sed validissimus, non est itaq; ad augendum apuus[?], sed potius causa cur juvenis augeri cesset, propter caloris naturalis continuam actionem ossa ad tantam perveniunt duritiem, ut extendi amplius non possint.",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    },
+    {
+     "n": 3,
+     "text": "19. At juvenes fiunt carnosiores & impinguantur, an non ista est accretio? Resp. Non est: Accretionis enim hæc sunt requisita, ut secundum omnes dimensiones fiat, non fit autem, quia ossa non extenduntur.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "20. Ut itaq; in compendium ea conferamus, quæ de quæstionis propositæ decisione attulimus, dua[?] sunt deficientis in viventibus accretionis causæ, finalis & materialis.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "21. Finalis est consecutio debitæ quantitatis. Cessante autem fine, quorsum opus est destinatis ad finem?",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "22. Materia verò necessitas accedit, quia subjectum accretionis habile non est.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "23. Harum duarum causarum harmonia & concordia facit, ut homo maneat homo, nec in inusitatæ molis monstrum degeneret.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "QUÆSTIO ETHICA. An ignorantia excuset peccatum.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "1. Distinctione ad hujus quæstionis discussionem opus est: Duplex est ignorantia, una juris, ut cum quis ignorat furtum esse peccatum: altera facti, ut cum quis nescit rem ablatam, esse alienam, sed putat esse suam.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "2. Porrò ignorantia tam juris quàm facti, vel est insuperabilis, vel superabilis.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "3. Insuperabilis est simpliciter ἀχίσσ[?], nempe eorum quæ quis scire non potest, hæc omnino excusat, ut patet in infantibus & furiosis, qui prorsus usu rationis sunt destituti.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 12,
+     "text": "4. Superabilis seu quæ vinci potest, est vel crassa vel affectata.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 13,
+     "text": "5. Crassa, cum quis ex supina negligentia omittit ea scire ad quæ",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "scien",
+   "notes": "The Greek word in paragraph 3 is only partly legible; the letters shown are a best reading and are uncertain. \"apuus\" in paragraph 18 and \"dua\" in paragraph 20 are doubtful readings, as is the number at the start of paragraph 5. The lower part of the page is faintly blurred; show-through from the reverse side is ignored. Paragraph 5 ends at the line edge and continues on the next page; the catchword \"scien\" is at the lower right."
+  },
+  {
+   "n": 8,
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "warnings": [
+    {
+     "type": "merged_lines",
+     "text": "2 line(s) contain several printed lines merged together (longest 204 chars, median 59); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
+    }
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "scienda astringitur. Hæc non excusat peccatum, levius tamen reddit, quàm quæ sequitur, id est, excusat à tanto, sed non à toto.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "6. Affectata, cum quis vult ignorare, quæ scire tenetur, ut cum quis vult ignorare, quid catholicè credendum & faciendum sit, ut liberius absq; conscientiæ morsu peccare possit: Hæc minimè omnium excusat.",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    },
+    {
+     "n": 3,
+     "text": "Quæstio Physica et Historica: <i>An Iris fuerit ante diluvium?</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "1. Ante universale diluvium Iridem fuisse consentaneum est.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "2. At objicis: Quod post diluvium in signum nunquam futuri diluvii datum est, ante diluvium non fuit.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "3. R. Infirma verò ratio, panis est elementum, in venerabili Sacramento cœnæ, medium q; & ὄργανον [?], per quod corpus Christi in cœna distribuitur. Vinum est medium per quod communicatur sanguis ejus.",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    },
+    {
+     "n": 7,
+     "text": "4. Ergone in veteri Testamento, ante Christi in carnem adventum panis non fuit, vinum non extitit?",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "HEXASTICHON AD Dn. CANDIDATUM, CI-vem suum.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "<i>Rura velut vigili fœcundat cultor agrorum Vomere, committens semina grata solo. Ut capiat tandem felici tempore veris Expectata diu gaudia dulcis humi. Haud aliter logicis sulcos dum findis in arvis, Aurea telluri surget arista tua. Exhilarat lapsos totius corporis artus, Cum nebulas, imbres, verbere solis agit. Insuper & Charites lauro tua tempora cingent, Et feriet digitos flava corolla tuos. Ergo precor segeti Zephyros ex pectore latos Lato messori, mi Ludovice, tibi.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "Georgius Coriarius Bidencap H.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "FINIS",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "notes": "The Greek word after \"&\" in paragraph 3 is not clearly legible at this resolution; ὄργανον is a probable reading and is marked [?]. The ornament between paragraphs 4 and the Hexastichon heading is decorative and not transcribed. The heading \"CI-vem\" is a word split across two lines with a printed hyphen. The poem's first initial R is a large woodcut-style letter joined to \"ura\"."
+  },
+  {
+   "n": 9,
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "warnings": [
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
+    }
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "scienda astringitur. Hęc non excusat peccatum, levius tamen reddit, quàm quæ sequitur, id est, excusat à tanto, sed non à toto.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "6. Affectata, cum quis vult ignorare, quæ scire tenetur, ut cum quis vult ignorare, quid catholicè credendum & faciendum sit, ut liberius absq; conscientiæ morsu peccare possit: Hæc minimè omnium excusat.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "QUÆSTIO PHYSICA FT[?] HISTORICA: <i>An Iris fuerit ante diluvium?</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "1. Ante universale diluvium Iridem fuisse consentaneum est.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "2. At objicis: Quod post diluvium in signum nunquam futuri diluvii datum est, ante diluvium non fuit.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "3. R. Infirma verò ratio, panis est elementum, in venerabili Sacramento cœnæ, mediumq; &ὀψανον[?], per quod corpus Christi in cœna distribuitur. Vinum est medium per quod communicatur sanguis ejus.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "[illegible, ~3 letters]stamento, ante Christi in carnem adven-",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "notes": "The first word is a fragment: its opening letter is printed but the line begins at the page edge. The Greek word after \"&\" in item 3 is doubtful; the final letters are uncertain. The calibration target and colour chart are not printed text and are ignored. The last line is partly covered by the calibration target, so the first word is illegible and the line may continue under it. The faint, mirrored text in the right margin and between the lines is show-through and is left out."
+  }
+ ]
+}
