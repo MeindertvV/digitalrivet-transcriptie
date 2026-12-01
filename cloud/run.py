@@ -15,6 +15,8 @@ one another into out/<work>/, all with Haiku on the subscription (claude -p):
 Then it deletes the PDF, and commits and pushes out/<work>/ to the branch results-<shard> (also after step 1,
 so a stop loses little). A step that fails is logged in out/<work>/<step>.log; the next steps still run. A work whose out/<work>/book.json is already there is skipped,
 so a stopped run just starts again. Stops when the subscription's usage limit is reached.
+At its start it merges origin/main into results-<shard>, so the code of backend/ is main's, not that of the day
+the branch began.
 """
 import argparse, os, subprocess, sys, time, urllib.request
 from pathlib import Path
@@ -75,7 +77,12 @@ def main() -> None:
         sh("git", "checkout", "-q", "-B", branch, f"origin/{branch}")
     else:
         sh("git", "checkout", "-q", "-B", branch)
-    works = [l.split("\t")[0] for l in (ROOT / "works.tsv").read_text().splitlines() if l.strip()]
+    # the branch began from an older main: take main's backend/ and works.tsv in, so a restart runs the newest code
+    sh("git", "fetch", "-q", "origin", "main", check=False)
+    if sh("git", "merge", "-q", "--no-edit", "origin/main", check=False).returncode != 0:
+        sh("git", "merge", "--abort", check=False)
+        print("could not take origin/main into the branch; running the branch's own code", flush=True)
+    works =[l.split("\t")[0] for l in (ROOT / "works.tsv").read_text().splitlines() if l.strip()]
     mine = [w for i, w in enumerate(works) if i % a.of == a.shard]
     PDFS.mkdir(parents=True, exist_ok=True)
     env = {**os.environ, "PRDL_DATA": str(OUT), "PYTHONIOENCODING": "utf-8"}
