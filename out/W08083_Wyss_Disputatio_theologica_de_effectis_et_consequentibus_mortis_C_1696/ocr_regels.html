@@ -1,0 +1,756 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696</h1>
+<p>24 scans met tekst, 24 met bruikbare OCR, waarvan 2 waar de OCR de pagina slecht volgt. 637 regels vergeleken, gemiddelde overeenkomst 84%.</p>
+<div class=bar><i style='width:60.12558869701727%;background:var(--goed)' title='goed: 383'></i><i style='width:35.32182103610675%;background:var(--redelijk)' title='redelijk: 225'></i><i style='width:1.8838304552590266%;background:var(--afwijkend)' title='afwijkend: 12'></i><i style='width:2.6687598116169546%;background:var(--geen)' title='geen: 17'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 383</span><span style='color:var(--redelijk)'>redelijk: 225</span><span style='color:var(--afwijkend)'>afwijkend: 12</span><span style='color:var(--geen)'>geen: 17</span><span>OCR-regels zonder transcriptie: 8</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=2' target=_blank>scan 2</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>DISPUTATIO <mark>THEOLOGICA,</mark></td><td class=o>disputatio</td><td class=s>67%</td></tr>
+<tr><td class=n>2</td><td>De</td><td class=o></td><td class=s></td></tr>
+<tr class=geen><td class=n>3</td><td>EFFECTIS</td><td class=o></td><td class=s>geen</td></tr>
+<tr><td class=n>4</td><td>ET</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>5</td><td>CONSEQUEN-</td><td class=o>CONSEQUEN¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>TIBUS MORTIS</td><td class=o>TIBUS MORTIS</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>CHRISTI.</td><td class=o>CHRISTI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Quam</mark></td><td class=o><mark>guam</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>9</td><td>Summo adjuvante Numine</td><td class=o>Summo adjuvante Numine</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>PRÆSIDE.</mark></td><td class=o><mark>PR ^ SIDE.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>11</td><td>Viro <mark>plurimùm</mark> Venerando, Clarissimo</td><td class=o>Viro <mark>plurimum</mark> Venerando <mark>,</mark> Clarissimo</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>DN.</mark> DAVIDE ALBINO,</td><td class=o>DAVIDE ALBINO,</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>In</mark> Illustrissimo Bernatum <mark>Lycæo</mark> SS. <mark>Theo-</mark></td><td class=o>Illustrissimo Bernatum <mark>Eycxo</mark> SS.</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>logiæ</mark> Professore acutissimo, solidissimo, <mark>Præ-</mark></td><td class=o>Professore acutissimo <mark>,</mark> solidissimo,</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td>ceptore ac Mœcenate <mark>ætatem</mark> deve-</td><td class=o>ceptore ac Moecenate <mark>®tatem</mark> deve-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>nerando, colendo,</td><td class=o><mark>&#x27;</mark> nerando <mark>,</mark> colendo.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Publicæ ac placidæ disquisitioni subjcit</mark></td><td class=o><mark>Publica acplacida disquisitionifubijcit</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>DANIEL GERWER, Helv. Bernas.</mark></td><td class=o><mark>G E R W E R. Heiv.</mark></td><td class=s>56%</td></tr>
+<tr class=goed><td class=n>19</td><td>SS. <mark>Minist.</mark> Candidatus.</td><td class=o>SS. <mark>Si inist.</mark> Candidatus.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>20</td><td>Author &amp; Respondens.</td><td class=o>Author &amp; Respondens.</td><td class=s>100%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Ad diem JCJ .Junij , hora loco ei solitU.</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>21</td><td>Ad diem <mark>XI. Junÿ, horâ locoq; solitis.</mark></td><td class=o>Ad diem <mark>JCJ .Junij , hora loco ei solitU.</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>Ex</mark> Officina Typographica <mark>Illustrs.</mark> Reip. <mark>Bernensis.</mark></td><td class=o>Officina Typographica <mark>lllustrfs ,</mark> Reip, <mark>j 6y6 .</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>23</td><td>Per Andream <mark>Hügenetum,</mark> 1696.</td><td class=o>Per Andream <mark>Hiigenetum</mark> ,</td><td class=s>92%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=3' target=_blank>scan 3</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>ILLVSTRISSIMIS. AMPLIS-SIMIS.</mark></td><td class=o><mark>ILLVSTTUS SIMIS . AMSPL1S-</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>CONSVLTISSIMIS. <mark>GENERIS. SPLEN-</mark></td><td class=o>CONSULTISSIMIS <mark>. PRU DENTlM . EN</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>DORE. VIRTVTIS.</mark> LAVDE. <mark>PRVDENTIÆ. EN-</mark></td><td class=o><mark>F/if TU TIS.</mark> LAUDE <mark>IS . . REVEREND</mark></td><td class=s>58%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>COMIO.</mark> SPECTATISSIMIS. <mark>REVERENDIS.</mark></td><td class=o>SPECTATISSIMIS</td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>CLA-RISSIMIS.</mark> ERVDITIONIS. AC. PIETA-</td><td class=o>ERUDITIONIS <mark>.</mark> AC. PIETA¬</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>TIS. CELEBRITATE. <mark>FAMIGERA-</mark></td><td class=o>TIS. CELEBRITATE</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>7</td><td>TISSIMIS. <mark>VIRIS.</mark></td><td class=o>TISSIMIS <mark>. PIRIS .</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>NOBILISSIMO. <mark>DN. PRÆSIDI,</mark></td><td class=o>NOBILISSIMO <mark>. SENA¬</mark></td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>CÆTERISQUE.</mark> AUGUSTI. <mark>SENA-</mark></td><td class=o><mark>TERIS QUE .</mark> AUGUSTI</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>TUS.</mark> ACADEMICI. <mark>ASSESSORI-</mark></td><td class=o>ACADEMICI <mark>. GYMNASII</mark></td><td class=s>63%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>BUS.</mark> GRAVISSIMIS. <mark>GYMNASII.</mark></td><td class=o>GRAVISSIMIS</td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>HUJUS. <mark>CURATORIBUS. STUDIO-</mark></td><td class=o><mark>. CURATORIBUS</mark> HUJUS <mark>. STU¬</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>SISSIMIS.</mark> MOECENATIBUS. <mark>STU-</mark></td><td class=o><mark>.</mark> MOECENATIBUS</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>DIORUMQUE. <mark>SUORUM. PRO-</mark></td><td class=o>DIORUMQUE <mark>. SUBMISSO</mark></td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>MOTORIBUS. <mark>SUBMISSO.</mark></td><td class=o>MOTORIBUS</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>ANIMI. <mark>CULTU. VE-</mark></td><td class=o>ANIMI</td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>17</td><td>NERANDIS.</td><td class=o>NERANDIS</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>Ut <mark>Et</mark></td><td class=o>Ut <mark>Ec</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Viris plurimùm</mark> Reverendis, Celeberrimis,</td><td class=o><mark>plurimum</mark> Reverendis <mark>,</mark> Celeberrimis,</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Dn. Administris, Ecclesiae Bernensis lumi-</mark></td><td class=o><mark>Administris,Ecclesiae</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>21</td><td>nibus, Fautoribus ac Patronis suis</td><td class=o>nibus <mark>,</mark> Fautoribus ac Patronis suis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>jugiter venerandis, aman-</td><td class=o>jugiter venerandis, aman¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>dis.</td><td class=o>dis.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>Hancce Dissertationem Theologicam</td><td class=o>Hancce Dissertationem Theologicam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>eâ, quâ</mark> par est, animi <mark>submissione</mark> in</td><td class=o><mark>qua</mark> par est <mark>,</mark> animi <mark>submistione</mark> in</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>qualecunque</mark> debiti obsequij, gratique animi</td><td class=o><mark>lecunque</mark> debiti obsequij, gratique animi</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>pignus. <mark>D. D. C.</mark></td><td class=o>pignus.</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>28</td><td>DANIEL GERWER.</td><td class=o>DANIEL GERWER.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>IN</mark> obscuro stanti loco <mark>facilè</mark> stimu-</td><td class=o><mark>N</mark> obscuro stanti loco <mark>facile</mark> stimu¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td>lum addere potest illud R. Hillelis</td><td class=o>lum addere potest illud R <mark>.</mark> Hillelis</td><td class=s>100%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Cap . r . ws minV bimm ohmn pnip mpoa</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>3</td><td>monitum, quod extat in פרקי אבות Cap. 2. במקום שאין אנשים השתדל להיות איש</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>4</td><td>In loco, ubi <mark>non sunt</mark> viri, <mark>præsta</mark> te virum.</td><td class=o>In loco <mark>,</mark> ubi <mark>nonsunt</mark> viri <mark>, pr&amp;fia</mark> te virum.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>5</td><td>Non magnæ enim operæ erit, vel mediocri-</td><td class=o>Non magnae enim operae erit <mark>,</mark> vel mediocri¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>ter doctum inter idiotas docentem vel dicen-</td><td class=o>ter doctum inter idiotas docentem vel dicen¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>tem nomen sibi facere. At contrarium nunc</td><td class=o>tem nomen sibi facere. At contrarium nunc</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>mihi evenire video, etenim in <mark>tàm</mark> magnifi-</td><td class=o>mihi evenire video <mark>,</mark> etenim in <mark>tam</mark> magnifi¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td>co <mark>Consessu</mark> præsentibus tot Viris Illustribus,</td><td class=o>co <mark>Consestii</mark> praesentibus tot Viris illustribus <mark>,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td>&amp; quod magis est, <mark>Mæcenatibus</mark> ac studio-</td><td class=o>&amp; quod magis est <mark>, Moecenatibus</mark> ac studio¬</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>rum meorum Promotoribus <mark>munificentissi-</mark></td><td class=o>rum meorum Promotoribus</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>12</td><td>mis, invito pectore meo erumpit vox que-</td><td class=o>mis <mark>,</mark> invito pectore meo erumpit vox que¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>rula: In loco, ubi tot sunt viri, <mark>quomodò</mark></td><td class=o>rula <mark>:</mark> In loco <mark>,</mark> ubi tot sunt viri <mark>, quomodo</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>præstem me virum?</mark> Et <mark>à</mark> proposito merito</td><td class=o>Et <mark>a</mark> proposito merito</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>15</td><td>deterreret propriæ conscientia imbecillitatis.</td><td class=o>deterreret propriae conscientia imbecillitatis <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>At <mark>cùm</mark> in magnis voluisse sat sit, &amp; si desit</td><td class=o>At <mark>cüm</mark> in magnis voluisse fat sit <mark>,</mark> &amp; si desit</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td>opus, tamen sit laudanda voluntas, animos</td><td class=o>opus, tamen sit laudanda voluntas <mark>,</mark> animos</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>hic colligere jubet Vestra erga me <mark>sæpiùs jam</mark></td><td class=o>hic colligere jubet Vestra erga me <mark>saepiusjam</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td>testata Clementia, quam ijs, <mark>quà</mark> par est, lau-</td><td class=o>testata Clementia <mark>,</mark> quam ijs <mark>, qua</mark> par est, lau¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td>dibus decantare, <mark>gratâque</mark> mente <mark>decolere,</mark></td><td class=o>dibus decantare <mark>, grataque</mark> mente <mark>/ secolere,</mark></td><td class=s>94%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>quamdiu</mark> Spiritus hos reget artus, firmum</td><td class=o>Spiritus hos reget artus <mark>,</mark> firmum</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>hæret animo propositum.</mark> Hæc præsertim</td><td class=o>Haec praesertim <mark>animo . propositum</mark></td><td class=s>66%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>causa me permovit,</mark> ut <mark>hasce</mark> VESTRO Jussu <mark>à</mark></td><td class=o><mark>,</mark> ut <mark>hasec</mark> Vestro Jussu</td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>me</mark> conscriptas Theses <mark>summâ</mark> Veneratione</td><td class=o>conscriptas Theses <mark>summa</mark> Veneratione</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>sacras</mark> facerem INCLYTO <mark>NOMINI Vestro, ut</mark></td><td class=o>facerem Inclyto</td><td class=s>58%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>judicetis, num</mark> agellus, quem beneficiorum</td><td class=o>agellus <mark>,</mark> quem beneficiorum</td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>Vestrorum</mark> rore <mark>irrigastis,</mark> in exteris etiam <mark>Academijs</mark></td><td class=o><mark>num</mark> rore <mark>irriga stis</mark> ,in exteris etiam <mark>Aca¬</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>8</td><td>incrementi <mark>quid</mark> ceperit, <mark>sicque non plane</mark></td><td class=o>incrementi ceperit <mark>, sicquenon</mark></td><td class=s>85%</td></tr>
+<tr class=geen><td class=n>9</td><td>sit sterilis &amp; [illegible, ~6 letters], verùm &amp; hîc pu-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>blicum</mark> Vestræ benevolentiæ &amp; meæ grati-</td><td class=o>Vestrae benevolentiae &amp; meae grati <mark>-</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>tudinis monumentum</mark> erigere <mark>meî</mark> censui <mark>esse</mark></td><td class=o><mark>blicum</mark> erigere <mark>mei</mark> censui <mark>es¬</mark></td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>officij</mark> partes. Accipite itaque <mark>serenâ</mark> fronte,</td><td class=o>partes <mark>.</mark> Accipite itaque <mark>serena</mark> fronte</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Viri</mark> Amplissimi ac <mark>plurimùm Reverendi, tenue</mark></td><td class=o>Amplissimi ac <mark>plurimum</mark></td><td class=s>66%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>hoc</mark> grati ac devincti <mark>animi pignus. Faxi</mark></td><td class=o>grati ac devincti</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>proporrò</mark> Deus, sitis Inclytæ Reip. nostræ</td><td class=o>Deus <mark>,</mark> sitis Inclytae Reip <mark>*</mark> nostrae</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Tutores,</mark> Ecclesiæ ac Scholæ Curatores <mark>&amp;</mark></td><td class=o><mark>&amp;</mark> Ecclesiae ac Scholae Curatores</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>Rectores, Deo Sacri, mihique <mark>Venerabiles.</mark></td><td class=o>Rectores Deo Sacri <mark>,</mark> mihique</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>18</td><td>Ita animitus <mark>vovet.</mark></td><td class=o>Ita animitus <mark>vövet</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>Amplitudinis <mark>ac Reverentia Vestrae</mark></td><td class=o>^Amplitudinis <mark>at Veßri</mark></td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>ac <mark>Inclyti</mark> Nominis <mark>Vestri</mark></td><td class=o>ac <mark>Incljti</mark> Nominis</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>21</td><td>indefessus Cultor ac <mark>humilimus</mark> Cliens.</td><td class=o>indefessus Cultor ac <mark>humiliraus</mark> Cliens</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td>RESPONDENS.</td><td class=o>Respondens</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>De</mark> EFFECTIS ET CONSE-</td><td class=o>EFFECTIS ET CONSE¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td>QUENTIBUS MOR-</td><td class=o>QUENTIBUS MOR¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>TIS CHRISTI.</td><td class=o>TIS CHRISTI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr><td class=n>4</td><td>§ I.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>5</td><td><mark>CHristo</mark> Sponsori Pater non <mark>tantùm</mark></td><td class=o><mark>Hristo</mark> Sponsori Pater non <mark>tantum</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>cum ὁρκομωσία[?]</mark> addixit mercedem</td><td class=o><mark>opKo^« &lt;r/a</mark> addixit mercedem</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>7</td><td>æterni Testamenti bona adducturo,</td><td class=o>aeterni Testamenti bona adducturo,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>sed&amp; conditionem perfectæ</mark> obedien-</td><td class=o><mark>sed&amp;condicionem perfecta?</mark> obedien-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td>tiæ implenti eandem contulit, con-</td><td class=o>tiae implenti eandem contulit <mark>,</mark> con-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>ferreque non</mark> desinet, donec <mark>fiat om-</mark></td><td class=o><mark>jferrequenon</mark> desinet, donec <mark>siatom-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>nia in omnibus.</td><td class=o>•nia in omnibus.</td><td class=s>100%</td></tr>
+<tr><td class=n>12</td><td>§ II.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Bona</mark> autem illa sunt totidem effecta mortis <mark>Christi tùm</mark></td><td class=o>autem illa sunt totidem effecta mortis <mark>Chri¬</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>certò præstandæ, tùm</mark> actu <mark>præstitæ;</mark> etenim <mark>non</mark></td><td class=o><mark>prTstandk? . tum</mark> actu <mark>prtestic ® ;</mark> etenim</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>sufficiebat,</mark> Deum sponsionem Christi admittere, <mark>sed &amp;</mark></td><td class=o>Deum sponsionem Christi admittere <mark>,</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>propter</mark> eandem decebat ipsum uti <mark>Ἀνοχῆ[?], quam &amp;</mark></td><td class=o>eandem decebat ipsum uti <mark>AV^siquam</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>manifestavit,</mark> dum peccatorem, <mark>ut Τέκνον ὀργῆς[?] &amp;</mark></td><td class=o>dum peccatorem <mark>, utut</mark></td><td class=s>56%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>ὑπόδικον[?], non</mark> tamen de terra <mark>ingressô</mark> in mundum pec-</td><td class=o>tamen de terra <mark>ingresso</mark> in mundum pec-</td><td class=s>82%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>cato</mark> delevit, sed &amp; eidem spem fecit <mark>gratiæ. Dives</mark></td><td class=o>delevit <mark>,</mark> sed &amp; eidem spem fecit <mark>grati ®«</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>enim <mark>cùm esset misericordiâ. Eph.</mark> 2: <mark>4. non tantùm</mark></td><td class=o>enim <mark>cum silet misericordia</mark> . <mark>Xpb,</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>Christum fecit appropinquare. <mark>Jer. 30: 21. sed &amp; eidem</mark></td><td class=o>Christum fecit appropinquare</td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>(tanquam hirco</mark> pro peccato) imposuit reatum om-</td><td class=o>pro peccato <mark>)</mark> imposuit reatum om¬</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>nium nostrorum,</mark> ut solveret &amp; redderet, quod non</td><td class=o><mark>«</mark> ut solveret &amp; redderet <mark>,</mark> quod non</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>6</td><td>rapuit.</td><td class=o>rapuit <mark>»</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>§ <mark>III.</mark></td><td class=o>§ <mark>II!»</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>8</td><td>At <mark>verò, cùm</mark> Deus omnia <mark>pulchrè</mark> faciat in tem-</td><td class=o>At <mark>vero » cüm</mark> Deus omnia <mark>pulchre</mark> faciat in tem¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>9</td><td>pore suo. <mark>Eccles. 3:</mark> 11. non <mark>tantùm</mark> in natura, sed &amp; in</td><td class=o>pore suo. <mark>Eccles,y. n</mark> . non <mark>cantum</mark> in natura <mark>,</mark> sed &amp; in</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>gratia, <mark>suô</mark> etiam constituto <mark>temporis articulô à Filio</mark></td><td class=o>gratia <mark>, suo</mark> etiam constituto</td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>postulavit</mark> non holocausta &amp; sacrificia pro peccato, sed</td><td class=o><mark>postula vit</mark> non holocausta &amp; sacrificia pro peccato »sed</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>ut</mark> faceret voluntatem <mark>suam. Psal. 40: 7. --- 9. quam &amp;</mark></td><td class=o>faceret voluntatem</td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>tanquam mandatum</mark> sibi <mark>à</mark> Patre datum exequendo Fi-</td><td class=o>sibi <mark>a</mark> Patre datum exequendo Fi¬</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>lius</mark> Deum sanctificavit in <mark>justitia. Esa.</mark> 5: 16. nos con-</td><td class=o>Deum sanctificavit in <mark>justicia . Eß,y .</mark> / «7. nos con¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>15</td><td>summavit in veritate.</td><td class=o>summavit in veritate <mark>.</mark></td><td class=s>100%</td></tr>
+<tr><td class=n>16</td><td>§ IV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>17</td><td>Mors autem Christi non hunc <mark>tantùm habuit ef-</mark></td><td class=o>Mors autem Christi non hunc <mark>tantum</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>18</td><td>sectum, ut fratres ejus, quorum factus <mark>fuit אחים[?]</mark> &amp;</td><td class=o>fectum <mark>»</mark> ut fratres ejus <mark>*</mark> quorum factus <mark>fuic bau</mark> &amp; <mark>^</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>ἐπι-λύτρωρ[?],</mark> jam <mark>à</mark> regno peccati sint liberati, <mark>facti hâc ra-</mark></td><td class=o><mark>Yv/Itop,</mark> jam <mark>a</mark> regno peccati sint liberati</td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>tione <mark>בעלה[?]</mark> &amp; <mark>גלה[?]</mark> Christi, sed &amp; alia multa tanquam</td><td class=o>tione <mark>nbys</mark> &amp; <mark>rhjD</mark> Christi <mark>,</mark> sed &amp; alia multa tanquam</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>παθητικά[?], passionem &amp; mortem</mark> Christi consecuta</td><td class=o>Christi consecuta</td><td class=s>56%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>sunt, quorum <mark>quædam</mark> levi <mark>penicillô deformare hâc</mark></td><td class=o>sunt <mark>,</mark> quorum <mark>quasdam</mark> levi <mark>penicillo</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>disputatione</mark> constitutum nobis est.</td><td class=o>constitutum nobis est.</td><td class=s>76%</td></tr>
+<tr><td class=n>24</td><td>§ V.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>25</td><td>Christus <mark>secundùm</mark> scripturas <mark>παθητὸς[?]</mark> cursu obe-</td><td class=o>Christus <mark>fecundum</mark> scripturas <mark>TraSriToc</mark> cursu obe-</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>dientiæ tantùm</mark> non <mark>absolutô,</mark> maledicta <mark>è</mark> cruce pen-</td><td class=o><mark>dienrite tantum</mark> non <mark>absoluto ,</mark> maledicta <mark>e</mark> cruce pen¬</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>dens voce <mark>elatâ</mark> (quantumvis <mark>exanimis videretur)</mark></td><td class=o>dens voce <mark>elata (</mark> quantumvis <mark>Ae$ai , Joh . ip: 28. q . d.</mark></td><td class=s>76%</td></tr>
+<tr class=afwijkend><td class=n>28</td><td>clamavit <mark>τετέλεσται, Joh. 19: 28. q. d.</mark></td><td class=o>clamavit</td><td class=s>52%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>1.</mark> Ego ipse Sponsor &amp; Mediator, qui</td><td class=o><mark>i.</mark> Ego ipse Sponsor &amp; Mediator <mark>,</mark> qui</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>vitam meam obstrinxi, <mark>&amp;</mark> medius steti inter Deum <mark>&amp;</mark></td><td class=o>vitam meam obstrinxi <mark>- Zc</mark> medius steti inter Deum <mark>86</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>2</td><td>homines, <mark>tanquam</mark> princeps salutis jam sum consum-</td><td class=o>homines <mark>. canquam</mark> princeps salutis jam sum consum¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td>matus per <mark>passiones,</mark> jamque jus habeo consummatis-</td><td class=o>matus per <mark>pastiones ,</mark> jamque jus habeo consummatis <mark>-</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>simum, filios</mark> mihi datos introducendi <mark>in gloriam</mark> Heb.</td><td class=o>mihi datos introducendi Heb„</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>2:10.</mark> Olim quidem idem fecerat sub promissione &amp; <mark>V.T.</mark></td><td class=o><mark>ros</mark> .Olim quidem idem fecerat sub promissione &amp; <mark>V .T.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>Christus nunc id facit (non ut olim qua Sponsor per</td><td class=o>Christus nunc id facit <mark>(</mark> non ut olim qua Sponsor per</td><td class=s>100%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>) sed ut amov owweias causa</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>7</td><td>passiones consummandus) <mark>sed ut αἴτιον σωτηρίας causa</mark></td><td class=o>passiones consummandus</td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>8</td><td>salutis consummata.</td><td class=o>salutis consummata <mark>«</mark></td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>9</td><td>2. Impleta est ὡρισμένη βουλὴ Θεοῦ,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>quæ praedefinivit hæc,</mark> ut fierent. <mark>Act. 2:s:23. &amp;</mark> 4:28.</td><td class=o><mark>quN 23 . &amp; 4 : 28. prtedefinivit htec .</mark> ut fierent .</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>3.</mark> Scriptura est impleta, <mark>quæ de me</mark></td><td class=o><mark>z.</mark> Scriptura est impleta <mark>, qua; deme</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>testabatur.</td><td class=o>testabatur <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>4. Consummavi <mark>nunc in perpe-</mark></td><td class=o><mark>4</mark> . Consummavi</td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>14</td><td>tuum eos, qui sanctificantur, <mark>&amp;</mark> quidem una <mark>victimâ.</mark></td><td class=o>tuum eos <mark>-</mark> qui sanctificantur <mark>, 6c</mark> quidem una <mark>victima .</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>15</td><td>Heb. 10:14. Zach. 3:9.</td><td class=o>Heb, 10: <mark>14,</mark> Zach, <mark>y</mark> 0,</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>5. Absolutum <mark>est opus Dei, quod</mark></td><td class=o>5. Absolutum</td><td class=s>56%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>mihi fuit demandatum.</mark> Deus <mark>sanctificatus</mark> est in justi-</td><td class=o><mark>, quod ,</mark> Deus <mark>sanctificacus</mark> est in justi¬</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>tia, Esa.</mark> 5:16. &amp; <mark>צדק עולמים[?]</mark> justitia seculorum <mark>est ad-</mark></td><td class=o><mark>est ad¬</mark> &#x27;. &amp; <mark>1—nnSuT p-jy</mark> justitia seculorum</td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>ducta. <mark>Dan.</mark> 9:24. confer <mark>Joh.</mark> 4:34. 17:4. Matth. 26:28.</td><td class=o>ducta <mark>. Ban .p \</mark> 24, confer <mark>Jch . 4 &#x27;, ^4 . iy.</mark> 4 , Matth,2 <mark>&lt;S:</mark> 28,</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>Heb. <mark>9:15.</mark></td><td class=o>Heb,9: <mark>is.</mark></td><td class=s>75%</td></tr>
+<tr><td class=n>21</td><td>§ VI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>22</td><td>Varia autem mors Christi habuit effecta, <mark>quæ sunt</mark></td><td class=o>Varia autem mors Christi habuit effecta <mark>, qu$ fune</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>totidem mortis consequentia. <mark>Ea autem spectanda</mark></td><td class=o>totidem mortis consequentia <mark>.</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>24</td><td>sunt, <mark>tùm</mark> in ipso Christo, <mark>tùm</mark> in filijs <mark>ipsi</mark> datis, <mark>tùm</mark></td><td class=o>sunt <mark>, tüm</mark> in ipso Christo <mark>, tüm</mark> in filijs <mark>ipst</mark> datis <mark>, tum</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>25</td><td>etiam in hostibus ejus.</td><td class=o>etiam in hostibus ejus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>§ VII.</td><td class=o>§ VII.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>Respectu Christi mors</mark> ejus hunc habuit effectum,</td><td class=o>ejus hunc habuit effectum <mark>,</mark></td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>ut propterea viderit semen. Esa. 53:10. <mark>Etenim soluto</mark></td><td class=o>ut propterea viderit femen <mark>.</mark> Esa , <mark>53 : 10 . est in</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>lytrô</mark> Sponsor ex nexu dimissus <mark>&amp; justificatus est in</mark></td><td class=o><mark>lycro</mark> Sponsor ex nexu dimissus <mark>Spiri-</mark></td><td class=s>68%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=9' target=_blank>scan 9</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Spiritu;</mark> comparato sibi jure Dominij in <mark>vivos &amp; mortuos.</mark></td><td class=o>comparato sibi jure Dominii in <mark>vivosScmot «</mark></td><td class=s>82%</td></tr>
+<tr class=geen><td class=n>2</td><td>Rom. 14:9. confer Psal. 110:1. Phil. 2:6. sicque plena</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>in</mark> emphasi tunc verisicari <mark>coepit</mark> illud <mark>Psaltæ הי</mark></td><td class=o>emphasi tunc verificari <mark>coepic</mark> illud <mark>Psait« ny*</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>מלך Jehova rex factus est.</mark> ut talis demonstratus per</td><td class=o>ut talis demonstratus per</td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>resurrectionem</mark> &amp; sessionem ad dextram <mark>throni majestatis</mark></td><td class=o><mark>throni ma¬</mark> &#x27;&amp; sessionem ad dextram</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>6</td><td>Dei in <mark>excelsis.</mark> Heb. <mark>1:3.</mark> facta expiatione <mark>peccatorum</mark></td><td class=o>Dei in <mark>excessis.</mark> Heb.1&#x27;,3. facta expiatione <mark>pecca¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>7</td><td>nostrorum.</td><td class=o>nostrorum <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>8</td><td>§ VIII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>9</td><td>Rex quidem unctus est Deus ab <mark>æterno</mark> &amp; ante</td><td class=o>Rex quidem unctus est Deus ab <mark>« terno</mark> &amp; ante</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>molitiones <mark>Dei, habuitque gloriam apud Patrem, antequam</mark></td><td class=o>molitiones <mark>Dei,habuitque</mark></td><td class=s>64%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>mundus esset.</mark> Attamen sub œconomia <mark>legali</mark></td><td class=o>Attamen sub oeconomia <mark>lega¬</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>aliquô modô involutum</mark> fuit Christi regnum illi <mark>pædagogiæ,</mark></td><td class=o><mark>mundus esset .</mark> fuit Christi regnum illi <mark>ps -</mark></td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>13</td><td>quam <mark>administrabaut</mark> Patres <mark>illi</mark> carnis, Sy-</td><td class=o><mark>« ,</mark> quam <mark>administrabauc</mark> Patres <mark>ilii</mark> carnis <mark>,</mark> Sy-</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>nedrium,</mark> omnesque sedentes in Cathedra Mosis; qui</td><td class=o><mark>,</mark> omnesque sedentes in Cathedra Mosis; qui</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>propterea</mark> &amp; socij Christi audiunt. <mark>Psal.</mark> 45:8.</td><td class=o><mark>propeerea</mark> &amp; focij Christi audiunt , <mark>Psalms : 8.</mark></td><td class=s>94%</td></tr>
+<tr><td class=n>16</td><td>§ IX.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Longè autem major nunc</mark> refulget splendor ex</td><td class=o>refulget splendor ex</td><td class=s>65%</td></tr>
+<tr class=afwijkend><td class=n>18</td><td><mark>regno Christi, minor</mark> enim factus <mark>ῠγὸ βεβαιυτι</mark> parum-</td><td class=o>enim factus <mark>py£ ßpjt%vri</mark> parum¬ <mark>Christi,minor</mark></td><td class=s>32%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>per ...</mark> Dijs illis <mark>dicitiis,</mark> &amp; <mark>servus</mark> factus <mark>τῶν ...</mark></td><td class=o>Dijs illis <mark>dictitijs ,</mark> &amp; <mark>lervus</mark> factus <mark>rw&gt;</mark></td><td class=s>85%</td></tr>
+<tr class=geen><td class=n>20</td><td>Esa. 49:7. gloriâ &amp; honore coronatus est,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>nuncque dominatur</mark> in pisces maris. <mark>Psal.</mark> 8:6–9, etiam</td><td class=o><mark>E/a. 49: 7. gloria</mark> in pisces maris <mark>. Pfat 8: &lt;s</mark> ■-9* etiam</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>in</mark> Gentes, <mark>quæ</mark> hactenus sine Deo, &amp; extorres <mark>promissionum</mark></td><td class=o>Gentes <mark>, qu .x</mark> hactenus sine Deo <mark>-</mark> &amp; extorres <mark>promis¬</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>23</td><td>testamenti peccatum in mari, <mark>h.e. Gentilismo</mark></td><td class=o>testamenti peccatum in mari <mark>, h. e. Gencilifmo</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>imbiberunt</mark> instar aquæ, liceat ita loqui ex Job. <mark>15:15.</mark></td><td class=o>instar aquae <mark>,</mark> liceat ita loqui ex Job. <mark>w d\</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>Mare</mark> enim <mark>symbolicè</mark> in Prophetis <mark>&amp; Apocalypsi Gen-</mark></td><td class=o>enim <mark>symbolice</mark> in Prophetis</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>tilismum significat,</mark> ubi nulla est sementis &amp; messis</td><td class=o><mark>signineat ,</mark> ubi nulla est sementis &amp; messis</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>verbi, &amp;</mark> fructuum <mark>Spiritûs</mark> ac justitiæ.</td><td class=o><mark>6c</mark> fructuum <mark>Spiritus</mark> ac justitiae,</td><td class=s>84%</td></tr>
+<tr><td class=n>28</td><td>§ X.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>Erectô septô</mark> parietis intergerini <mark>Gentes à Judæis</mark></td><td class=o><mark>Erecto septo</mark> parietis intergerini <mark>discri-</mark></td><td class=s>78%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>discriminabantur <mark>; his enim dedit Deus</mark> statuta sua.</td><td class=o>discriminabantur statuta sua,</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Psal.</mark> 147: 19. 20. Gentibus interea in vijs suis ambulan-</td><td class=o><mark>isal</mark> . <mark>i47</mark> - 19- 20♦Gentibus interea in vijs suis ambulan¬</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>tibus. Act. 14: 16.</mark> Ideo in <mark>illo</mark> tempore <mark>dicuntur fuisse</mark></td><td class=o>ideo in <mark>ilio</mark> tempore</td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>sine</mark> Christo, spem non habentes, nec salutis, nec <mark>æternæ vitæ,</mark> nec <mark>gloriosæ</mark> resurrectionis. <mark>Eph.</mark> 2: 12. <mark>ut</mark></td><td class=o><mark>sme</mark> Christo <mark>,</mark> spem non habentes <mark>,</mark> nec salutis <mark>,</mark> nec <mark>a?- tern ® vir® ,</mark> nec <mark>glorios ®</mark> resurrectionis . <mark>Lph. st</mark> 12. <mark>uc</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>præclarè</mark> hanc in rem disserit. <mark>cl.</mark> &amp; Ven. Bullingerus</td><td class=o><mark>pr®clare</mark> hanc in rem disserit <mark>, el.</mark> &amp; Ven <mark>.</mark> Bullingerus</td><td class=s>93%</td></tr>
+<tr class=geen><td class=n>6</td><td>in l. c.</td><td class=o></td><td class=s>geen</td></tr>
+<tr><td class=n>7</td><td>§ XI.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>At Christus, postquàm</mark> reduxisset <mark>tribus</mark> Jacob,</td><td class=o>reduxisset <mark>tribui</mark> Jacob <mark>,</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>9</td><td>debebat &amp; fieri Lux Gentium &amp; <mark>salus, id est, Salvator</mark></td><td class=o>debebat &amp; fieri Lux Gentium &amp; <mark>salus,id est,Salvator</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>omnimodus usque ad fines <mark>terræ.</mark> Esa. 49: <mark>6. Hæ ete-</mark></td><td class=o>omnimodus usque ad fines <mark>terr ®.</mark> Esa. 49: <mark>cr.</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>11</td><td>nim etiam debebant vocari ad caulam Christi, ac fieri</td><td class=o>nim etiam debebant vocari ad caulam Christi »ac fieri</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>pretium laboris <mark>animæ</mark> ejus, <mark>eô</mark> enim <mark>exantlatô</mark> jus</td><td class=o>pretium laboris <mark>anim ®</mark> ejus <mark>, eo</mark> enim <mark>exantlato</mark> jus</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>13</td><td>adeptus fuit stipulandi <mark>à</mark> Patre bona fœderalia jura-</td><td class=o>adeptus fuit stipulandi <mark>ä</mark> Patre bona foederalia jura¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>mento ipsi promissa, vid. <mark>Psal.</mark> 21: 8. <mark>Ut autem funes</mark></td><td class=o>mento ipsi promissa <mark>«</mark> vid <mark>. tsal</mark> &lt;2\ 8.</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>15</td><td>ipsi cadant in amœnis, ac ipse habeat <mark>נרבות ov</mark> popu-</td><td class=o>ipsi cadant in amoenis <mark>,</mark> ac ipse habeat <mark>nm3 oy</mark> popu¬</td><td class=s>89%</td></tr>
+<tr class=afwijkend><td class=n>16</td><td>lum Spontaneum, <mark>&amp; ζηλωτὴν καλῶν ἔργων. Tit. 2: 14. de-</mark></td><td class=o>lum Spontaneum</td><td class=s>52%</td></tr>
+<tr class=goed><td class=n>17</td><td>buit emittere sceptrum roboris sui ex Zion. <mark>Psal.</mark> 110:</td><td class=o>buit emittere sceptrum roboris fui ex Zion . <mark>Psat. no :$.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>2.</mark> Lex debuit egredi ex Zion. Esa. 2: <mark>3. quòd</mark> &amp; factum,</td><td class=o>Lex debuit egredi ex Zion <mark>.</mark> Esa,2: 3. <mark>quod</mark> &amp; factum <mark>,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>quandò</mark> Apostoli Spiritu <mark>S.</mark> baptizati in Zion &amp; monte</td><td class=o><mark>quando</mark> Apostoli Spiritu <mark>8.</mark> baptizati in Zion &amp; monte</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>templi locuti fuerant Evangelium <mark>ad omnes Gentes,</mark></td><td class=o>templi locuti fuerant Evangelium</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>indeque se diffuderunt <mark>εἰς ὅλην τὴν οἰκουμένην; secundùm</mark></td><td class=o>indeque se diffuderunt <mark>ohm Two/»«/ufy&gt;W ; fecundum</mark></td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>22</td><td>id, quod jam olim <mark>prædictum</mark> fuit de illis. Psal. <mark>19:</mark></td><td class=o>id <mark>,</mark> quod jam olim <mark>pr ®dictum</mark> fuit de illis. Psal. <mark>mu</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>5.</mark> &amp; impletum dicitur, Rom. <mark>10: 18. quandò</mark> sic dispensan-</td><td class=o>&amp; impletum dicitur <mark>,</mark> Rom. <mark>io: i8. quando</mark> sic dispensan¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>24</td><td>te <mark>Jehovâ</mark> Zebaoth viri ex omnibus linguis Gentium</td><td class=o>te <mark>Jehova</mark> Zebaoth viri ex omnibus linguis Gentium</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>prehenderunt alam viri <mark>alicujus Judæi,</mark> dicentes: Ea-</td><td class=o>prehenderunt alam viri <mark>ahcujus Jud ®i ,</mark> dicentes <mark>:</mark> Ea¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>26</td><td>mus vobiscum, quia <mark>audivimus,</mark> Deum esse <mark>vobiscum.</mark></td><td class=o>mus vobiscum <mark>,</mark> quia <mark>audi vimus ,</mark> Deum esse <mark>vobifeum .</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Zach. 8: 23. Cùm</mark> enim Petrum vel Paulum audimus,</td><td class=o><mark>Cum</mark> enim Petrum vel Paulum audimus <mark>,</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>28</td><td>laciniam viri <mark>Judæi</mark> prehendimus, eosque agnosci-</td><td class=o>laciniam viri <mark>Jud ®i</mark> prehendimus <mark>,</mark> eosque agnosci¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>mus Doctores <mark>justitiæ</mark> monstrantes viam pacis &amp; regni</td><td class=o>mus Doctores <mark>justiti ®</mark> monstrantes viam pacis &amp; regni</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>30</td><td>per <mark>Evangelij præconium,</mark> quod populum spontaneum</td><td class=o>per <mark>Evangeli j pr ®conium ,</mark> quod populum spontaneum</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>facit cooperante</mark> Spiritu fidei, ita ut dicant, <mark>Eamus,</mark></td><td class=o>Spiritu fidei <mark>.</mark> ita ut dicant <mark>.</mark></td><td class=s>70%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>facie cöbperante</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=goed><td class=n>2</td><td>quia non verbum vestrum loquimini, sed Dei, quod</td><td class=o>quia non verbum vestrum loquimini <mark>,</mark> sed Dei <mark>,</mark> quod</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>apparet</mark> ex vi illa tractrice, <mark>quæ</mark> verbum illud comi-</td><td class=o>ex vi illa tractrice <mark>, qure</mark> verbum illud comi <mark>»</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>tatur.</mark></td><td class=o><mark>catur »</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>5</td><td>§ XII.</td><td class=o>§ XII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Vocatio itaque Gentium unum &amp; quidem præci-</td><td class=o>Vocatio itaque Gentium unum &amp; quidem praeci¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>puum est ex effectis &amp; consequentibus <mark>mortis Christi.</mark></td><td class=o>puum est ex effectis &amp; consequentibus</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Sub</mark> V.T. Gentes erant reiectæ, at post Christum mor-</td><td class=o>V.T <mark>,</mark> Gentes erant reiectae <mark>»</mark> at post Christum mor¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>9</td><td>tuum <mark>eædem</mark> cum illo vivificatæ <mark>sunt, præsertim post</mark></td><td class=o>tuum <mark>easdem</mark> cum illo vivificatae <mark>fune&#x27;, praesertimpost</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>effusum <mark>secundum propheticam Spiritum S. factum fuit</mark></td><td class=o>effusum <mark>secundstm prophetiam</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>desertum in arvum, &amp; arvum <mark>pro sylva reputatum.</mark></td><td class=o>desertum in arvum <mark>,</mark> &amp; arvum</td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>Esa. 32: 15.</td><td class=o>Esa. 12 ; <mark>IS.</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>13</td><td>§ XIII.</td><td class=o>§ XIII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Equidem negari non potest, Evangelium <mark>prius</mark></td><td class=o>Equidem negari non potest <mark>,</mark> Evangelium</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>prædicandum fuisse <mark>Judæis. Act. 3: 26. missus enim fuit</mark></td><td class=o>praedicandum fuisse <mark>Judsis</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>16</td><td>Christus ad quærendum oves perditas Israelis. <mark>Matth. 10:</mark></td><td class=o>Christus ad quaerendum oves perditas Israelis. <mark>Matts]*</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>6.</mark> At quia illi sese indignos æstimabant <mark>vitâ</mark> æter-</td><td class=o>At quia illi sese indignos aestimabant <mark>vita</mark> aeter¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>nâ, Apostoli</mark> se converterunt <mark>ad Gentes. Act.</mark> 13: 46.</td><td class=o>se converterunt , <mark>Apostoli Gentes,qu</mark> « <mark>in*</mark></td><td class=s>63%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>&amp; sibilavit</mark> Christus <mark>muscæ. Esa. 7: 18. Gentes, quæ in-</mark></td><td class=o><mark>sibilavic</mark> Christus <mark>mafcx est fiduciam suam</mark></td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>star muscarum stercore <mark>alebantur, id est fiduciam suam</mark></td><td class=o>star muscarum stercore <mark>alebantur,id</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>in</mark> Deos stercoreos collocabant, advocavit, ut ipsi no-</td><td class=o>Deos stercoreos collocabant <mark>,</mark> advocavit <mark>,</mark> ut ipsi no¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>men dederint.</td><td class=o>men dederint <mark>«</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>§ XIV.</td><td class=o>§ XIV.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>At &amp; sic cecinerant Prophetæ</mark> ab <mark>olim;</mark> in semi-</td><td class=o><mark>Prophet #</mark> ab <mark>ofim ;</mark> in femi¬</td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>ne</mark> Abrahami (quod est Christus) Gal. 3: 16. debebant</td><td class=o>Abrahami <mark>(</mark> quod est Christus <mark>)</mark> Gal. 3: 16. debebant</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td>benedici omnes <mark>familiæ terræ. Gen.</mark> 12: 3. Hoc etiam</td><td class=o>benedici omnes <mark>famili # terr # . Gtn.</mark> 12: 3. Hoc etiam</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>mysterium temporibus</mark> prioribus nondum patefactum,</td><td class=o>prioribus nondum patefactum,</td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>Eph. <mark>3:</mark> 5. omni ratione &amp; <mark>modò tunc manifestari cœpit.</mark></td><td class=o>Eph <mark>&amp;s</mark> * omni ratione &amp; <mark>modd . § XV.</mark></td><td class=s>61%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr><td class=n>1</td><td>§ XV.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>2</td><td>Hanc futuram <mark>prædixerat Noachus præco justi-</mark></td><td class=o>Hanc futuram <mark>prodixerat</mark></td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>tiæ,</mark> quando Gen. 9:27. in <mark>hæc</mark> verba fatur: <mark>Alliciet</mark></td><td class=o><mark>tio »</mark> quando Gen, <mark>st *7</mark> . in <mark>hoc</mark> verba fatur <mark>: Alliciec</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>4</td><td>Deus Japhetum, ut habitet in tentorijs Semi. <mark>Quô</mark></td><td class=o>Deus Japhetum <mark>,</mark> ut habitet in tentorijs Semi <mark>.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>ipsô</mark> indicatur Deum <mark>ad Japheti</mark> posteros, Gentes, la-</td><td class=o><mark>ipso</mark> indicatur Deum <mark>adjapheti</mark> posteros <mark>,</mark> Gentes <mark>,</mark> la¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>bium purum &amp; selectum versurum, <mark>eâ</mark> vi &amp; <mark>efficaciâ</mark></td><td class=o>bium purum &amp; selectum versurum, <mark>ea</mark> vi &amp; <mark>efficacia,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td>utl[?]sraeli jungant dextras, &amp; in communione spei, fi-</td><td class=o>utlsraeli jungant dextras <mark>,</mark> &amp; in communione spei <mark>»</mark> fi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>dei, <mark>charitatis</mark> &amp; <mark>Spiritûs</mark> illi cohabitent. <mark>Et tàm Is-</mark></td><td class=o>dei <mark>, charitads</mark> &amp; <mark>Spiritös</mark> illi cohabitent.</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>9</td><td>raelem, <mark>quàm</mark> Gentes conversas ijsdem legibus pari-</td><td class=o>raelem <mark>. quam</mark> Gentes conversas ijsdem legibus pari¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>turras,</mark> ejusdemque religionis <mark>vinculô</mark> religatas fore</td><td class=o><mark>turas ,</mark> ejusdemque religionis <mark>vinculo</mark> religatas fore</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>Esajas testatur Cap. 42:4. <mark>&amp;</mark> 2:3.</td><td class=o>Esajas testatur Cap &lt; 42;4 <mark>» Lc rrz.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>12</td><td>§ XVI.</td><td class=o>§ XVI.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Ipsi quoque id Judæi passim</mark> docent, <mark>Messiæ</mark> tem-</td><td class=o><mark>paslim</mark> docent, <mark>Messio</mark> tem¬</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>14</td><td>pore plurimas Gentes ad Deum Israelis convertendas</td><td class=o>pore plurimas Gentes ad Deum Israelis convertendas</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>esse, &amp; tunc ambulaturas <mark>באולפן אוריתיה[?]</mark> in doctrina</td><td class=o>esse <mark>,</mark> &amp; tunc ambulaturas <mark>nWttN jaVieO</mark> in doctrina</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>16</td><td>Legis illius, ut <mark>Paraphraftes Chaldæus</mark> loquitur ad <mark>Jes.</mark></td><td class=o>Legis illius, ut <mark>ParaphrastesChaldous</mark> loquitur ad <mark>Jefl</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>2:3. Verbum פתח[?] (quô</mark> utitur Noah in vaticinio suo <mark>§</mark></td><td class=o><mark>C quo</mark> utitur Noah in vaticinio suo</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>18</td><td>sup. nobis citato, unde &amp; per allusionem nomen</td><td class=o><mark>„ §</mark> sup» nobis citato <mark>»</mark> unde &amp; per allusionem nomen</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Japhet derivatum <mark>videtur)</mark> in genuino suo signifi-</td><td class=o><mark>,»</mark> Japhet derivatum <mark>videtnr )</mark> in genuino suo signifi-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td>catu dicit allicere verbis dulcisonis &amp; gaudium</td><td class=o><mark>,,</mark> catu dicit allicere verbis dulcisonis &amp; gaudium</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>animo ingerentibus. Et in <mark>S.S.</mark> venit <mark>sub tractione</mark> &amp;</td><td class=o><mark>,,</mark> animo ingerentibus. Et in <mark>8 S .</mark> venit <mark>subtractione</mark> &amp;</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>22</td><td>illa Dei in cordibus nostris operatione, <mark>quâ</mark> nos <mark>per</mark></td><td class=o>illa Dei in cordibus nostris operatione <mark>, qua</mark> nos <mark>pee</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td>verbum Evangelij ad communionem beneficiorum</td><td class=o>verbum Evangelij ad communionem beneficiorum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>suorum trahit &amp; invitat. Verbo <mark>פתח</mark> in <mark>S.S.</mark> N, T. re-</td><td class=o>suorum trahit &amp; invitat <mark>.</mark> Verbo <mark>NNS</mark> in <mark>8. 8.</mark> N, T <mark>.</mark> re¬</td><td class=s>89%</td></tr>
+<tr class=afwijkend><td class=n>25</td><td><mark>spondet τὸ πείθειν[?]; ita Act. 18:7.</mark> de Paulo dicitur <mark>διε[?]λέγετο καὶ ἐπείθε τὰς</mark></td><td class=o>de Paulo dicitur <mark>e/Vs- spondet To &lt;srei3-eiv j ita AEl,</mark></td><td class=s>29%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>Ἰουδαίους καὶ Ἕλληνας[?]. Ita nimirùm Deus</mark> fuit cum ore Pauli, ut verbum ejus factum fue-</td><td class=o><mark>Deos</mark> fuit cum ore Pauli <mark>,</mark> ut verbum ejus factum fue¬</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>27</td><td>rit persuasorium apud <mark>Judæos</mark> &amp; <mark>Græcos,</mark> illosque in</td><td class=o>rit persuaforium apud <mark>Judajos</mark> &amp; <mark>Grtecos »</mark> illosque in</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>28</td><td>fidei obsequium pertraxerit <mark>Evangelij verbô</mark> existente</td><td class=o>fidei obsequium pertraxerit <mark>Evangelijverbo</mark> existente</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>ipsis potentia Dei ad salutem, <mark>fide illud</mark> contemperan-</td><td class=o>ipsis potentia Dei ad salutem <mark>, fideillud</mark> contemperan¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>30</td><td>tibus.</td><td class=o>tibus <mark>» Rom. r. if.</mark></td><td class=s>62%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>§ XVII;</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td>Est itaque illa Gentium vocatio non externa tan-</td><td class=o>Est itaque illa Gentium vocatio non externa tan«</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>tum</mark> illarum per verbum <mark>auribus insonans</mark> compella-</td><td class=o><mark>tüm</mark> illarum per verbum compella¬</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>4</td><td>tio, <mark>sed</mark> &amp; realis adductio, <mark>quâ</mark> per Evangelij <mark>praeco-</mark></td><td class=o>tio <mark>, fest</mark> &amp; realis adductio <mark>, quä</mark> per Evangelij</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>5</td><td>nium <mark>cooperante</mark> Spiritu fidei homines antea extorres</td><td class=o>nium <mark>cooperance</mark> Spiritu fidei homines antea extorres</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>promissionum Testamenti</mark> nunc non <mark>tantùm</mark> invitan-</td><td class=o>nunc non <mark>tantüm</mark> invitan¬</td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>7</td><td>tur propositis quibusdam <mark>à</mark> parte Dei credenti promis-</td><td class=o>tur propositis quibusdam <mark>ä</mark> parte Dei credenti promis¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>sionibus, sed &amp; postulatis <mark>à</mark> parte hominis <mark>conditio-</mark></td><td class=o>sionibus <mark>,</mark> sed &amp; postulatis <mark>a</mark> parte hominis</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>9</td><td>nibus, <mark>ijsdemque</mark> per gratiam Dei <mark>praestitis &amp; praestan-</mark></td><td class=o>nibus <mark>, ijsdemcjue</mark> per gratiam Dei <mark>praestitis&amp; proflan¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>10</td><td>dis revera adducuntur, &amp; in foedus <mark>gratiae</mark> cooptantur,</td><td class=o>dis &#x27;revera adducuntur <mark>,</mark> &amp; in foedus <mark>gratia ?</mark> cooptantur <mark>»</mark></td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>homine fideli verba Dei &amp; <mark>praeceptum fidei ac res-</mark></td><td class=o>homine fideli verba Dei &amp; <mark>proceprum</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>piscentiae repetente,</mark> ac foederi <mark>gratiae</mark> per fidem ad-</td><td class=o><mark>,</mark> ac foederi <mark>gratia ?</mark> per fidem ad-</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>13</td><td>stipulanti, ita quidem, ut Deo stipulanti <mark>quaerite</mark> fa-</td><td class=o>stipulanti <mark>,</mark> ita quidem <mark>,</mark> ut Deo stipulanti <mark>quorice</mark> fa¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td>ciem meam, id est, ambite gratiam meam, fidelis re-</td><td class=o>ciem meam <mark>,</mark> id est <mark>,</mark> ambite gratiam meam „fidelis re¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>spondeat,</mark> eandem stipulationem <mark>Dei in corde suo ut</mark></td><td class=o><mark>-r</mark> eandem stipulationem <mark>spondeat</mark></td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>aequam</mark> &amp; justam agnoscendo cum Davide, <mark>ac dicat:</mark></td><td class=o><mark>» quam</mark> &amp; justam agnoscendo cum Davide</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>17</td><td>Cor meum tibi, id est, conscientia mea vice <mark>tuâ</mark> dicit;</td><td class=o>&#x27;Cor meum tibi id est <mark>,</mark> conscientia mea vice <mark>tua</mark> dicit;</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>faciem tuam, ô</mark> Jehova, <mark>quaero.</mark> Psal. 27:8. Idque fit, quan-</td><td class=o><mark>faciemtuam , o</mark> Jehova <mark>, quaro.</mark> Psal. <mark>2j \</mark> 8. Idque fit, quan¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td>do Deus, qui olim lucem fecit resplendescere <mark>ex te-</mark></td><td class=o>do Deus <mark>»</mark> qui olim lucem fecit refplendefcere</td><td class=s>95%</td></tr>
+<tr class=afwijkend><td class=n>20</td><td><mark>nebris, nos illuminat</mark> in cordibus nostris <mark>πρὸς φωτισμὸν τῆς γνώσεως τῆς δόξης τῷ</mark></td><td class=o>in cordibus nostris <mark>&lt;peonr- nebris , nos illuminat 777305 ficv $ yvSxntd^ &lt;v S&#x27; o^ns tS © tsT a&gt;</mark></td><td class=s>42%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Θεῷ ἐν προσώπῳ[?] Ἰησοῦ Χριστοῦ.</mark> 2. Cor. 4:6. ita quidem, ut Deus vocet ea, <mark>quae non</mark></td><td class=o><mark>z</mark> . Cor. 4: <mark>6\</mark> ita quidem <mark>,</mark> ut Deus vocet ea</td><td class=s>61%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>sunt, <mark>ὡς ὄντα.</mark> Rom. 4:17. Et <mark>haec</mark> est regeneratio ex aqua</td><td class=o>sunt <mark>, UQ &#x27;orr-a,</mark> Rom, 4: <mark>/7.</mark> Et <mark>hoc</mark> est regeneratio ex aqua</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>&amp; spiritu, Joh. 3:3,5. <mark>Ezech.</mark> 36:25. Esa. 52:15. <mark>quâ</mark> Chri-</td><td class=o>&amp; spiritu <mark>,</mark> Joh . <mark>3 • j . r. E^ecb . sff:</mark> 28. Esa. <mark>S2: is</mark> . <mark>qua</mark> Chri¬</td><td class=s>79%</td></tr>
+<tr class=afwijkend><td class=n>24</td><td><mark>sto fimus καινὴ[?] κτίσις per meritum</mark> Christi &amp; Spiritum</td><td class=o>Christi &amp; Spiritum</td><td class=s>54%</td></tr>
+<tr class=goed><td class=n>25</td><td>filiationis.</td><td class=o>filiationis <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>§ <mark>XVIII.</mark></td><td class=o>§ <mark>xviir.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>27</td><td>Et in eo ostendit Deus, quis sit valor sacrificij</td><td class=o>Et in eO ostendit ‘Deus <mark>,</mark> quis sit valor facrificij</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>Christi, <mark>quandò</mark> Gentes vocat &amp; ad se adducit, ac om-</td><td class=o>Christi <mark>, quando</mark> Gentes vocat &amp; ad fe adducit <mark>,</mark> ac om¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>ne illud Sacrificiorum Legalium choragium abolet;</td><td class=o>ne illud Sacrificiorum Legalium choragium abolet;</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>sicut olim <mark>necessitatem sacrificij</mark> Christi, potentiam</td><td class=o>sicut olim <mark>necestitatem sacrifici;</mark> Christi <mark>-</mark> potentiam</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td>peccati, &amp; vim legis condemnantis oculis <mark>&amp;</mark> cordibus</td><td class=o>peccati <mark>x</mark> &amp; vim legis condemnantis oculis <mark>&amp;c</mark> cordibus</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Judæorum ingessit</mark> per Legem <mark>præcipuè</mark> præceptorum</td><td class=o><mark>Judaoruro ingeslic</mark> per Legem <mark>pnecipue</mark> praeceptorum</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>4</td><td>in placitis, vi cujus Gentes segreges facti sunt <mark>à</mark> politia</td><td class=o>in placitis <mark>j</mark> vi cujus Gentes segreges facti sunt <mark>a</mark> politia</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>Israelis, &amp; ambularunt in vijs suis; <mark>Judæis interim</mark></td><td class=o>Israelis, &amp; ambularunt <mark>interim</mark> in vijs suis <mark>; Judsis</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>6</td><td>Chirographum Scribentibus sanguine victimarum bru-</td><td class=o>Chirographum Scribentibus sanguine victimarum bru¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>tarum, &amp; peccata sua quasi ostentare &amp; confiteri co-</td><td class=o>tarum <mark>,</mark> &amp; peccata sua quasi ostentare &amp; confiteri co¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>actis super cornua altaris. Jer. 17:1 quoties <mark>nempe Sa-</mark></td><td class=o>actis super cornua altaris <mark>,</mark> Jer . <mark>i7: i</mark> quoties <mark>nempeSa -</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>cerdos</mark> offerens sanguine conspergebat cornua altaris.</td><td class=o><mark>ccrdos</mark> offerens sanguine conspergebat cornua altaris <mark>.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>§ XIX.</td><td class=o>§ XIX</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>Sic autem Gentes debuerunt <mark>vocari ad commu-</mark></td><td class=o>Sic autem Gentes debuerunt</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>12</td><td>nionem beneficiorum Christi, ut nullum amplius onus</td><td class=o>nionem beneficiorum Christi <mark>,</mark> ut nullum amplius onus</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>imponendum</mark> fuerit humeris illarum, ut Apostolus</td><td class=o>fuerit humeris illarum <mark>imponendum &gt;</mark> ut Apostolus</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>14</td><td>pathetice ostendit in Epist. ad Gal. &amp; itidem patet ex</td><td class=o>pathetice ostendit in Epist. ad Gal <mark>.</mark> &amp; itidem patet ex</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>Actis &amp; Decreto Synodi <mark>Apostolicæ Hierosolymis</mark> co-</td><td class=o>Actis &amp; Decreto Synodi <mark>ApostolicsHierosolymis</mark> co¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>actæ, Act.</mark> 15:28. Sic enim inquiunt in Epistola Synoda-</td><td class=o><mark>acta;. A6i. 17:</mark> 28. Sic enim inquiunt in Epistola Synoda <mark>-</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>li: Visum <mark>est</mark> Spiritui S. &amp; <mark>nobis,</mark> nullum amplius imponi</td><td class=o>li <mark>:</mark> Visum <mark>eß</mark> Spiritui S &amp; <mark>nebis,</mark> nullum amplius imponi</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>vobis</mark> onus: Ratio hujus voluntatis aperta erat; Gentes</td><td class=o><mark>nobis</mark> onus <mark>:</mark> Ratio hujus voluntatis aperta erat <mark>;</mark> Gentes</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>debebant benedici. Atqui benedictio Legis servitu-</td><td class=o>debebant benedici <mark>.</mark> Atqui benedictio Legis servitu¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>tem, in qua est commemoratio maledictionis, exclu-</td><td class=o>tem <mark>,</mark> in qua est commemoratio maledictionis <mark>,</mark> exclu¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>dit.</td><td class=o>dit.</td><td class=s>100%</td></tr>
+<tr><td class=n>22</td><td>§ XX.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>23</td><td>Alia effecta mortis Christi spectantur in ipsis fi-</td><td class=o>Alia effecta mortis Christi spectantur in ipsis fi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>delibus <mark>N.T. Præterquàm</mark> enim, quod communis</td><td class=o>delibus <mark>N . T . Praeterquam</mark> enim <mark>,</mark> quod communis</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td>Testamenti bona, omnibus &amp; singulis omnium tem-</td><td class=o>Testamenti bona <mark>,</mark> omnibus &amp; singulis omnium tem¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>porum fidelibus communia adepti sunt, bona adhuc</td><td class=o>porum fidelibus communia adepti sunt <mark>,</mark> bona adhuc</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>quædam ipsis priva mors Christi peperit, quæ com-</td><td class=o>quaedam ipsis priva mors Christi peperit <mark>,</mark> quae com¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>muniter apud Theologos nomine Bonorum <mark>N.T.</mark> veniunt.</td><td class=o>muniter apud Theologos nomine Bonorum <mark>N.V.</mark> veniunt <mark>.</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>§ XXI.</mark></td><td class=o><mark>XXL</mark></td><td class=s>67%</td></tr>
+<tr class=afwijkend><td class=n>30</td><td><mark>Equidem verum</mark> est, Christum <mark>jam inde ab</mark></td><td class=o>est <mark>,</mark> Christum</td><td class=s>51%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=afwijkend><td class=n>1</td><td><mark>incunabulis</mark> mundi tanquam <mark>sponsorem &amp; princi-</mark></td><td class=o><mark>&amp; princi¬ sponsorem</mark> mundi tanquam <mark>incunabulis</mark></td><td class=s>52%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>pi-pem</mark> salutis per <mark>passiones</mark> consummandum <mark>multos fi-</mark></td><td class=o><mark>pem</mark> salutis per <mark>pastiones</mark> consummandum</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>3</td><td>lios introduxisse in gloriam. Heb. 2: 10. ipsosque Patres</td><td class=o>lios introduxisse in gloriam <mark>.</mark> -Heb. 2: 10. ipsosque Patres</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>per gratiam <mark>J.C.</mark> salvatos <mark>fuisse</mark> sicut <mark>&amp;</mark> nos. <mark>Act.</mark> 15: 11.</td><td class=o>per gratiam <mark>J . C.</mark> salvatos <mark>fuiilc</mark> sicut <mark>Lc</mark> nos . <mark>Att. xuu</mark> .</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Nihilominus</mark> tamen scripturarum <mark>&amp; dispensationis</mark></td><td class=o>tamen scripturarum</td><td class=s>56%</td></tr>
+<tr class=goed><td class=n>6</td><td>gratiæ haud ignarus facile dabit, meliores nos sub N.</td><td class=o>gratiae haud ignarus facile dabit <mark>,</mark> meliores nos sub N.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>T. nactos fuisse prærogativas, <mark>quàm</mark> Patres olim ante</td><td class=o>T <mark>.</mark> nactos fuisse praerogativas <mark>, quam</mark> Patres olim ante</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>Christum.</td><td class=o>Christum <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>§ XXII.</td><td class=o>§ XXII.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Nolumus</mark> huc transferre <mark>omnia, quæ vulgò</mark></td><td class=o>huc transferre <mark>Nolumus</mark></td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>à</mark> Theologis modernis hanc in rem dicuntur, ita enim</td><td class=o>Theologis modernis hanc in rem dicuntur <mark>,</mark> ita enim</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>&amp; tempus &amp;</mark> locus disputationi <mark>fixus nos deficeret.</mark></td><td class=o><mark>Sc</mark> locus disputationi</td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>13</td><td>Sufficiet extremis <mark>quædam</mark> labijs delibasse, reliquis suis</td><td class=o>Sufficiet extremis <mark>qua?dam</mark> labijs delibasse ,reliquis suis</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>quibusque Authoribus relictis, <mark>qui hac de re consuli</mark></td><td class=o>quibusque Authoribus relictis</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>15</td><td>possunt.</td><td class=o>possunt <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>16</td><td>§ XXIII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Merito beatos prædicat</mark> discipulos suos Christus,</td><td class=o>discipulos suos Christus,&quot;</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>eò quòd</mark> oculi ipsorum videant, &amp;c. Matth. 17: 13. vi-</td><td class=o><mark>eo quod</mark> oculi ipsorum videant <mark>,</mark> &amp;c, Matth . <mark>ij :</mark> 13. vi¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>19</td><td>dentes quippe, quod <mark>oculus</mark> fidelium V. T. non vidit,</td><td class=o>dentes quippe <mark>,</mark> quod <mark>oeulus</mark> fidelium V. T <mark>.</mark> non vidit»</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td>nec auris ullius audivit. 1. Cor. 2: 9. non enim tantum</td><td class=o>nec auris ullius audivit . <mark>i.</mark> Cor. 2: 9. non enim tantum</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>viderunt</mark> Filium D. perambulantem <mark>pede suo Israe-</mark></td><td class=o>Filium D. perambulantem</td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>lem, &amp; Immanuelem oberrantem</mark> terram suam, sed</td><td class=o><mark>viderunt</mark> terram suam <mark>,</mark> sed</td><td class=s>61%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>audiverunt</mark> verba, <mark>quæ à</mark> seculo non fuerunt audi-</td><td class=o>verba <mark>, quW ä</mark> seculo non fuerunt audi¬</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>tâ.</mark> Esa. 64: 4. &amp; quæ loqui de se ac in emphasi nemo</td><td class=o><mark>ta,</mark> Esa, 64: 4-, &amp; quae loqui de se ac in emphasi nemo</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>potuit nisi is, qui est Dominus <mark>è cœlo, &amp; cui dedit</mark></td><td class=o>potuit nisi is <mark>,</mark> qui est Dominus</td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>Deus Spiritum <mark>οὐκ[?] ἐκ μέτρου.</mark></td><td class=o>Deus Spiritum <mark>ax o» jurrp«.</mark></td><td class=s>56%</td></tr>
+<tr class=goed><td class=n>27</td><td>§ XXIV.</td><td class=o>§ XXIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>Olim quidem etiam prædicatum fuit per viros</td><td class=o>Olim quidem etiam praedicatum fuit per viros</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>29</td><td>Dei verbum <mark>gratiæ, Protoplasti statim à lapsu audi-</mark></td><td class=o>Dei verbum <mark>gratia ?. verunt</mark></td><td class=s>56%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=afwijkend><td class=n>1</td><td>verunt <mark>πρωτευαγγέλιον</mark> de semine <mark>mulieris conteriturô</mark></td><td class=o><mark>mulieris contrituro</mark> verunt <mark>vrpartvetyytÄ/oi&#x27;</mark> de femine</td><td class=s>36%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>caput serpentis, quod itidem à</mark> Patriarchis insinua-</td><td class=o><mark>a</mark> Patriarchis insinua¬</td><td class=s>61%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>tum fuit filijs ipsorum, <mark>hæcque materia fuit</mark></td><td class=o>tum fuit filijs ipsorum</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>ראש הקבלה [?] præcipuus</mark> fidei articulus, &amp; fundamentum <mark>doctrinæ πατροπαράδοτος [?].</mark></td><td class=o><mark>nhapn prTcipuus</mark> fidei articulus <mark>.</mark> &amp; fundamentum <mark>ctrin» 7raTpo7ru&amp;tS&#x27;otx*</mark></td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>5</td><td>§ XXV.</td><td class=o>§ XXV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>At cum Deus promissioni supperaddit <mark>Legem</mark></td><td class=o>At cum Deus promissioni <mark>Legem</mark> fupperaddit</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>imprimis illam, <mark>quæ</mark> Apostolo dicitur <mark>ἐντολῶν [?] ἐν δόγ-μασι, Eph. 2:15 &amp; νόμῳ</mark></td><td class=o>imprimis illam <mark>, qute</mark> Apostolo dicitur <mark>ovtoäcov b My</mark></td><td class=s>64%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>ἐντολῆς σαρκικῆς. Heb. 7:16. utpote</mark> consistens in elementis mundi <mark>&amp; rebus præcipuè</mark></td><td class=o><mark>pote</mark> consistens in elementis mundi</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>9</td><td>carnalibus, quas etiam homines alias toti <mark>ψυχικοὶ</mark></td><td class=o>carnalibus <mark>»</mark> quas etiam homines alias toti <mark>4 ^ ;3t0&#x27;</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>&amp;</mark> Spiritu Dei Rectore ac regenerante <mark>destituti implere</mark></td><td class=o>Spiritu Dei Rectore ac regenerante</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>poterant,</mark> sicut maxima <mark>Judæorum</mark> pars erat. Tum,</td><td class=o><mark>»</mark> sicut maxima <mark>Jud $orum</mark> pars erat <mark>.</mark> Tum</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>12</td><td>inquam, Deus fideles <mark>cœpit paulò</mark> rigidius tractare</td><td class=o>inquam <mark>,</mark> Deus fideles <mark>coepic paulo</mark> rigidius tractare</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>subjiciens illos tutoribus <mark>&amp; œconomis. Gal. 4:1.</mark></td><td class=o>subjiciens illos tutoribus</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>XXVI.</mark></td><td class=o><mark>XXVL</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>Imponebatur jugum <mark>ὑποβάστακτον [?] humeris ipso-</mark></td><td class=o>Imponebatur jugum</td><td class=s>58%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>rum. Addicebantur</mark> templo &amp; altari, extra quod sa-</td><td class=o>templo &amp; altari <mark>,</mark> extra quod sa¬</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>17</td><td>crificare nefas erat <mark>&amp;</mark> abnegatio veri <mark>sacrificij. Typi-</mark></td><td class=o>crificare nefas erat <mark>&amp;t</mark> abnegatio veri <mark>sacrifici).</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>18</td><td>cum habebant sacerdotem, qui singulis annis semel</td><td class=o>cum habebant sacerdotem <mark>,</mark> qui singulis annis semel</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>decimo mensis Tisri in solenni illo die <mark>כפורים [?] intra-</mark></td><td class=o>decimo mensis Tisri in folenni illo die <mark>cz &gt;mS3 Ara¬</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>20</td><td>bat in Sanctuarium manu factum, at non sine sangui-</td><td class=o>bat in Sanctuarium manu factum <mark>,</mark> at non sine sangui¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>ne, expiaturus <mark>typicè</mark> peccata populi, &amp; meliorem vi-</td><td class=o>ne <mark>»</mark> expiaturus <mark>typice</mark> peccata populi <mark>,</mark> &amp; meliorem vi¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>ctimam adumbrans; populus interim procul stabat</td><td class=o>ctimam adumbrans <mark>;</mark> populus interim procul stabat</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>ab altari</mark> exclusus. <mark>videlis</mark> de his Ligtfoot. in <mark>Descript.</mark></td><td class=o><mark>akari</mark> exclusus, <mark>videfis</mark> de his Ligtfoot <mark>.</mark> in <mark>Deseri</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>24</td><td>Templi Hieros. <mark>Cap.</mark> 36. pag. m. 641. &amp; in Minist. Tem-</td><td class=o>Templi Hieros <mark>. Gap . ;6</mark> - pag <mark>.</mark> m <mark>. 641</mark> . &amp; in Minist <mark>.</mark> Tem</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>pli pag. 721. Imò quotidiè</mark> populus chirographum</td><td class=o><mark>Imo quotidie</mark> populus chirographum</td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>scribebat in תמיד עולה [?]</mark> sacrificio jugi. Num. 28: sicque</td><td class=o>sacrificio jugi. Num , <mark>28:</mark> sicque</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>27</td><td>in his fiebat commemoratio peccati. <mark>Heb.</mark> 10. 3. <mark>In hoc</mark></td><td class=o>in his fiebat commemoratio peccati <mark>. H. b</mark> 10. 3.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>28</td><td>enim instituta <mark>sunt</mark> sacrificia, ut peccata refricent,</td><td class=o>enim instituta <mark>fune</mark> sacrificia <mark>,</mark> ut peccata refricent</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=17' target=_blank>scan 17</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>eosque peccati convincant, qui sacrificant. <mark>Proin-</mark></td><td class=o>eosque peccati convincant <mark>i</mark> qui sacrificant.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>dè, (ut inquit Chrysostomus)</mark> constitutio sacrificio-</td><td class=o><mark>,, de , ( ucinquit Cbrysostomus)</mark> constitutio sacrificio-</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>3</td><td>rum accusatio peccatorum fuit, non solutio, quia</td><td class=o><mark>„</mark> rum accusatio peccatorum fuit <mark>,</mark> non solutio <mark>,</mark> quia</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>fiebat accusatio infirmitatis, non virtutis ostensio.</td><td class=o><mark>„</mark> fiebat accusatio infirmitatis <mark>,</mark> non virtutis ostenfio*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>In eo enim, quod offerebantur, redargutio <mark>pecca-</mark></td><td class=o><mark>„</mark> In eo enim <mark>,</mark> quod offerebantur <mark>,</mark> redargutio <mark>pecea-</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>torum,</mark> in eo autem <mark>quòd semper, redargutio fit in-</mark></td><td class=o><mark>j, eorum ,</mark> in eo autem <mark>quod scmper, redargucioficin-</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>7</td><td>firmitatis. Verba Ven. Bullingeri Comment. ad <mark>I,</mark> c.</td><td class=o><mark>„</mark> firmitatis. Verba Ven, Bullingeri Comment, ad <mark>1.</mark> c.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>8</td><td>Heb. 10: <mark>3.</mark></td><td class=o>Heb. 10:3,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>§ <mark>XXVII.</mark></td><td class=o>§ <mark>XXVlL</mark></td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>At</mark> sicut Lex per Mosen data erat <mark>pædagogus</mark> ad</td><td class=o><mark>Ac</mark> sicut Lex per Mosen data erat <mark>p^ dagogus</mark> ad</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>11</td><td>Christum. Gal. 4: 24. (unde &amp; Christus finis Legis di-</td><td class=o>Christum <mark>,</mark> Gal, <mark>^</mark> :24. ( unde &amp; Christus finis Legis di¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>citur,</mark> Rom. 10: 4.) <mark>tùm</mark> ratione <mark>intentionis,</mark> quippe quem</td><td class=o><mark>cicur.</mark> Rom. <mark>jo</mark> - 4 <mark>, ) tiim</mark> ratione <mark>intentioni* ,</mark> quippe quem</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>13</td><td>adumbravit cum omnibus suis beneficijs, <mark>tùm</mark> ratione</td><td class=o>adumbravit cum omnibus suis beneficijs <mark>, tum</mark> ratione</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>impletionis,</mark> in quo impleta est <mark>ut</mark> implente omnem ju-</td><td class=o><mark>impletiom *</mark> ,in quo impleta est <mark>m</mark> implente omnem ju¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>sticiam</mark> sic etiam per mortem ejus abolita non amplius</td><td class=o><mark>stitiam</mark> sic etiam per mortem ejus abolita non amplius</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>debuit durare,</mark> existente quippe &amp; <mark>præsente</mark> corpore</td><td class=o><mark>debuicdurare ,</mark> existente quippe &amp; <mark>präsente</mark> corpore</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td>nullus amplius usus est <mark>umbræ. Judiciosè</mark> hanc in rem</td><td class=o>nullus amplius usus est <mark>umbra . Judiciose</mark> hanc in rem</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td>Erasmus disserit in sua Paraphr. ad <mark>Coloss. cap.</mark> 2, <mark>v.</mark> 17.</td><td class=o>Erasmus disserit in sua Paraphr, ad <mark>Colosscap</mark> .2,7. 17.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Hæ (scil. ceremoniæ recensitæ</mark> ab Apostolo v. 16.)</td><td class=o><mark>„ Hs ( scii, ceremonia? recensitas</mark> ab Apostolo v. 16 <mark>. )</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>20</td><td>fuerunt <mark>umbræ, quæ</mark> portenderent olim <mark>ac delinea-</mark></td><td class=o><mark>„</mark> fuerunt <mark>umbra , quD</mark> portenderent olim <mark>acdelinea-</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>21</td><td>rent ea, <mark>quæ postea</mark> essent <mark>verè</mark> exhibenda <mark>à</mark> Christo.</td><td class=o><mark>,,</mark> rent ea <mark>, quT post</mark> essent <mark>vere</mark> exhibenda <mark>a</mark> Christo,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Cæterum, posteaquàm</mark> corpus ipsum tenemus, po-</td><td class=o><mark>j, Cxcerum - posteaquäm</mark> corpus ipsum tenemus <mark>,</mark> po-</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>steaquàm</mark> veritas nobis <mark>palàm</mark> illuxit, quid adhuc</td><td class=o><mark>5, steaquäm</mark> veritas nobis <mark>palam</mark> illuxit <mark>,</mark> quid adhuc</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>umbras metuimus?</mark></td><td class=o><mark>&gt;, umbrasmetuimus ?</mark></td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>25</td><td>§ XXVIII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Expiatò</mark> itaque per sanguinem Christi <mark>peccatò,</mark> &amp;</td><td class=o><mark>Expiato</mark> itaque per sanguinem Christi <mark>peccato ,</mark> &amp;</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>extinctò</mark> reatu factum est, <mark>ut</mark> peccatum, quod, quan-</td><td class=o><mark>extincto</mark> reatu factum est <mark>, uc</mark> peccatum <mark>,</mark> quod <mark>,</mark> quan-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>quam remissum ijs, qui dati <mark>sunt</mark> Christo, <mark>tamen, an-</mark></td><td class=o>quam remissum ijs <mark>,</mark> qui dati <mark>fune</mark> Christo <mark>, tamen,an¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>tequam <mark>reipsà</mark> expiatum esset, <mark>exiterat hactenùs</mark> in</td><td class=o>tequam <mark>reipsä</mark> expiatum esset <mark>, extiterat hactenus</mark> in</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>30</td><td>mundo, jam actu &amp; <mark>reipsà</mark> expiatum sit ac deletum,</td><td class=o>mundo <mark>,</mark> jam actu &amp; <mark>reipsä</mark> expiatum fit ac deletum <mark>,</mark></td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=18' target=_blank>scan 18</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>etenim Christus peccatum totius <mark>terræ</mark> tollebat <mark>unô</mark> die.</td><td class=o>etenim Christus peccatum totius <mark>terra</mark> tollebat <mark>uno</mark> die«</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td>ita quidem, ut Deus non amplius illius se</td><td class=o><mark>9.</mark> ita quidem <mark>,</mark> ut Deus non amplius illius se</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>recordaturum <mark>promiserit</mark> fidelibus N. T. <mark>Esa.</mark> 43: 25.</td><td class=o>recordaturum fidelibus N <mark>«</mark> T . <mark>Esat</mark> 43: <mark>r/ .</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>4</td><td>nunc per Christum annuntiatur <mark>peccatorum</mark> remissio,</td><td class=o>nunc per Christum annuntiatur remissio <mark>,</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>5</td><td>&amp; ab omnibus, <mark>à</mark> quibus non poterat quis justificari <mark>in</mark></td><td class=o>&amp; ab omnibus <mark>, ä</mark> quibus non poterat quis justificari <mark>ia</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>Lege Mosis. <mark>Act.</mark> 13: 38. <mark>39. nuncque is</mark> qui mactat bovem,</td><td class=o>Lege Mosis. <mark>Aci.</mark> 13: <mark>3s.</mark> ,39. <mark>nuncqueis</mark> qui mactat bovem <mark>,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td>est ut qui percutit virum sacrificans ovem, <mark>ut</mark> qui de-</td><td class=o>est ut qui percutit virum sacrificans ovem <mark>* uc</mark> qui de-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>cervicat</mark> canem, Esa. 66: <mark>2.</mark></td><td class=o><mark>cervicac</mark> canem <mark>.</mark> Esa. 66:2&gt;</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>§</mark> XXIX.</td><td class=o><mark>Z</mark> XXIX.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Quæ</mark> ipsa ratio est, quare cum excisione <mark>Messiæ</mark></td><td class=o><mark>Qua;</mark> ipsa ratio est <mark>,</mark> quare cum excisione <mark>Messi®</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>abolitio Sacerdotij Levitici &amp; Sacrificiorum Legalium</td><td class=o>abolitio Sacerdotij Levitici &amp; Sacrificiorum Legalium</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>conjungatur.</mark> Sic enim Daniel infit: <mark>Et</mark> post septima-</td><td class=o>Sic enim Daniel insit <mark>t Lt</mark> post septima¬</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>13</td><td>nas illas <mark>LXII. excindetur Unctus,</mark> id est, Christus,</td><td class=o>nas illas <mark>LXlI . exscindetur &gt;</mark> id est <mark>,</mark> Christus <mark>,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>14</td><td>qui ad id venit, ut is Unctus unctione <mark>suâ etiam</mark> inun-</td><td class=o>qui ad id venit <mark>,</mark> ut is Unctus unctione <mark>suaetiam</mark> inun¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>gat Sanctum Sanctorum: &amp; non erit ei quicquam. Cor-</td><td class=o>gat Sanctum Sanctorum <mark>t</mark> &amp; non erit ei quicquam. Cor¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>16</td><td>roborabit vero fœdus multis <mark>septimanâ unâ,</mark> &amp; in me-</td><td class=o>roborabit vero foedus multis <mark>septimana una ,</mark> &amp; in me¬</td><td class=s>95%</td></tr>
+<tr class=afwijkend><td class=n>17</td><td><mark>dio septimanæ [?]ישבית זבח ומנחה</mark> Dan. <mark>9: 16. Sermonem</mark></td><td class=o><mark>Sermonem dioseptiman ® j—vi3Di na ? jvaun.</mark> Dan <mark>.ß\</mark></td><td class=s>44%</td></tr>
+<tr class=goed><td class=n>18</td><td>hic esse de temporibus <mark>Messiæ,</mark> nemo non videt, qui</td><td class=o>hic esse de temporibus <mark>Messi ® ,</mark> nemo non videt <mark>,</mark> qui</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>&amp; v. 25. vocatur <mark>[?]משיח הנגיד</mark> per excellentiam <mark>talis, si-</mark></td><td class=o>&amp; v. 25. vocatur <mark>-pjjn nnpD</mark> Per excellentiam</td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>cut &amp; [?]מחוץ Jes. 33: 22.</mark> Ei autem <mark>excisio</mark> tribuitur, <mark>quòd</mark></td><td class=o>Ei autem <mark>exciso</mark> tribuitur <mark>, quod</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>21</td><td>sacrificium &amp; munus sit aboliturus.</td><td class=o>sacrificium &amp; munus sit aboliturus <mark>»</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>§ XXX.</td><td class=o>§ XXX.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>Et revera id fecit <mark>tùm</mark> de Jure, <mark>tùm de facto. De</mark></td><td class=o>Et revera id fecit <mark>tum</mark> de Jure</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>24</td><td>Jure per introductionem <mark>Novi Fœderis. Sicut enim</mark></td><td class=o>Jure per introductionem <mark>fuic olim initiatum</mark></td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>sanguine victimarum <mark>brutarum olim initiatum fuit</mark></td><td class=o>sanguine victimarum</td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>V. T.</mark> sic &amp; in sanguine Christi Novum <mark>Test.</mark> ratifica-</td><td class=o><mark>V,T »</mark> sic &amp; in sanguine Christi Novum <mark>Lest .</mark> ratifica <mark>-</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>tum est, Testamentum</mark> enim in mortuis ratum fit san-</td><td class=o>enim in mortuis ratum fit San¬</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>28</td><td>guine itaque Christi <mark>fusô</mark> nullus amplius <mark>usus esse po-</mark></td><td class=o>guine itaque Christi <mark>fuso</mark> nullus amplius</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>29</td><td>tuit victimarum <mark>Legalium,</mark> quod enim non amplius</td><td class=o>tuit victimarum <mark>»</mark> quod enim non amplius</td><td class=s>89%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=19' target=_blank>scan 19</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>illum</mark> usum præstare potest, propter quem <mark>institutum</mark></td><td class=o><mark>ilium</mark> usum praestare potest <mark>,</mark> propter quem <mark>institutam</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>est, id</mark> aboleri necesse habet. Atqui sacrificia Legalia,</td><td class=o><mark>est,id</mark> aboleri necesse habet <mark>.</mark> Atqui sacrificia Legalia,</td><td class=s>100%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>wreveivriov fide¬</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=afwijkend><td class=n>3</td><td><mark>quæ</mark> sub <mark>V.T.</mark> fuerunt <mark>Chirographum ὑπεναντίον[?] fide-</mark></td><td class=o><mark>qua?</mark> sub <mark>V. T .</mark> fuerunt</td><td class=s>53%</td></tr>
+<tr class=goed><td class=n>4</td><td>libus post susum sanguinem <mark>N.T.</mark> non amplius habe-</td><td class=o>libus post fusum sanguinem <mark>N. T .</mark> non amplius habe¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>re potuerunt</mark> usum Chirographi. <mark>Ergò</mark> aboleri debe-</td><td class=o>usum Chirographi <mark>. Ergo</mark> aboleri debe¬</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>6</td><td>bant.</td><td class=o>bant <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>§ <mark>XXXI.</mark></td><td class=o>§ <mark>XXXL</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>8</td><td>De facto autem abrogavit sacrificium &amp; munus,</td><td class=o>De facto autem abrogavit sacrificium &amp; munus,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>quando Hierosolyma</mark> Urbs magni Regis Olympi, &amp;</td><td class=o>Urbs magni Regis Olympi <mark>,</mark> &amp;</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>10</td><td>templum, in quo Deus habebat focum suum, fuerunt</td><td class=o>templum <mark>,</mark> in quo Deus habebat focum suum <mark>,</mark> fuerunt</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>eversa ac devastata, id quod itidem innuit Daniel 1.[?]</td><td class=o>eversa ac devastata <mark>,</mark> id quod itidem innuit Daniel 1.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>nobis cit.</td><td class=o>nobis cit*</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>§ <mark>XXXII.</mark></td><td class=o>§ <mark>XXX».</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Cum</mark> sacrificio autem &amp; munere totus cultus ce-</td><td class=o><mark>Gum</mark> sacrificio autem &amp; munere totus cultus ce-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>remonialis sublatus <mark>intelligi</mark> debet; <mark>tùm,</mark> quia sacrifi-</td><td class=o>remonialis sublatus <mark>incelligi</mark> debet <mark>; tam ,</mark> quia sacrifi¬</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>cium præcipuam <mark>cultûs</mark> Legalis <mark>partem constituebat,</mark></td><td class=o>cium praecipuam <mark>cultus</mark> Legalis</td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>tùm etiam, quia eandem</mark> ob rationem totum <mark>illud</mark></td><td class=o><mark>illud</mark> ob rationem totum</td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Choragium Leviticum</mark> sub nomine Sacrificij venit. Sic</td><td class=o>sub nomine Sacrificij venit .Sic</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>enim Hoseas Cap. 6:6. Benignitate <mark>(חסד habet Textus</mark></td><td class=o>enim Hoseas Cap, 6: <mark>6.</mark> Benignitate <mark>(</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>20</td><td>Hebræus, cui respondet vox <mark>ὀσιότης</mark> in <mark>N.T.)</mark> delector</td><td class=o>Hebraeus <mark>,</mark> cui respondet vox <mark>cWt »;</mark> in <mark>N. T . )</mark> delector</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>&amp; non sacrificio. Sicut enim per <mark>חסד</mark> seu <mark>ὀσιότητα</mark> to-</td><td class=o>&amp; non sacrificio <mark>.</mark> Sicut enim per <mark>-,on</mark> seu <mark>omirnra</mark> to¬</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>22</td><td>tus cultus internus significatur, sic, ut justa sit oppo-</td><td class=o>tus cultus internus significatur <mark>,</mark> sic <mark>,</mark> ut justa sit oppo¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>sitio, per <mark>זבח</mark> totum cultum <mark>ceremonialem designari</mark></td><td class=o>sitio <mark>,</mark> per <mark>nat</mark> totum cultum <mark>ceremoniaiem</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>necesse est:</mark> Quem in sensum <mark>Chaldæus</mark> ad h. <mark>l.</mark> ita <mark>παραφράζει[?]: ארי כעבדי חסדא רעוא</mark></td><td class=o>Quem in sensum <mark>Chald ^ us</mark> ad h <mark>. 1 .</mark> ita</td><td class=s>56%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>: QuT verba Latine sic hsbevtr</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>25</td><td>קדמי ממרבת ובעבדי[?] אוריתא דיי ממסקי עלון[?]: Quæ verba Latinè sic habent:</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>Quoniam</mark> in facientibus benignitatem <mark>plus delector</mark></td><td class=o>in facientibus benignitatem</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>quàm</mark> in altari, &amp; in servantibus Legem <mark>Jehovæ</mark> plus,</td><td class=o><mark>quäm</mark> in altari <mark>,</mark> &amp; in servantibus Legem <mark>Jehov ^</mark> plus,</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>quàm</mark> in offerentibus <mark>holocausta. Unde &amp; Rabbi</mark></td><td class=o><mark>quam</mark> in offerentibus</td><td class=s>60%</td></tr>
+<tr class=redelijk><td class=n>29</td><td>David Kimchi <mark>זבח</mark> explicat per <mark>עבודת בית המקדש[?].</mark></td><td class=o>David Kimchi <mark>rot</mark> explicat per <mark>tyipnn</mark></td><td class=s>64%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=20' target=_blank>scan 20</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>ministerium <mark>Dei in domo</mark> sanctuarij, <mark>&amp; subdit</mark></td><td class=o>ministerium sanctuarij <mark>, est.</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>ישועת חסד הוא העקר[?]</mark> ; facere benignitatem <mark>praecipuum est.</mark></td><td class=o><mark>npyn r^ rm non</mark> ; facere benignitatem <mark>pracipuum</mark></td><td class=s>65%</td></tr>
+<tr class=geen><td class=n>3</td><td>§ XXXIII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Optimè</mark> itaque ab Apostolis factum, <mark>quòd</mark></td><td class=o><mark>Optime</mark> itaque ab Apostolis factum</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Evangelium</mark> Gentilibus praedicantes noluerint <mark>illos subjice-</mark></td><td class=o><mark>gelium</mark> Gentilibus praedicantes noluerint</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>6</td><td>re elementis mundi, <mark>è contrà</mark> eos jusserunt <mark>stare</mark></td><td class=o>re elementis mundi <mark>, e contra</mark> eos jusserunt <mark>suam</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>in libertate,</mark> in quam Christus pet[?] mortem <mark>suam eos</mark></td><td class=o><mark>bertate ,</mark> in quam Christus pet mortem</td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>vindicaverat; probè quippè</mark> gnari, non <mark>novum</mark> impo-</td><td class=o><mark>dicaverat ; probe quippe</mark> gnari <mark>,</mark> non impo¬</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>nendum jugum</mark> fidelibus, sed excitandos <mark>illos</mark></td><td class=o>fidelibus <mark>,</mark> sed excitandos</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>esse ad</mark> suscipiendum jugum Christi.</td><td class=o>suscipiendum jugum Christi <mark>.</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>§ <mark>XXXIV.</mark></td><td class=o>§ <mark>XXXtV .</mark></td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>Pertinent non <mark>minus</mark> ad effecta &amp; <mark>fructus</mark></td><td class=o>Pertinent non <mark>mirius</mark> ad effecta &amp;</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>mortis</mark> Christi omnia reliqua N. T. bona, <mark>quae</mark></td><td class=o><mark>tis</mark> Christi omnia reliqua N <mark>.</mark> T <mark>.</mark> bona <mark>, quD</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>vulgò recensentur à</mark> Theologis, de quibus vid. Coccej. <mark>in</mark></td><td class=o><mark>censentur ä</mark> Theologis <mark>,</mark> de quibus vid <mark>.</mark> Coccej</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Doctr.</mark> de Foed. Cap. <mark>XII.</mark> Burmannus, Braunius, <mark>&amp;</mark></td><td class=o>de Foed. Cap. <mark>Xli .</mark> Burmannus <mark>,</mark> Braunius</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>quotquot</mark> ipsum sequuntur.</td><td class=o><mark>quot</mark> ipsum sequuntur <mark>.</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>17</td><td>§ XXXV.</td><td class=o>§ XXXV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>Nunc ad tertium disputationis <mark>nostrae caput</mark></td><td class=o>Nunc ad tertium disputationis <mark>nostras</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>pedem</mark> proferimus, ostensuri, quemnam <mark>mors Christi</mark></td><td class=o><mark>dem</mark> proferimus <mark>,</mark> ostensuri <mark>,</mark> quemnam <mark>, &amp;</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>effectum habuerit</mark> etiam in infidelibus, <mark>&amp; ijs,</mark></td><td class=o><mark>effectumhabuerit</mark> etiam in infidelibus</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>qui Evangelium vitae</mark> non contemperarunt <mark>fide, phrasi utor</mark></td><td class=o><mark>gelium vitL</mark> non contemperarunt</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Apostoli</mark> Heb. 4: 2.</td><td class=o><mark>postoli</mark> Heb. 4: 2.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td>§ XXXVI.</td><td class=o>§ XXXVI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>Huc referri debent judicia, <mark>quae Deus</mark></td><td class=o>Huc referri debent judicia <mark>,</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>immisit tùm Judaeis</mark> incredulis &amp; ad veritatem <mark>non attenden-</mark></td><td class=o><mark>tum Judasis</mark> incredulis &amp; ad veritatem</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>26</td><td>tibus, <mark>tùm</mark> etiam Gentibus, sicut enim Evangelium</td><td class=o>tibus <mark>, tum</mark> etiam Gentibus <mark>,</mark> sicut enim Evangelium</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>est</mark> potentia Dei ad salutem cuivis credenti. <mark>Rom.</mark> 1: <mark>16. ita</mark></td><td class=o>potentia Dei ad salutem cuivis credenti .</td><td class=s>88%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=21' target=_blank>scan 21</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>etiam justum fuit apud Deum severiori <mark>virgâ</mark> castiga-</td><td class=o>etiam justum fuit apud Deum severiori <mark>virga</mark> castiga¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>re, &amp; vindicare contemtum tantæ</mark> salutis in omnibus,</td><td class=o><mark>tant -e</mark> salutis in omnibus <mark>,</mark></td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>qui Christum</mark> non audiunt, nec verbo ejus adstipu-</td><td class=o>non audiunt <mark>,</mark> nec verbo ejus adstipu-</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>4</td><td>lantur.</td><td class=o>lantur <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>§ <mark>XXXVII.</mark></td><td class=o>§ <mark>XXXV».</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>6</td><td>Pœna autem <mark>inobedientiæ præsertim</mark> &amp; primario</td><td class=o>Poena autem <mark>inobedientiar pr$ sertim</mark> &amp; primario</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>obtigit Judæis.</mark> Etenim sic prædictum fuit non tan-</td><td class=o>Etenim sic praedictum suit non tan¬</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>tum eos non crediturôs,</mark> sed &amp; <mark>propterea</mark> etiam pœ-</td><td class=o><mark>obtigit Judasis. ,</mark> sed &amp; <mark>proptereä</mark> etiam poe¬</td><td class=s>68%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>tum eös non credituros</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>9</td><td>nas debitas daturos, vid. <mark>Deut.</mark> 29: <mark>20, 21,</mark> &amp; <mark>18: 19. ut &amp; ali-</mark></td><td class=o>nas debitas daturos <mark>,</mark> vid . <mark>Deut,2p; 2o,zit</mark> &amp; <mark>iS: is&gt;. uttkali¬</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>10</td><td>bi <mark>passim.</mark></td><td class=o>bi <mark>paflim .</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>11</td><td>§ XXXVIII.</td><td class=o>§ XXXVIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Judæos</mark> non obedituros jam olim Spiritu Dei actus</td><td class=o><mark>Judaios</mark> non obedituros jam olim Spiritu Dei actus</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>vir Dei Moses <mark>prævidérat. Deut.</mark> 31: 27, <mark>&amp;</mark> 32: <mark>15. Et mi-</mark></td><td class=o>vir Dei Moses <mark>praeviderat</mark> . <mark>Deut.3v.</mark> 17, <mark>Sci-r/j</mark> .</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>14</td><td>rum sane videri poterat, populum ita olim Deo dile-</td><td class=o>rum sane videri poterat <mark>,</mark> populum ita olim Deo dile¬</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>15</td><td>ctum, cui &amp; ἐπιςεύθησαν τα λόγια Θεοῦ. Rom. 3: 2, ita in</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>reprobum</mark> sensum datum esse, ut non potuerit agno-</td><td class=o>sensum datum esse <mark>,</mark> ut non potuerit agno¬</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>17</td><td>scere Christum salutem Israelis &amp; lucem Gentium, qui</td><td class=o>scere Christum salutem Israelis &amp; lucem Gentium <mark>,</mark> qui</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>tamen <mark>tàm clarè</mark> ipsis ob oculos depictus fuit <mark>à</mark> Pro-</td><td class=o>tamen <mark>tam clare</mark> ipsis ob oculos depictus fuit <mark>ä</mark> Pro¬</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>phetis. At non mirum! hærebant</mark> enim plerique in</td><td class=o><mark>! hasrebant</mark> enim plerique in</td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>cortice nucleum non</mark> sectantes; nimis <mark>adhærebant</mark></td><td class=o>sectantes <mark>;</mark> nimis <mark>adh ^rebant</mark></td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>21</td><td>templo &amp; altari. vid. Jer. 7: 22. in <mark>sanô planè</mark> amore de-</td><td class=o>templo &amp; altari <mark>,</mark> vid .Jer . 7 <mark>-. 22 .</mark> in <mark>fano plane</mark> amore de¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td>peribant carnalia sacra sua, justitiam suam ex ijs con-</td><td class=o>peribant carnalia sacra sua <mark>,</mark> justitiam suam ex ijs con¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>stabilire omni nisu satagentes, sine Legis insuper ha-</td><td class=o>stabilire omni nisu satagentes <mark>,</mark> fine Legis insuper ha¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>bitô,</mark> ut patet ex <mark>Rom. 10: 1.</mark></td><td class=o><mark>bito ,</mark> ut patet ex</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>25</td><td>§ XXXIX.</td><td class=o>§ XXXIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Præstites</mark> quoque templi prævidebant <mark>authorita-</mark></td><td class=o><mark>Prasstites</mark> quoque templi praevidebant</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>27</td><td>tem suam collapsuram, si Christum docentem audiret</td><td class=o>tem suam collapsuram <mark>,</mark> si Christum docentem audiret</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>populus, quare rumpere <mark>funes ejus animum induce-</mark></td><td class=o>populus <mark>,</mark> quare rumpere</td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>29</td><td>bant. <mark>Psal.</mark> 2: 2. Christum etiam Filium Dei in potentia</td><td class=o>bant . <mark>?sal</mark> %2; <mark>z.</mark> Christum etiam Filium Dei in potentia</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=22' target=_blank>scan 22</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>agnoscere non poterant somniantes, <mark>Messiam terrestre</mark></td><td class=o>agnoscere non poterant somniantes</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>2</td><td>regnum instar <mark>illius</mark> Salomonis erecturum, <mark>Judæosq;</mark></td><td class=o>regnum instar <mark>iilius</mark> Salomonis erecturum <mark>- Judsosq</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td>liberaturum <mark>à</mark> jugo Gentilium <mark>præsumentes: Christum</mark></td><td class=o>liberaturum <mark>ä</mark> jugo Gentilium <mark>priesumentes</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>autem ut servum obambulantem <mark>videntes scandal</mark></td><td class=o>autem ut servum obambulantem</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>zati [?]</mark> sunt <mark>externâ</mark> ejus specie, <mark>&amp;</mark> abscondebant faciem</td><td class=o>sunt <mark>externa</mark> ejus specie <mark>- Lc</mark> abscondebant faciem</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>suam</mark> ab eo.</td><td class=o>ab eo.</td><td class=s>67%</td></tr>
+<tr><td class=n>7</td><td>§ XL.</td><td class=o></td><td class=s></td></tr>
+<tr class=geen><td class=n>8</td><td>Ast verò! Est &amp; hîc [illegible, ~8 letters] abscon-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>9</td><td>dit &amp; Deus faciem suam ab illis. Deut. 32:12. <mark>Quadra-</mark></td><td class=o>dit &amp; Deus faciem suam ab illis, Deut. 32 <mark>-. 12..</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>10</td><td>ginta enim præter propter <mark>pòst</mark> annis immane perfi-</td><td class=o>ginta enim praeter propter <mark>post</mark> annis immane perfi¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>diæ</mark> scelus in <mark>suî</mark> rejectione, per Gentes dispersione,</td><td class=o><mark>dis</mark> scelus in <mark>fui</mark> rejectione <mark>,</mark> per Gentes dispersione</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>12</td><td>multorum occidione, sacrarij &amp; urbis vastatione <mark>in-</mark></td><td class=o>multorum occidione <mark>,</mark> sacrarij &amp; urbis vastatione</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>fœlices</mark> luebant, sanguinem etenim <mark>innoxium sitien-</mark></td><td class=o><mark>felices</mark> luebant <mark>,</mark> sanguinem etenim</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>14</td><td>tes, eumque instar <mark>aquæ</mark> effundentes sic per <mark>ἀποτομίαν</mark></td><td class=o>tes <mark>,</mark> eumque instar <mark>aqus</mark> effundentes sic per <mark>« 75270^.1-2!-</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>[?]</mark> percutere jure merito decuit Ultricem <mark>justitiam</mark></td><td class=o>percutere jure merito decuit Ultricem</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>divinam, hâc</mark> ratione simul <mark>impletâ</mark> ipsorum <mark>insanâ</mark></td><td class=o><mark>nam &gt; hac</mark> ratione simul <mark>impleta</mark> ipsorum <mark>insana</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>petitione:</mark> sanguis ejus super nos &amp; filios nostros.</td><td class=o><mark>tione :</mark> sanguis ejus super nos &amp; filios nostros <mark>,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td>§ XLI.</td><td class=o>§ XLI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Talia ijs fata superventura non <mark>modò</mark> propheti-</td><td class=o>Talia ijs fata superventura non <mark>modo</mark> propheti¬</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>ca ab olim cecinerunt <mark>Oracula: Ex miraculis mortem</mark></td><td class=o>ca ab olim cecinerunt</td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>21</td><td>Christi secutis vel etiam comitantibus eadem haud</td><td class=o>Christi secutis vel etiam comitantibus eadem haud</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>obscurè</mark> colligere potuissent; <mark>velum quippe in morte</mark></td><td class=o><mark>scure</mark> colligere potuissent</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>23</td><td>Christi ruptum cultum ceremonialem in sacrificio</td><td class=o>Christi ruptum cultum ceremonialem in sacrificio</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>vero,</mark> tollente peccatum totius <mark>terræ unicò die, aboli-</mark></td><td class=o><mark>ro ,</mark> tollente peccatum totius <mark>terrs</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>tum, omnemque <mark>distinctionem Judæos inter &amp;</mark></td><td class=o>tum <mark>,</mark> omnemque <mark>Judsos</mark></td><td class=s>58%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Gentes</mark> sublatam <mark>mirâ</mark> claritate ostendebat, perque velum,</td><td class=o><mark>tes</mark> sublatam <mark>mira</mark> claritate ostendebat <mark>,</mark> perque velum</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>27</td><td>id est, carnem Christi initiatam nobis esse viam vivam</td><td class=o>id est <mark>,</mark> carnem Christi initiatam nobis esse viam vivam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>&amp; recentem. Heb. 10:19, 20.</td><td class=o>&amp; recentem <mark>.</mark> Heb, 10: <mark>ip,</mark> 20.</td><td class=s>93%</td></tr>
+<tr class=geen><td class=n>29</td><td>§ XLII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>30</td><td>Magna vis est veritatis, quam &amp; homines <mark>sæpè</mark></td><td class=o>Magna vis est veritatis <mark>,</mark> quam &amp; homines</td><td class=s>93%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=23' target=_blank>scan 23</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>mendaces non</mark> celare, sed plenis labris <mark>ebuccinare</mark> co-</td><td class=o>&#x27;celare <mark>,</mark> sed plenis labris <mark>ebuccinarc</mark> co¬</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>guntur inviti. Memorant</mark> etenim <mark>Judæi,</mark> XL. ante</td><td class=o><mark>mendaces non</mark> etenim <mark>Judtei ,</mark> XL <mark>.</mark> ante</td><td class=s>63%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>excidium Templi annis tria <mark>præsertim mirabilia Hie-</mark></td><td class=o>excidium Templi annis tria <mark>prtefertim</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>4</td><td>rosolymis contigisse, <mark>quæ,</mark> quamvis <mark>incertæ</mark> fidei, Ju-</td><td class=o>rosolymis contigisse <mark>, qu$ ,</mark> quamvis <mark>incertte</mark> fidei <mark>.</mark> Ju-</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>dæis</mark> tamen redarguendis <mark>apta nata sunt.</mark></td><td class=o><mark>dteis</mark> tamen redarguendis</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>1. Portam Orientalem <mark>(quæ vulgò Nicanorū[?]</mark></td><td class=o><mark>i</mark> . Portam Orientalem</td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>7</td><td>vocatur) per quam ex atrio mulierum in atrium Israe-</td><td class=o>vocatur <mark>)</mark> per quam ex atrio mulierum in atrium Israe-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>litarum</mark> aditus patebat per XV. gradus <mark>semiorbicula-</mark></td><td class=o><mark>1irarum</mark> aditus patebat per XV <mark>.</mark> gradus <mark>fenoiorbicula-</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td>res, <mark>quæ</mark> vix aperiri poterat <mark>à</mark> XX. viris, cum validis-</td><td class=o>res <mark>. quX</mark> vix aperiri poterat <mark>a</mark> XX <mark>.</mark> viris <mark>,</mark> cum validis¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td>simis &amp; tutissimis vectibus clausa <mark>&amp;</mark> oppessulata esset,</td><td class=o>simis &amp; tutissimis vectibus clausa <mark>Bc</mark> oppessulata esset,</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>noctu sponte aperiri conspectam <mark>esse. Ex quo, qui</mark></td><td class=o>noctu sponte aperiri conspectam</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>intimius rem penetrabant,</mark> ac solidioris erant judicij,</td><td class=o><mark>,</mark> ac solidioris erant judicij,</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>lapsum &amp;</mark> ruinam splendoris <mark>Templi portendi suspi-</mark></td><td class=o><mark>lapsuro Bc</mark> ruinam splendoris</td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>cabantur; Templumque</mark> illud <mark>à</mark> Gentibus conculcan-</td><td class=o>illud <mark>ä</mark> Gentibus conculcan¬</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>15</td><td>dum esse.</td><td class=o>dum esse,</td><td class=s>100%</td></tr>
+<tr class=afwijkend><td class=n>16</td><td><mark>2. Synedrium</mark> magnum <mark>ex Conclavi [illegible, ~5 letters] mi-</mark></td><td class=o><mark>mi¬ ex Conclavinm</mark> magnum</td><td class=s>41%</td></tr>
+<tr class=goed><td class=n>17</td><td>grasse, quod erat locus ordinarius magnifici hujus con-</td><td class=o>grasse <mark>.</mark> quod erat locus ordinarius magnifici hujus con¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>sessus LXXI. virorum.</mark> Id quod haud <mark>dubiè</mark> præsagie-</td><td class=o><mark>,</mark> id quod haud <mark>dubie</mark> praesagie¬</td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>bat futuram horum <mark>[?] &amp; Θεῶν λεγομένων aboli-</mark></td><td class=o>bat futuram horum</td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>20</td><td>tionem, quos per mortem suam exuisse dicitur Apo-</td><td class=o>tionem <mark>,</mark> quos per mortem suam exuisse dicitur Apo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>stolo Christus. <mark>Col.</mark> 2:15.</td><td class=o>stolo Christus . <mark>Coi. 2: 1s.</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>3. Lanam purpuream <mark>capiti Hirci emissitij</mark></td><td class=o><mark>3</mark> . Lanam purpuream</td><td class=s>58%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>impositam non dealbatam <mark>fuisse, sed rubram perman-</mark></td><td class=o>impositam non dealbatam</td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>sisse, Deô enormem</mark> ipsorum ob Dominum <mark>gloriæ</mark></td><td class=o><mark>gloriae</mark> ipsorum ob Dominum</td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>crucifixum non expiandum <mark>reatum haud obscurè si-</mark></td><td class=o>crucifixum non expiandum</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>gnificante.</mark></td><td class=o><mark>gnificant *.</mark></td><td class=s>95%</td></tr>
+<tr class=geen><td class=n>27</td><td>§ XLIII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Hæc</mark> omnia <mark>sublestæ[?] quamvis</mark> sint fidei, <mark>&amp; à</mark> qui-</td><td class=o><mark>H$ c</mark> omnia <mark>sublesta quam vis</mark> sint sidei <mark>, Bc a</mark> qui¬</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>29</td><td>busdam anilibus Judæorum, <mark>in quibus excogitandis</mark></td><td class=o>busdam anilibus Judaeorum</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>30</td><td>Apellæ <mark>recuditi</mark> aliis fere Gentibus palmam <mark>præripiunt,</mark></td><td class=o>Apellae <mark>recutiti</mark> aliis fere Gentibus palmam <mark>praeripiunc ,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>31</td><td>fabulis <mark>accensentur, sunt</mark> tamen testimonia, <mark>quæ con-</mark></td><td class=o>fabulis <mark>accenseantur , suat</mark> tamen testimonia</td><td class=s>88%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=24' target=_blank>scan 24</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>tra <mark>semet ipsos</mark> ferunt circa mortem Christi, <mark>quæ</mark> XL.</td><td class=o>tra <mark>femetipsos</mark> ferunt circa mortem Christi <mark>* qua?</mark> XL <mark>.</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>2</td><td>circiter annis ante excidium Urbis &amp; Templi contigit.</td><td class=o>circiter annis ante excidium Urbis &amp; Templi contigit <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>Videfis de <mark>his</mark> plura differentem Cl. Ligtfort, in De-</td><td class=o>Videsis de <mark>bis</mark> plura disserentem Cl. Ligtfort <mark>,</mark> in De-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>script.</mark> Templi Hierof. pag. m. 604.</td><td class=o><mark>scripc,</mark> Templi Hieros <mark>.</mark> pag. m . <mark>604 .</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>5</td><td>§ XLIV.</td><td class=o>§ XLIV</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Itaque <mark>Judæi</mark> semel ob incredulitatem <mark>rejecti &amp;</mark></td><td class=o>Itaque <mark>Jud ®i</mark> semel ob incredulitatem</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>7</td><td>ab <mark>oleâ</mark> excisi altero jam <mark>à</mark> Christo nato millenario <mark>la-</mark></td><td class=o>ab <mark>olea</mark> excisi altero jam <mark>ä</mark> Christo nato millenario</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>8</td><td>bente sedent sine Rege, principe, <mark>Ephod-Hof.</mark> 3: 4.</td><td class=o>bente sedent sine Rege <mark>,</mark> principe <mark>, Ephod - Hos.</mark> 3: 4«</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>signum quasi <mark>kaini</mark> in facie gestantes, <mark>perfidiæ</mark> in fra-</td><td class=o>signum quasi <mark>xaini</mark> in facie gestantes <mark>, perfidia ?</mark> in fra¬</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>tre ipsorum secundum carnem <mark>commissæ indicium;</mark></td><td class=o>tre ipsorum secundum carnem</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>verbis utor Cl. <mark>Spanhemij</mark> in Elencho <mark>Controv. satis</mark></td><td class=o>verbis utor Cl. <mark>Spanhenoij</mark> in Elencho</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>12</td><td>pœnarum misera illa natio Numinis <mark>justitiæ</mark> dat, <mark>quæ</mark></td><td class=o>poenarum misera illa natio Numinis <mark>justitis</mark> dat <mark>, qua;</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>post tot millena suorum millia trucidata, post terram</td><td class=o>post tot millena suorum millia trucidata <mark>,</mark> post terram</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>suam anathemate</mark> percussam, tot jam secula cœli so-</td><td class=o>percussam <mark>,</mark> tot jam secula coeli so¬</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>15</td><td>lique sui extorris incertis sedibus vagatur, neque Deo</td><td class=o>lique sui extorris incertis sedibus vagatur <mark>,</mark> neque Deo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>acceptabilis &amp; vilis hominibus, incumbentem <mark>sibi iram</mark></td><td class=o>acceptabilis &amp; vilis hominibus <mark>,</mark> incumbentem</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>17</td><td>ad finem usque portatura. 1. <mark>Theff.</mark> 2: 15. <mark>16.</mark> donec pleni-</td><td class=o>ad finem usque portatura , <mark>i. Thefsv. i</mark> ^ . <mark>iff.</mark> donec pleni¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>18</td><td>tudine Gentium intromissa, &amp; ipsa tandem salutis per</td><td class=o>tudine Gentium intromissa <mark>,</mark> &amp; ipsa tandem salutis per</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Jesum compos fiat. Rom. 11: 25. 26. Hos. <mark>3: 5.</mark></td><td class=o>Jesum compos fiat. Rom. // : 25. <mark>26.</mark> Hos. <mark>y</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td>§ XLV.</td><td class=o>§ XLV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>At non minus ira Dei manebit Gentes <mark>quàm</mark></td><td class=o>At non minus ira Dei manebit Gentes</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Judæos. Tam enim, (inquit</mark> Clar. <mark>Gulichius Theol.</mark> Proph. „</td><td class=o><mark>Juda?os. Tamenim&gt;(inquit</mark> Clar <mark>.Guiichius Theob</mark> Proph .</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>Part. <mark>I,</mark> Per. VI, Art. <mark>XIX,</mark> § 93.) mortuus <mark>est Chri-</mark></td><td class=o><mark>»</mark> Part. <mark>1,</mark> Per. VI, Art <mark>. XlX , § 9;</mark> . ) mortuus</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>24</td><td>stus cum intentione puniendi hostes suos, omnesq; „</td><td class=o><mark>„</mark> stus cum intentione puniendi hostes suos <mark>,</mark> omnesq ;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>adeò</mark> eos, qui tantam salutem <mark>erant negleCturi, quàm</mark></td><td class=o><mark>„ adeo</mark> eos <mark>,</mark> qui tantam salutem <mark>erantneglecturi,quam</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>salvandi oves <mark>suas.</mark> Utrumque <mark>docetur Esa. 63 3. —</mark></td><td class=o>salvandi oves <mark>suqs.</mark> Utrumque</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>6.</mark> De <mark>Judæis</mark> id jam ostensum satis superque <mark>superiùs</mark> fuit.</td><td class=o>De <mark>Juda?is</mark> id jam ostensum satis superque <mark>superius</mark> fuit.</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>Gentium veritatem <mark>rejicientium eadem sors est. Rom.</mark></td><td class=o>Gentium veritatem <mark>rejiciendum</mark></td><td class=s>74%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>i &#x27; iS. Data? etenim erant</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>1: 18. Datæ etenim erant</mark> Christo Gentes non <mark>tantùm</mark></td><td class=o>Christo Gentes non <mark>tantum</mark></td><td class=s>70%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08083_Wyss_Disputatio_theologica_de_effectis_et_consequentibus_mortis_C_1696.pdf#page=25' target=_blank>scan 25</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>ut hæreditas possidendæ[?],</mark> sed etiam <mark>confringendæ</mark> in-</td><td class=o><mark>hereditas possidenda ,</mark> sed etiam <mark>confringendas</mark> in¬</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>star vasis figuli. Psal. 2: 8. Ideò</mark> &amp; alibi <mark>dicit</mark> Servator</td><td class=o><mark>Ideo</mark> &amp; alibi <mark>dicic</mark> Servator</td><td class=s>66%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>noster, Resurgam &amp;</mark> rependam <mark>illis.</mark> Psal. 41: 11.</td><td class=o><mark>&amp;c</mark> rependam <mark>itlü.</mark> Pfal, 4/: //.</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>4</td><td>§ <mark>XLVI.</mark></td><td class=o>§ <mark>XL VI,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Deus <mark>autem,</mark> nocentem quamvis non dimittat,</td><td class=o>Deus <mark>autism ,</mark> nocentem quamvis non dimittat,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>impunitum, per gratiam tamen suam omnes &amp; <mark>Gentes</mark></td><td class=o>impunitum <mark>,</mark> per gratiam tamen suam omnes &amp; <mark>Gen¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>&amp; Judæos</mark> colliget in sinum suum, <mark>tuncque omnia</mark></td><td class=o><mark>Lc Judasos</mark> colliget in sinum suum, <mark>tuncqueomnia</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>8</td><td>regna erunt Dei &amp; Christi ipsius. Apoc. 11. &amp; Jehova</td><td class=o>regna erunt Dei &amp; Christi ipsius. Apoc. //. &amp; Jehova</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>erit unus, <mark>ac nomen</mark> ejus unum. <mark>Zach.</mark> 14: 9. <mark>quæ fœ-</mark></td><td class=o>erit unus, <mark>acnomen</mark> ejus unum.^ ^ ./4 <mark>? p. qurx fce-</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>10</td><td>licia tunc fideles manebunt tempora, hic</td><td class=o>licia tunc fideles manebunt tempora <mark>,</mark> hic</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>disquirere nostri non est instituti.</td><td class=o>disquirere nostri non est instituti.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>Veni <mark>citò,</mark> Domine Jesu!</td><td class=o>Veni <mark>cito ,</mark> Domine Jesu <mark>!</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>13</td><td>Amen!</td><td class=o>Amen <mark>J</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>14</td><td>FINIS.</td><td class=o>FINIS</td><td class=s>100%</td></tr>
+</table></section>
