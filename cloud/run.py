@@ -15,7 +15,8 @@ one another into out/<work>/, all with Haiku on the subscription (claude -p):
 Then it deletes the PDF, and commits and pushes out/<work>/ to the branch results-<shard> (also after step 1,
 so a stop loses little). A step that fails is logged in out/<work>/<step>.log; the next steps still run. A work whose out/<work>/book.json is already there is skipped,
 so a stopped run just starts again. Stops when the subscription's usage limit is reached.
-At its start it merges origin/main into results-<shard>, so the code of backend/ is main's, not that of the day
+Two sessions may share a shard, the second with --reverse: each takes the other's pushes before every work, so
+they meet in the middle. At its start it merges origin/main into results-<shard>, so the code of backend/ is main's, not that of the day
 the branch began.
 """
 import argparse, os, subprocess, sys, time, urllib.request
@@ -67,6 +68,8 @@ def main() -> None:
     ap.add_argument("--base", default=DEFAULT_BASE, help="URL of the folder with the PDFs")
     ap.add_argument("--limit", type=int, default=0, help="stop after this many works (0: all)")
     ap.add_argument("--no-translate", action="store_true", help="skip step 5 (the English translation)")
+    ap.add_argument("--reverse", action="store_true",
+                    help="the shard's works from the bottom up: a second session on the same shard, meeting the first")
     a = ap.parse_args()
     done_files = DONE[:-1] if a.no_translate else DONE
     if not a.base:
@@ -82,13 +85,17 @@ def main() -> None:
     if sh("git", "merge", "-q", "--no-edit", "origin/main", check=False).returncode != 0:
         sh("git", "merge", "--abort", check=False)
         print("could not take origin/main into the branch; running the branch's own code", flush=True)
-    works =[l.split("\t")[0] for l in (ROOT / "works.tsv").read_text().splitlines() if l.strip()]
+    works = [l.split("\t")[0] for l in (ROOT / "works.tsv").read_text().splitlines() if l.strip()]
     mine = [w for i, w in enumerate(works) if i % a.of == a.shard]
+    if a.reverse:
+        mine.reverse()
     PDFS.mkdir(parents=True, exist_ok=True)
     env = {**os.environ, "PRDL_DATA": str(OUT), "PYTHONIOENCODING": "utf-8"}
     env.pop("ANTHROPIC_API_KEY", None)          # the subscription, never the API
     done = 0
     for w in mine:
+        # another session on this shard (--reverse) may have done it meanwhile: take its pushes first
+        sh("git", "pull", "-q", "--rebase", "origin", branch, check=False)
         if all((OUT / w / f).exists() for f in done_files):
             continue
         pdf = PDFS / f"{w}.pdf"
