@@ -21,6 +21,10 @@ It stops by itself when the subscription's usage limit is reached; report how ma
 Check first with `--limit 1` that a work comes through (book.json in out/<work>/, pages ok in its transcribe.log).
 More shards (`--shard i --of N`) or more `--workers` only while pages stay ok and nothing hits a rate limit.
 
+A second session on shards that already run (owner, 1-12: more of the weekly credit): the same `--shard i --of N`
+with `--reverse`. It works each shard from the bottom up and pushes to the same `results-<shard>`; before every work
+it takes the other session's pushes, so the two meet in the middle and stop there.
+
 ## OCR layers (a second, separate job)
 
 `cloud/ocr.py` makes Tesseract OCR layers (no model, no credit) for the works of `ocr_works.tsv`: invisible text
