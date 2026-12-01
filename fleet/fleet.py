@@ -4,6 +4,7 @@
   python3 fleet/fleet.py start --of 50 --shards 10-19   # start the shards that are not running
   python3 fleet/fleet.py watch --of 50 --shards 10-19   # every 5 min: weekly usage; at TARGET stop all and push partials
   python3 fleet/fleet.py stop  --of 50 --shards 10-19
+  python3 fleet/fleet.py todo                           # the works not yet complete on any results-* branch: todo.tsv
 
 Why: run.py checks out its own branch results-<shard>, so each shard gets its own git worktree (~/shards/s<i>).
 The new backend/ (DigitalRivet dev 913b287) does not import under Python 3.13 (pdf_source.py: the method Book.parts
@@ -191,6 +192,43 @@ def watch(shards, of, minutes):
         time.sleep(300)
 
 
+def todo(of):
+    """The works of works.tsv not yet complete on any results-* branch: shard (of `of`), pages, state."""
+    heads = [l.split("refs/heads/")[1] for l in git("ls-remote", "--heads", "origin").stdout.splitlines()]
+    results = [h for h in heads if h.startswith("results-")]
+    git("fetch", "-q", "origin", *results)
+    files, failed = {}, {}
+    for h in results:
+        for p in git("ls-tree", "-r", "-l", f"origin/{h}", "out/").stdout.splitlines():
+            meta, path = p.split("\t", 1)
+            parts = path.split("/")
+            if len(parts) == 3:
+                files.setdefault(parts[1], set()).add(parts[2])
+                if parts[2] == "failed.txt" and int(meta.split()[3]) > 0:
+                    failed[parts[1]] = h
+    rows = [l.split("\t") for l in (REPO / "works.tsv").read_text().splitlines() if l.strip()]
+    out = ["work\tshard\tpages\tstate"]
+    counts = {}
+    for k, (w, pages, *_) in enumerate(rows):
+        fs = files.get(w, set())
+        if all(n in fs for n in NEED):
+            state = "done, with failed pages" if w in failed else "done"
+        elif "book.json" in fs:
+            state = "transcribed, later steps missing"
+        elif fs:
+            state = "started (no book.json)"
+        else:
+            state = "not started"
+        counts[state] = counts.get(state, 0) + 1
+        if state != "done":
+            out.append(f"{w}\t{k % of}\t{pages}\t{state}")
+    f = REPO / "todo.tsv"
+    f.write_text("\n".join(out) + "\n")
+    for state, n in sorted(counts.items()):
+        print(f"{n:5d}  {state}")
+    print(f"list: {f}")
+
+
 def parse_range(s):
     a, _, b = s.partition("-")
     return list(range(int(a), int(b or a) + 1))
@@ -198,13 +236,15 @@ def parse_range(s):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["setup", "start", "watch", "stop"])
-    ap.add_argument("--of", type=int, required=True)
-    ap.add_argument("--shards", required=True, help="e.g. 10-19")
+    ap.add_argument("cmd", choices=["setup", "start", "watch", "stop", "todo"])
+    ap.add_argument("--of", type=int, default=50)
+    ap.add_argument("--shards", default="0-49", help="e.g. 10-19")
     ap.add_argument("--minutes", type=float, default=110)
     a = ap.parse_args()
     sh = parse_range(a.shards)
-    if a.cmd == "setup":
+    if a.cmd == "todo":
+        todo(a.of)
+    elif a.cmd == "setup":
         setup(sh, a.of)
     elif a.cmd == "start":
         for i in sh:
