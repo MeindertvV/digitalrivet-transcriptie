@@ -26801,6 +26801,10 @@
    "running_head": "EBR. LIB. I.",
    "warnings": [
     {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: Discre-"
+    },
+    {
      "type": "merged_lines",
      "text": "1 line(s) contain several printed lines merged together (longest 178 chars, median 30); line numbering is unreliable"
     },
@@ -26844,12 +26848,6 @@
     {
      "n": 6,
      "text": "Conditionalis, ut אִם <i>si</i>, לוּלֵא <i>nisi</i>.",
-     "heading": 0,
-     "para": true
-    },
-    {
-     "n": 7,
-     "text": "Discre-",
      "heading": 0,
      "para": true
     }
@@ -26896,18 +26894,91 @@
      "text": "3"
     }
    ],
+   "catchword": "Discre-",
    "signature": "I §",
    "notes": "Marginal numbers 1 to 6 are line or section markers in the margins, transcribed as notes. Hebrew, Greek and pointed forms are copied from the scan but are uncertain in several places (for example the Hebrew of \"ante\", \"fine\" and \"etiam\", the forms after \"ut\" and \"&c.\"). Such readings should be checked against the original. The mark \"I §\" at the foot is taken as a gathering signature. The text in the Hebrew block is largely in the form of a glossary and is set in lines, so the paragraph is transcribed as one unit."
   },
   {
    "n": 192,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "138",
+   "running_head": "GRAMMATICÆ",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 192 was not transcribed: invalid XML: not well-formed (invalid token): line 6, column 32"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "Discretiva, ut אך <i>tamen</i>, כי אם[?] <i>sed.</i>",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "Disjunctiva, ut או <i>aut.</i>",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "Caufalis, ut כי[?] <i>quia</i>, למען[?] <i>propter</i>, יען[?]",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "<i>propterea quod</i>, בעבור <i>ut.</i>",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "Rationalis, ut לכן[?] <i>itaq;</i>, על כן <i>quamo-</i>",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "<i>brem</i>, &c.",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "Finis Libri Primi.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "right",
+     "at": "Discretiva, ut אך",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "4"
+    },
+    {
+     "side": "right",
+     "at": "Disjunctiva, ut או",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "5"
+    },
+    {
+     "side": "right",
+     "at": "Caufalis, ut כי[?]",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "6"
+    },
+    {
+     "side": "right",
+     "at": "Rationalis, ut לכן[?]",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "7"
+    }
+   ],
+   "notes": "The Hebrew words are printed in Hebrew letters; vowel points are faint or absent in the scan, so only consonants are given, and doubtful letters are marked [?]. The word \"itaq;\" is read from a faint scan and may be \"itaq.\" or similar. The line \"quamo-\" / \"brem\" is split at a printed hyphen across two printed lines. A woodcut ornament (a helmeted or masked crest with scrolls and foliage) stands below \"Finis Libri Primi.\"; it is not text and is not transcribed. The page number \"138\" is partly obscured by show-through and the top left is faint."
   },
   {
    "n": 193,
