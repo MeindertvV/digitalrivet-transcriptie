@@ -1724,13 +1724,8 @@
   },
   {
    "n": 20,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 20 was not transcribed: no <page>...</page> in response"
-    }
-   ]
+   "type": "empty",
+   "model": "subscription/claude-haiku-5-5"
   },
   {
    "n": 21,
@@ -19234,6 +19229,12 @@
    "model": "subscription/claude-haiku-5-5",
    "number": "77",
    "running_head": "COMMENTARII",
+   "warnings": [
+    {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: infra)"
+    }
+   ],
    "lines": [
     {
      "n": 1,
@@ -19432,7 +19433,7 @@
     },
     {
      "n": 40,
-     "text": "seruitutem quam vel Græci, vel maxime Germani, qua de re infra)",
+     "text": "seruitutem quam vel Græci, vel maxime Germani, qua de re",
      "heading": 0
     }
    ],
@@ -19487,17 +19488,232 @@
      "text": "Alterius ar-gumēti cō-trarij refu-tatio."
     }
    ],
+   "catchword": "infra)",
    "notes": "Marginal notes are in the right margin only. The note \"Alterius argumenti contrarij refutatio\" is printed in three or four hyphenated lines; hyphens are kept as printed. Doubtful readings: \"ximè\" line, \"feu attributis\" (the printed word is hard to read, so it is marked as a reading to check), \"Reipub. fructuofam\" and \"Iudæos & veteres\" lines. Printing error: the word \"fructuofam\" appears with a long s (f) in the scan, read here as fructuosam where the scan shows it. \"infra)\" is printed right-aligned at the end of the text and is treated as the last words of the paragraph. No indented new paragraph starts on this page."
   },
   {
    "n": 98,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "78",
+   "running_head": "IN CAP. IV. LIB. I. POLIT.",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 98 was not transcribed: invalid XML: not well-formed (invalid token): line 10, column 110"
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: liarum"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "infra) temporum, locorum, Principum, &c. temperari & con-",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "stitui debet, certe definiri non potest. Quamuis hoc certo",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "teneri potest, non ita seruitutem esse intendendam, vt herilis",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "potestas plane fiat tyrannica, vt apud Romanos veteres; ne-",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "que ita relaxanda, vt apud Athenienses, tanquam nulla sit",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "inter seruos & liberos differentia. Neque vero Reipublicae",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "tantum vtilis est haec personarum distinctio, sed singulis quo-",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "que hominibus, maxime natura seruis & dominis, vt supra",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "explicauimus.",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "TEXTVS.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "Ex his autem perspicuum quoque est, herile",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 12,
+     "text": "imperium & politicum non esse idem, neque o-",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "mnia inter se imperia, vt quidam aiunt. Nam hoc",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "quidem natura liberorum, illud vero est seruorum:",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "atque ratio domestica quidem est vnius impe-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "rium. Domus namque omnis ab vno administra-",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "tur. Ciuilis vero, imperium est liberorum & parium.",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "COMMENTARII.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 19,
+     "text": "<i>Φανερὸν δ' ἐκ τούτων.</i>] Explicata priori quaestione, an ser-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 20,
+     "text": "ui sint natura, tandem hic de altera breui explicat, an impe-",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "rium herile & domesticum idem sit quod ciuile, quin etiam",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "an haec tria, vel potius an omnia imperia sint eadem; Herile,",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "Domesticum, Regale, Populare, Optimatum, & Tyranni-",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "cum: de qua quaestione & <i>supra initio cap. 1.</i> promisit, se hic",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "latius explicaturum, vbi monuimus, <i>Platonem</i> in hac fuisse",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "sententia, vt haec omnia imperia existimarit specie & revera",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "esse eadem, solo numero & nominibus discrepantia. Nam",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "<i>Plato in Erastu, aliisq; in locis, & maxime in Politico</i> omnia",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "haec imperia tam publica quam priuata confundit, cuius ra-",
+     "heading": 0
+    },
+    {
+     "n": 30,
+     "text": "tionem supra attulimus. Aristoteles hanc eius sententiam",
+     "heading": 0
+    },
+    {
+     "n": 31,
+     "text": "hic falsam esse docet tribus rationibus: quarum prima est de",
+     "heading": 0
+    },
+    {
+     "n": 32,
+     "text": "differentia imperii herilis & politici, vbi hoc monendum est,",
+     "heading": 0
+    },
+    {
+     "n": 33,
+     "text": "politicum imperium seu rationem non esse intelligendam",
+     "heading": 0
+    },
+    {
+     "n": 34,
+     "text": "generatim de omni publico imperio, vt Regum, Populi, O-",
+     "heading": 0
+    },
+    {
+     "n": 35,
+     "text": "ptimatum, sed nominatim & speciatim de imperio eius Rei-",
+     "heading": 0
+    },
+    {
+     "n": 36,
+     "text": "publicae, quae speciatim Politia dicitur: etsi eadem est & a-",
+     "heading": 0
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "Neque vero Reipublicae",
+     "line_from": 6,
+     "line_to": 6,
+     "text": "Singulis quoq; homi- nibus seru- tus est vti- lis."
+    },
+    {
+     "side": "left",
+     "at": "Aristoteles hanc eius",
+     "line_from": 30,
+     "line_to": 30,
+     "text": "Imperium herile, politicum, &c. non esse specie eadem."
+    },
+    {
+     "side": "left",
+     "at": "Aristoteles hanc eius",
+     "line_from": 30,
+     "line_to": 30,
+     "text": "1. Argumen- tum."
+    }
+   ],
+   "catchword": "liarum",
+   "notes": "Marginal notes are transcribed beside their places in the text. The printed hyphens in the notes (\"seru- tus\", \"vti- lis\", \"Argumen- tum\") are kept as printed. The Greek at the start of the commentary is copied as printed; its accents and breathings are the least certain part of the page. \"Erastu\" and \"Popularè\" are read as printed; the last word \"liarum\" is the end of the line at the foot, and its first part, \"aliarum\", lies in the hyphenated line \"a-\". The page-number and running-head are read at the scan's reduced resolution."
   },
   {
    "n": 99,
