@@ -20,7 +20,9 @@ from common.bookfile import flag_merged_lines, mark_numbered  # noqa: E402
 from common.llm import cost_of  # noqa: E402
 from transcription import figures, latin_words, no_heading, split_lines, parts  # noqa: E402
 from transcription.answer import parse_page  # noqa: E402
-from transcription.merge import move_catchwords  # noqa: E402
+from transcription import initials  # noqa: E402
+from transcription.merge import latin_word, mend_unreadable, move_catchwords  # noqa: E402
+from transcription import page_joins  # noqa: E402
 
 DIAGRAM_MODEL = "claude-sonnet-5-5"   # for the pages in diagrams.txt: Haiku's first version of a diagram loses depth (prompt rule 9)
 DIAGRAM_NOTE = re.compile(r"\bdiagram", re.I)
@@ -239,9 +241,14 @@ class Output:
             book.append(page)
         mark_numbered(book)
         move_catchwords(book)
+        page_joins.mend(book, known=latin_word)   # charita- over charitatem: tem; CAPVT over CAPVT II.
+        mend_unreadable(book)   # di\ufffdturus -> dicturus, where one Latin word fits
         mended = latin_words.repair_book(book)   # cut words, an f for a long s, soft hyphens, entities
         if sum(mended.values()):
             print("Mended words: " + ", ".join(f"{k} {v}" for k, v in mended.items() if v))
+        open_ = initials.mark(book, known=latin_word, decided=initials.load(self.root))   # a missed initial: Abulam for Tabulam
+        if open_:
+            print(f"First letter missing? {len(open_)} word(s): ./rivet initialen lets Haiku look at the scan")
         ET.indent(book)
         out = self.root / "book.xml"
         bookfile.write(book, self.root)
