@@ -1,0 +1,548 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692</h1>
+<p>16 scans met tekst, 16 met bruikbare OCR, waarvan 1 waar de OCR de pagina slecht volgt. 464 regels vergeleken, gemiddelde overeenkomst 89%.</p>
+<div class=bar><i style='width:75.64655172413794%;background:var(--goed)' title='goed: 351'></i><i style='width:21.336206896551722%;background:var(--redelijk)' title='redelijk: 99'></i><i style='width:0.646551724137931%;background:var(--afwijkend)' title='afwijkend: 3'></i><i style='width:2.3706896551724137%;background:var(--geen)' title='geen: 11'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 351</span><span style='color:var(--redelijk)'>redelijk: 99</span><span style='color:var(--afwijkend)'>afwijkend: 3</span><span style='color:var(--geen)'>geen: 11</span><span>OCR-regels zonder transcriptie: 0</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=2' target=_blank>scan 2</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>DISPUTATIO</td><td class=o></td><td class=s>geen</td></tr>
+<tr><td class=n>2</td><td>DE</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>3</td><td>LIBERO</td><td class=o>LIBERO</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>ARBITRIO,</td><td class=o>ARBITRIO</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Quam</mark></td><td class=o><mark>&#x27;uam</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>6</td><td>Divinæ benignitatis <mark>aspirante aurâ</mark></td><td class=o>Divinae benignitatis <mark>adspirante aura</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>PRÆSIDE</mark></td><td class=o><mark>PR ^ SiDE</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Viro plurimùm</mark> Reverendo, <mark>Doctissimo,</mark></td><td class=o><mark>Viroplurimum</mark> Reverendo <mark>, DoQissimo, •</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>DN. DAVIDE</mark> ALBINO,</td><td class=o><mark>. DA VIDE</mark> ALBINO,</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>IN</mark> ILLUSTRISSIMO <mark>BERNATUM</mark></td><td class=o>ILLUSTRISSIMO</td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Lycæo, SS. Theologiæ Professore solidissimo</mark></td><td class=o><mark>85 . Theologia : Profeflore (olidisiimo</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>12</td><td>dignissimo, Præceptore <mark>ac Mæcenate</mark> suo nullis</td><td class=o>dignissimo <mark>,</mark> Praeceptore <mark>acMoecenate</mark> suo nullis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>non honoribus <mark>&amp;</mark> obsequiis <mark>devene-rando,</mark> colendo.</td><td class=o>non honoribus <mark>5c</mark> obsequiis <mark>de vene¬ rando ,</mark> colendo <mark>.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>Publico <mark>ac placido</mark> examini <mark>subjicit</mark></td><td class=o>Publico <mark>acplacido</mark> examini <mark>fiibjicit</mark></td><td class=s>95%</td></tr>
+<tr class=afwijkend><td class=n>15</td><td>GEORGIUS <mark>STEIGER, Helv. Bern.</mark></td><td class=o>GEORGIUS</td><td class=s>52%</td></tr>
+<tr class=goed><td class=n>16</td><td>Author &amp; Respondens.</td><td class=o>Author &amp; Respondens <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Ad diem Junii,</mark> loco <mark>solito.</mark></td><td class=o>loco <mark>filito .</mark></td><td class=s>58%</td></tr>
+<tr class=goed><td class=n>18</td><td>Ex Officina Typographica</td><td class=o>Ex Officina Typographica</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>ILLUSTRISSIMÆ REIP BERNENSIS.</mark></td><td class=o><mark>lustrissimae</mark></td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>20</td><td>Per <mark>Andreám Hügenetum.</mark> M DC <mark>XCII.</mark></td><td class=o>Per <mark>Andream Hügenecum .</mark> M DC <mark>XcFl</mark></td><td class=s>85%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=3' target=_blank>scan 3</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>VIRO Illustrissimo, Nobilissimo, Amplissimo</mark></td><td class=o><mark>lttußrisfimo, ISlobuisßmo^aAmplisßmo</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>2</td><td>DOMINO,</td><td class=o>DOMINO</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>DN. JOH. RODOL-</td><td class=o>DN <mark>.</mark> JOH. RODOL <mark>-</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>PHO TILLIERO,</mark></td><td class=o><mark>PHOTILLIERO</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Præfectura olim</mark> Interlacensi, &amp; postea <mark>Toparchia</mark></td><td class=o><mark>Praefecturaolim</mark> Interlacensi <mark>,</mark> &amp; postea <mark>Topar¬</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>Thunensi <mark>laudatissimè defuncto; Nunc verò Florentissimæ</mark></td><td class=o>Thunensi <mark>laudatissimedefuncto ; Hunc vero FJo-</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>7</td><td>Bernatum Reipublicæ Senatori Consultissimo, <mark>æquissi-</mark></td><td class=o>Bernatum Reipublicae Senatori Consultissimo <mark>, aequiisi</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>mo, ejusdemque Thesaurario, ditionis Germanicæ prudentissimo,</mark></td><td class=o><mark>joo,ejusdemque Thesaurario,ditionis Germanicafprudentissitno,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td>fidelissimo, nec non <mark>Cognato ac Evergetæ</mark> suo singulari nullo</td><td class=o>sidelissimo, nec non <mark>Cognatoac Evergens</mark> suo singulari nullo</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>10</td><td>non honoris &amp; <mark>observantiæ</mark> genere devenerando</td><td class=o>&#x27;non honoris &amp; <mark>omervantiae</mark> genere devenerando</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>&amp; ad cineres usque colendo.</td><td class=o>&amp; ad cineres usque colendo.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>Hoc <mark>qualecunque</mark> exercitium in perennem</td><td class=o>Hoc <mark>qual:cunque</mark> exercitium in perennem</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>debitæ gratitudinis</mark> tesseram officii,</td><td class=o><mark>debitu graiitudinis</mark> tefferam officii</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>amoris, <mark>&amp; fidei stipulatæ σύμβολον[?], ul-</mark></td><td class=o>amoris, <mark>&amp;fideifiipulata</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>15</td><td>terioremque <mark>meorum studiorum</mark> com-</td><td class=o>terioremque <mark>meorumsudiorum</mark> com¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>mendationem devota mente manuque</mark></td><td class=o><mark>mendationemdevota mentemanuque</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>d. d. d.</td><td class=o>d/ d. d.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>Georgius Steiger,</td><td class=o>Georgius Steiger,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Auth. &amp; <mark>Reip.</mark></td><td class=o>Auth <mark>.</mark> &amp; <mark>Keip,</mark></td><td class=s>90%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>DISPUTATIO</td><td class=o>DISPUTATIO</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>DE</mark> LIBERO ARBITRIO.</td><td class=o>LIBERO ARBITRIO <mark>.</mark></td><td class=s>93%</td></tr>
+<tr><td class=n>3</td><td>I.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>4</td><td><mark>QUoniam</mark> in me suscepi pertractan-</td><td class=o>in me suscepi pertractan¬</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>5</td><td>dam doctrinam de Libero Arbitrio:</td><td class=o>dam doctrinam de Libero Arbitrio <mark>:</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Primum quasi rudi penicillo delinea-</td><td class=o>Primum quasi rudi penicillo delinea¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>bo ordinem, quem mihi tenendum</td><td class=o>bo ordinem <mark>,</mark> quem mihi tenendum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>proposui: Titulus duo <mark>vocabula</mark> prae</td><td class=o>proposui <mark>:</mark> Titulus duo <mark>vocbula</mark> prae</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td>se ferens, separatim indicabo, quid</td><td class=o>se ferens, separatim indicabo <mark>,</mark> quid*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>unum vel alterum <mark>sit.</mark> 1. Quid <mark>sit ar-</mark></td><td class=o>unum vel alterum <mark>sic. i</mark> . Quid <mark>sicar¬</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>bitrium. 2. Quid sit libertas.</mark> 3. In quo <mark>consistat</mark> illa</td><td class=o><mark>z</mark> . In quo <mark>confiflat</mark> illa</td><td class=s>58%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>libertas. 4. <mark>In quo non</mark> consistat. 5. <mark>Quid sit liberum ar-</mark></td><td class=o>libertas. \ <mark>n quonon</mark> consistat .</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>bitrium. 6. <mark>Quotuplex sit. 7 Denique, Quomodo sese</mark></td><td class=o>bitrium. 6. <mark>suotuplex sic.</mark></td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>habeat in quovis statu hominis:</mark> Nempe quomodo <mark>in</mark></td><td class=o><mark>quovisstatuhominis :</mark> Nempe quomodo <mark>ia</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>statu integritatis, peccati, gratiae &amp; gloriae.</mark></td><td class=o><mark>integritatis,peccati,gratia (fgloria .</mark></td><td class=s>86%</td></tr>
+<tr><td class=n>16</td><td>II.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Liberi</mark> arbitrii appellatio <mark>S.</mark> Scripturae non est nota, <mark>eò</mark></td><td class=o>arbitrii appellatio <mark>z .</mark> Scripturae non est nota,</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>quod est</mark> vox Latina, sed recepta <mark>à</mark> Scholis <mark>Christianis,</mark></td><td class=o>vox Latina <mark>,</mark> sed recepta <mark>ä</mark> S.cholis <mark>Christia¬</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>utpote</mark> commoda ad designandam facultatem illam</td><td class=o>commoda ad designandam facultatem illam</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>animae</mark> rationalis, qua <mark>quicquid vult, sponte agit, utiliter</mark> re-</td><td class=o>rationalis <mark>,</mark> qua <mark>quicquidvult,fonteagit,utWittr</mark> re¬</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>tineri</mark> potest, si dexter ejus sensus doceatur &amp; abusus</td><td class=o>potest <mark>,</mark> si dexter ejus sensus doceatur &amp; abusus</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>22</td><td>caveatur.</td><td class=o>caveatur.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=5' target=_blank>scan 5</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Res tamen ipsa certis <mark>quibusdam formulis</mark> loquendi,</td><td class=o>Res tamen ipsa certis <mark>qfiibusdamformulis</mark> loquendi,</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>in utroque <mark>S. Codice</mark> occurrit. <mark>In Veteri illud חפץ in</mark></td><td class=o>in utroque <mark>8. Lodice</mark> occurrit.</td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>plurimis locis <mark>reperitur,</mark> &amp; significat velle, <mark>חפצתי חסד</mark></td><td class=o>plurimis locis <mark>repetitur ,</mark> &amp; significat velle, <mark>-jbn visent</mark></td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>charitatem</mark> volo, Hos. 6. v. 6. <mark>עשות חפצך facere placita</mark> tua, <mark>&amp;</mark></td><td class=o><mark>eharitatem</mark> volo <mark>-</mark> Hos. 6. v. 6. <mark>qy»n jtiOT facerepiatita</mark> tua <mark>, 8c</mark></td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>ממצוא חפצך in inveniendo lubitum</mark> tuum, <mark>Esa. 58. v. 13.</mark></td><td class=o><mark>qxBnNIJfOD i# inveniende labitum</mark> tuum.</td><td class=s>59%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>item cap. 46. v. 10. extat <mark>וכל חפצי &amp;</mark> omne beneplacitum</td><td class=o>item cap . <mark>46.</mark> V . <mark>10.</mark> extat <mark>iygn bDl 5c</mark> omne beneplacitum</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>7</td><td>meum. Alias idem <mark>significat</mark> vox <mark>נפש, quae</mark> tamen etiam</td><td class=o>meum <mark>.</mark> Alias idem <mark>significor</mark> vox <mark>^733, qua?</mark> tamen etiam</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>voluntatem designat. Si <mark>est את־נפשכם cum</mark> animo, pla-</td><td class=o>voluntatem designat <mark>.</mark> Si <mark>esi d3D \yS3-fiN Cilm</mark> animo, pla¬</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>cito <mark>vestro, Gen.</mark> 23. v. <mark>8.</mark> item 2. Reg. 9. v. 15. <mark>אם יש</mark></td><td class=o>cito <mark>w/wc,Gen. 2</mark> 3 .v.8. item 2 .Reg . 9.v <mark>.if</mark> , <mark>r—</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>נפשכם si est anima vestra, si</mark> vultis. Sed adhuc evidentius est illud</td><td class=o><mark>stell animavestrasx</mark> vultis <mark>.</mark> Sed adhuc evidentius est illud</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>נדבה quod sponte</mark> &amp; voluntarium significat. Hos. <mark>14.</mark> v. <mark>5.</mark></td><td class=o><mark>quodJponte</mark> &amp; voluntarium significat. Hos/4. v. <mark>S.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>נדבה</mark> ultro, <mark>sponte,</mark> id est, <mark>affectu</mark> spontaneo amabo <mark>eos.</mark></td><td class=o><mark>7- ^213</mark> ultro <mark>i Jponte ,</mark> id est <mark>, affeclu</mark> spontaneo amabo</td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>בנדבה liberaliter, motu spontaneo. Graeci LXX. ἑκουσίως,</mark></td><td class=o><mark>7^ 2132 Uberaliter , motuspontaneo, GraeciLXX . Ixaenux;,</mark></td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>sacrificabo tibi. Psal. 54, v. 8.</mark> In Novo autem Testamento</td><td class=o>In Novo autem Testamento</td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>εὐδοκία τοῦ θελήματος</mark> beneplacitum <mark>voluntatis. Eph. 1.</mark> v. <mark>5.</mark> item</td><td class=o><mark>di&#x27;Jkm &#x27;ict tS 3tXl(jisI(§h</mark> beneplacitum <mark>voluntatii.Epb.i</mark> v./ .item</td><td class=s>57%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>βουλὴ τοῦ θελήματος consilium</mark> voluntatis. v. 11. Sed adhuc</td><td class=o>voluntatis <mark>,</mark> v. <mark>11</mark> . Sed adhuc</td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>17</td><td>melius <mark>exprimunt, quod</mark> idem significent, illa: 1. Pet. <mark>5. v.</mark></td><td class=o>melius <mark>exprimunt,quod</mark> idem significent <mark>,</mark> illa : <mark>i .</mark> Pet. <mark>f«</mark></td><td class=s>96%</td></tr>
+<tr class=geen><td class=n>18</td><td>2. μὴ ἀναγκαστῶς, ἀλλ&#x27; ἑκουσίως, non coactìe, sed sponte. 1. Cor.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>19</td><td>9. v. 17. <mark>ἑκὼν volens, spontaneus. item</mark> 2. Cor. 8. v. 3. <mark>αὐθαίρετοι</mark></td><td class=o>5. v. 17 . <mark>ixcev volensspontaneus, itam</mark> 2.Cor.8 . v. 3. <mark>dvdatpifoi</mark></td><td class=s>61%</td></tr>
+<tr class=afwijkend><td class=n>20</td><td><mark>voluntarii, &amp;</mark> vers. 17. <mark>αὐθαίρετος</mark> spontaneus: ab <mark>αὐτὸς ipse,</mark></td><td class=o>vers. 17 <mark>. duSuiptf&lt;&amp;</mark> spontaneus <mark>:</mark> ab</td><td class=s>44%</td></tr>
+<tr class=afwijkend><td class=n>21</td><td><mark>&amp; αἱρέομαι eligo, qui in electione</mark> ex se &amp; proprio motu</td><td class=o>&#x27;ex se &amp; proprio motu</td><td class=s>54%</td></tr>
+<tr class=goed><td class=n>22</td><td>versatur.</td><td class=o>versatur.</td><td class=s>100%</td></tr>
+<tr><td class=n>23</td><td>IV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>24</td><td>Præscriptum duobus vocabulis exprimitur, quamvis</td><td class=o>Praescriptum duobus vocabulis exprimitur <mark>,</mark> quamvis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>unicum</mark> sufficiat ad indicandum, quod significare vult</td><td class=o><mark>bnicum</mark> sufficiat ad indicandum <mark>,</mark> quod significare vult</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td>&amp; debet. Quorum primum <mark>&amp;</mark> potissimum est Arbitrium</td><td class=o>&amp; debet <mark>.</mark> Quorum primum <mark>8c</mark> potissimum est Arbitrium</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>27</td><td>mentis actum notans, scilicet voluntatem decernentem</td><td class=o>mentis actum notans <mark>,</mark> scilicet voluntatem decernentem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>ac statuentem,</mark> ita ut arbitrium <mark>nihil aliud</mark> sit, quam ipsa</td><td class=o><mark>acstatuentem ,</mark> ita ut arbitrium <mark>nihiLaliud</mark> sit, quam ipsa</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>voluntas: Unde etiam arbitrium idem dicit <mark>Germanicè</mark></td><td class=o>voluntas <mark>:</mark> Unde etiam arbitrium idem dicit <mark>Germanicb</mark></td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>ac Voluntas: <mark>Nempe der Will/die Willkür</mark> / <mark>qua est facul-</mark></td><td class=o>ac Voluntas : <mark>NempetCl &#x27; Wlst/ölt</mark></td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>2</td><td>tas mentis, dubitandi, affirmandi, negandi, appetendi &amp;</td><td class=o>tas mentis <mark>,</mark> dubitandi <mark>,</mark> affirmandi <mark>,</mark> negandi, appetendi &amp;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>fugiendi.</td><td class=o>fugiendi.</td><td class=s>100%</td></tr>
+<tr><td class=n>4</td><td>V.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>5</td><td>Sed additur adhuc majoris <mark>evidentiæ</mark> ergo &amp; instar</td><td class=o>Sed additur adhuc majoris <mark>evidentias</mark> ergo &amp; instar</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>Epitheti vocabulum illud Liberum: non <mark>oppositè</mark> ad ser-</td><td class=o>Epitheti vocabulum illud Liberum <mark>:</mark> non <mark>opposite</mark> ad ser¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td>vitutem, <mark>quæ</mark> proprie libertati contraria <mark>est, sed</mark> ad vio-</td><td class=o>vitutem <mark>, qute</mark> proprie libertati contraria <mark>est,sed</mark> ad vio¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>lentiam, ut removeatur</mark> vis externa &amp; impedimentum</td><td class=o>vis externa &amp; impedimentum</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>extrinsecum, quæ</mark> voluntati adversantur, atque in eam</td><td class=o><mark>excrinsecum , qus</mark> voluntati adversantur <mark>,</mark> atque in eam</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>cadere non possunt.</mark> Quod explicandum mihi jam in-</td><td class=o>Quod explicandum mihi jam in¬</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>11</td><td>cumbit.</td><td class=o>cumbit <mark>.</mark></td><td class=s>100%</td></tr>
+<tr><td class=n>12</td><td>VI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Libertas igitur</mark> nihil aliud <mark>est, quàm</mark> facultas <mark>agendi quà-</mark></td><td class=o><mark>Libertasigitur</mark> nihil aliud <mark>est,quam</mark> facultas <mark>agendiqua¬</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>libet sine impedimento: Et</mark> dicitur <mark>liber is, qui facit, quod</mark></td><td class=o><mark>: Ec</mark> dicitur <mark>ltber is,qui facit,quod</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>vult. Quemadmodum è</mark> contra servus <mark>est is,</mark> qui non</td><td class=o><mark>e</mark> contra servus <mark>estis ,</mark> qui non</td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>habet facultatem faciendi, quicquid libet. Talis libertas</mark></td><td class=o><mark>faciendi,quicquidlibet</mark></td><td class=s>60%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>duplex concipitur.</mark> Vel prout Philosophi illam conci-</td><td class=o>Vel prout Philosophi illam conci¬</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>piunt, per</mark> quam significare volunt id, <mark>quod cogi non potest,</mark></td><td class=o><mark>piunt,per</mark> quam significare volunt id, <mark>quodcoginonpoteily</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td>ut <mark>velit, quod non vult, &amp; nolit, quod vult.</mark> Vel, prout <mark>S.</mark> Scri-</td><td class=o>ut <mark>velit,quodnon vult,&amp; nolit,quodvult .</mark> Vel, prout <mark>8</mark> Scri¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>20</td><td>ptura illam asserit, <mark>quæ</mark> est, qua quis aliquid <mark>vult sine</mark> diffi-</td><td class=o>ptura illam asserit <mark>, qua;</mark> est <mark>,</mark> qua quis aliquid <mark>vultfine</mark> diffi¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>cultate, sine</mark> impedimento &amp; <mark>constanter cum latitia.</mark> Quando</td><td class=o><mark>cultate,fine</mark> impedimento &amp; <mark>conflantercumUtitia .</mark> Quando</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td>enim, quis <mark>quid</mark> facit renitente conscientia &amp; cum pu-</td><td class=o>enim <mark>,</mark> quis <mark>qpid</mark> facit renitente conscientia <mark>&#x27;</mark> &amp; cum pu¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>dore, is</mark> non <mark>liberè</mark> agit, <mark>sed</mark> ut servus agitatus <mark>à</mark> concupi-</td><td class=o><mark>dore,is</mark> non <mark>libere</mark> agit <mark>, (ed</mark> ut servus agitatus <mark>a</mark> concupi¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>24</td><td>scentiis. v. gr. Quando David misit Uriam ad Joabum,</td><td class=o>scentiis <mark>.</mark> v. gr <mark>.</mark> Quando David misit Uriam ad Joabum <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>misit quidem <mark>liberrimè</mark> nemine cogente ipsum, quia id</td><td class=o>misit quidem <mark>liberrime</mark> nemine cogente ipsum <mark>,</mark> quia id</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td>voluit; sed tamen misit illum procul dubio renitente</td><td class=o>voluit <mark>;</mark> sed tamen misit illum procul dubio renitente</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>conscientia, adeoque ut servus agitatus <mark>à</mark> concupiscen-</td><td class=o>conscientia <mark>,</mark> adeoque ut servus agitatus <mark>a</mark> concupiscen¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>tiis <mark>suis, ut sibi assumeret</mark> uxorem <mark>ejus in uxorem. 2,Sam.12.v.9,</mark></td><td class=o>tiis <mark>suis,»/fibi assumeretuxorem ejustn</mark> uxorem <mark>. a,Sam .n .v.p$</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>29</td><td>VII.</td><td class=o>VII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>Libertas alia dicitur Spontaneitatis, alia indifferentia.</td><td class=o>Libertas alia dicitur Spontaneitatis, alia indifferentia.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Spontaneitatis est, qua mens expedite agit, <mark>quod vult, tamen</mark></td><td class=o>Spontaneitatis est <mark>,</mark> qua mens expedite agit <mark>yquodvultstamen</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>praeunte clara &amp; distincta</mark> perceptione. v. gr. <mark>praesentibus</mark></td><td class=o><mark>distintta</mark> perceptione <mark>,</mark> v. gr. <mark>pr^sencibus</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>3</td><td>omnibus requisitis &amp; remotis omnibus impedimentis</td><td class=o>omnibus requisitis &amp; remotis omnibus impedimentis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>ad ambulandum, statim ambulo, quoniam percipio</td><td class=o>ad ambulandum <mark>,</mark> statim ambulo <mark>,</mark> quoniam percipio</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>me omnia ad ambulandum <mark>adjuvare, &amp; nihil impedire</mark></td><td class=o>me omnia ad ambulandum <mark>adjuvares</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>6</td><td>illud.</td><td class=o>illud.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>Indifferentia est triplex. Prima est, qua <mark>homo</mark> nunquam</td><td class=o>Indifferentia est triplex <mark>.</mark> Prima est <mark>,</mark> qua <mark>bomo</mark> nunquam</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>ita <mark>determinatus est ad agendum,</mark> quin mutatis <mark>circumstantiis</mark></td><td class=o>ita <mark>determinatusesiadagendum,</mark> quin mutatis <mark>circumflaniiis</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>actionem suspendere &amp;</mark> aliter <mark>agere possit. Hoc sensu omnis</mark></td><td class=o><mark>attionemsujpendere&amp;</mark> aliter <mark>agereposit.</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>10</td><td>homo est indifferens, quia nihil illi <mark>afferri potest,</mark> quod</td><td class=o>homo est indifferens <mark>,</mark> quia nihil illi <mark>afferripotest,</mark> quod</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>non <mark>possit</mark> vel amplecti, vel fugere, vel velle, vel nolle.</td><td class=o>non <mark>postit</mark> vel amplecti <mark>,</mark> vel fugere, vel velle, vel nolle.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>Et tamen mutatis circumstantiis habet facultatem <mark>sese[?]</mark></td><td class=o>Et tamen mutatis circumstantiis habet facultatem <mark>£ se</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>aliter determinandi. v. gr. Sit homo determinatus ad</td><td class=o>aliter determinandi <mark>,</mark> v. gr <mark>.</mark> Sit homo determinatus ad</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>ambulandum extra domum vel urbem, intercedente</td><td class=o>ambulandum extra domum vel urbem <mark>,</mark> intercedente</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>pluvia, domi manebit. Secunda est,</mark> qua <mark>homo se</mark> ad neu-</td><td class=o><mark>Secundas ,</mark> qua <mark>homose</mark> ad neu¬</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>16</td><td>trum oppositorum determinare <mark>potest, ad agendum sc.</mark> vel ad</td><td class=o>trum oppofitorum determinare <mark>poteB,ad agendumsc.</mark> vel ad</td><td class=s>97%</td></tr>
+<tr class=geen><td class=n>17</td><td>non agendum.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>18</td><td>Quia menti desunt rationes ad ipsam de-</td><td class=o><mark>non agendum.</mark> Quia menti desunt rationes ad ipsam de¬</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>19</td><td>terminandam <mark>idoneae, ideoque</mark> propter ignorantiam ad</td><td class=o>terminandam <mark>idoneas,ideoque</mark> propter ignorantiam ad</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>neutrum se determinare potest. <mark>Quotidie enim incidi-</mark></td><td class=o>neutrum se determinare potest.</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>21</td><td>mus in ejusmodi <mark>circumstantias, ut</mark> nesciamus, utrum</td><td class=o>mus in ejusmodi <mark>circumstantias,ut</mark> nesciamus <mark>,</mark> utrum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>duorum amplectendum sit.</mark> Sic aliquando <mark>nescimus, an</mark></td><td class=o>Sic aliquando <mark>nescimus,an</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>23</td><td>velimus ambulare nec ne, quia in neutram partem ratio-</td><td class=o>velimus ambulare nec ne, quia in neutram partem ratio¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>nes propendunt, sed utrinque <mark>aequivalentes</mark> sunt. <mark>Sed</mark></td><td class=o>nes propendunt <mark>,</mark> sed utrinque <mark>äquivalentes</mark> sunt.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>25</td><td>ista libertas non est vera libertas, quia homo non libere</td><td class=o>ista libertas non est vera libertas, quia homo non libere</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>agit, sed actionem suspendit, &amp; quamdiu nullus actus</td><td class=o>agit <mark>,</mark> sed actionem suspendit <mark>,</mark> &amp; quamdiu nullus actus</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>voluntatis concipi potest. <mark>Exemp. gr. Electio, vel re-</mark></td><td class=o>voluntatis concipi potest.</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>28</td><td>probatio, vel amor vel odium, tamdiu nulla est volun-</td><td class=o>probatio <mark>,</mark> vel amor vel odium <mark>,</mark> tamdiu nulla est volun¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>tas. <mark>Ubi</mark> autem homo vult, jam voluntas se determina-</td><td class=o>tas <mark>» libi</mark> autem homo vult <mark>,</mark> jam voluntas se determina¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>30</td><td>vit, nec dici potest voluntas ante istam <mark>determinatio-</mark></td><td class=o>vit <mark>,</mark> nec dici potest voluntas ante istam <mark>determinacior</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>31</td><td>nem: Ubi enim est voluntas, ibi est vera <mark>libertas, ubi</mark></td><td class=o>nem <mark>:</mark> Ubi enim est voluntas <mark>,</mark> ibi est vera <mark>libertas,ubi</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>nulla <mark>libertas, ibi nulla</mark> voluntas; <mark>adeo</mark> ut natura &amp; essen-</td><td class=o>nulla <mark>libertas,ibinulla</mark> voluntas <mark>; adso</mark> ut natura &amp; essen-</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>tia voluntatis consistat in libertate, &amp; libertas nihil aliud</td><td class=o>tia voluntatis consistat in libertate ,&amp; libertas nihil aliud</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>sit,</mark> quam <mark>voluntas ipsa, ut, quoties volumus, liberi</mark> simus.</td><td class=o><mark>voluntas sic</mark> ,quam simus <mark>. volumus,liberi</mark></td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>3</td><td>Tertia <mark>est, qua</mark> homo <mark>positis</mark> omnibus ad agendum <mark>requisitis</mark></td><td class=o>Tertia <mark>cft.gua</mark> homo <mark>pofitu</mark> omnibus ad agendum <mark>reejuifitis</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>4</td><td>&amp; remotis omnibus impedimentis, hoc vel <mark>illo modo potest age-</mark></td><td class=o>&amp; remotis omnibus impedimentis, hoc vel <mark>illomodopotestage¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>re, vel contrarium ejus</mark> agere. Sensus <mark>est, quod homo, post-</mark></td><td class=o><mark>re,vel contrariumejus</mark> agere <mark>.</mark> Sensus <mark>est,quod homo,post¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>quam per rationes validas &amp; sufficientes judicavit rem</td><td class=o>quam per rationes validas &amp; sufficientes judicavit rem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>aliquam <mark>esse</mark> agendam, &amp; recte quidem, tamen positis</td><td class=o>aliquam <mark>este</mark> agendam <mark>,</mark> &amp; recte quidem <mark>,</mark> tamen positis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>illis requisitis &amp; amotis impedimentis <mark>posset</mark> non agere,</td><td class=o>illis requisitis &amp; amotis impedimentis <mark>postit</mark> non agere <mark>,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>9</td><td>vel contrarium ejus agere, quod per rationes sufficien-</td><td class=o>vel contrarium ejus agere <mark>,</mark> quod per rationes sufficien¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>tes agendum <mark>judicavit: Adversarii</mark> putant libertatem</td><td class=o>tes agendum <mark>judicavitAdversarii</mark> putant libertatem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>praecise in <mark>hac indifferentia</mark> consistere: unde illud decan-</td><td class=o>praecise in <mark>hacindifferentia</mark> consistere <mark>:</mark> unde illud decan¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>tatum.</td><td class=o>tatum <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>Maximum liberi arbitrii <mark>abusum esse maximum illius</mark></td><td class=o>Maximum liberi arbitrii <mark>abufitm</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>14</td><td>usum.</td><td class=o>usum.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>15</td><td>VIII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>16</td><td>Ast <mark>hæc</mark> indifferentia <mark>omnem libertatem evertit:</mark></td><td class=o>Ast <mark>ha*d</mark> indifferentia</td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>17</td><td>Nam cum voluntas sit facultas rationalis non debet age-</td><td class=o>Nam cum voluntas sit facultas rationalis non debet age¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>re nisi duce <mark>ratione, quæ</mark> est de ipsius essentia ac natura:</td><td class=o>re nisi duce <mark>ratione,qua</mark> est de ipsius essentia ac natura <mark>i</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>Ita ut si voluntas ageret non duce ratione, <mark>nō</mark> esset volun-</td><td class=o>Ita ut si voluntas ageret non duce ratione <mark>, no</mark> esset volun¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td>tas, <mark>esset, nescio</mark> quid. Esset quasi instinctus naturalis,</td><td class=o>tas <mark>, esset,nescio</mark> quid <mark>.</mark> Esset quasi instinctus naturalis <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>qualis est in brutis, quod de voluntate rationali dici non</td><td class=o>qualis est in brutis <mark>,</mark> quod de voluntate rationali dici non</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>potest:</mark> Itaque <mark>hæc</mark> libertas tolleret rationalitatem. Imo</td><td class=o><mark>pptest :</mark> Itaque <mark>ha?c</mark> libertas tolleret rationalitatem <mark>.</mark> Imo</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>23</td><td>hoc consistere non potest, ut quis <mark>absolutè &amp;</mark> determina-</td><td class=o>hoc consistere non potest <mark>,</mark> ut quis <mark>absolute Sc</mark> determina¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>tivè</mark> judicet agendum, &amp; tamen non ageret. Nam homo</td><td class=o><mark>tive</mark> judicet agendum, &amp; tamen non ageret <mark>.</mark> »Nam homo</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>sic constitutus indifferens esset indifferentia prima, qua</td><td class=o>sic constitutus indifferens esset indifferentia prima <mark>,</mark> qua</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>homo</mark> nunquam ita determinatus est, quin mutatis cir-</td><td class=o>nunquam ita determinatus est <mark>,</mark> quin mutatis cir¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>27</td><td>cumstantiis, non etiam aliter agere possit, de qua supra:</td><td class=o>cumstantiis <mark>,</mark> non etiam aliter agere possit <mark>,</mark> de qua supra</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>In qua autem vera libertas non consistit, sed in libertate</td><td class=o>In qua autem vera libertas non consistit <mark>,</mark> sed in libertate</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>Spontaneitatis</mark> &amp; lubentia. Et homo <mark>à</mark> natura ita factus est,</td><td class=o><mark>Spontaneitatü</mark> &amp; lubentia. Et homo <mark>ä</mark> natura ita factus est,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>30</td><td>ut positis omnibus circumstantiis certo modo constitutis</td><td class=o>Ut positis omnibus circumstantiis certo modo constitutis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>&amp; <mark>remotis omnibus</mark> obstaculis <mark>certò</mark> &amp; <mark>infallibiliter</mark> hoc</td><td class=o>&amp; <mark>i emotis ommbus</mark> obstaculis <mark>certo</mark> &amp; <mark>mfailibiliter</mark> hoc</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>32</td><td>vel illo modo agat.</td><td class=o>Vel illo modo agat.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=9' target=_blank>scan 9</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Libertas igitur non <mark>consistit in eo, quod</mark> indifferentes</td><td class=o>Libertas igitur non <mark>consistitin eo,quod</mark> indifferentes</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>simus ad duo <mark>opposita, sed</mark> in <mark>eo, quod</mark> non agamus ex</td><td class=o>simus ad duo <mark>opposita,sed</mark> in <mark>eo,quod</mark> non agamus ex</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>cæco</mark> impetu, <mark>ut bruta,</mark> nec necessitate naturali, ut ignis</td><td class=o><mark>cteco</mark> impetu <mark>, utbruta ,</mark> nec necessitate naturali ,ut ignis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>4</td><td>necessario urit, nec minus ex aliqua coactione, <mark>ut</mark> lapis</td><td class=o>necessario urit <mark>,</mark> nec minus ex aliqua coactione <mark>, uc</mark> lapis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>projectus: <mark>Sed, quod agamus prævia</mark> cognitione <mark>&amp;</mark> quidem</td><td class=o>projectus <mark>: Sed,quod agamuspravia</mark> cognitione <mark>dr</mark> quidem</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>sponte nostra.</mark> Non enim est <mark>liber, qui cæco</mark> impetu <mark>agit</mark></td><td class=o>Non enim est <mark>liber,qui CTCO</mark> impetu <mark>agic</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>7</td><td>&amp; naturalem instinctum sequitur, quia propellente in-</td><td class=o>&amp; naturalem instinctum sequitur <mark>,</mark> quia propellente in¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>stinctu <mark>naturali, non</mark> potest non agere brutum, &amp; urente</td><td class=o>stinctu <mark>naturali,non</mark> potest non agere brutum <mark>,</mark> &amp; urente</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>igne, non potest non urere ignis, alias non esset ignis</td><td class=o>igne <mark>,</mark> non potest non urere ignis <mark>-</mark> alias non esset ignis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>Nisi Deus per miraculum ipsius motum aliter determi-</td><td class=o>Nisi Deus per miraculum ipsius motum aliter determi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>net, aut corpora, <mark>quæ</mark> attingit, ita disponat, ut <mark>lædi</mark> non</td><td class=o>net <mark>,</mark> aut corpora <mark>, qua;</mark> attingit <mark>,</mark> ita disponat, ut <mark>lardi</mark> non</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>possint.uti factum est in</mark> fornace Babylonica.</td><td class=o><mark>possint,utifactumestin</mark> fornace Babylonica.</td><td class=s>100%</td></tr>
+<tr><td class=n>13</td><td>X.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>14</td><td>His rebus perpensis: Nimirum Libertatem non con-</td><td class=o>His rebus perpensis <mark>:</mark> Nimirum Libertatem non con¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>sistere in <mark>indifferentia, nec</mark> necessitate <mark>naturali, sed in</mark> eo,</td><td class=o>sistere in <mark>indifferentia,nec</mark> necessitate <mark>naturali,sedin</mark> eo,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>quod mens <mark>agat prævia cognitione sine coactione</mark> &amp; <mark>sponte.</mark></td><td class=o>quod mens <mark>agatpravia cognitionefine coaBione</mark> &amp; <mark>(ponti.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Facile videmus: Liberum arbitrium nihil aliud esse, quàm</mark></td><td class=o><mark>Facilevidemus .* Liberumarbitriummhilaliud esse,quam</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td>facultatem rationalem, agentem <mark>prævia cognitione sine</mark> omni</td><td class=o>facultatem rationalem <mark>,</mark> agentem <mark>p.raviacognitionefine</mark> omni</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>coactione</mark> &amp; quidem <mark>liberrimè.</mark> Vel ut alii illud definiunt;</td><td class=o><mark>coaBione</mark> &amp; quidem <mark>liberrimi .</mark> Vel ut alii illud definiunt;</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Est facultas seu potentia</mark> volendi aut nolendi sine <mark>coactione,</mark></td><td class=o><mark>Esifacultas seupotentia</mark> volendi aut nolendi fine <mark>coaBionet</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>21</td><td>proprio motu, <mark>quod intellectus ipsi proponit.</mark></td><td class=o>proprio motu <mark>^quodintelleBusipfiproponit.</mark></td><td class=s>96%</td></tr>
+<tr><td class=n>22</td><td>XI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>23</td><td>Facultas <mark>dicitur, quia</mark> est vis agendi tantum in entibus</td><td class=o>Facultas <mark>dicitur,quia</mark> est vis agendi tantum in entibus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>ratione præditis: additurque facultas rationalis, ad di-</td><td class=o>ratione praeditis <mark>;</mark> additurque facultas rationalis <mark>,</mark> ad di¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>stinguendam vim brutorum, quorum vis agendi tan-</td><td class=o>stinguendam vim brutorum <mark>,</mark> quorum vis agendi tan¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>tummodò</mark> est instinctus naturalis; Illa autem naturalis</td><td class=o><mark>tummodo</mark> est instinctus naturalis <mark>;</mark> Illa autem naturalis</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>est entibus ratione <mark>præditis</mark> tantum. <mark>Per agere intelli-</mark></td><td class=o>est entibus ratione <mark>prteditis</mark> tantum <mark>.</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>28</td><td>go omnes actus illius <mark>facultatis, sive affirmet, sive neget,</mark></td><td class=o>go omnes actus illius <mark>facultatis,siveaffirmet,siveneget,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>sive amet, sive <mark>oderit, sive desideret, sive</mark> adversetur.</td><td class=o>sive amet <mark>,</mark> sive <mark>oderit,sive desideret,sive</mark> adversetur.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Prævia</mark> cognitione; quia nihil eligit, nisi prius perce-</td><td class=o><mark>Pravia</mark> cognitione <mark>;</mark> quia nihil eligit <mark>,</mark> nisi prius perce¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>2</td><td>perit rem objectam: Et <mark>quidem sponte;</mark> non quod coa-</td><td class=o>perit rem objectam <mark>.*</mark> Et <mark>quidemJjfronte ;</mark> non quod coa¬</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>cta fuerit ad agendum, propterea-que <mark>vocatur Liberum</mark></td><td class=o>cta fuerit ad agendum <mark>,</mark> proptereaque</td><td class=s>81%</td></tr>
+<tr class=geen><td class=n>4</td><td>Arbitrium.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>5</td><td>XII.</td><td class=o>XII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Liberum Arbitrium omni Enti <mark>rationali est tam</mark> natura-</td><td class=o>Liberum Arbitrium omni Enti <mark>raionali esttam</mark> natura¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>7</td><td>le &amp; <mark>necessarium, ut</mark> eo <mark>privari</mark> non <mark>possit, quin</mark> tota mens</td><td class=o>le &amp; <mark>necessariurmut</mark> eo <mark>pri vari</mark> non <mark>possit,quin</mark> tota mens</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>destruatur. <mark>Distinctissimè</mark> enim <mark>in nobis persentisci-</mark></td><td class=o>destruatur <mark>. Distinctissime</mark> enim</td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>mus, quotiescunque</mark> volumus, nos <mark>semper liberè velle,</mark></td><td class=o><mark>velle ,</mark> volumus <mark>,</mark> nos <mark>femperlibere</mark></td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>&amp; quam primum</mark> hoc velle <mark>displicet, nos ratione istius</mark></td><td class=o>hoc velle <mark>displicet,nos</mark></td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>rei, non</mark> amplius velle, ita ut etiam <mark>liberè</mark> non velimus,</td><td class=o><mark>rei,non</mark> amplius velle <mark>,</mark> ita ut etiam <mark>libere</mark> non velimus <mark>»</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>nec possumus <mark>cogi, ut velimus, aut</mark> velle pergamus: <mark>Alias</mark></td><td class=o>nec possumus <mark>cogi,ut velimus,aut</mark> velle pergamus</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>13</td><td>non esset voluntas, sed noluntas. Hinc sequitur Deum</td><td class=o>non esset voluntas <mark>,</mark> sed noluntas <mark>.</mark> Hinc sequitur Deum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>&amp; Angelos etiam habere hanc facultatem volendi: <mark>At-</mark></td><td class=o>&amp; Angelos .etiam habere hanc facultatem volendi</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>tamen in Deo est sensu excellentissimo, <mark>quia in opera-</mark></td><td class=o>tamen in Deo est sensu excellentissimo</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>16</td><td>tionibus suis <mark>à</mark> nullo alio <mark>dependet, nec</mark> ulla ratione de-</td><td class=o>tionibus suis <mark>ä</mark> nullo alio <mark>dependet,nec</mark> ulla ratione de¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>terminatur, eo</mark> quod est Numen <mark>summè</mark> perfectum <mark>à</mark> ne-</td><td class=o><mark>terminatur,eo</mark> quod est Numen <mark>summe</mark> perfectum <mark>ä</mark> ne-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>mine</mark> dependens, <mark>sed omnia</mark> pendent <mark>à</mark> voluntate Dei, ac</td><td class=o><mark>minL</mark> dependens <mark>, sedomnia</mark> pendent <mark>a</mark> voluntate Dei »ac</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td>ab ea determinantur.</td><td class=o>ab ea determinantur <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>XIII.</td><td class=o>XIII</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>Etsi tamen actiones reliquarum <mark>creaturarum rationa-</mark></td><td class=o>Etsi tamen actiones reliquarum</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>lium <mark>à</mark> voluntate Dei dependeant <mark>&amp; necessariæ sint re-</mark></td><td class=o>lium <mark>ä</mark> voluntate Dei dependeant</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>23</td><td>spectu decreti divini; <mark>Hæc</mark> necessitas tamen non ob-</td><td class=o>spectu decreti divini <mark>; H^ c</mark> necessitas tamen non ob¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>stat libertati nec tollit liberum arbitrium in creaturis,</td><td class=o>stat libertati nec tollit liberum arbitrium in creaturis <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>cum Deus simul etiam <mark>decreverit, ut liberè faciant,</mark></td><td class=o>cum Deus simul etiam <mark>decreveritut</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>26</td><td>quicquid agant <mark>creaturæ</mark> rationales, quamquam depen-</td><td class=o>quicquid agant <mark>creatura ?</mark> rationales <mark>,</mark> quamquam depen <mark>-</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>27</td><td>denter ab illius voluntate agant. Ex. gr. Deus, qui de-</td><td class=o>denter ab illius voluntate agant <mark>.</mark> Ex. gr <mark>.</mark> Deus <mark>,</mark> qui de¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>crevit, ut</mark> redemtorem nostrum <mark>amemus, decrevit</mark> etiam,</td><td class=o><mark>crevit,ut</mark> redemtorem nostrum <mark>amemus,decrevit</mark> etiam <mark>»</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>ut id faciamus voluntariè &amp; liberrimè, cum</mark> non possimus</td><td class=o><mark>&lt;5ciiberrime,cum</mark> non possimus</td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>amare, nisi liberè;</mark> unde <mark>clarissimè</mark> patet libertatem non</td><td class=o><mark>amare,nisi libere ;</mark> unde <mark>clarissime</mark> patet libertatem non</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>pugnare</mark> cum <mark>ista</mark> necessitate <mark>dependentiæ. Exem-</mark></td><td class=o>cum <mark>ist&amp;</mark> necessitate <mark>dependentia</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>plum habemus in Tito:</mark> Nam, <mark>etsi</mark> Deus cordi <mark>ejus indide-</mark></td><td class=o><mark>pugnare :</mark> Nam <mark>, etji</mark> Deus cordi <mark>ejusindide¬</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>33</td><td><mark>rit, ut</mark> abiret ad Corinthios, tamen <mark>αὐθαιρέτως[?] ἐξῆλθε[?], 2.Cor.</mark></td><td class=o><mark>rit&gt;ut</mark> abiret ad Corinthios&gt; tamen <mark>audulptl©*</mark></td><td class=s>67%</td></tr>
+<tr><td class=n>34</td><td>16.v.16.</td><td class=o></td><td class=s></td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Hinc in S. Scriptura liberum arbitrium non op-</td><td class=o><mark>ufiv.ur.</mark> Hinc in S. Scriptura liberum arbitrium non op¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>2</td><td>ponitur necessitati <mark>aeternæ,</mark> aut decreto <mark>Dei, sed soli</mark> coa-</td><td class=o>ponitur necessitati <mark>«terna? ,</mark> aut decreto <mark>Dei,sedsoli</mark> coa¬</td><td class=s>97%</td></tr>
+<tr class=geen><td class=n>3</td><td>ctioni, sc. τὸ ἑκούσιον τῇ ἀνάγκῃ, Philem. 14. &amp; 1 Pet. 5. v.2. μὴ ἀναγκαστῷ[?], ἀλλ᾽ ἑκουσίως.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>4</td><td>XIV.</td><td class=o>XIV</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Sed ne secedamus ab instituto nostro: Nobis osten-</td><td class=o>Sed ne secedamus ab instituto nostro <mark>:</mark> Nobis osten¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>dendum est: Si liberum arbitrium non consistit in in-</td><td class=o>dendum est <mark>:</mark> Si liberum arbitrium non consistit in in¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>differentia, prout adversarii contendunt: <mark>In quo ergo</mark></td><td class=o>differentia <mark>,</mark> prout adversarii contendunt</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>consistat: Nempe</mark> in eo, quod <mark>agat praevia cognitione</mark> sine</td><td class=o>in eo <mark>,</mark> quod <mark>agatpraviacognitione</mark> fine</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>coactione.</mark> Non ergo agit nisi duce ratione, &amp; quod illa</td><td class=o><mark>soafiione.</mark> Non ergo agit nisi duce ratione, &amp; quod illa</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td>dictat; Nimirum intellectus tanquam lucerna ipsi prae-</td><td class=o>dictat <mark>;</mark> Nimirum intellectus tanquam lucerna ipsi prae¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>lucet, ac ostendit objecta; Quod postmodum delibe-</td><td class=o>lucet <mark>,</mark> ac ostendit objecta <mark>;</mark> Quod postmodum delibe¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>rat, quomodo sese habeat respectu sui: An conveniant</td><td class=o>rat <mark>,</mark> quomodo sese habeat respectu fui <mark>:</mark> An conveniant</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>cum <mark>ipso, an</mark> disconveniant; Si <mark>conveniunt, objecta affir-</mark></td><td class=o>cum <mark>ipso,an</mark> disconveniant <mark>;</mark> Si <mark>conveni unt,objectaaffir¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>mat, amat, vel</mark> desiderat. Si disconveniunt, objecta ne-</td><td class=o><mark>mat,amat,vel</mark> desiderat. Si disconveniunt <mark>,</mark> objecta ne¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>gat, odio</mark> habet vel adversatur. <mark>Et quidem sponte non</mark></td><td class=o><mark>gat,odio</mark> habet vel adversatur.</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>coacte, aliàs non</mark> esset <mark>voluntas, sicut diximus</mark> antea.</td><td class=o><mark>coacte,aliasnon</mark> esset <mark>voluntas,sicutdiximus</mark> antea.</td><td class=s>98%</td></tr>
+<tr><td class=n>17</td><td>XV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>18</td><td>His deliberatis &amp; positis omnibus circumstantiis <mark>&amp;</mark></td><td class=o>His deliberatis &amp; positis omnibus circumstantiis <mark>A§</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td>remotis omnibus impedimentis arbitrium <mark>certo</mark> &amp; in-</td><td class=o>remotis omnibus impedimentis arbitrium <mark>cerco</mark> &amp; in-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>fallibiliter</mark> agit illud, quod vult, ac indifferens mane-</td><td class=o><mark>faliibiliter</mark> agit illud <mark>,</mark> quod vult <mark>,</mark> ac indifferens mane¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>re non potest.</mark> Deus enim non <mark>coacte, sed libere</mark> bonus</td><td class=o>Deus enim non <mark>coacte,sedlibere</mark> bonus</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>22</td><td>est nec tamen indifferenter, quasi etiam posset <mark>esse ma-</mark></td><td class=o>est nec tamen indifferenter <mark>,</mark> quasi etiam posset <mark>essema¬</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>lus,</mark> sed <mark>necessario</mark> &amp; immutabiliter. <mark>Sic Christus item</mark></td><td class=o><mark>ius ,</mark> sed <mark>pecestario</mark> &amp; immutabiliter <mark>.</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>24</td><td>est obediens <mark>&amp;</mark> fuit usque ad mortem, Phil. 2. v. <mark>8.</mark> non ta-</td><td class=o>est obediens <mark>(fi</mark> fuit usque ad mortem, Phil. 2, v. <mark>S.</mark> non ta¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>25</td><td>men indifferenter, sed <mark>maxime</mark> necessario, quia <mark>non potuit</mark></td><td class=o>men indifferenter <mark>,</mark> sed <mark>maximi</mark> necessario, quia <mark>nonpo -</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>peccare.</mark> Sic etiam Angeli boni liberrime persi-</td><td class=o>Sic etiam Angeli boni liberrime persi¬</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>27</td><td>stunt in suo statu &amp; <mark>Deo obediunt summa cum</mark> voluntate</td><td class=o>stunt in suo statu &amp; <mark>Deoobediunt summacum</mark> voluntate</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>non cum indifferentia.</mark> Mali autem summo studio</td><td class=o>Mali autem summo studio</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>peccant, Joh. 8. v.</mark> 44. Et peccatores etiamsi non <mark>possint</mark></td><td class=o><mark>peccant,Johj,v</mark> .44, Et peccatores etiamsi non <mark>polline</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>30</td><td>non <mark>peccare, tamen</mark> liberrime peccant, nec ullus in se</td><td class=o>non <mark>peccare,tamen</mark> liberrime peccant <mark>,</mark> nec ullus in se</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>31</td><td>sentit <mark>ἀδιαφορίαν quandam, quando peccat. Item:</mark> volun-</td><td class=o>sentit <mark>ctJfa&lt;pogiitu&gt; quandannquandopeccat . lcem :</mark> volun-</td><td class=s>68%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>tas[?] non potest</mark> esse sine determinatione, alias <mark>creatura</mark></td><td class=o>esse sine determinatione <mark>,</mark> alias <mark>creatpra</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>esset independens à</mark> Deo, nec futura contingentia <mark>pra-</mark></td><td class=o><mark>a</mark> Deo <mark>,</mark> nec futura contingentia</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>escire</mark> posset. Sicque homo author esset <mark>suæ</mark> conversionis</td><td class=o><mark>scire</mark> posset, Sicque homo author esset <mark>fu®</mark> conversionis</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>4</td><td>non Deus, quia positis omnibus <mark>gratiæ</mark> operibus volun-</td><td class=o>non Deus <mark>,</mark> quia positis omnibus <mark>grati ®</mark> operibus volun¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>tas semper esset in <mark>æquilibrio,</mark> nec aliunde determinabi-</td><td class=o>tas semper esset in <mark>®quilibrio ,</mark> nec aliunde determinabi¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>tur, quam à</mark> seipso; <mark>Quæso denique, quis credet, homi-</mark></td><td class=o><mark>tur,quanti ä</mark> seipso <mark>; Qu ®so denique,quis</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>nem famelicum, si ipsi proponatur <mark>panis &amp; lapis, man-</mark></td><td class=o>nem famelicum <mark>,</mark> si ipsi proponatur</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>8</td><td>surum indifferentem, puta positis omnibus requisitis ad</td><td class=o>surum indifferentem <mark>,</mark> puta positis omnibus requisitis ad</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>edendum</mark> &amp; remotis omnibus <mark>impedimentis, ut æque</mark></td><td class=o>&amp; remotis omnibus <mark>impedimentis,ut</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>eligat lapidem ac panem. <mark>Si enim sanæ mentis est,</mark></td><td class=o>eligat lapidem ac panem <mark>.</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>11</td><td>necessario, quamvis <mark>liberrimè, eliget</mark> panem <mark>&amp; lapidem</mark></td><td class=o>necessario <mark>,</mark> quamvis <mark>liberrime,eliget</mark> panem</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>prætereibit. XVI.</mark></td><td class=o><mark>praeteribit .</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>13</td><td>Liberum arbitrium duplex est: Essentiale vel <mark>Acciden-</mark></td><td class=o>Liberum arbitrium duplex est <mark>:</mark> Essentiale vel <mark>Accidens</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>14</td><td>tale. Illud est natura ipsa liberi <mark>arbitrii, quatenus est fa-</mark></td><td class=o>tale <mark>.</mark> Illud est natura ipsa liberi <mark>arbitrii,quatenus</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td>cultas <mark>&amp;c.</mark> vide th.10. Et est essentiale homini in omni</td><td class=o>cultas <mark>Lcc.</mark> vide th <mark>.io .</mark> Et est essentiale homini in omni</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>statu, &amp;</mark> inseparabile ab omni Enti rationali; itaque con-</td><td class=o><mark>statu,&amp;</mark> inseparabile ab omni Enti rationali <mark>;</mark> itaque con¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>venit Deo, <mark>Angelis, hominibus &amp; Diabolis.</mark></td><td class=o>venit Deo <mark>,Angelis,hominibus</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>18</td><td>Hoc autem est eadem illa facultas rationalis, sed spe-</td><td class=o>Hoc autem est eadem illa facultas rationalis <mark>,</mark> sed spe-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>ctata secundum qualitates &amp; dispositiones, <mark>quæ</mark> isti fa-</td><td class=o>ctata secundum qualitates &amp; dispositiones <mark>, qu®</mark> isti fa¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td>cultati inesse possunt. Dispositiones <mark>illæ</mark> variari possunt:</td><td class=o>cultati inesse possunt <mark>.</mark> Dispositiones <mark>ili®</mark> variari possunt,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td>aliquando sunt <mark>bonæ,</mark> aliquando <mark>malæ,</mark> aliquando magis</td><td class=o>aliquando sunt <mark>bon ®,</mark> aliquando <mark>mal</mark> ®,aliquando magis</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td>vel minus ad bonum vel ad malum <mark>præponderare pos-</mark></td><td class=o>vel minus ad bonum vel ad malum <mark>pr ®ponderare</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td>sunt, V. gr. Liberum <mark>arbitrium</mark> in Deo bonum est tan-</td><td class=o>sunt, V <mark>.</mark> gr <mark>.</mark> Liberum <mark>a&#x27;rbicrium</mark> in Deo bonum est tan-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>24</td><td>tum, &amp; ita <mark>bonum, ut</mark> bonitas illa arbitrio Dei <mark>sit essentia-</mark></td><td class=o>tum, &amp; ita <mark>bonum,ut</mark> bonitas illa arbitrio Dei <mark>sic essencia-</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>lis, ideoque hæc</mark> arbitrii distinctio in arbitrium essentiale</td><td class=o><mark>lissideoque h®c</mark> arbitrii distinctio in arbitrium essentiale</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td>&amp; accidentale in Deo locum habere non potest. In Ange-</td><td class=o>&amp; accidentale in Deo locum habere non potest <mark>.</mark> In Ange¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>lis bonis arbitrium <mark>est bonum</mark> &amp; quidem immutabiliter.</td><td class=o>lis bonis arbitrium <mark>estbonum</mark> &amp; quidem immutabiliter <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>In malis <mark>verò</mark> est <mark>malum, quoque</mark> immutabiliter. In pri-</td><td class=o>In malis <mark>vero</mark> est <mark>malum,quoque</mark> immutabiliter <mark>.</mark> In pri¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>mo homine ante <mark>lapsum</mark> erat bonum, sed mutabiliter.</td><td class=o>mo homine ante <mark>lassum</mark> erat bonum <mark>,</mark> sed mutabiliter <mark>.</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>Post lapsum determinatum</mark> est ad malum, sed mutabili-</td><td class=o>est ad malum <mark>,</mark> sed mutabili¬</td><td class=s>66%</td></tr>
+<tr class=redelijk><td class=n>31</td><td>ter, ita ut Deus id mutare <mark>possit. In statu regenerationis</mark></td><td class=o>ter <mark>,</mark> ita ut Deus id mutare <mark>postit .</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>partim determinatum</mark> est ad bonum, partim ad malum.</td><td class=o>est ad bonum <mark>.</mark> partim ad malum <mark>.</mark></td><td class=s>72%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>Ad bonum quando spiritus <mark>prævalet: Ad malum autem</mark></td><td class=o>Ad bonum quando spiritus <mark>prtevalet</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>quando caro: <mark>Instatu gloriæ erit bonum &amp; quidem im-</mark></td><td class=o>quando caro <mark>: Inflatugloria</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>3</td><td>mutabiliter. <mark>XIII.</mark></td><td class=o>mutabiliter <mark>.</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Adamus in</mark> statu Integritatis habuit verum <mark>liberum ar-</mark></td><td class=o><mark>Adamusin</mark> statu Integritatis habuit verum <mark>liberumar -</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>bitrium, &amp; fuit indifferens ad bonum &amp; ad <mark>malum, ut</mark> po-</td><td class=o>bitrium, &amp; fuit indifferens ad bonum &amp; ad <mark>malum,ut</mark> po¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>tuerit stare &amp; cadere pro arbitrio. Attamen hoc non ita</td><td class=o>tuerit stare &amp;; cadere pro arbitrio <mark>.</mark> Attamen hoc non ita</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>intelligendum est, quod</mark> ejus liberum arbitrium consiste-</td><td class=o><mark>est,quod</mark> ejus liberum arbitrium consiste¬</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>ret in indifferentia,</mark> de qua <mark>supra, th.</mark> 7. Nec quasi dubius</td><td class=o><mark>i</mark> de qua <mark>supra,th</mark> .7. Nec quasi dubius</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>9</td><td>fuisset ante <mark>lapsum, quo</mark> se <mark>verteret.</mark> Hoc enim perfecta</td><td class=o>suisset ante <mark>lapsum,quo</mark> se <mark>verterer .</mark> Hoc enim perfecta</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>sanctitas imaginis Dei non permittebat, <mark>quæ eum potius</mark></td><td class=o>sanctitas imaginis Dei non permittebat</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>ad bonum <mark>determinabat, quàm ad malum: neque decre-</mark></td><td class=o>ad bonum <mark>determinabat,quam</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>12</td><td>tum Dei talem indifferentiam <mark>concedebat, eò</mark> quod <mark>Ada-</mark></td><td class=o>tum Dei talem indifferentiam <mark>concedebat,eo</mark> quod <mark>eda¬</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>mus non minus <mark>à</mark> Deo determinabatur, <mark>quàm reliquæ</mark></td><td class=o>mus non minus <mark>a</mark> Deo determinabatur</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>creaturæ.</mark> Sed indifferens <mark>fuit, quod æque</mark> potuerit bene</td><td class=o><mark>creatura ?.</mark> Sed indifferens <mark>fuit,quod teque</mark> potuerit bene</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>agere ac male, <mark>&amp;</mark> quod habuerit vires sufficientes ad stan-</td><td class=o>agere ac male <mark>- 8c</mark> quod habuerit vires sufficientes ad stan¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td>dum <mark>æque</mark> ac ad cadendum. Quia fuit 1. perfectus. 2. quia</td><td class=o>dum <mark>sque</mark> ac ad cadendum <mark>.</mark> Quia fuit 1. perfectus , <mark>z .</mark> quia</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>alias ad impossibile <mark>fuisset</mark> obligatus, quod <mark>esset</mark> contra</td><td class=o>alias ad impossibile <mark>fuistet</mark> obligatus <mark>,</mark> quod <mark>eilet</mark> contra</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>bonitatem</mark> Dei. Cum post lapsum non bene, sed male</td><td class=o><mark>bonitajem</mark> Dei <mark>.</mark> Cum post lapsum non bene <mark>,</mark> sed male</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td>tantum possimus agere. Adamum potuisse eligere <mark>bonum</mark></td><td class=o>tantum possimus agere <mark>.</mark> Adamum potuisse eligere <mark>bonu</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>20</td><td>confirmat S Scriptura. <mark>Creavit enim Deus hominem</mark> ad ima-</td><td class=o>confirmat S Scriptura <mark>. Creavitenim Demhominem</mark> ad ima¬</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>ginem suam, Gen. 1. v. 27.</mark> Et vidit Deus <mark>omne, quod fecerat,</mark></td><td class=o>Et vidit Deus <mark>omne,quodfecerat</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>&amp; ecce erat</mark> valde bonum, <mark>Gen.</mark> 1. <mark>v. 31.</mark> Deus <mark>creavit</mark> hominem <mark>יָשָׁר</mark></td><td class=o><mark>ecceerat</mark> valde bonum , <mark>Gen.1y.31.</mark> Deus <mark>crearit</mark> hominem</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>rectum, Eccl. 7.</mark> v. <mark>31.</mark> &amp; Paulus, Induere novum illum hominem,</td><td class=o><mark>reidum,Eccl</mark> .7.v.31. &amp; Paulus <mark>,</mark> Induere novum illum hominem <mark>,</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>qui secundum</mark> Deum conditus <mark>est ad</mark> justitiam <mark>&amp; sanctimoniam</mark></td><td class=o>Deum conditus <mark>esiad</mark> juftitiam <mark>&amp;sanctimonia</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>veram, Eph.</mark> 4. v. 24. <mark>Col.</mark> 3. <mark>v. 10.</mark> Adamum <mark>etiam potuisse eli-</mark></td><td class=o><mark>veram,Eph</mark> .4 .v .24 . <mark>Col.3.v.io.</mark> Adamum</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>26</td><td>gere malum patet ex tristissimo lapsu, in quem semet-</td><td class=o>gere malum patet ex tristissimo lapsu <mark>,</mark> in quem semet-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>ipsum propria sua voluntate præcipitavit.</td><td class=o>ipsum propria sua voluntate praecipitavit <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>28</td><td>XVIII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>29</td><td>In statu Peccati liberum arbitrium mutavit mores,</td><td class=o>In statu Peccati liberum arbitrium mutavit mores <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>&amp;</mark> ex Domino factus est servus, non quidem quoad <mark>naturam</mark></td><td class=o>ex Domino factus est servus <mark>,</mark> non quidem quoad <mark>natura</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>31</td><td>&amp; essentiam, sed quoad dispositiones: Nam eandem fa-</td><td class=o>&amp; essentiam <mark>,</mark> sed quoad dispositiones <mark>:</mark> Nam eandem fa¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>cultatem habet volendi aut nolendi, &amp; semper in homi-</td><td class=o>cultatem habet volendi aut nolendi, &amp; semper in homi <mark>-</mark></td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>ne <mark>manet, qua à</mark> brutis distinguitur. <mark>Dispositiones autem</mark></td><td class=o>ne <mark>manet,qua ä</mark> brutis distinguitur</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>mutatæ</mark> sunt; hoc est, non habet eandem potestatem ad</td><td class=o><mark>mutat «</mark> sunt <mark>;</mark> hoc est <mark>j</mark> non habet eandem potestatem ad</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>3</td><td>bonum <mark>æque</mark> ac ad <mark>malum,</mark> eodem <mark>modo, ut</mark> Adamus. Sed</td><td class=o>bonum <mark>« que</mark> ac ad <mark>rnalu .</mark> eodem <mark>modo,ut</mark> Adamus <mark>.</mark> Sed</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>4</td><td>voluntas nostra ad malum tantum vergit in statu peccati</td><td class=o>voluntas nostra ad malum tantum vergit in statu peccati</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>in rebus spiritualibus scilicet. De quo clamat verbum</td><td class=o>in rebus spiritualibus scilicet <mark>.</mark> De quo clamat verbum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Dei: Figmentum hominis malum <mark>est à pueritia, Gen.8. v. 21.</mark></td><td class=o>Dei <mark>:</mark> figmentum hominis malum <mark>eftapueritia,Gen</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>Deus nobis talem <mark>impotentiam in rebus spiritualibus</mark></td><td class=o>Deus nobis talem <mark>impotencialh</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>graphicè</mark> describit, Jer.13.3. <mark>An, inquit, mutare potest Æthyops</mark></td><td class=o><mark>grapice</mark> describit ,Jer <mark>.i}$ . An,\nc\mt,mutarepoteBMthyops</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>cutem suam,</mark> aut pardus maculas <mark>suas, etiam vos posse-</mark></td><td class=o><mark>cutemßt ..m ,</mark> aut pardus <mark>liventes</mark> maculas <mark>ßi &lt;zs,etiam vospoffi-</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>10</td><td>tis <mark>benefacere, edocti</mark> male facere; hoc est, non magis bene-</td><td class=o>tis <mark>benefacere,edecii</mark> male facere <mark>;</mark> hoc est <mark>,</mark> non magis bene¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>facere potestis absque regeneratione mea &amp; <mark>gratia, ac</mark></td><td class=o>facere potestis absque regeneratione mea &amp; <mark>gratia,ac M-</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Æthyops</mark> mutare potest suam cutem, nisi alia natura ipsi</td><td class=o><mark>thyops</mark> mutare potest suam cutem <mark>-</mark> nisi alia natura ipsi</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>indatur. Arbor</mark> mala non <mark>potest</mark> ferre <mark>bonos fructus, Matth.</mark></td><td class=o><mark>K^Arbor</mark> mala non <mark>potesi</mark> ferre <mark>bonosfrubius,Matth.</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>7.v.18. Est igitur homo</mark> in isto statu sub peccato, tanquam</td><td class=o>in isto statu sub peccato <mark>,</mark> tanquam</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>15</td><td>sub <mark>Domino, ejusque</mark> servus ac mancipium. <mark>Hinc &amp; vo-</mark></td><td class=o>sub <mark>Domino,ejusque</mark> servus ac mancipium</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>camur servi <mark>&amp; quidem servi peccati, Joh.8.v.34. Servi corru-</mark></td><td class=o>camur fervi <mark>fr quidemfervi peccati,Joh .S.v .34.</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>17</td><td>ptionis, <mark>2.Pet.2.v.19. Et Servimus multis cupiditatibus, Tit.3.v.3.</mark></td><td class=o>ptionis,2. <mark>Pet.2 .v.ip. Et,Servimus mullis cupiditatibus,Tit</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>φρόνημα τῆς σαρκὸς[?], inimicum est adversus Deum:</mark> Legi <mark>Dei se</mark></td><td class=o><mark>Q&amp;wptpi tsk empzoq,inimicumefi adversusDeum -.</mark> Legi <mark>Deifi</mark></td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>19</td><td>non subjicit, nec <mark>potest, Rom.8.v.7.</mark> Animalis <mark>homo ea, quae sunt</mark></td><td class=o>non subjicit <mark>,</mark> nec <mark>potesi, Rom.S.v.j .</mark> Animalis <mark>homoea,cjuaßnt</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>20</td><td>Spiritus <mark>Dei non potest cognoscere, quia spiritualiter examinan-</mark></td><td class=o>Spiritus <mark>Deinonpotesi cognoscere,quiajpiritualiter</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>tur, 1.Cor.2.v.14.</mark> Non <mark>idonei sumus</mark> per <mark>nos</mark> ipsos ad cogitandum</td><td class=o><mark>tur,f .Cor. 2.V.14-.</mark> Non <mark>idoneifumus</mark> per <mark>nes</mark> ipsos ad cogitandum</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>quicquam, velut</mark> ex nobis, 2.Cor.3 <mark>v.5. Itaque servi sumus in</mark></td><td class=o><mark>(jaic (juam,velut</mark> ex nobis,2 .Cor3 <mark>v.f.</mark></td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>23</td><td>rebus spiritualibus.</td><td class=o>rebus spiritualibus <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>XIX.</td><td class=o>XIX <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>In <mark>bioticis, quæ vitam</mark> naturalem &amp; civilem respiciunt,</td><td class=o>In <mark>hioticts,op\x Utam</mark> naturalem &amp; civilem respiciunt, <mark>,</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>quæque sensui &amp;</mark> rationi subjecta sunt, &amp; ad disciplinam</td><td class=o><mark>quLque sensui&amp;</mark> rationi subjecta sunt <mark>,</mark> &amp; ad disciplinam</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td>externam &amp; carnalem <mark>justitiam, quæ</mark> non modo externis</td><td class=o>externam &amp; carnalem <mark>justitiam,qu «</mark> non modo externis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>actionibus, sed &amp; interno motu <mark>definitur, spectant,</mark> in iis</td><td class=o>actionibus <mark>,</mark> sed &amp; interno motu <mark>definitur,spectant ,</mark> in iis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>reliquiæ</mark> igniculique in nobis supersunt; <mark>adeò</mark> ut <mark>ea, non</mark></td><td class=o><mark>reliqui «</mark> igniculique in nobis supersunt <mark>; adeo</mark> ut <mark>ea,n on</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>30</td><td>modo mente intelligere, sed voluntate deligere, affectu</td><td class=o>modo mente intelligere <mark>,</mark> sed voluntate deligere <mark>,</mark> affectu</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>expetere, &amp; viribus prosequi &amp; agere quadantenus pos-</td><td class=o>expetere <mark>,</mark> &amp; viribus prosequi &amp; agere quadantenus pos¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>simus. Unde Paulus tribuit gentilibus, legem non haben-</td><td class=o>simus. Unde Paulus tribuit gentilibus <mark>,</mark> legem non haben-,</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>tibus, quod talia facere possint, quae sunt legis, Rom.2.v.14. Quid</mark></td><td class=o><mark>tibusfimd taliafacere poßini,quasunt legü,Rom.2.1.14 . Qu id</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>2</td><td>non dicit Apostolus de seipso? quod <mark>secundum aemulatio-</mark></td><td class=o>non dicit Apostolus de seipso <mark>?</mark> quod <mark>fecunfium amulatio-</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>nem persecutus fuerit Ecclesiam,</mark> &amp; quod <mark>irreprehensus fuerit</mark></td><td class=o><mark>Ecdcfiam ,</mark> &amp; quod <mark>irreprehensusfuerit</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>in justitia, quae est in lege, Phil</mark> 3 <mark>v.6.7.</mark> hoc <mark>est, quod ante re-</mark></td><td class=o><mark>&amp; eBin lege,Phil3 v.6.j</mark> . hoc <mark>est,quod ancere -</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>5</td><td>generationem bonum opus fecerit persequendo Eccle-</td><td class=o>generationem bonum opus fecerit persequendo Eccle¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>siam Christianam, &amp; sine regeneratione justus fuerit in</td><td class=o>siam Christianam <mark>,</mark> &amp; sine regeneratione justus fuerit in</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>7</td><td>lege.</td><td class=o></td><td class=s>geen</td></tr>
+<tr><td class=n>8</td><td>XX.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Verùm,</mark> ut <mark>fit</mark> in homine <mark>hic qnædam libertas</mark> &amp; agen-</td><td class=o><mark>Verum.</mark> ut <mark>sic</mark> in homine <mark>hicqnasdamlibertas</mark> &amp; agen¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td>di facultas, magna tamen ob <mark>concupiscentiae vim est in-</mark></td><td class=o>di facultas ,magna tamen ob <mark>concupiscentis vimestin -</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>firmitas, &amp;</mark> voluntas <mark>saepe</mark> non dictamen <mark>rationis, sed</mark> se-</td><td class=o><mark>firmitasS&amp;</mark> voluntas <mark>ixpc</mark> non dictamen <mark>rationis,sed</mark> se-</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>quiorem partem, affectuum &amp;</mark> cupiditatum motum du-</td><td class=o><mark>qniorem *partem,affectuum Sc</mark> cupiditatum motum du¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>13</td><td>ctumque sequitur: Diabolus etiam, <mark>qui est efficax</mark> in in-</td><td class=o>ctumque sequitur <mark>.•</mark> Diabolus etiam <mark>, quiestefficax</mark> in in¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>fidelibus non</mark> definit hanc <mark>imbecillam</mark> naturam incitare</td><td class=o><mark>fidelibusnon</mark> desinit hanc <mark>imbecfllam</mark> naturam incitare</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>&amp; praecipitare</mark> in <mark>varia delicta.</mark> Unde &amp; civilis hujus ju-</td><td class=o><mark>&amp;prscipitare</mark> in <mark>variadelicta.</mark> Unde &amp; civilis hujus ju-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>stitiae,</mark> ubique grandis conturbatio apparet, eoque inter</td><td class=o><mark>stids ,</mark> ubique grandis conturbatio apparet, eoque inter</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td>homines etiam ea <mark>rarissima</mark> est.</td><td class=o>homines etiam ea <mark>rarislima</mark> est.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td>XXI.</td><td class=o>XXI <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Sed quicquid <mark>sit,</mark> &amp; quomodocunque tandem <mark>istae</mark></td><td class=o>Sed quicquid <mark>sic ,</mark> &amp; quomodocunque tandem <mark>istas</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>actiones <mark>bonae</mark> sint in hominibus <mark>irregenitis, Deo</mark> tamen</td><td class=o>actiones <mark>bona;</mark> sint in hominibus <mark>irregenitis,Deo</mark> tamen</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>21</td><td>placere non possunt, quia non fiunt <mark>vera agnitione</mark> Dei,</td><td class=o>placere non possunt <mark>,</mark> quia non fiunt <mark>veraagnitione</mark> Dei,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>nec ex <mark>ejus timore</mark> &amp; <mark>fide oriuntur, neque</mark> debito <mark>fine</mark> ad</td><td class=o>nec ex <mark>ejustimore</mark> &amp; <mark>fideoriuntur,neque</mark> debito <mark>fiife</mark> ad</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>23</td><td>Dei gloriam <mark>suscipiuntur, aguntur, &amp; diriguntur, ex</mark> qui-</td><td class=o>Dei gloriam <mark>suscipiuntur,aguntur,&amp; diriguntur,ex</mark> qui-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>bus tamen</mark> bonum <mark>opus censeri debet, proindeque</mark> pecca-</td><td class=o><mark>bustamen</mark> bonum <mark>opuscenseridebet,proindeque</mark> pecca¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>tis accensentur. Omne, quod non fit ex fide, peccatum</mark> est, di-</td><td class=o><mark>Omne,quod nonfit exfide,peccatum</mark> est, di¬</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>cit Apostolus ad Rom.14.v.23. &amp; sine fide impossibile est</mark> Deo</td><td class=o><mark>cicApostolus adR0m.14 v.23. crfinefideimpoßibile esi</mark> Deo</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>placere, Heb.11.v.6. Sed de his</mark> non <mark>agitur, duntaxat</mark> de spi-</td><td class=o>non <mark>agicur,duntaxat</mark> de spi¬</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>28</td><td>ritualibus.</td><td class=o>ritualibus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>XXII.</td><td class=o>XXII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>Quorum respectu liberum arbitrium servum est;</td><td class=o>Quorum respectu liberum arbitrium servum est <mark>;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>Quamvis tamen semper habeat</mark> junctam libertatem natu-</td><td class=o><mark>Quansvistamen scmperhabeat</mark> junctam libertatem natu-</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>ralem, quae a voluntate</mark> hominis nulla vi avelli potest.</td><td class=o>hominis nulla vi avelli potest <mark>.</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>33</td><td>Nam, quemadmodum servus, ut ut servus <mark>sit, liberè ta-</mark></td><td class=o>Nam <mark>,</mark> quemadmodum servus, ut ut servus <mark>sit,libereta¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>34</td><td>men servit Domino libertate naturali, <mark>etiamsi necessitate</mark></td><td class=o>men servit Domino libertate naturali <mark>, etiamsineceßitate</mark></td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>&amp; servitute morali ; adeo ut per moralem <mark>servitutem</mark> non</td><td class=o>&amp; servitute morali ; adeo ut per moralem <mark>firvitutem</mark> non.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>possit</mark> amittere <mark>libertatem</mark> naturalem ; Experimur enim <mark>in</mark></td><td class=o><mark>postit</mark> amittere <mark>Ubertatem</mark> naturalem ; Experimur enim <mark>ia</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>3</td><td>nobis,nos etiam ad peccandum nunquam <mark>cogi, sed nos</mark></td><td class=o>nobis,nos etiam ad peccandum nunquam</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>4</td><td>semper liberrime &amp; sponte nostra peccare.</td><td class=o>semper liberrime &amp; sponte nostra peccare <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>XXIII,</td><td class=o>XXIII <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Sequitur</mark> status <mark>Gratiae</mark> vel regenerationis, in quo arbi-</td><td class=o><mark>Sequit «$f</mark> status <mark>Gratia</mark> vel regenerationis, in quo arbi¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td>trium se habet partim ad <mark>bonum, partim ad malum. Quia</mark></td><td class=o>trium se habet partim ad <mark>bonum,partim admalum .</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>8</td><td>homo singulari gratia Spiritus S. per verbum Dei reno-</td><td class=o>homo singulari gratia Spiritus S. per verbum Dei reno¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>vatur, in ejus</mark> mente accenditur nova lux <mark>&amp;</mark> agnitio Dei,</td><td class=o><mark>vatur,in e)us</mark> mente accenditur nova lux <mark>Lc</mark> agnitio Dei <mark>,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td>in corde novi motus, in voluntate <mark>novae</mark> inclinationes</td><td class=o>in corde novi motus <mark>,</mark> in voluntate <mark>novte</mark> inclinationes</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>cum lege Dei congruentes, &amp; voluntas efficaciter move-</td><td class=o>cum lege Dei congruentes, &amp; voluntas efficaciter move¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>tur <mark>à</mark> Sp.S. ad agendum secundum has notitias <mark>&amp;</mark> inclina-</td><td class=o>tur <mark>a</mark> Sp.S. ad agendum fecundum has notitias <mark>5c</mark> inclina¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>13</td><td>tiones, atque ita facultatem agendi, quod Deus appro-</td><td class=o>tiones <mark>-</mark> atque ita facultatem agendi <mark>,</mark> quod Deus appro¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>bat, &amp; hujus facultatis usum recuperat, incipitque <mark>bene</mark></td><td class=o>bat <mark>,</mark> &amp; hujus facultatis usum recuperat <mark>,</mark> incipitque</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>agere. De quo Propheta <mark>Ezech.36.v.26. Dabo vobis cor no-</mark></td><td class=o>agere <mark>.</mark> De quo Propheta</td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>vum, &amp; spiritum</mark> novum dabo in <mark>medio vestri.</mark> &amp; auferam cor</td><td class=o><mark>vum,C7ßnritum</mark> novum dabo in <mark>mediovefiri .</mark> &amp; auferam cor</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>lapideum e carne <mark>vestra,</mark> daboque vobis <mark>cor carneum, &amp; Spiri-</mark></td><td class=o>lapideum e carne <mark>veßra,</mark> daboque vobis</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>18</td><td>tum meum dabo in medio <mark>vestri,</mark> &amp; <mark>efficiam</mark> ut in <mark>praeceptis</mark> meis</td><td class=o>tum meum dabo in medio <mark>veßri,</mark> &amp; <mark>effciam</mark> ut in <mark>praceptis</mark> meis</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>ambuletis, indicia mea custodiatis, faciatisque ea. Item Moses:</mark></td><td class=o><mark>ambuletis,indicia meacußodiatisfaciatisque filtern</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Circumcidit Jehova Deus tuus cor tuum</mark> &amp; <mark>cor seminis tui, ut</mark></td><td class=o><mark>CircumciditJehova Dem tum cortuum</mark> &amp; <mark>corßminis tui,ut</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>21</td><td>diligas Jehovam Deum tuum ex toto corde tuo, &amp; tota anima</td><td class=o>diligas Jehovam Deum tuum ex toto corde tuo <mark>,</mark> &amp; tota anima</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>22</td><td>tua, Deut.30.v.6.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>23</td><td>XXIV.</td><td class=o>XXIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>Actiones tamen hominis regeniti &amp; opera, <mark>ut ut</mark> se-</td><td class=o>Actiones tamen hominis regeniti &amp; opera <mark>» utut</mark> fe¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>cundum rationem principii sui boni, regenerationis sci-</td><td class=o>cundum rationem principii fui boni <mark>»</mark> regenerationis sci¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>licet, &amp; Spiritus S <mark>assistentiam,</mark> ad normam <mark>divinae</mark> legis</td><td class=o>licet, &amp; Spiritus S <mark>astistentiam ,</mark> ad normam <mark>divina ;</mark> legis</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>edita, sint bona: Attamen</mark> cum respectu reliquiarum</td><td class=o>cum respectu reliquiarum</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>28</td><td>carnis, multis defectibus <mark>contaminentur,</mark> absolute bona</td><td class=o>carnis <mark>,</mark> multis defectibus <mark>con taminentur ,</mark> absolute bona</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>non sunt; Secundum illud <mark>Esaiae cap.64.v.6. Omnes justitiae</mark></td><td class=o>non sunt <mark>;</mark> Secundum illud <mark>Efaise cap.C4 .vA. Omnesjustitia</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>nostrae, sunt</mark> sicut <mark>panniculus menstruatus. XXV.</mark></td><td class=o><mark>noßrasunt</mark> sicut <mark>panmculmmenftruatm .</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>31</td><td>Ad malum autem se habet liberum arbitrium; <mark>Quia re-</mark></td><td class=o>Ad malum autem se habet liberum arbitrium</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>32</td><td>novatio mentis <mark>&amp;</mark> voluntatis in hac vita non est perfecta,</td><td class=o>novatio mentis <mark>Sc</mark> voluntatis in hac vita non est perfecta <mark>,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>33</td><td>sed semper maneant in sanctis <mark>multae reliquiae</mark> peccati,</td><td class=o>sed semper maneant in sanctis <mark>multa ? reliquias</mark> peccati»</td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W08057_Wyss_Disputatio_de_libero_arbitrio_quam_praeside_Davide_Albino_pu_1692.pdf#page=17' target=_blank>scan 17</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>quæ à carne &amp; mundo</mark> ac variis tentationibus <mark>Dia-</mark></td><td class=o>ac variis <mark>Dia¬</mark> tentationibus</td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>2</td><td>boli excitantur. <mark>* Unde</mark> Paulus ; Video aliam legem in</td><td class=o>boli excitantur Paulus ; Video aliam legem in</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>3</td><td>membris meis rebellantem legi mentis <mark>meæ,</mark> &amp; captivum me</td><td class=o>membris meis rebellantem legi mentis <mark>mea ,</mark> &amp; captivum me</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>reddendum legi peccati, quæ</mark> est in <mark>membris meis,</mark> Rom. 7,23.</td><td class=o><mark>reddendumlegi peccatis qiue</mark> est in <mark>membrismcis ,</mark> Rom . <mark>7,23.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>5</td><td>Neque <mark>à</mark> Spiritu S. semper,aut eadem mensura ac specia-</td><td class=o>Neque <mark>a</mark> Spiritu S. semper,aut eadem mensura ac specia¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>li gratia regantur,atque <mark>in bono confirmentu[?]</mark> regeniti,</td><td class=o>li gratia regantur,atque regeniti <mark>,</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>7</td><td>sed interdum ad tempus aliquatenus, idque <mark>certò</mark> Dei</td><td class=o>sed interdum ad tempus aliquatenus <mark>,</mark> idque <mark>certo</mark> Dei</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>consilio deseratur,sibique <mark>permittantur,putà ut eos casti-</mark></td><td class=o>consilio deseratur,sibique <mark>permittantur,puta</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>get, humilientur</mark> &amp; discant ab eo pendere; Hinc fit ut</td><td class=o>&amp; discant ab eo pendere <mark>;</mark> Hinc fit ut</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>10</td><td>voluntate <mark>&amp;</mark> libero suo arbitrio ad peccata <mark>etiam gravio-</mark></td><td class=o>voluntate <mark>6c</mark> libero suo arbitrio ad peccata <mark>eciamgravio -</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>11</td><td>ra ferantur,utq; in ea prolabantur. ut piorum exempla:</td><td class=o>ra ferantur,utq <mark>;</mark> in ea prolabantur <mark>,</mark> ut piorum exempla <mark>:</mark></td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>12</td><td>Davidis,2.Sam.11.2. &amp; cap.24. v.1. Et Petri. Luc.22.v.31.55.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>&amp;c.</mark> ostendunt. <mark>Verùm</mark> tamen <mark>non eousque à</mark> Deo patre</td><td class=o><mark>Lcc .</mark> ostendunt <mark>. Vetum</mark> tamen <mark>noneousquea</mark> Deo patre</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>miseratore,à</mark> Christo ipsorum liberatore Sp S. sanctifica-</td><td class=o><mark>miseratore,a</mark> Christo ipsorum liberatore Sp S. sanctifica¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>tore, in tali statu deseruntur. Sed <mark>divina gratia,Christi</mark></td><td class=o>tore <mark>,</mark> in tali statu deseruntur <mark>.</mark> Sed <mark>divinagratia,Christi</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>cura &amp; Spiritus <mark>S.</mark> efficacia <mark>&amp;</mark> seminis illius spiritualis vi</td><td class=o>cura &amp; Spiritus <mark>8 .</mark> efficacia <mark>Sc</mark> seminis illius spiritualis vi.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>ad &amp; per veram resipiscentiam revocantur, ne peccent</td><td class=o>ad &amp; per veram resipiscentiam revocantur <mark>,</mark> ne peccent</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>finaliter &amp;</mark> pereant. <mark>XXVI.</mark></td><td class=o><mark>finalster Lc</mark> pereant <mark>.</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>19</td><td>Talis imperfectio liberi arbitrii in statu denique Glo-</td><td class=o>Talis imperfectio liberi arbitrii in statu denique Glo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>ria <mark>non erit amplius; Ib[?]enim</mark> restitutio ac regeneratio</td><td class=o>ria <mark>noneritamplius !b «enim</mark> restitutio ac regeneratio</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>21</td><td>erit <mark>perfecta,&amp;</mark> quidem secundum gradum <mark>excellentissi-</mark></td><td class=o>erit <mark>perfecta -Lc</mark> quidem secundum gradum <mark>excellentisti -</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>mum,inquo</mark> nihil contrarii cadere poterit. Voluntas erit</td><td class=o>nihil contrarii cadere poterit .Voluntas erit</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>23</td><td>tantum ad bonum,non ad malum eligendum,atque <mark>hæc</mark></td><td class=o>tantum ad bonum,non ad malum eligendum,atque <mark>ha?c</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>24</td><td>erit integra voluntatis <mark>nostræ</mark> libertas <mark>perfectè</mark> &amp; semper</td><td class=o>erit integra voluntatis <mark>nostra ?</mark> libertas <mark>perfecte</mark> &amp; semper</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td>obediendi Deo,qua non tantum non <mark>peccabimus,sed&amp; à</mark></td><td class=o>obediendi Deo,qua non tantum non <mark>peccabimus,sed &amp;t</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td>nulla re magis <mark>abhorrebimus, quam à peccato, atque</mark></td><td class=o><mark>ä</mark> nulla re magis <mark>abhorrebimus,quam ä peccato,atque</mark></td><td class=s>96%</td></tr>
+<tr class=geen><td class=n>27</td><td>etiam amplius peccare non poterimus.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>28</td><td>etiam amplius peccare non poterimus. Nam <mark>perfectum illud quando</mark></td><td class=o>etiam amplius peccare non poterimus <mark>.</mark> Nam <mark>perfeftumilludquando</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>venerit,tunc quod fit solummodo ex parte, abolebitur, <mark>1.Cor.13.v.10.</mark> Et</td><td class=o>venerit,tunc quod fit solummodo ex parte <mark>,</mark> abolebitur <mark>, i.Cor.i} p 10 ,</mark> Et</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>30</td><td>non amplius videbimus <mark>per speculum</mark> in <mark>ænigmate,</mark> sed de facie ad <mark>faciem;</mark></td><td class=o>non amplius videbimus <mark>perjpeculum</mark> in <mark>migmate ,</mark> sed de facie ad <mark>faci em i</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>31</td><td>Nec noverimus ex parte tantum,sed prout <mark>edocti fuerimus.</mark> Sic se conso-</td><td class=o>Nec noverimus ex parte tantum,sed prout <mark>edociifuerimus .</mark> Sic se conso¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>32</td><td>latur D. Apostolus versu 12. ejusdem capitis: ut talius consola-</td><td class=o>latur D. Apostolus versu 12. ejusdem capitis <mark>:</mark> ut talius consola¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td>tionis revera participes fiamus; Veni eo</td><td class=o>tionis revera participes fiamus <mark>•</mark> Veni eo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>34</td><td>citius Domine JESU.</td><td class=o>citius Domine JESU <mark>«.</mark></td><td class=s>100%</td></tr>
+</table></section>
