@@ -43,7 +43,8 @@ def build_params(args, prompt: str, image: bytes, model: str, request: str = "Tr
 def page_requests(args, book, prompt: str, n: int, model: str) -> list[tuple[dict, int]]:
     """The requests that read page n, in reading order: one, or one per part (parts.py). Each with
     its size in the image's bytes."""
-    plan = [] if args.whole_pages else book.parts(n)
+    pieces = getattr(args, "grid", 0)
+    plan = [] if args.whole_pages else (pieces and book.grid(n, pieces)) or book.parts(n)
     if not plan:
         img = book.render_jpeg(n, args.dpi, args.max_px)
         return [(build_params(args, prompt, img, model), len(img))]

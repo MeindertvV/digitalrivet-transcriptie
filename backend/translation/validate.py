@@ -213,6 +213,8 @@ def tidy(translation: str, latin: str) -> str:
     translation = LEAK.split(translation)[0].rstrip()
     if "*" not in latin:  # Markdown italics: tags where the Latin has italics, else nothing
         translation = re.sub(r"\*\*?([^*]+?)\*\*?", r"<i>\1</i>" if TAG.search(latin) else r"\1", translation)
+    if "**" in translation and "**" not in latin:  # bold without its pair ("Chapter VIII.**", 30-11): no print has it
+        translation = re.sub(r" ?\*\*+ ?", " ", translation).strip()
     if not TAG.search(latin):
         return plain(translation)
     out, stack = [], []

@@ -86,6 +86,16 @@ class Book:
                 self.part_cache[n] = parts.plan(self.text_page(n))
             return self.part_cache[n]
 
+    def grid(self, n: int, pieces: int) -> list[parts.Part]:
+        """Page n in pieces by its ink (parts.grid, transcribe.py --grid): [] if it is no page of two columns."""
+        if self.doc is None:
+            return []
+        with self.lock:
+            key = ("grid", n, pieces)
+            if key not in self.part_cache:
+                self.part_cache[key] = parts.grid(self.doc[n - 1], pieces)
+            return self.part_cache[key]
+
     def ocr_text(self, n: int) -> str | None:
         """All the text of page n's text layer, margins included."""
         if self.doc is None:
