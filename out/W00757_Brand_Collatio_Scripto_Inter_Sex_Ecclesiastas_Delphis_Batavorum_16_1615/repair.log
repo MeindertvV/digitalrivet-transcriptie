@@ -1,0 +1,14 @@
+W00757_Brand_Collatio_Scripto_Inter_Sex_Ecclesiastas_Delphis_Batavorum_16_1615.pdf: 572 pages -> /home/user/shards/s19/out/W00757_Brand_Collatio_Scripto_Inter_Sex_Ecclesiastas_Delphis_Batavorum_16_1615
+Traceback (most recent call last):
+  File "/home/user/shards/s19/backend/transcription/transcribe.py", line 227, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/shards/s19/backend/transcription/transcribe.py", line 146, in main
+    pages = parse_pages(args.pages, book.count)
+  File "/home/user/shards/s19/backend/common/pagespec.py", line 26, in parse_pages
+    pages = set(page_numbers(spec))
+                ~~~~~~~~~~~~^^^^^^
+  File "/home/user/shards/s19/backend/common/pagespec.py", line 17, in page_numbers
+    out += range(int(a), int(b or a) + 1)
+                 ~~~^^^
+ValueError: invalid literal for int() with base 10: 'Learn more: https://www.anthropic.com/legal/aup'
