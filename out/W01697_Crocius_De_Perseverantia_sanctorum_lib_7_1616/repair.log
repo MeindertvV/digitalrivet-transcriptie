@@ -1,0 +1,14 @@
+W01697_Crocius_De_Perseverantia_sanctorum_lib_7_1616.pdf: 930 pages -> /home/user/shards/s24/out/W01697_Crocius_De_Perseverantia_sanctorum_lib_7_1616
+Traceback (most recent call last):
+  File "/home/user/shards/s24/backend/transcription/transcribe.py", line 227, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/shards/s24/backend/transcription/transcribe.py", line 146, in main
+    pages = parse_pages(args.pages, book.count)
+  File "/home/user/shards/s24/backend/common/pagespec.py", line 26, in parse_pages
+    pages = set(page_numbers(spec))
+                ~~~~~~~~~~~~^^^^^^
+  File "/home/user/shards/s24/backend/common/pagespec.py", line 17, in page_numbers
+    out += range(int(a), int(b or a) + 1)
+                 ~~~^^^
+ValueError: invalid literal for int() with base 10: 'Learn more: https://www.anthropic.com/legal/aup'
