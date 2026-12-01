@@ -1,0 +1,56 @@
+```xml
+<page type="text">
+  <layout>One column of verse epigrams, each with a heading above it; running head at top; catchword at the right foot. No marginal notes.</layout>
+  <page_number>130</page_number>
+  <running_head>Epigrammatum Sacrorum</running_head>
+  <bottom_margin>
+    <catchword>Dauid</catchword>
+  </bottom_margin>
+  <main_text>
+    <p><i>Quamuis suſtineat præſentes corpore pœnas
+    Non tamen æternam fert dolor ille necem:
+    Eſt ſatius manes quenquam exoluiſſe merentem
+    Æuo hoc, quam Stygiæ fata ſubire necis.</i></p>
+```
+
+Correction to the above: the markup was inconsistent. Here is the complete, corrected page.
+
+```xml
+<page type="text">
+  <layout>One column of verse epigrams, each with a heading above it; running head at top; catchword at the right foot. No marginal notes.</layout>
+  <page_number>130</page_number>
+  <running_head>Epigrammatum Sacrorum</running_head>
+  <bottom_margin>
+    <catchword>Dauid</catchword>
+  </bottom_margin>
+  <main_text>
+    <p><i>Quamuis sustineat præsentes corpore pœnas
+    Non tamen æternam fert dolor ille necem:
+    Est satius manes quenquam exoluisse merentem
+    Æuo hoc, quam Stygiæ fata subire necis.</i></p>
+    <head level="2">Infans Dauidis moritur. 2.Sam.12.</head>
+    <p><i>Eximitúrque recens auris vitalibus infans
+    Mox pater egestis temperat à lacrymis
+    Commeritas placidè pœnas perferre memento
+    Si bene sustineas crux levis esse solet.</i></p>
+    <head level="2">Dauid vincit Ammonitas. 2. Sam.12.</head>
+    <p><i>Ex auro solidam devellat[?] ab hoste coronam
+    Qui celeris fortes vicerat Ammonios
+    Dat bona sæpe bonis, hominum Deus ipse malorum
+    Et celebres illis quis lubet, auget opes.</i></p>
+    <head level="2">Pœnæ quibus affligitur Dauid. 2. Sa. 13.</head>
+    <p><i>Ecce graves subeunt patrata ob crimina pœnæ
+    Ipse quibus Dauid afficiendus erat:
+    Ammon germanæ incesto furit igne sororis,
+    Heu mihi quâ scelus est triste, propinqu[?] amor!
+    Hanc vitiaut[?] ubi, lacrymante & multa querète
+    Reppulit, & facinus non probat ipse suum
+    Absolon huic frater, læta ad convivia mensæ
+    Clàm subiens tenerum perfodit ense latus
+    Tam dedit illicito miseram pro crimine pœnam
+    Incestus res est non toleranda Deo.</i></p>
+    <p><i>Dauid</i></p>
+  </main_text>
+  <notes>Catchword "Dauid" is printed at the right foot below the last line; it is also kept out of the text. "propinqu[?]" and "vitiaut[?]" are doubtful readings of the final letters/mark. "devellat[?]" is doubtful (the letters after "dev" are a ligature). The small red mark at the left margin and the stray marks at the foot are not text.</notes>
+</page>
+```
