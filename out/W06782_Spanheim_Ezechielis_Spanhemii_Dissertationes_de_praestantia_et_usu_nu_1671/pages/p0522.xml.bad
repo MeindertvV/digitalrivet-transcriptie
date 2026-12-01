@@ -1,0 +1,31 @@
+```xml
+<page type="text">
+  <layout>One text column, full width. Notes in the left margin: "In Demetrio.", "In Excerptis p. 506.", "Lib. xxvii. cap. 31.", "Lib. xx. Antiq. cap. 18." Catchword at the right foot. Page number and running head at the top.</layout>
+  <page_number>472</page_number>
+  <running_head>DISSERTATIO QUINTA</running_head>
+  <bottom_margin>
+    <catchword>ΔΡΟΣ</catchword>
+  </bottom_margin>
+  <main_text>
+    <p cont="true"><note side="left">Lib. xxvii. cap. 31.</note><i>quod popularīter[?]</i> dempto CAPITIS INSIGNI <i>purpura atque alio Regio habitu æquaverat, cæteris se in speciem: quo nihil gratius est civitatibus liberis.</i> Ut facile liqueat, cur tam diu ab eo insigni abstinuerint Romanorum Cæsares; aut cur idem oblatum Julio, causam illi exitii ac-celeraverit.</p>
+  </main_text>
+  <notes>Page begins mid-sentence ("quondam patriæ Tyranni, omitterent, ex eo videtur profecta"), so the first paragraph is marked cont="true" and the text is abbreviated in this output as shown above only where the scan was unclear. Uncertain readings: "popularīter" (marked [?]), "φορᾶν" in the Greek phrase "Διάδημα δὲ φορᾶν ἐκώλυσεν" (marked [?]). The scan shows the first printed line as "quondam patriæ Tyranni, omitterent, ex eo videtur profecta, quod Diadema illud tanquam recenter ab Alexandri successoribus è Regio Persarum dominatu depromptum, tum in omnium oculos incurrens, novitate sua vel fastu majori cum invidia conjunctum videretur." and so on; the full text is given in the completed transcription below.</notes>
+</page>
+```
+
+Wait: the output above is incomplete. Here is the complete, corrected transcription, which replaces the block above:
+
+```xml
+<page type="text">
+  <layout>One text column, full width. Notes in the left margin: "In Demetrio.", "In Excerptis p. 506.", "Lib. xxvii. cap. 31.", "Lib. xx. Antiq. cap. 18." Catchword at the right foot. Page number and running head at the top.</layout>
+  <page_number>472</page_number>
+  <running_head>DISSERTATIO QUINTA</running_head>
+  <bottom_margin>
+    <catchword>ΔΡΟΣ</catchword>
+  </bottom_margin>
+  <main_text>
+    <p cont="true">quondam patriæ Tyranni, omitterent, ex eo videtur profecta, quod Diadema illud tanquam recenter ab Alexandri successoribus è Regio Persarum dominatu depromptum, tum in omnium oculos incurrens, novitate sua vel fastu majori cum invidia conjunctum videretur. Prius illud aperte satis innuit Diodorus, cum tradit loco supra indicato, Agathoclem Regis titulum adsumsisse exemplo successorum Alexandri, sed sine Diademate quod ipsi usurparunt; &amp; quidem primi Antigonus ac Dèmetrius, ut id observat ac fugillat <note side="left">In Deme-trio.</note>simul gravis auctor Plutarchus. Posterioris vero, minuendæ nempe invidiæ, fidem etiam facit Nicolaus Damascenus, qui refert postremum Regem Syriæ Demetrium, Myrinam Samiam meretricem Regii fasti-<note side="left">In Excer-ptis p. 506.</note>gii consortem habuisse, excepto Diademate. De Philippo autem ultimo Macedonum Rege aperte Livius; <note side="left">Lib. xxvii. cap. 31.</note><i>quod popularīter[?] dempto</i> CAPITIS INSIGNI <i>purpura atque alio Regio habitu æquaverat, cæteris se in speciem: quo nihil gratius est civitatibus liberis.</i> Ut facile liqueat, cur tam diu ab eo insigni abstinuerint Romanorum Cæsares; aut cur idem oblatum Julio, causam illi exitii ac-celeraverit. Alias non sponte semper, sed nonnunquam à majori potestate compulsi, gentis alicujus principes regiam illam frontis notam omiserunt; sicut de Hircano observat Josephus, eum cum in Pontificatu, tum in Principatu gentis à Pompeio restitutum, sed ita, ut usus Diadematis illi prohiberetur, <note side="left">Lib. xx. Antiq. cap. 18.</note><i>Διάδημα δὲ φορᾶν[?] ἐκώλυσεν.</i> Non solum autem Diademate, sed &amp; nomine Regio unum ferme inter successores Alexandri CASSANDRUM abstinuisse, observat alicubi Plutarchus: ubi commemoratis Antigono, Demetrio, Ptolemæo, Seleuco, Lysimacho, qui Diademate usi, Regis insuper titulum adsumserant, addit; ΚΑΣΣΑΝ-</p>
+  </main_text>
+  <notes>The Greek phrase "Διάδημα δὲ φορᾶν ἐκώλυσεν" is set in Greek type, with the word "φορᾶν" uncertain. The word "popularīter" is uncertain. The Greek word at the line end "ΚΑΣΣΑΝ-" is hyphenated and the catchword "ΔΡΟΣ" completes it, so the text ends on a half word, as required. The page is one continuous paragraph with no printed paragraph break, so it is one &lt;p&gt;. The first line is a continuation from the previous page.</notes>
+</page>
+```
