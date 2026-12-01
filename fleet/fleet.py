@@ -2,7 +2,7 @@
 
   python3 fleet/fleet.py setup --of 50 --shards 10-19   # Python 3.14 venv, a worktree per shard, finished works marked
   python3 fleet/fleet.py start --of 50 --shards 10-19   # start the shards that are not running
-  python3 fleet/fleet.py watch --of 50 --shards 10-19   # every 5 min: weekly usage; at TARGET stop all and push partials
+  python3 fleet/fleet.py watch --of 50 --shards 10-19   # every 5 min: weekly usage; at TARGET each shard finishes its work, then stops
   python3 fleet/fleet.py stop  --of 50 --shards 10-19
   python3 fleet/fleet.py todo                           # the works not yet complete on any results-* branch: todo.tsv
 
@@ -130,7 +130,7 @@ def last_line(i):
 
 
 def push_partials(shards):
-    skip = seeded()
+    skip = seeded() | drained()
     for i in shards:
         D = SHARDS / f"s{i}"
         for d in (D / "out").iterdir() if (D / "out").exists() else []:
@@ -158,6 +158,81 @@ def stop_all(shards):
         time.sleep(20)
 
 
+PDFS = Path(os.environ.get("PDF_CACHE", "/tmp/pdfs"))      # run.py keeps a work's PDF here while it works on it
+DRAIN = SHARDS / "drain.txt"                               # placeholder files made to let the shards finish
+
+
+def busy_works(shards, of):
+    """The work each running shard is on: the newest PDF among its works (run.py downloads a work's PDF first and
+    deletes it last; older PDFs in the cache are leftovers of stopped runs)."""
+    works = [l.split("\t")[0] for l in (REPO / "works.tsv").read_text().splitlines() if l.strip()]
+    shard_of = {w: k % of for k, w in enumerate(works)}
+    newest = {}
+    for p in PDFS.glob("*.pdf"):
+        i = shard_of.get(p.stem)
+        if i in shards and running(i) and (i not in newest or p.stat().st_mtime > newest[i].stat().st_mtime):
+            newest[i] = p
+    return {p.stem for p in newest.values()}
+
+
+def drain(shards, of):
+    """At the target: let every shard finish the work it is on (all its steps), and start no new one. run.py skips a
+    work whose book.json, ocr_regels.json and toc_context.json exist, so the works not yet begun get empty placeholders
+    (listed in drain.txt, never committed, removed by undrain). A work is in progress while its PDF is in PDFS."""
+    busy = busy_works(shards, of)
+    works = [l.split("\t")[0] for l in (REPO / "works.tsv").read_text().splitlines() if l.strip()]
+    made = []
+    for i in shards:
+        out = SHARDS / f"s{i}" / "out"
+        for k, w in enumerate(works):
+            if k % of != i or w in busy:
+                continue
+            for f in NEED:
+                p = out / w / f
+                if not p.exists():
+                    p.parent.mkdir(parents=True, exist_ok=True)
+                    p.touch(); made.append(str(p))
+    with open(DRAIN, "a") as fh:
+        fh.write("".join(m + "\n" for m in made))
+    log(f"drain: {len(made)} placeholder files; works in progress: {sorted(busy)}")
+
+
+def drained():
+    return set(Path(l).parent.name for l in DRAIN.read_text().split()) if DRAIN.exists() else set()
+
+
+def unblock_busy(shards, of):
+    """A work that began just as the placeholders were made (its PDF appeared) must not keep them: run.py would skip
+    its OCR check and contents and commit the empty files. Transcription takes minutes, so a check each minute is in time."""
+    if not DRAIN.exists():
+        return
+    busy = busy_works(shards, of)
+    keep = []
+    for l in DRAIN.read_text().split():
+        p = Path(l)
+        if p.parent.name in busy:
+            if p.exists() and p.stat().st_size == 0:
+                p.unlink()
+            log(f"drain: {p.parent.name} began meanwhile; its placeholder {p.name} removed")
+        else:
+            keep.append(l)
+    DRAIN.write_text("".join(k + "\n" for k in keep))
+
+
+def undrain():
+    if DRAIN.exists():
+        for l in DRAIN.read_text().split():
+            p = Path(l)
+            if p.exists() and p.stat().st_size == 0:
+                p.unlink()
+                try:
+                    p.parent.rmdir()
+                except OSError:
+                    pass
+        DRAIN.unlink()
+        log("undrain: placeholders removed")
+
+
 def watch(shards, of, minutes):
     t_end = time.time() + minutes * 60
     restarts = {}
@@ -167,9 +242,16 @@ def watch(shards, of, minutes):
         alive = [i for i in shards if running(i)]
         log(f"weekly={u} status={info.get('status')} type={info.get('rateLimitType')} resets={info.get('resetsAt')} "
             f"alive={alive}")
-        if u is not None and u >= TARGET:
-            log("TARGET reached: stopping all shards")
-            stop_all(shards); push_partials(shards)
+        if (u is not None and u >= TARGET) or DRAIN.exists():
+            log("TARGET reached: each shard finishes the work it is on, then stops")
+            drain(shards, of)
+            unblock_busy(shards, of)
+            while any(running(i) for i in shards):
+                time.sleep(60)
+                unblock_busy(shards, of)
+            log(f"all shards stopped: {[last_line(i)[:100] for i in shards]}")
+            push_partials(shards)
+            undrain()
             print("EXIT target", flush=True); return
         for i in shards:
             if i in alive:
