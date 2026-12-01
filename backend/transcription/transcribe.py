@@ -88,6 +88,8 @@ def main():
     ap.add_argument("--profile", action="store_true",
                     help="read with the work's layout standard (layout_profile.py: chosen from a sample of pages, saved as layout_profile.json)")
     ap.add_argument("--whole-pages", action="store_true", help="never read a hard page in parts (see parts.py)")
+    ap.add_argument("--grid", type=int, default=0, metavar="N",
+                    help="a plano of two columns in small print: each column in N pieces, cut in the ink (parts.grid)")
     ap.add_argument("--workers", type=int, help="parallel requests in sync mode (default 4; 2 with --via claude)")
     ap.add_argument("--batch", action="store_true", help="use the Message Batches API (50%% cheaper, slower)")
     ap.add_argument("--via", choices=["api", "claude"], default="api",
