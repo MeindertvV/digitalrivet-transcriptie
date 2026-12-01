@@ -48945,6 +48945,10 @@
    "running_head": "DE FIDE.",
    "warnings": [
     {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: fidem"
+    },
+    {
      "type": "merged_lines",
      "text": "3 line(s) contain several printed lines merged together (longest 1094 chars, median 233); line numbering is unreliable"
     },
@@ -49062,22 +49066,147 @@
     },
     {
      "n": 18,
-     "text": "V. Vasqui displicuit hæc Bellarminį solutio, quæ concedit distinguni fidem",
+     "text": "V. Vasqui displicuit hæc Bellarminį solutio, quæ concedit distinguni",
      "heading": 0,
      "para": true
     }
    ],
+   "catchword": "fidem",
    "notes": "Scan is small and partly blurred; many Greek words and some Latin words in the left column (notably the Clement and Hilary passages and the Greek line in V.) are read with [?] or only approximately and should be checked against the original. The page has no margin notes. The lower half of the right column has a heavier-set section (CAP. IX.) with long-s rendered as s in the printed text, transcribed as seen; some letters there are unclear. Also note that the last line of the page is cut off at the bottom edge of the right column and may continue on the next page."
   },
   {
    "n": 235,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "191",
+   "running_head": "LIBER DVODECIMVS, CAP. IX.",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 235 was not transcribed: no <page>...</page> in response"
+     "type": "doubtful",
+     "text": "\"...\" in the text: a passage was skipped or a remark written as print"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "fidem à sententia: tum enim non fore nullum Caluini argumentum. Quid ergo ipse excogitauit? Scientiam non vsurpari pro perfecta intelligentia mysteriorum, quæ maior est quam simplex assensus fidei, nec discentes, fideles qui veram fidem iam habent: sed scientiam pro cognitione & vera fide: discentes pro discipulis, qui semper aliquos audiant præceptores.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "VI. Sed certum-ne, qui altius dormiant, eos doctius somniare: Viderint alij. At Iustinianus siue dormiens, siue somnians non est concessurus Vasquii siue dormienti, siue somnianti: Nam Iustinianus hanc scientiam intellexit perfectam, in paraphrasi: <i>Quæ cum scienti cupiditatem prætermittit, adeo, quotidie multa disputant, nunquam tamen perfectam veritatis scientiam assequuntur.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "VII. Veruntamen nostram hanc litem nos non facimus. Et cõsentimus potius Vasquii, nullam nominari scientiam aut perfectam, aut maiorem fidei assensu: ne discentes quidem eos qui veram fidem habeant. Sed quid inde argumento decedat, cur tam supinus Vasques fuit, vt oblitus sit docere? Nam perfectam cognitionem iam protestati sumus nullam nos quaerere, nullam agnoscere. Maiore assensu fidei, qui possumus dicere, qui ipsum assensum fidei dicimus esse scientiam? & hanc scientiam, quam Paulus improbat, non assequi eas, quæ semper discunt? Vno verbo, admittimus discentes eos esse non qui fidem verā habeant, sed qui sensu audiant præceptores. Itaq; Paulo didicimus idem esse, non peruenire ad scientiam veritatis, & non habere fidem: vnde necessario conficitur, fidem non posse esse absq; scientia: quod nos contendimus.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "VIII. Pergo ad alia, quæ Bellarmino dissimulare fuit expeditius, quia soluere. Nam Caluinus ponit tum nos salutem consequi, cum agnoscimus nobis esse propitium Patrem, reconciliatione per Christum facta. In eo hæc vis argumenti est. Vnicum medium obtinendi salutem est agnoscere Deum nobis propitium per Christum. At fides est vnicum medium obtinendi salutem. Ergo fides est agnoscere Deum nobis propitium per Christum. Maior probatur ex dictis Christi verbis. Ioannis 17. <i>Hæc est vita æterna, vt te esse illum solum verum Deum cognoscant, & quem misisti Iesum Christum.</i> Minor est certa: nam etsi Papistæ negent solam fidem iustificare: tamen non negant esse medium ad salutem: & quidem tale, vt sine eo salus sperari nequeat. Inde Cyrillus in illum locum, Radicem, inquit, atq; originem æternæ vitæ fidem & veræ pietatis virtutem esse affirmat. Villagudus, <i>Ego do his, quos mihi dedisti, vita est in hoc quo per fidem viuam coguscunt</i>. Maldonatus, <i>Quid est caussa, cur in sola cognitione, id est in sola fide vitam æternam ponere videatur?</i> Iansenius, <i>Vita æterna inchoatiue imperfecta hic habetur, cognoscendo Deum per fidem.</i> Et olim Nouatianus de Trinitate: <i>Sihomo tantummodo Christum, quare credendi nobis talem regulam posuit, quo diceret, Hæc est autem vita æterna.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "IX. Iterum Caluinus. Quum dicit Apostolus, corde credi ad iustitiam, ore confessionem fieri ad salutem, ad Roman. 10. non satis esse indicat, si quis implicite credat quod non intelligat, nec etiam inquirat: sed explicatam requirit diuinæ bonitatis agnitionem, in qua consistit notitia iustitia. Argumentum: Quicunque confitetur ore, is mente cognoscit at quicunq; tradit, etiam confitetur ore: ergo quicunq; credit, etiam mente cognoscit. Maior est extra controuersiam: quia τὸ ἐν τῇ φωνῇ ἐκφωνεῖσθαι, neq; imaginatione concipi potest, quomodo quis de eloquatur, cuius imaginem nullam habet in mente. Imago autem non est quid vagum, sed determinatum ad vnum id cuius est imago: vnde fit, vt intelligentiæ pestis sit confusio.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "X. Minor autem probatur ex ad Roman. 10 <i>Corde creditur ad iustitiam, ore autem confessio fit ad salutem.</i> Cui addo ex 3 prior. Petri, <i>Estote semper parati ad rationem eius qui in vobis est.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "XI. Nam quod in priore loco Stapletonus Antidoto in Epistolam ad Romanos contra Caluinum disputat, non necessario copulari fidei confessionem, nullam vim habet. Nam quid tum, si credidit Petrus, nec tamen confessus est intertrogatus ab ancilla? Lucæ 21. Quid tum, si ex principibus multi crediderunt in eum, sed propter Iudæos non confitebantur: Ioannis 12. Nam quis negat hominum peccato, illa etiam sepatari actu, quæ Deus natura coniunxit? Certe Caluinus nihil aliud voluit, quam non posse veram fidem, non erumpere in confessionem, quoties ita res postulat: ideoque non esse censendam fidem eam, quæ nunquam confiteatur. Et hoc ipsum nostro sufficit argumento. Nam certè, qui penitus ignorat id quod sedicit credere, nunquam potest idipsum confiteri.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "XII. Fulgentius cap.1 primi ad Thrasimundum, <i>Apud eos, qui Christiana gratis partieipatione redempti sunt, pene id est, fidem nolle afferre, quod negare.</i> Et post, <i>Nam cum de Deo res agitur, non leuis reatus est, si quod ad iustitiam pertinet, iaceatur: Ita namque nos oportet corde ad iustitiam credere, vt ore confessio fiat ad salutem.</i> Chrysostomus in Ioan. homil.10. Ἀ τῶν ... Absurdum est: medicum quidem accurate pro sua arte contendere: itemque coriarium, textorem, & omnesque artifices: at eum, qui se Christianum profitetur, non posse rationem reddere fidei.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "XIII. Adhuc Caluinus. Admonendi sumus, perpetuam esse fidei relationem cum Verbo: nec magis ab eo posse diuelli, quam radios à sole, vnde oriuntur. Si Fides & Verbum sunt relata: ergo nec fides sine cognitione esse potest. Probatur consequentia: tum quia relata sunt simul natura: tum quia Verbum, nulli vsui est, nisi ad ingenerandam cognitionem, etenim ... Itaque vbi nulla est cogitatio, Verbi nullæ sunt partes. Probatur antecedens. Ad Roman. 10. <i>Hoc est verbum illud fidei, quod prædicamus.</i> Prior ad Timoth. 4. <i>Immittrius in lermonibus fidei.</i> Ad Ephes.1. <i>In quo sperastis & ves, audito sermone veritatis, id est, Euangelio salutis vestræ: in quo credentes signati estis.</i> Ioan. 20. <i>Hæc scripta sunt, vt credatis.</i> Matth. 1. <i>Credite Euangelio.</i> Prior. Petri 4. <i>Quis finis eorum qui non credunt Euangelio?</i> Lucæ 24. <i>Tardi corde ad credendum omnibus quæ locuti sunt Prophetæ.</i> Ioan.2. <i>Crediderunt Scripturæ.</i> Actorum 4 <i>Multi eorum qui audierant sermonem, crediderunt.</i> Etiş. <i>Vt per os meum audirent Gentes verbum, & crederent.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "Ioan. 10. Ἀ τῶν ... [illegible, ~40 letters]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "XIV. Denique Caluinus: Non frustra Deus apud Esaiam cap. 54. hac nota discernit filios Ecclesiæ ab extraneis, quod omnes eruditi, vt sint ab ipso edocti. Argumenti hæc vis est: nulli edocti a Deo, ignorant eaquæ sunt fidei. At omnes fideles sunt docti a Deo: Ergo non ignorant ea, quæ sunt fidei. Maior per sepatet: quia edoctum esse, & ignorare opponuntur: non qui dem directè, vt scire & ignorare, sed tamen subordinate: quia docetur nemo, nisi vt sciat. Atque adeo nemo ignorat, nisi qui aut non est edoctus, aut frustra est edoctus. Qui autem frustra docentur, in fidelibus censeri non possunt, quia abusuntur gratia DEI, quæ sese offert.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 12,
+     "text": "XV. At fideles non edoceri, Minor negat. Et hæc probatur Esaiæ 54. <i>Et ponam vniuersos filios tuos doctos a Domino.</i> Quod Christus repetit, & explicat Ioann. 6. Scriptum est in Prophetis: <i>Erunt omnes docti a DEO. Quicunque ergo audiuit a Patre, venit ad me.</i> Inde est quod promiscue nominantur, pro fidelibus, Discipuli: Actor.6. Cum multiplicarentur discipuli. Et adeo cocata multitudine discipulorum. Nono. Cum Saulus aduenisset Hierosolymam, tentabat se adiungere discipulis: sed omnes timebant eum, non credentes eum esse discipulum. Et post, <i>loppe fuit quodam discipuli nomine Tabitha.</i> Denique Discipuli prius, qui postea Christiani. Actor. 11. <i>Factum est vt annum totum conuenirent in Ecclesia, docerentque turbam, & discipuli nominarentur primum Antiochia Christiani.</i> Nimirum dispensat eum: Matth. 28. μαθητεύσατε πάντα τὰ ἔθνη docete, siue discipulos facite, omnes gentes.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 13,
+     "text": "XVI. Atque hactenus argumenta Caluini, quæ strenuè Bellarminus dissimulauit. Addo alia. Primum. Ignoratio est mater erroris. At fides non est mater erroris. Ergo fides non est ignoratio. Minorem nemo negat. Maior probatur. Toletani Concilij 4. canon. 24. <i>Ignorantia mater cunctorum errorum: maxime in sacerdotibus Dei vitanda est.</i> Atelatensis sub Carolo Magno, <i>De Baptismo & mysterio sancta fidei vnusquisque Archiepiscopus suffraganeis diligenter studioseque admoneat, quatenus per studium sacra lectionis imbuti, & de mysterio sancta fidei, & de sacramento baptismatis vnusquisque illorum in propria parochia perfecte studiose, presbyteros, & vniuersum populum docere, & instruere non negligat: quia ignorantia mater cunctorum est errorum.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 14,
+     "text": "XVII. Secundum. Nulla ignoratio est aut habitus, aut actus mentis. At fides est vel actus, vel certe habitus mentis. Ergo nulla fides est ignoratio. Maior patet, qui priuatio & habitus opponantur: ignoratio autem sit priuatio. Patet minor: quia fides vel nominetur pro virtute, & sic est habitus, vel pro eius virtutis actu, qui est credere.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 15,
+     "text": "XVIII. Tertio, omnis habitus determinat facultatem suam ad obiectum suum secundum eiusdem facultatis naturam. At fides est habitus Intellectus. Ergo determinat intellectum secundum eius naturam. Est autem ea intellectus natura, vt intelligat, quemadmodum memoriæ, vt meminerit, voluntatis, vt velit: & intelligere non potest, nisi cognoscat saltem ...",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 16,
+     "text": "XIX. Nec vero magis ambiguum esse potest, determinari intellectum ab habitu. Hoc enim necesse est, quandoquidem habitus ipsi diuersi sunt & multi Nimirum Physica, est habitus intellectus, hunc ipsum determinantes ad res naturales: Astrologia, ad corpora cœlestia: Arithmetica, ad numeros, sic de reliquis. Cur non etiam fides, ad res Theologicas. Enimuero si non determinat et ad suum obiectum, omnino non concipi non posset, quomodo esset habitus: distinctus a reliquis.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 17,
+     "text": "XX. Determinari autem intellectum, secundum suam naturam, quis dubitet? Nam aliud necesse erit, vel non determinari, contra quam probatum: vel determinari secundum im naturam alterius facultatis: quod est absurdissimum. Præterea patet ab exemplo reliquarum facu tatum. Nam & voluntas determinatur secundum velle, & memoria, secundum recordari, & visus, secundum videre, & sensus, secundum sentire, & similia. Tertio: quia hæc determinatio per fidem, sit secundum discretionem veri & falsi: At hæc discretio ad nullam pertinet facultatem, nisi ad intellectum.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 18,
+     "text": "XXI. Sed probatur eadem determinatio, ex huius habitus actu proprio, & vt loquuntur, elicito: nempe credere, quo certum est includi relationem fidei ad singulos. Quomodo enim videre, audire, meminisse, velle, cætera referuntur ad hoc, illudve: ita & credere. Quod probatur infinitis locis Scripturæ: Matt. 9 <i>Creditis me hoc posse facere?</i> Mar.11. <i>Crediderit futura quadicit Credite vos accepturos.</i> Lu.24. <i>Tardi ad credendum omnib. qualoquuti sunt Prophetæ</i> Ioa.6. <i>Et nos credidimus, & nouimus te esse Christum illum, Filium Dei viui.</i> Et 11. <i>Qui quis viuit, & credit in me, non morietur in æternum. Credis hoc? Ait illi: Etiam Domine: Credo te esse Christum Filij Dei, qui in mundum venturus erat.</i> Et 16. <i>Per hoc credimus te a Deo prodijsse.</i> Et 17. <i>Vere norunt me a te exisse, & crediderunt, me a te missum esse.</i> Et 20. <i>Hæc autem scripta sunt, vt credatis Iesum esse Christum Filium Dei.</i> Actor. 8. Dixit ei Philippus: <i>Si credis ex toto corde, licet.</i> Respondens autem ille dixit, <i>credo Filium Dei esse Iesum Christum.</i> Ad Rom. 10. <i>Si confessus fueris ore tuo Dominum Iesum, & crediderit in corde tuo, quod Deus eum excitauit a mortuis, seruaberis.</i> Ad Heb. 11. <i>Fieri non potest, vt sine fide quisquam ei placeat: nam qui accedit ad Deum hunc redere oportet esse Deum, & pramia largiri iis qui ipsum requirunt.</i> Infinita sunt eiusmodi: & omnia significant illam, quam diximus, determinationem.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 19,
+     "text": "XXII. Sed fidem non esse sine notitia, ex eo etiam conficitur, quod Apostolus ad Hebr. 11. fidem describens, <i>Fides, inquit, ἐστὶ πραγμάτων ... ἐλεγχος ... Fides est Elenchus & demonstratio eorum quæ non videntur.</i> De quo alias plenius erit dicendum. Nunc hoc sufficit Syrum reddere, Ἐλεγχος ... Elenchus est rerum quæ sunt valde perspicua. Theod. Ostendit tanquam subsistentia ea, quæ nondum facta sunt. Oecumenius; ... Fides est Elenchus & demonstratio eorum quæ non videntur. Demonstrat autem visibilia fidei ea, quæ sunt insensibilia. Quomodo? Mente & ipsi videns ea quæ non apparent.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "XIV. De-",
+   "notes": "Scan is small and low-resolution; many Greek lines (Chrysostom, Hebr. 11 quotation, Oecumenius, Syriac-style Greek in the lower right) and some marginal-looking references could not be read letter by letter and are only approximated or marked as illegible. The Greek in the final paragraphs of the right column in particular needs checking against a higher-resolution scan. No marginal notes were clearly legible on this page. Several Latin words in the left column (e.g. \"Vasquii\", \"Atelatensis\", \"Stapletonus\") are read with reasonable confidence but should be verified."
   },
   {
    "n": 236,
@@ -97895,13 +98024,123 @@
   },
   {
    "n": 608,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "564",
+   "running_head": "DE PVRGATORIO.",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 608 was not transcribed: no <page>...</page> in response"
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: quasi"
+    },
+    {
+     "type": "doubtful",
+     "text": "\"...\" in the text: a passage was skipped or a remark written as print"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "IX. Atqui, inquiunt, Hieronymus interpretatur de Purgatorio, & Basilius, & Beda, & Origenes. Imo, inquam, non Origenes. Attende verba ex illa in Hieremiam homilia 12. Forsitan & Iesus baptizat Spiritu Sancto & igne: non quia eundem in Spiritu Sancto atque igne baptizat, sed quo Sanctus baptizatur Spiritu Sancto; & is qui post fidem & magisterium Dei, rursum ad scelera converssus est, cruciatus purgetur incendio. Beatus qui lauacrum accepit Spiritus Sancti, & ignis lauacro non indiget. Miserabilis autem, & omnis fletu dignus, qui post lauacrum spiritus, baptizandus est igni. Nempe somniabat Origenes, omnes etiam sceleratissimos purgandos tandem igne illo futuri iudicij. Quid ergo mirum, hunc interpretatum de eo iudicio, quum etiam alios audierimus, qui tamen ab eo somnio abfuerunt? Atqui hic igitur iudicii non est idem ignis Purgatorij.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "X. Non etiam Basilius. Testem habeo Toletum: qui primam expositionem assignans igni gehennae: quo Christus iudex viuorum & mortuorum in altero seculo punit incredulos, & malos, praesertim in suo secundo adventu, quando omnes tales igni aeterno, & anima & corpore adiudicabit: Hunc ignem, inquit, sic interpretatur Basilius, libro quinto contra Eunomium, & in Commentario in Isaiam, capite quarto: Et vero hoc ipso, c. 4. [illegible, ~70 letters]. Baptizat Christus in Spiritu Sancto sanctificatione dignos. Indignos vero ad ignem dimittit: alienos a bono, malo tradens.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "XI. Hieronymus superest. Nam Beda non est tanti. Ipse vos baptizabit in Spiritu Sancto, & igne. Siue, quia ignis est Spiritus Sanctus, vt Acta Apostolorum docent: quo descendente sedit quasi ignis super singulos credentium, & impletus est sermo Domini, dicentis, Ignem veni mittere super terram, & quam volo vt ardeat? Siue quia in praesenti, Spiritu baptizamur: & in futuro, igne: Apostolo quoque huic sententia congruente: Vniuscuiusque opus quale sit, ignis probabit. Haec enim ille: Cur de Purgatorio? An, quia baptizandos dicit in futuro igne? Recte: si nihil futurum sit praeter Purgatorium. Sed, si futurum est etiam iudicium illud in posterioribus aduentu Christi, vt loquebatur Toletus: quid causae quominus de eo iudicio loquutum dicamus Hieronymum? Nimirum, inquit Peltanus, hoc ipsum explicat citato illo loco ex priori ad Corin. 3. qui locus pertinet ad Purgatorium. At ego contra, eo loco cum non pertinere ad Purgatorium dico, quod eum de futuro iudicio Hieronymus interpretetur. Vter vicit? Sed hoc paulo post fumus visuri.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "XII. Enimuero contextum quorsum objicit Peltanus? Audito contra Toletum, qui primam illam expositionem, quae ignem gehennae dixit, omnium commodissimam pronuntiat, tum multitudine grauium doctorum, qui in ea sunt, tum propter contextum antecedentium verborum, & sequentium. Antecedentium quidem, quia Ioannes paulo ante huius ignis meminerat: Arbor, inquit, non faciens fructum bonum, excidetur, & in ignem mittetur: loquitur enim de praesenti, quasi iamiam veniat is, qui excisurus est, & in ignem missus. Sequentium vero, quia statim dicit: paleas comburet igni inextinguibili. Cum hac fini coniuncta, & consequentia ad eundem profecto ignem referenda esse euidentur: & amphibologia caueanda est in verbis, quantum fieri potest. Audito Alphonso de Castro, haeresi prima, de Baptismo: Haec expositio de Baptismo ignis pro tempore futuro, satis apparet esse litera germana, per id quod immediate subiungit: Cuius ventilabrum in manu sua, & permundabit aream suam, & congregabit triticum in horreum suum, paleas autem comburet igni extinguibili. Ex quibus verbis apparet illum fuisse loquutum de igne futuri iudicij. Quis aequum dicat praeponderare vnum Peltanum duobus Toleto & Alphonso?",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "XIII. Sed enim, cur Peltano fauet contextus? Agitur, inquit, de electis, qui a paleis segregantur, & repurgantur, repurgatique in coelesti horreo reconduntur. Nam, etsi palearum nomine reprobi designantur, hoc tamen non impedit, quominus peccata illa quae Apostolus per lignum, foenum, & stipulam insinuat, paleas quoque appellare liceat. Segregat has enim ignis a tritico, vt scoriam ab auro,",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "XIV. Atqui inquam, haec ipsa verba Interpretes referunt ad vltimum iudicium: & purgari aream haud aliter quam separari bonos a malis: id est, non personas a peccatis, vt vult Peltanus, sed personas a personis. Irenaeus, lib. 4. c. 56. Non agnoscentes, neque intelligere volentes, quoniam duos aduentus eius omnes annuntiauerunt Prophetae: vnum quidem in quo homo in plaga factus est; Secundum autem, in quo super nubes veniet, superducens diem, qui et sicut clibanus ardens, & percutiens terram verbo oris sui, & spiritu per labia sua interficiens impios, & ventilabrum in manu habens, & emundans aream suam, & triticum quidem in horreum colligens, comburens autem paleas in igne inextinguibili. Isidorus Pelusiota, lib. 1. Epist. 6. Ventilabri vocabulo iudicium appellat: [illegible, ~60 letters]. Quod quidem eum, qui cuique ... distinguens ac definiens, paleares quidem, vt ita dicam, ac dissolutos homines, quoque ad omnem peccati ventum huc illuc incitantur, flammae addicit: eos autem qui operum puritate ac poenitentia fructibus abundarunt, in horreum congregari iustus iudex ait, hoc est, pius, seque dignis operariis, atque agricolis, congruens domicilium. Theophylactus [illegible, ~50 letters]. Et purgabit aream suam: id est, Ecclesiam: quae multos quidem habet paleas, quicunque, leues, & ventu iniquitatis agitati: aly, triticum quidem etiam aliis prosunt, aliunt, per doctrinam & opera.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "XV. Quid Anselmum dicam: & Lyranum, & Catthusianum: Irenaeo consentit Caietanus. Non sufficit Ioanni praedicare Christi officium secundum primum aduentum: sed praedicat etiam officium eius in secundo adnenta, ad finit-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "litudinem ventilantis triticum in area, secernendo triticum a palea, & triticum in horreum congregantis, paleas autem comburentis. Vbi manifeste describitur officium Christi iudiciarium: tunc enim iustos separabit ab iniustis: & illos quidem congregabit in vita aeterna horreum, iniustos autem tradet igni inextinguibili. Toletus, Ventilabro sua iudiciaria potestatis bonos discernet a malis; illoque in aeternam requiem secum conducet: hos vero aeterno & nunquam extinguendo igni adiudicabit. Salmero, Audis illic ventilabrum esse in manu Christi, scilicet iudicij discussionem, qua veluti ventilabro quodam discernentur, ac separabuntur mali a bonis, vt ab oribus hoedi, a frumento zizania, a tritico palea. Paulo post, Simul aduerte, Ecclesiam comparari areae, in qua vtrumque est simul, & granum & palea, quae inter se ita admixta videntur, vt Ecclesia ex bonis ac malis conflet, vsque ad diem iudicij, in quo, accepto ventilabro, ab se inuicem discernentur.",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "XVI. Et cur sibi vult soli fidem haberi Peltanus? Imo, qua confidentia ausus est, ab omnium cum veterum, tum recentium tramite recedere? Etsi iuquit, palearum nomine reprobi designantur, nihil obstat, quominus peccata appellare liceat. Quid hoc est, inquam? Enimuero olim quidam dicebant, niuem posse appellari nigram: Et sic solent Sophistae impotenter nomina fulque deque versare: quasi suae legis essent. Verum, haec audacia nulla inquam fuit demonstratio. Si paleae sunt hoc loco peccata, & haec purganda dicuntur in purgatorio, quis erit ignis inextinguibilis, in quo paleae comburi dicuntur? Nam purgatorius ille non semper ardet: sed & quotidie extinguitur in iis, qui finguntur euolare: & tandem extinguendus est penitus, saltem in die iudicij.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "XVII. Imo, inquit, ipse quoque purgatorius ignis secundum se inextinguibilis est, vt qui secundum speciem idem cum infernali existat: dicitur autem tem inextinguibilis, quia iustos non semper punit.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "XVIII. Optime: sic enim catachresis, catachresi cumulatur: & audacia proficit in deterius: quid n. iuuat cum modestia esse impudentem? Sed primum oblitus Peltanus est, nondum esse plane constitutum inter suos, id quod nunc ponit, eiusdem speciei esse ignem vtrumque Purgatorii & Gehennae. Tum si esset, quid habet quo impugnet, si quis dicat, ignem gehennae inextinguibilem, non per se, sed quia nunquam desinit comburendi? Nam, ea natura est ignis elementaris,",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 12,
+     "text": "XIX. Denique obiiciunt interpretes, Theophylactus [illegible, ~20 letters]. Inextinguibilis est ignis ille: itaq; negatur Origenes, dicens, futurum aliquem finem poenarum. Anselmus, Comburet igne infernali, Thomas in Cathena, Ignis autem inextinguibilis dicitur poena aeterna damnationis: siue quod, quos semel fulsecepit, nunquam extinguit: sed semper cruciat: siue ad differentiam ignis Purgatorij, qui ad tempus accenditur & extinguitur. Cathusianus, Id est, flamma & poena infernali nunquam cessante: per quod damnatur error dicentium poenas inferni, tandem post longa spatia terminari. Gorranus, Paleas autem, id est, malos, leues per superbiam, pallidos per inuidiam, fragiles per iracundiam, aridos per auaritiam, infructuosos per acidiam, viles per carnalem concupiscentiam, comburet igni inextinguibili dupliciter: & passiue, quia non extinguetur: & actiue, quia non extinguet, id est, non occidet & comburet. Ecce, damnatio iusta quia paleas: acerba, quia comburet igni: perpetua, quia inextinguibilis. Stella in Lucam, Ioannes ignem inextinguibilem dixit, quia nunquam extinguetur, sed vsq; in seculum seculi ardebit crucians damnatos. Caietanus, Nota inextinguibili, contra negantes supplicia iniustorum aeterna: ignis n. inextinguibilis aeternus est. Franciscus Lucas, [illegible, ~10 letters] inextincto, hoc est, aeterno. Plus significatur, quam vox sonet ignis: qui non tantum extingui non potest, verum, ne extinguatur quidem vnquam, sed perpetuo vrat & affligat, quos semel acceperit. Itaq; inextinguibilem intelligit ignem, non in se tantum sed & in iis qui illi adiudicantur, hoc est, aeterno, absq; cessatione illos cruciantem. Quare hoc loco refellitur eorum haeresis, qui docuerunt reproborum poenam non esse perpetuam. Salmero, Ignem vocat inextinguibilem, non solum, quo errorem Origenis tollat, terminum poenis inferni ponentem: sed differentiam etiam ignis purgantis.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 13,
+     "text": "XX. Potuitne constantius refutari Peltanus? Ignem voluit esse Purgatorium: isti omnes infernalem. Voluit extingui quidem non posse per se, sed tamen in iis quos cruciat: at isti neutro modo nam, & ita disiecte pronunciauit Franciscus Lucas: alij autem significarunt, qui dixerunt, in eo cruciari in aeternum eos quos semel apprehenderit. Et, qui eo refutari Origenem. Nam certe a poenis Purgatorij temporalibus, nulla audeuerius Origenem demonstratio esse potest. Denique, quid eos censet Peltanus animi habuisse, qui inextinguibilem dictum voluerint ad differentiam Purgatorij? Sic est Peltanus nouus Ismael manus eius contra omnes, & manus omnium contra eum.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 14,
+     "text": "XXI. Resumit tamen animos: & Licet per paleas, inquit, simpliciter accipiamus homines caritate vacuos, vt vitatius accipi solet, adhuc quae de Purgatorij ratione hic allata sunt, non infirmantur. Patres enim, qui locum hunc ad Purgatorium referunt, non faciunt vim in permundatione tritici, aut palearum exustione, sed in Baptismo ignis.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 15,
+     "text": "XXII. Ego vero, quid hoc sibi velit, non video. Vim faciunt in Baptismo ignis: ergo, etsi paleae sint viri caritate vacui, non infirmatur ratio Purgatorij. Diuinet Oedipus consequentiae vim. Nisi forte velit paleas istas, illamve permundationem tritici, nihil ad eum ignis Baptismum pertinere. At qui, primum meminisse debuit, non a nobis ortam esse obiectionem: sed a seipso argumentum propositum, vt confirmaret, in Baptismo ignis agi de purgatione peccatorum. Itaque, hoc saltem confectum est, improuide disputasse, nec obtinuisse quod voluit. Deinde, non pertinere has paleas, atque hanc mundationem ad ignis Baptismum, primus dixit, solus dixit Peltanus: alij omnes contradixerunt.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 16,
+     "text": "XXIII. Hactenus primum argumentum: in quo peculiaris fuit audacia Peltani, & Vigoris. Nunc crimen erit latius patens in locis ex Esaiae quarto, ac Malachiae 3. quibus abutuntur Peltanus, Vigor, Feuardentius, Alphonsus de Castro, Bellarminus, Panigarolla, Bulengerus, Thyraeus, Cotterus: vt omnino appareat magnam ipse repositisse in iis locis: ergo attendamus. Recitat locos Peltanus: Fauet Purgatorio, inquit, & illud Esaiae quoque, Si abluerit Dominus sordes filiarum Sion, & sanguinem Hierusalem lauerit de medio eius in spiritu iudicii, & spiritu ardoris, vel incendij. Et illud rursum Prophetae Malachiae, Ecce venit Dominus exercituum, & quis poterit cognoscere diem aduentus eius? & quis stabit ad audiendum eum? Ipse enim",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "quasi",
+   "notes": "Greek passages (in IX/X, XIV, XIX and the Francis Lucas line) are not legible enough to copy letter by letter and are marked illegible with approximate letter counts. Lines of Latin with uncertain spelling or abbreviation were copied as printed without [?] markers; the text is a best reading of a small scan. The left-column paragraph XV ends with \"finit-\" and the right column continues \"litudinem\" across the column break; the word is therefore carried over with its printed hyphen. Italics for quoted titles and names could not be reliably confirmed at this resolution, so no <i> tags were applied. The XIV Isidorus passage, the \"Quod quidem eum ... distinguens\" sentence and the Theophylactus passage contain garbled or elided words and should be checked against the scan. The XVIII and XIX sentences (\"Anselmus ... Thomas in Cathena ... Cathusianus, Id est\") contain spelling that may be misread. No catchword, signature, or margin notes are visible."
   },
   {
    "n": 609,
