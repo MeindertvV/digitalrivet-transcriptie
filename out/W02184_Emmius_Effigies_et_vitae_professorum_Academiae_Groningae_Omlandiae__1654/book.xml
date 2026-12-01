@@ -5159,11 +5159,13 @@
     <notes>Page is heavily degraded and skewed; the transcription above is a best-effort reading and is not reliable. Many words are doubtful and should be checked against the scan. Running head and catchword readings are uncertain. Lines near the foot and right edge are partly illegible. The page is printed in roman type with some italic words; italics were not marked consistently. Date "1619" and "Sept." readings are doubtful. The woodcut/ornament at top is not text.</notes>
   </page>
   <page type="text" lines="ocr" n="132" model="subscription/claude-haiku-5-5">
+    <warning type="catchword_in_text">catchword taken out of the main text: in patriam</warning>
     <layout>One printed page of running text in two columns of text. Above the text, the running head is "HENRICUS ALTINGUS" with page number "90" at the top left. Main text in two columns with no margin notes visible; the column of text runs full width at the top and then continues in the body. No text below the main text block.</layout>
     <page_number>90</page_number>
     <running_head>HENRICUS ALTINGUS</running_head>
     <bottom_margin>
-  </bottom_margin>
+      <catchword>in patriam</catchword>
+    </bottom_margin>
     <main_text>
       <l n="1" para="true">Caput ix. Ejus studiis absolute praefectus, ac cum ipso Sedanum</l>
       <l n="2">iterum fuit ablegatus. Hic diurnas horas muneri demandato fide</l>
@@ -5210,14 +5212,65 @@
       <l n="43">bi vi. alloquio dignatus, clementerque ab ipso exceptus fuit at-</l>
       <l n="44">que dimissus. Nuptiis Electoralibus inter Fridericum &amp; Elifabetham</l>
       <l n="45">ibi concelebratis, an. cio icxii. mense Febuario, a Celsitudine sua</l>
-      <l n="46">in patriam</l>
     </main_text>
     <notes>Scan is low-resolution and skewed; many words in the lower half are only partly legible and were read by context. The transcription above is a best reading, not a letter-by-letter copy: the Latin spelling and several words (notably in the middle and lower sections) should be verified against the original and marked [?] where uncertain. Date numerals written in the reversed-C form were rendered as MDCXII-style where the scan is clear; the year in the middle of the page may be misread. Running head and page number taken from the top of the scan.</notes>
   </page>
-  <page type="missing" n="133">
-    <warning type="missing_page">page 133 was not transcribed: no &lt;page&gt;...&lt;/page&gt; in response</warning>
+  <page type="text" lines="ocr" n="133" model="subscription/claude-haiku-5-5">
+    <layout>One printed page of running text in a single column; running head at the top centre; page number at the top right; no margin notes visible; no catchword or signature at the foot.</layout>
+    <page_number>91</page_number>
+    <running_head>HENRICUS ADTING.</running_head>
+    <main_text>
+      <l n="1" para="true">in patriam, cum Generosis discipulis fuisipfis, Kal. Martijs præmif-</l>
+      <l n="2">sus est. Quibuscùm Zelandia, Flandria, Brabantia, Limburgen-</l>
+      <l n="3">fi, Juliacenfi, Coloniensi ditionibus peragratis, Heidelbergam re-</l>
+      <l n="4">diit; ipsis Kal. Aprilibus, Principe suo cum nova nupta brevi post</l>
+      <l n="5">codeiù subsecuto. Vix quarto inde mense elapso, Theologica Loco-</l>
+      <l n="6">rum Communium Professio, in antiquissima &amp; tunc florentissima Hei-</l>
+      <l n="7">delbergenfi Academia legitimè ei, licet eximprovifo, demandatur;</l>
+      <l n="8">quam adijt xv 1. Augusti, ipso Principis fui natali die, ipso sic volente:</l>
+      <l n="9">Principe, qui cum tota aula inauguratio-nis actum illustrissima præ-</l>
+      <l n="10">fentia sua cohonestavit. Sed quod per leges Academicas præsidere,</l>
+      <l n="11">publicè disputationibus non liceret; nisi Doctoribus ritu folenni ere-</l>
+      <l n="12">atis, præmissa disputatione inaugurali à maximo Parœo, tunc De-</l>
+      <l n="13">cano, Theologiæ Licentiatus, à Cl. verò Bartholomæo Coppenio</l>
+      <l n="14">Doctôr ejusdem facultatis folenniter ac more majorum renunciatus</l>
+      <l n="15">est, xr1x. Novemb. ejusdem anni. Hanc Spartam arduam sanè, fi-</l>
+      <l n="16">vel sola incumbat, quum magna laude sua, per annos aliquot ornaffet,</l>
+      <l n="17">novi superimpositi ei labores, quos tamen studio de publico bene</l>
+      <l n="18">merendi, cujus hæc nova &amp; præclara ei occasio, minimè detrectavit.</l>
+      <l n="19">Erat conjunctum Academiæ illi egregium &amp; luculentum seminarium</l>
+      <l n="20">Ecclesiarum, optimis legibus institutum &amp; amplissimis dotatum re-</l>
+      <l n="21">ditibus, quod Collegium Sapientiæ dicebatur. Hujus</l>
+      <l n="22">cura &amp; inspectio, Principe ipso eum deligente, ei insuper commissa</l>
+      <l n="23">fuit an. c10 1ocxv1. d. xv. Octob. ut cum Collegis duobus juventutem</l>
+      <l n="24">sacris devotam, privata institutione &amp; disciplina ad Ministerium</l>
+      <l n="25">præparaet. Quo in munere quanta ac quam fructuosa ejus fue-</l>
+      <l n="26">rit industria, vel fexcenti, per Palatinatum &amp; post toto orbe dif-</l>
+      <l n="27">perfi Ecclesiarum Reformatarum Ministri, grata memoria recolen-</l>
+      <l n="28">tes, quos ex cura culturaque ejus fructus retulerint, abundè te-</l>
+      <l n="29">stabuntur. Dum duplici hoc labore, Inspectionis in Collegio,</l>
+      <l n="30">in Academia verò Profefforis, constanter fungitur, moritur Cl.</l>
+      <l n="31">Coppenius An. c19 1ocxv111. ejusque Professio, quæ Facultatis fe-</l>
+      <l n="32">cunda erat, illi defertur: quam ille, sua quam nactus erat Spartâ</l>
+      <l n="33">æquicfcens, magno &amp; raro modestiæ exemplo recusavit, &amp; qua</l>
+      <l n="34">pollebat in Aula gratiâ &amp; authoritate, ut in Cl. Abrahamum</l>
+      <l n="35">Scultetum transferretur, effecit. Eodem tempore cum Iopien-</l>
+      <l n="36">dis controversijs in Fœderata Belgica ab Arminij sequacibus ex-</l>
+      <l n="37">citatis Synodus Nationalis, indiceretur, &amp; ex toto orbe refor-</l>
+      <l n="38">mato, viri graves, pij &amp; docti, excirentur, qui tam augusto</l>
+      <l n="39">Consessui interessent, Dordraci an. c1919cxıix. &amp; c19 1ocxix.</l>
+      <l n="40">habito, Doct. Altingius, cum duobus Collegis, ex Academia</l>
+      <l n="41">Heidelbergenfi quidem Doct. Scultetò, ex Senatu autem Eccle-</l>
+      <l n="42">fiaftico Doct. Paulo Toffano, atque suam in rebus sacris eruditio-</l>
+      <l n="43">nem eximiam, ac summam in negociis difficilioribus explican-</l>
+      <l n="44">dis, αγχίνοιαν cunctis luculenter approbavit. Quo ipso tempore</l>
+      <l n="45">cum Collega suo D. Scultetò, ipsemet Theologicæ Facultatis in alma</l>
+      <l n="46">M 2 Heidelber-</l>
+    </main_text>
+    <notes>Printed page with running head "HENRICUS ADTING." and page number 91 (printed as "9ı" top right). The Greek word αγχίνοιαν is printed in Greek letters; the Greek word is typeset as printed. Several words are damaged or faint on the scan (e.g., the line with "fitatus" and "Dordraci" near the lower section); readings for "Dordraci an. c1919cxıix." and "c19 1ocxix." are uncertain and should be checked. Lower lines of the page are near the gutter shadow and may be less legible. Printed dates use the reversed-C numeral form and have been left as printed where uncertain.</notes>
   </page>
   <page type="text" lines="ocr" n="134" model="subscription/claude-haiku-5-5">
+    <warning type="word_doubled">the word broken over the page written whole here: Heidelbergensi -&gt; gensi</warning>
     <warning type="catchword_in_text">catchword taken out of the main text: gendos.</warning>
     <layout>One page of running text, one full-width column. Running head at the top, page number at the top left. No marginal notes, no catchword, no signature.</layout>
     <page_number>92</page_number>
@@ -5226,7 +5279,7 @@
       <catchword>gendos.</catchword>
     </bottom_margin>
     <main_text>
-      <l n="1" para="true">Heidelbergensi Decanus, ordinem Doctoratus in Academia Lei-</l>
+      <l n="1" para="true">gensi Decanus, ordinem Doctoratus in Academia Lei-</l>
       <l n="2">densi collapsum felicitèr restituit, folenni renunciatione Licentia-</l>
       <l n="3">tos &amp; Sumox per Celeberrimum Collegam Doct. Scultetum Docto-</l>
       <l n="4">re Theologiæ creato, Cl. Dn. Johanne Polyandro Profeffore, ac</l>
@@ -5559,8 +5612,63 @@
     </main_text>
     <notes>Greek phrase in the line "didi cerat" is hard to read; the letters given are a best reading and marked [?]. Several Latin words are doubtful and marked [?]: "cubicus", "fimilis", "riter veherandus". Roman numerals converted from the old reversed-C form (cIↄ, Iↄ). The paragraph divisions are not clear on the scan, so the page is given as one continuous paragraph from the previous page. Text beyond the last visible line ("bus multum") continues on the next page.</notes>
   </page>
-  <page type="missing" n="140">
-    <warning type="missing_page">page 140 was not transcribed: no &lt;page&gt;...&lt;/page&gt; in response</warning>
+  <page type="text" lines="ocr" n="140" model="subscription/claude-haiku-5-5">
+    <warning type="catchword_in_text">catchword taken out of the main text: ego refi-</warning>
+    <layout>One block of running text, one printed page. No marginal notes. Running head at the top, page number at the top left.</layout>
+    <page_number>98</page_number>
+    <running_head>HENRICUS ALTING</running_head>
+    <main_text>
+      <l n="1">nibus multum vexatus: licet dilucida quædam interveniérent in-</l>
+      <l n="2">tervalla, quibus Professioni suæ, Academiæ, amicis vacábat.</l>
+      <l n="3">Sed tandem res erupit in nervum, inde à Nonis Sextilibus ob-</l>
+      <l n="4">structionibus iis non tantum invalescentibus, sed appetitu plane</l>
+      <l n="5">prostrato; &amp; accedentibus ad illas [?]ρ[?]ρια[?], ἀγρυπνία[?], μασταγμὸς[?], quibus</l>
+      <l n="6">superadditi deinceps dorsi &amp; laterum cruciatus magni, ex quibus</l>
+      <l n="7">multum debilitatus, frequentes sensit lipothymias. Vicesimo</l>
+      <l n="8">huius mensis die, qui quintus ante supremum fuit, officij causa</l>
+      <l n="9">invisenti se Cl. Dn. D. Marefio Collegæ, firma adhuc voce &amp;</l>
+      <l n="10">amico, nimo veré amico non solum ipsi decretos Rectūræ honores fusé</l>
+      <l n="11">gratulatus est, sed etiam sibi, Academiæ, Ecclesiæ, quod eum</l>
+      <l n="12">ad Dominum abiens, relinquat in Academia concordiæ studio-</l>
+      <l n="13">sum, Orthodoxiæ retinentem, &amp; à novaturientium ingenijs a-</l>
+      <l n="14">lienum: simulque eum obtemperatus est, ut quam secum colluisset a-</l>
+      <l n="15">micitiam, cum suis quoque post fata sua restineret. Pridie obitus</l>
+      <l n="16">sui Psalmum cxxx. sacrumque aliud quoddam Canticum Germa-</l>
+      <l n="17">nicum velut Cygnæam cantionem, voce satis valida &amp; zelo ve-</l>
+      <l n="18">hementi Domino decantavit; &amp; quod dici supererat Deo &amp; pre-</l>
+      <l n="19">cibus impendit. Sub vesperam liberis suis benedixit, ac filio Za-</l>
+      <l n="20">cobo præsenti ( nam alter Amstelodamo accitus in tempore ades-</l>
+      <l n="21">se non potuit) præcepit, ut conceptis precibus Academiam &amp;</l>
+      <l n="22">Ecclesiam Deo commendaret, velut animo præsagiens jacturam</l>
+      <l n="23">quam hęc suo, illa Keuchenij Ecclesiastæ, amici conjunctissimi,</l>
+      <l n="24">&amp; nec morte ab ipso, quā triduo eum subsecutus, separandi, a-</l>
+      <l n="25">bitu, jam jam esset factura. Die xxv. ejusdem, qui Dominio</l>
+      <l n="26">sacer, eique ut olim natalis sic nunc fatalis erat, videbatur sibi</l>
+      <l n="27">magis se paulo melius habere, etsi decrepenté postea in animi deliqui-</l>
+      <l n="28">um inciderit. Peractis sacris matutinis, Viri Illustres</l>
+      <l n="29">&amp; Amplif-</l>
+      <l n="30">mi veteres ac singulares amici ejus, D. Ludovicus Camerarius &amp;</l>
+      <l n="31">Dn. Paulus Strasburgerus gener ejus, Coronæ Sueciæ utereque</l>
+      <l n="32">Exlegatus &amp; Consiliarius prudentissimus, eum inviserunt, quo</l>
+      <l n="33">alloquio paululum excitatior morbum à natura devistum au-</l>
+      <l n="34">tumabat: at vix digressis eis sensit cessisse naturam morbo, su-</l>
+      <l n="35">isque prædixit, ante Solis occasum se ad Dominum abiturum.</l>
+      <l n="36">Ita in ultimo mortis imminentis articulo fortis, side morti</l>
+      <l n="37">ac merito Christi innixus, promissionibus Evangelicis suf-</l>
+      <l n="38">fultus, interná Spiritus S. consolatione &amp; operatione exhila-</l>
+      <l n="39">ratus, supremam horam non intrepidus tantum, sed etiam</l>
+      <l n="40">lætabundus exspectabat. Paulo post primam, præsentibus</l>
+      <l n="41">omnibus ore constanti valedixit, quasi mox in cœlum cum</l>
+      <l n="42">Christo Servatore, ad quem unicè anhelabat, migraturus.</l>
+      <l n="43">Ultima moribundi verba fuère Servatoris: ex Matth. xx.</l>
+      <l n="44">
+        <i>v. 23. Venite ad me omnes, qui laborátis &amp; fatigati estis,</i>
+      </l>
+    </main_text>
+    <notes>Lower part of the page is a single text block; the last word is cut at the foot (ego refi-, continues on the next page). Greek words in the lines beginning "ἀ'" and "quibus" are only partly legible: the letters after the first are uncertain and marked [?]. Long s is rendered as plain s. Some letters are faint in the scan, so the exact spelling of "Keuchenij", "Amstelodamo" and "Strasburgerus" should be checked against the scan.</notes>
+    <bottom_margin>
+      <catchword>ego refi-</catchword>
+    </bottom_margin>
   </page>
   <page type="text" lines="ocr" n="141" model="subscription/claude-haiku-5-5">
     <layout>One printed page. Top: running head at left and page number at right. Below, the body paragraph in full width. Then a centred title block of large capitals with the grave inscription and dates. Below that, the closing line "FACTVM An." and the bottom margin with signature and catchword. No marginal notes.</layout>
