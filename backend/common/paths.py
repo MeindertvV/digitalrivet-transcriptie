@@ -48,6 +48,9 @@ BIBLE_SRC = Path("/data/prdl/bijbel/src")           # the Bible's texts as fetch
 BIBLE_TEXT = FRONTEND / "data" / "bible"            # <book 0..65>/<chapter>.json: the verses in five versions (bible_text/build.py)
 BIBLE_BOOK_OVERRIDES = BACKEND / "contents" / "bible_books_overrides.tsv"   # a work's Bible books where the catalogue errs
 VERSIFICATION = BACKEND / "references" / "versification.json"   # the numberings, in the repo (bible_text/build.py --table)
+GOLD = BACKEND / "eval" / "gold"                    # what was judged by hand, in the repo: the measure of a step
+# the commentaries' places as judged on 30-11-2026 (600 of 120 works): sitebuild/check_places.py --gold holds a register against them
+COMMENTARY_PLACES_GOLD = GOLD / "commentaries" / "places_2026-11-30.json"
 
 
 def ocr_layer(work: str) -> Path:
@@ -194,3 +197,5 @@ CLAUDE_LOCAL = Path.home() / ".local" / "bin" / ("claude.exe" if os.name == "nt"
 # The desktop app on Windows is an MSIX package: outside the app its %APPDATA% lives under Packages\Claude_*.
 CLAUDE_DESKTOP = (r"%APPDATA%\Claude\claude-code\*\*\claude.exe",
                   r"%LOCALAPPDATA%\Packages\Claude_*\LocalCache\Roaming\Claude\claude-code\*\*\claude.exe")
+# --- the agy command (Antigravity CLI), for Google's models on the subscription (common/llm.agy_command) ---
+AGY = Path(os.environ.get("AGY") or Path.home() / ".local" / "bin" / ("agy.exe" if os.name == "nt" else "agy"))
