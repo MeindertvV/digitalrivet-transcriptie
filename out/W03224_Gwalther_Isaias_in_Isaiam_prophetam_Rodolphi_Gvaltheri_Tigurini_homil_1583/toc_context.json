@@ -1,0 +1,5944 @@
+{
+ "work": "W03224_Gwalther_Isaias_in_Isaiam_prophetam_Rodolphi_Gvaltheri_Tigurini_homil_1583",
+ "made": "2026-12-02T00:55:04",
+ "model": "claude-haiku-5-5",
+ "prompt": "655260ce46aa8978",
+ "candidates": 1613,
+ "cost_usd": 0.11598,
+ "dropped": [
+  "title 'Homilia XXV. Quoniam ecce Dominus Deus exercituum aufert de Ierusalem & de Iuda omne sustentans & roborans' kept on the number of 'CAPVT III. HOMILIA XXV.'",
+  "title 'Homilia LI. Sic dicit Dominus Deus: Non stabit, & non erit.' kept on the number of 'IN ISAIAM PROPHETAM HOMILIA LI.'",
+  "title 'Homilia LVII. Et dixit Dominus ad me: Sume tibi paginam magnam, & scribe in ea stylo hominis' kept on the number of 'CAPUT VIII. HOMILIA LVII.'",
+  "title 'Homilia LXV. Attamen non caligo erit ei, cui hæc angustia continger' kept on the number of 'CAPUT IX. HOMILIA LXV.'",
+  "title 'Homilia LXXII. Væ his qui decernunt decreta iniqua, & scribis qui scribunt molestiam' kept on the number of 'CAPUT X. HOMILIA LXXII.'",
+  "title 'Homilia XCVII. ONus Damasci. Ecce Damascus sublata est, ne sit ciuitas' kept on the number of 'CAPVT XVII. HOMILIA XCVII.'",
+  "title 'Homilia CXVI. ONus Tyri. Vlulate naues Tharsis' kept on the number of 'CAPVT XXIII. HOMILIA CXVI.'",
+  "title 'Homilia CXIX. Ecce Dominus euacuat terram, denudat eam' kept on the number of 'CAPVT XXIIII. HOMILIA CXIX.'",
+  "title 'Homilia CXLVII. Væ Ariel Ariel, civitati, quam expugnavit Dauid' kept on the number of 'CAPUT XXIX. HOMILIA CXLVII.'",
+  "title 'Homilia CLIIII. VÆ filijs defectoribus, dicit Dominus' kept on the number of 'CAPUT XXX. HOMILIA CLIIII.'",
+  "title 'Homilia CLXIIII. VÆ descendentibus in Ægyptum pro auxilio, & qui equis innituntur: quiq; curribus confidunt, quia multi sunt: & equitibus, quia valde robusti sunt.' kept on the number of 'CAPVT XXXI. HOMILIA CLXIIII.'",
+  "title 'Homilia CLXIX. Mulieres otiosæ surgite, audite vocem meam filiæ confidentes, auscultate eloquium meum.' kept on the number of 'IN ISAIAM PROPHETAM / HOMILIA CLXIX.'",
+  "title 'Homilia CLXXX. Lætabuntur solitudo et desertum, terra arida exultabit, et florebit quasi lilium.' kept on the number of 'CAPVT XXXV. HOMILIA CLXXX.'",
+  "title 'Homilia CXCV. IN diebus illis ægrotauit Ezechias vsque ad mortem.' kept on the number of 'CAPVT XXXVIII. HOMILIA CXCV.'",
+  "title 'Homilia CCI. Eodem tempore misit Merodach Baladan, filius Baladan, Rex Babylonis literas & munera ad Ezechiam.' kept on the number of 'CAPVT XXXIX. HOMILIA CCI.'",
+  "title 'Homilia CCIII. Consolamini, consolamini populum meum, dicet Deus vester.' kept on the number of 'CAPUT XL. HOMILIA CCIII.'",
+  "title 'Homilia CCXII. Tacete mihi infulae, colligant populi vires: accedant & loquantur: paritèr accedamus ad iudicium.' kept on the number of 'CAPVT XLI. HOMILIA CCXII.'",
+  "title 'Homilia CCXIII. At tu Israel seruus meus: Iacob quem elegi, semen Abrahami amici mei.' kept on the number of 'CAP. XLI. / IN ISAIAM PROPHETAM. HOMILIA CCXIII.'",
+  "title 'Homilia CCXXVII. Nunc tamen audi Iacob serue mi, & tu Israel, quem elegi. Sic dicit Dominus factor tuus, formator tuus ab utero, qui tibi auxiliabitur.' kept on the number of 'CAPUT XLIIII. HOMILIA CCXXVII.'",
+  "title 'Homilia CCXL. Descende, & fede in puluere, ô virgo filia Babel, fede super terram.' kept on the number of 'IN ISAIAM PROPHETAM CAPVT XLVII. HOMILIA CCXL.'",
+  "title 'Homilia CCXLIII. Audite hoc domus Iacob, qui vocamini nomine Israelis, qui de aquis Iuda egressi sunt, qui iurant in nomine Domini, & Dei Israel recordantur' kept on the number of 'CAPVT XLVIII. HOMILIA CCXLIII.'",
+  "title 'Homilia CCXLVIII. Audite me insulæ, & ô populi qui procul abestis attendite. Dominus ex vtero vocauit me, & ex ventre matris meæ recordatus est nominis mei.' kept on the number of 'CAPUT XLIX. HOMILIA CCXLVIII.'",
+  "title 'Homilia CCLXVI. Quis credidit auditui nostro? et brachium Domini cui revelatum est.' kept on the number of 'CAPVT LIII. HOMILIA CCLXVI.'",
+  "title 'Homilia CCLXXIII. HEus vos omnes qui sitis, venite ad aquas: & qui non habetis pecuniam, venite, emite & comedite.' kept on the number of 'CAPVT LV. HOMILIA CCLXXIII.'",
+  "title 'Homilia CCLXXVI. Sic dicit Dominus: Custodite iudicium, & facite iustitiam: quoniam propinqua est salus mea, ut veniat: & iustitia mea, ut reveletur.' kept on the number of 'CAPVT LVI. HOMILIA CCLXXVI.'",
+  "title 'Homilia CCLXXX. Iustus perit, & nemo est qui cor apponat. Viri beneficentiae colliguntur, nec est qui animaduertat.' kept on the number of 'CAPVT LVII. HOMILIA CCLXXX.'",
+  "title 'Homilia CCLXXXIIII. Quia non in perpetuum litigabo, neq; semper irascar: nam spiritus à facie mea egredietur, & flatum ego faciam.' is not in 'CAP. LVII. HOMILIA CCLXXXIIII.': to the scan",
+  "title 'Homilia CCCII. Propter Zion non tacebo, & propter Ierusalem non quiescam: donec egrediatur ut splendor iustitia eius, & salus eius ut lampas ardeat.' kept on the number of 'CAPUT LXII. HOMILIA CCCII.'",
+  "title 'Homilia CCCVI. Quis est iste qui venit ab Edom, rubicundus vestes à Bozra?' kept on the number of 'CAPVT LXIII. HOMILIA CCCVI.'",
+  "title 'Homilia CCCX. OSi caelos disrumpas & descendas, ut à facie tua montes diffluant, tanquam ab incendio ignis colliquescant, velut aquae quas ignis bullire fecit' kept on the number of 'CAPVT LXIIII. HOMILIA CCCX.'",
+  "title 'Homilia CCCXIII. QÆrar ab his, qui de me non interrogabant: inueniar ab his, qui me non quærebant.' kept on the number of 'CAPVT LXV. HOMILIA CCCXIII.'",
+  "title 'Homilia CCCXX. Sic dicit Dominus: Coelum folium meum, & terra scabellum pedum meorum. Vbi igitur domus ista, quam ædificabitis mihi?' kept on the number of 'CAPVT LXVI. HOMILIA CCCXX.'",
+  "no scans for 202 wanted"
+ ],
+ "toc": [
+  {
+   "scan": 6,
+   "line": 1,
+   "lines": [
+    [
+     6,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Magnifico et praestanti viro, D. Michaeli Sailero, civi Sangallensi optimo, et munificentis. Scholae Sangallensis fundatORI."
+  },
+  {
+   "scan": 12,
+   "line": 1,
+   "lines": [
+    [
+     12,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Praefatio"
+  },
+  {
+   "scan": 13,
+   "line": 1,
+   "lines": [
+    [
+     13,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Insignia D. Michaelis Saileri"
+  },
+  {
+   "scan": 14,
+   "line": 1,
+   "lines": [
+    [
+     14,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "In homilias reverendi et clarissimi viri Domini Rodolphi Gualtheri super Isaiam prophetam"
+  },
+  {
+   "scan": 16,
+   "line": 1,
+   "lines": [
+    [
+     16,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Rerum et verborum in his homiliis in Isaiam prophetam praecipuè memorabilium index locupletissimus"
+  },
+  {
+   "scan": 33,
+   "line": 1,
+   "lines": [
+    [
+     33,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index locorum sacrae Scripturae, tam veteris quam novi Testamenti, qui passim ab Authore in his Homilijs succincta methodo"
+  },
+  {
+   "scan": 40,
+   "line": 1,
+   "lines": [
+    [
+     40,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "In Isaiam prophetam Rodolphi Gvaltheri Tigurini homiliarum sylvae"
+  },
+  {
+   "scan": 40,
+   "line": 2,
+   "lines": [
+    [
+     40,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput I"
+  },
+  {
+   "scan": 40,
+   "line": 3,
+   "lines": [
+    [
+     40,
+     3
+    ],
+    [
+     40,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia I. Visio Isaiae filij Amoz, quam vidit super Iudam & Ierusalem, in diebus Vsiae, Iotham, Achaz & Ezechiae, regum Iuda."
+  },
+  {
+   "scan": 42,
+   "line": 2,
+   "lines": [
+    [
+     42,
+     2
+    ],
+    [
+     42,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia II. Audite cœli, & auscultate terra: quia Dominus loquitur: Filios educavi & euexi, & ipsi defecerunt à me."
+  },
+  {
+   "scan": 44,
+   "line": 1,
+   "lines": [
+    [
+     44,
+     1
+    ],
+    [
+     44,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia III. Hei gentem scelestam, populum iniquitate onustum, semen malitiosum, filios corruptores: Dereliquerunt Dominum, irritauerunt"
+  },
+  {
+   "scan": 45,
+   "line": 4,
+   "lines": [
+    [
+     45,
+     4
+    ],
+    [
+     45,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia IIII. Ad quid percuteremini ultra, addituri scilicet prauaricationem? Totum caput languet, & totum cor dolet."
+  },
+  {
+   "scan": 47,
+   "line": 4,
+   "lines": [
+    [
+     47,
+     4
+    ],
+    [
+     47,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia V. Terra vestra deuastata, vrbes vestrae igne succensae sunt"
+  },
+  {
+   "scan": 49,
+   "line": 4,
+   "lines": [
+    [
+     49,
+     4
+    ],
+    [
+     49,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia VI. Audite verbum Domini principes Sodomæ, auscultā Legem Dei nostri, populus Gomorrhæ."
+  },
+  {
+   "scan": 51,
+   "line": 4,
+   "lines": [
+    [
+     51,
+     4
+    ],
+    [
+     51,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia VII. Neomeniis, sabbatum, cum conuocatis cætum, non possum"
+  },
+  {
+   "scan": 53,
+   "line": 3,
+   "lines": [
+    [
+     53,
+     3
+    ],
+    [
+     53,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia VIII. Cùm expanderit manus vestras, abscondam oculos meos à vobis."
+  },
+  {
+   "scan": 55,
+   "line": 4,
+   "lines": [
+    [
+     55,
+     4
+    ],
+    [
+     55,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia IX. Lauamini, mundamini, auferte malitiam studiorum vestrorum à conspectu oculorum meorum."
+  },
+  {
+   "scan": 57,
+   "line": 6,
+   "lines": [
+    [
+     57,
+     6
+    ],
+    [
+     57,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia X. Venite quæso, & disceptemus, dicit Dominus: Si fuerint peccata vestra vt coccinum, quasi nix dealbabuntur"
+  },
+  {
+   "scan": 59,
+   "line": 4,
+   "lines": [
+    [
+     59,
+     4
+    ],
+    [
+     59,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XI. Quomodo facta est meretrix ciuitas fidelis? plena iudicio fuit, & iustitia in ea habitauit, nunc autem homicidæ."
+  },
+  {
+   "scan": 61,
+   "line": 5,
+   "lines": [
+    [
+     61,
+     5
+    ],
+    [
+     61,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XII. Argentum tuum scoria factum est, & vinum tuum est aqua mixtum."
+  },
+  {
+   "scan": 63,
+   "line": 6,
+   "lines": [
+    [
+     63,
+     6
+    ],
+    [
+     63,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XIII. Propterea dicit Dominus, Deus exercituum, fortis Israel: Heu consolationem capiam super hostibus meis"
+  },
+  {
+   "scan": 65,
+   "line": 3,
+   "lines": [
+    [
+     65,
+     3
+    ],
+    [
+     65,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XIIII. Et restituam iudices tuos, sicut à principio, & consiliarios tuos, vt ab initio."
+  },
+  {
+   "scan": 67,
+   "line": 2,
+   "lines": [
+    [
+     67,
+     2
+    ],
+    [
+     67,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XV. Contritio autem prævaricatorum & sceleratorum simul fiet"
+  },
+  {
+   "scan": 69,
+   "line": 2,
+   "lines": [
+    [
+     69,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput II"
+  },
+  {
+   "scan": 69,
+   "line": 3,
+   "lines": [
+    [
+     69,
+     3
+    ],
+    [
+     69,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XVI. Verbum quod vidit Isaias, filius Amoz, super Iuda & Ierusalem."
+  },
+  {
+   "scan": 71,
+   "line": 2,
+   "lines": [
+    [
+     71,
+     2
+    ],
+    [
+     71,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XVII. Et ibunt populi multi, ac dicent: Venite, & ascendamus in montem Domini"
+  },
+  {
+   "scan": 73,
+   "line": 2,
+   "lines": [
+    [
+     73,
+     2
+    ],
+    [
+     73,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XVIII. Et iudicabit inter gentes, arguetque populos multos"
+  },
+  {
+   "scan": 75,
+   "line": 2,
+   "lines": [
+    [
+     75,
+     2
+    ],
+    [
+     75,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XIX. Venite ô domus Jacob, & ambulabimus in luce Domini. At deseruisti populum tuum, domum Jacob."
+  },
+  {
+   "scan": 76,
+   "line": 4,
+   "lines": [
+    [
+     76,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XX. Quia abundant plus quàm Orientales, & ariolis vt Philistæi, atque in filijs alienigenis sategerunt."
+  },
+  {
+   "scan": 78,
+   "line": 2,
+   "lines": [
+    [
+     78,
+     2
+    ],
+    [
+     78,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXI. Impleta est terra eius argento & auro, neque finis est thesauris eius."
+  },
+  {
+   "scan": 80,
+   "line": 2,
+   "lines": [
+    [
+     80,
+     2
+    ],
+    [
+     80,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXII. Ingredere in petram, & abscondere in terram à conspectu pauoris Domini"
+  },
+  {
+   "scan": 81,
+   "line": 4,
+   "lines": [
+    [
+     81,
+     4
+    ],
+    [
+     81,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXIII. Quoniam dies Domini exercituum super omnem superbiam & altitudinem"
+  },
+  {
+   "scan": 83,
+   "line": 5,
+   "lines": [
+    [
+     83,
+     5
+    ],
+    [
+     83,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXIIII. Idola autem in universum abolebit."
+  },
+  {
+   "scan": 85,
+   "line": 3,
+   "lines": [
+    [
+     85,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput III"
+  },
+  {
+   "scan": 85,
+   "line": 3,
+   "lines": [
+    [
+     85,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXV. Quoniam ecce Dominus Deus exercituum aufert de Ierusalem & de Iuda omne sustentans & roborans"
+  },
+  {
+   "scan": 87,
+   "line": 4,
+   "lines": [
+    [
+     87,
+     4
+    ],
+    [
+     87,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXVI. Et dabo pueros illis principes, & paruuli dominabuntur eis."
+  },
+  {
+   "scan": 89,
+   "line": 1,
+   "lines": [
+    [
+     89,
+     1
+    ],
+    [
+     89,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXVII. Etenim apprehendet quisq; fratrem suum, qui est de domo patris sui"
+  },
+  {
+   "scan": 90,
+   "line": 0,
+   "lines": [
+    [
+     90,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXVIII"
+  },
+  {
+   "scan": 92,
+   "line": 3,
+   "lines": [
+    [
+     92,
+     3
+    ],
+    [
+     92,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXIX. Pueri sunt exactores populi mei, & mulieres illius dominantur."
+  },
+  {
+   "scan": 94,
+   "line": 2,
+   "lines": [
+    [
+     94,
+     2
+    ],
+    [
+     94,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXX. Stat ad disceptandum Dominus, & præsto est ad iudicandos populos."
+  },
+  {
+   "scan": 96,
+   "line": 1,
+   "lines": [
+    [
+     96,
+     1
+    ],
+    [
+     96,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXXI. Dicit praeterea Dominus: Quoniam superbiunt filiæ Zion"
+  },
+  {
+   "scan": 98,
+   "line": 0,
+   "lines": [
+    [
+     98,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXXII"
+  },
+  {
+   "scan": 98,
+   "line": 2,
+   "lines": [
+    [
+     98,
+     2
+    ],
+    [
+     98,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXXIII. Ideo decalvabit Dominus verticem filiarum Zion"
+  },
+  {
+   "scan": 100,
+   "line": 3,
+   "lines": [
+    [
+     100,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput IIII"
+  },
+  {
+   "scan": 102,
+   "line": 3,
+   "lines": [
+    [
+     102,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput V"
+  },
+  {
+   "scan": 102,
+   "line": 4,
+   "lines": [
+    [
+     102,
+     4
+    ],
+    [
+     102,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXXIIII. Age canam dilecto meo, canticum amici mei, de vinea sua."
+  },
+  {
+   "scan": 104,
+   "line": 4,
+   "lines": [
+    [
+     104,
+     4
+    ],
+    [
+     104,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXXV. Nunc igitur ô habitator Ierusalem, & vir Iuda iudicate inter me & vineam meam."
+  },
+  {
+   "scan": 106,
+   "line": 3,
+   "lines": [
+    [
+     106,
+     3
+    ],
+    [
+     106,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXXVI. Va bis qui coniungunt domum ad domum, & agrum agro copulant"
+  },
+  {
+   "scan": 108,
+   "line": 3,
+   "lines": [
+    [
+     108,
+     3
+    ],
+    [
+     108,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXXVII. Væ hīs, qui mane surgunt ad sectandam ebrietatem"
+  },
+  {
+   "scan": 110,
+   "line": 2,
+   "lines": [
+    [
+     110,
+     2
+    ],
+    [
+     110,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXXVIII. Propterea in captiuitatem abit populus meus, quod cognitionem nullam habet"
+  },
+  {
+   "scan": 112,
+   "line": 3,
+   "lines": [
+    [
+     112,
+     3
+    ],
+    [
+     112,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XXXIX. Vae trahentibus iniquitatem funibus vanitatis"
+  },
+  {
+   "scan": 114,
+   "line": 2,
+   "lines": [
+    [
+     114,
+     2
+    ],
+    [
+     114,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XL. Væ bis, qui dicunt malū esse bonum, & bonum malum"
+  },
+  {
+   "scan": 116,
+   "line": 2,
+   "lines": [
+    [
+     116,
+     2
+    ],
+    [
+     116,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XLI. Væ his, qui gigantes sunt ad bibendum vinum, & viri fortes ad miscendam siceram."
+  },
+  {
+   "scan": 118,
+   "line": 2,
+   "lines": [
+    [
+     118,
+     2
+    ],
+    [
+     118,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XLII. Propterea sicut lingua ignis stipulam devorat & culmus à flamma consumitur"
+  },
+  {
+   "scan": 120,
+   "line": 3,
+   "lines": [
+    [
+     120,
+     3
+    ],
+    [
+     120,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XLIII. Et in his omnibus non est auersa ira eius, sed adhuc manus eius est extenta."
+  },
+  {
+   "scan": 122,
+   "line": 3,
+   "lines": [
+    [
+     122,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput VI"
+  },
+  {
+   "scan": 122,
+   "line": 4,
+   "lines": [
+    [
+     122,
+     4
+    ],
+    [
+     122,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XLIIII. Anno quo mortuus est Rex Vzias, vidi Dominum sedentem super solium excelsum"
+  },
+  {
+   "scan": 124,
+   "line": 5,
+   "lines": [
+    [
+     124,
+     5
+    ],
+    [
+     124,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XLV. Et clamabant alter alteri dicentes: Sanctus, Sanctus, Sanctus Dominus exercituum"
+  },
+  {
+   "scan": 126,
+   "line": 4,
+   "lines": [
+    [
+     126,
+     4
+    ],
+    [
+     126,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XLVI. Tunc dixi: Væ mihi, quia perij, cum homo sim polluta habens labia"
+  },
+  {
+   "scan": 128,
+   "line": 4,
+   "lines": [
+    [
+     128,
+     4
+    ],
+    [
+     128,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XLVII. Postea audiui vocem Domini dicentis: Quem mittam? & quis ibit nobis?"
+  },
+  {
+   "scan": 130,
+   "line": 4,
+   "lines": [
+    [
+     130,
+     4
+    ],
+    [
+     130,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XLVIII. Tum ego dixi: Quousque Domine? Donec vastata fuerint vrbes"
+  },
+  {
+   "scan": 132,
+   "line": 5,
+   "lines": [
+    [
+     132,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Caput VII"
+  },
+  {
+   "scan": 132,
+   "line": 6,
+   "lines": [
+    [
+     132,
+     6
+    ],
+    [
+     132,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XLIX. FActum est autem in diebus Achaz filij Iotham, filij Vsiæ regis Iuda"
+  },
+  {
+   "scan": 134,
+   "line": 5,
+   "lines": [
+    [
+     134,
+     5
+    ],
+    [
+     134,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia L. Tum dixit Dominus ad Isaiam: Egredere in occursum Achazo"
+  },
+  {
+   "scan": 137,
+   "line": 1,
+   "lines": [
+    [
+     137,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LI. Sic dicit Dominus Deus: Non stabit, & non erit."
+  },
+  {
+   "scan": 138,
+   "line": 4,
+   "lines": [
+    [
+     138,
+     4
+    ],
+    [
+     138,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LII. Et adijciens Dominus loqui ad Achaz dixit: Pete tibi signum à Domino Deo tuo"
+  },
+  {
+   "scan": 140,
+   "line": 4,
+   "lines": [
+    [
+     140,
+     4
+    ],
+    [
+     140,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LIII. Et dixit: Audite nunc domus Dauid: An parum est vobis, quod hominibus molesti estis"
+  },
+  {
+   "scan": 142,
+   "line": 2,
+   "lines": [
+    [
+     142,
+     2
+    ],
+    [
+     142,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LIIII. Propterea dabit vobis Dominus signum: Ecce Virgo concipiet, & pariet Filium"
+  },
+  {
+   "scan": 144,
+   "line": 5,
+   "lines": [
+    [
+     144,
+     5
+    ],
+    [
+     144,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LV. Adducet Dominus super te, & super populum tuum, & super domum patris tui dies"
+  },
+  {
+   "scan": 147,
+   "line": 3,
+   "lines": [
+    [
+     147,
+     3
+    ],
+    [
+     147,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LVI. In die illa radet Dominus nouacula meritoria"
+  },
+  {
+   "scan": 149,
+   "line": 2,
+   "lines": [
+    [
+     149,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput VIII"
+  },
+  {
+   "scan": 149,
+   "line": 2,
+   "lines": [
+    [
+     149,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LVII. Et dixit Dominus ad me: Sume tibi paginam magnam, & scribe in ea stylo hominis"
+  },
+  {
+   "scan": 152,
+   "line": 0,
+   "lines": [
+    [
+     152,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LVIII"
+  },
+  {
+   "scan": 153,
+   "line": 4,
+   "lines": [
+    [
+     153,
+     4
+    ],
+    [
+     153,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LIX. Consociate vos populi, & confringemini: accingite (inquâ) vos,& confringemini. Inite consilium,& dissoluetur: Decernite decretum,& non stabit: quia nobiscum Deus."
+  },
+  {
+   "scan": 155,
+   "line": 5,
+   "lines": [
+    [
+     155,
+     5
+    ],
+    [
+     155,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LX. Nam sic dixit mihi Dominus tanquam apprehensione manus"
+  },
+  {
+   "scan": 158,
+   "line": 1,
+   "lines": [
+    [
+     158,
+     1
+    ],
+    [
+     158,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXI. Is erit sanctuarium, & in lapidem offendiculi, & in petram ruinæ duabus domibus Israel"
+  },
+  {
+   "scan": 160,
+   "line": 2,
+   "lines": [
+    [
+     160,
+     2
+    ],
+    [
+     160,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXII. Colliga testimonium, obsigna Legem discipulis meis."
+  },
+  {
+   "scan": 162,
+   "line": 3,
+   "lines": [
+    [
+     162,
+     3
+    ],
+    [
+     162,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXIII. Si dixerint vobis, Sciscitamini a Pythonicis, divinis, a mussitantibus & susurrantibus"
+  },
+  {
+   "scan": 164,
+   "line": 3,
+   "lines": [
+    [
+     164,
+     3
+    ],
+    [
+     164,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXIIII. Ad Legem & testimonium. Qui non dixerint secundum verbum hoc, ijs non erit lux matutina."
+  },
+  {
+   "scan": 166,
+   "line": 3,
+   "lines": [
+    [
+     166,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput IX"
+  },
+  {
+   "scan": 166,
+   "line": 3,
+   "lines": [
+    [
+     166,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXV. Attamen non caligo erit ei, cui hæc angustia continger"
+  },
+  {
+   "scan": 168,
+   "line": 5,
+   "lines": [
+    [
+     168,
+     5
+    ],
+    [
+     168,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXVI. Multiplicasti gentem, at non auxisti lætitiam"
+  },
+  {
+   "scan": 170,
+   "line": 4,
+   "lines": [
+    [
+     170,
+     4
+    ],
+    [
+     170,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXVII. Nam puer natus est nobis, Filius datus est nobis"
+  },
+  {
+   "scan": 173,
+   "line": 2,
+   "lines": [
+    [
+     173,
+     2
+    ],
+    [
+     173,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXVIII. Et vocabitur nomen eius, Admirabilis, Consiliarius, Deus fortis, Pater æternitatis, Princeps pacis."
+  },
+  {
+   "scan": 175,
+   "line": 4,
+   "lines": [
+    [
+     175,
+     4
+    ],
+    [
+     175,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXIX. Verbum misit Dominus in Iacob, & cecidit in Israel"
+  },
+  {
+   "scan": 178,
+   "line": 2,
+   "lines": [
+    [
+     178,
+     2
+    ],
+    [
+     178,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXX. Abscindet ergo Dominus ab Israele caput & caudam, ramum & iuncum die vno."
+  },
+  {
+   "scan": 180,
+   "line": 3,
+   "lines": [
+    [
+     180,
+     3
+    ],
+    [
+     180,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXI. Quoniam ardet velut ignis impietas, Vepres & spinas devorat"
+  },
+  {
+   "scan": 183,
+   "line": 2,
+   "lines": [
+    [
+     183,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput X"
+  },
+  {
+   "scan": 183,
+   "line": 2,
+   "lines": [
+    [
+     183,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXII. Væ his qui decernunt decreta iniqua, & scribis qui scribunt molestiam"
+  },
+  {
+   "scan": 185,
+   "line": 5,
+   "lines": [
+    [
+     185,
+     5
+    ],
+    [
+     185,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXIII. Hei Assyrium, virga furoris mei & baculus est"
+  },
+  {
+   "scan": 188,
+   "line": 0,
+   "lines": [
+    [
+     188,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXIIII"
+  },
+  {
+   "scan": 190,
+   "line": 2,
+   "lines": [
+    [
+     190,
+     2
+    ],
+    [
+     190,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXV. Num gloriabitur securis aduersus eum, qui ipsa secat?"
+  },
+  {
+   "scan": 192,
+   "line": 3,
+   "lines": [
+    [
+     192,
+     3
+    ],
+    [
+     192,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXVI. Erit in die illo, non adijcient amplius reliquiæ Israelis"
+  },
+  {
+   "scan": 194,
+   "line": 4,
+   "lines": [
+    [
+     194,
+     4
+    ],
+    [
+     194,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXVII. Ideo sic dicit Dominus Deus exercituum: Ne timeas populem mi, qui in Sion habitas"
+  },
+  {
+   "scan": 197,
+   "line": 4,
+   "lines": [
+    [
+     197,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XI"
+  },
+  {
+   "scan": 197,
+   "line": 5,
+   "lines": [
+    [
+     197,
+     5
+    ],
+    [
+     197,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXVIII. Et prodibit germen ex trunco lesse, & flos de radicibus eius fructum feret."
+  },
+  {
+   "scan": 200,
+   "line": 4,
+   "lines": [
+    [
+     200,
+     4
+    ],
+    [
+     200,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXIX. Et sagacem illum reddet in timore Domini"
+  },
+  {
+   "scan": 202,
+   "line": 4,
+   "lines": [
+    [
+     202,
+     4
+    ],
+    [
+     202,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXX. Habitabit lupus cum agno, & pardus cum hædo accubabit"
+  },
+  {
+   "scan": 204,
+   "line": 4,
+   "lines": [
+    [
+     204,
+     4
+    ],
+    [
+     204,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXXI. Et erit in die illa, vt radicem Iesse, quæ stabit in signum populorum"
+  },
+  {
+   "scan": 208,
+   "line": 1,
+   "lines": [
+    [
+     208,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XII"
+  },
+  {
+   "scan": 208,
+   "line": 2,
+   "lines": [
+    [
+     208,
+     2
+    ],
+    [
+     208,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXXII. Et dices in die illo: Confitebor tibi Domine"
+  },
+  {
+   "scan": 210,
+   "line": 0,
+   "lines": [
+    [
+     210,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXXIII"
+  },
+  {
+   "scan": 210,
+   "line": 3,
+   "lines": [
+    [
+     210,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XIII"
+  },
+  {
+   "scan": 210,
+   "line": 4,
+   "lines": [
+    [
+     210,
+     4
+    ],
+    [
+     210,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXXIIII. Onus Babylonis, quod vidit Isaias filius Amos."
+  },
+  {
+   "scan": 215,
+   "line": 3,
+   "lines": [
+    [
+     215,
+     3
+    ],
+    [
+     215,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXXV. Et visitabo super orbem malitiam, & super impios iniquitatem eorum"
+  },
+  {
+   "scan": 217,
+   "line": 6,
+   "lines": [
+    [
+     217,
+     6
+    ],
+    [
+     217,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXXVI. Ecce ego contra eos excitabo Medos, qui argentum nihili æstimant"
+  },
+  {
+   "scan": 220,
+   "line": 2,
+   "lines": [
+    [
+     220,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XIIII"
+  },
+  {
+   "scan": 220,
+   "line": 3,
+   "lines": [
+    [
+     220,
+     3
+    ],
+    [
+     220,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXXVII. Quia miserebitur Dominus Iacob, & eliget adhuc Israelem"
+  },
+  {
+   "scan": 222,
+   "line": 5,
+   "lines": [
+    [
+     222,
+     5
+    ],
+    [
+     222,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXXVIII. Et erit, in die quo tibi requiem dederit Dominus à labore tuo"
+  },
+  {
+   "scan": 225,
+   "line": 0,
+   "lines": [
+    [
+     225,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia LXXXIX"
+  },
+  {
+   "scan": 227,
+   "line": 3,
+   "lines": [
+    [
+     227,
+     3
+    ],
+    [
+     227,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XC. Videntes te inclinabunt se, & attente intuebuntur"
+  },
+  {
+   "scan": 229,
+   "line": 4,
+   "lines": [
+    [
+     229,
+     4
+    ],
+    [
+     229,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XCI. Et surgam contra eos, dicit Dominus exercituum"
+  },
+  {
+   "scan": 231,
+   "line": 5,
+   "lines": [
+    [
+     231,
+     5
+    ],
+    [
+     231,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XCII. Anno, quo mortuus est rex Achaz, fuit onus istud."
+  },
+  {
+   "scan": 233,
+   "line": 6,
+   "lines": [
+    [
+     233,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XV"
+  },
+  {
+   "scan": 233,
+   "line": 7,
+   "lines": [
+    [
+     233,
+     7
+    ],
+    [
+     233,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XCIII. ONus Moab. Quoniam noctu vastata est Ar, Moab in silentium redactus est"
+  },
+  {
+   "scan": 236,
+   "line": 2,
+   "lines": [
+    [
+     236,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XVI"
+  },
+  {
+   "scan": 236,
+   "line": 3,
+   "lines": [
+    [
+     236,
+     3
+    ],
+    [
+     236,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XCIIII. Mittite agnum Dominatori terræ de Petra deserti ad montem filiæ Zion."
+  },
+  {
+   "scan": 238,
+   "line": 3,
+   "lines": [
+    [
+     238,
+     3
+    ],
+    [
+     238,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XCV. Quoniam cessauit emunctor, defecit vastator, consumptus est conculcator de terra."
+  },
+  {
+   "scan": 240,
+   "line": 6,
+   "lines": [
+    [
+     240,
+     6
+    ],
+    [
+     240,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XCVI. Idcirco ululabit Moab ad Moab, totus ululabit super fundamenta Kirharefeth"
+  },
+  {
+   "scan": 243,
+   "line": 1,
+   "lines": [
+    [
+     243,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XVII"
+  },
+  {
+   "scan": 243,
+   "line": 1,
+   "lines": [
+    [
+     243,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XCVII. ONus Damasci. Ecce Damascus sublata est, ne sit ciuitas"
+  },
+  {
+   "scan": 245,
+   "line": 2,
+   "lines": [
+    [
+     245,
+     2
+    ],
+    [
+     245,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XCVIII. Relinquetur in eo racematio. Sicut dum excutitur olea"
+  },
+  {
+   "scan": 247,
+   "line": 4,
+   "lines": [
+    [
+     247,
+     4
+    ],
+    [
+     247,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia XCIX. In die illa erunt urbes eius munitæ, ut derelictio virgulti & frondis"
+  },
+  {
+   "scan": 249,
+   "line": 5,
+   "lines": [
+    [
+     249,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XVIII"
+  },
+  {
+   "scan": 249,
+   "line": 5,
+   "lines": [
+    [
+     249,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia C"
+  },
+  {
+   "scan": 252,
+   "line": 2,
+   "lines": [
+    [
+     252,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XIX"
+  },
+  {
+   "scan": 252,
+   "line": 3,
+   "lines": [
+    [
+     252,
+     3
+    ],
+    [
+     252,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CI. ONus Ægypti. Ecce Dominus vehitur super nubem levem"
+  },
+  {
+   "scan": 254,
+   "line": 4,
+   "lines": [
+    [
+     254,
+     4
+    ],
+    [
+     254,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CII. Et tradam Ægyptum in manum domini crudelis, & Rex fortis dominabitur eis"
+  },
+  {
+   "scan": 257,
+   "line": 0,
+   "lines": [
+    [
+     257,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CIII"
+  },
+  {
+   "scan": 259,
+   "line": 4,
+   "lines": [
+    [
+     259,
+     4
+    ],
+    [
+     259,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CIIII. In die illa erunt quinq; ciuitates in terra Aegypti, quae loquuntur lingua Chanaan"
+  },
+  {
+   "scan": 262,
+   "line": 4,
+   "lines": [
+    [
+     262,
+     4
+    ],
+    [
+     262,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CV. Et cognoscetur Dominus ab Ægyptijs, & Ægyptij Dominum cognoscent in illo die"
+  },
+  {
+   "scan": 265,
+   "line": 2,
+   "lines": [
+    [
+     265,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XX"
+  },
+  {
+   "scan": 265,
+   "line": 3,
+   "lines": [
+    [
+     265,
+     3
+    ],
+    [
+     265,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CVI. ANuo quo venit Thartan Azotum, cùm misisset eum Sargon rex Assyriae"
+  },
+  {
+   "scan": 268,
+   "line": 3,
+   "lines": [
+    [
+     268,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXI"
+  },
+  {
+   "scan": 268,
+   "line": 4,
+   "lines": [
+    [
+     268,
+     4
+    ],
+    [
+     268,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CVII. Onus deserti maris, sicut tempestates in Australi regione transfeunt"
+  },
+  {
+   "scan": 271,
+   "line": 4,
+   "lines": [
+    [
+     271,
+     4
+    ],
+    [
+     271,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CVIII. Quoniam sic mihi dixit Dominus: Vade, constitue vigilem"
+  },
+  {
+   "scan": 273,
+   "line": 4,
+   "lines": [
+    [
+     273,
+     4
+    ],
+    [
+     273,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CIX. Onus Duma. Clamatur ad me de Seir: Custos, quid de nocte?"
+  },
+  {
+   "scan": 276,
+   "line": 2,
+   "lines": [
+    [
+     276,
+     2
+    ],
+    [
+     276,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CX. Onus in Arabia. In saltu ad vesperam pernoctabitis in viis Dedanim."
+  },
+  {
+   "scan": 278,
+   "line": 3,
+   "lines": [
+    [
+     278,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXII"
+  },
+  {
+   "scan": 278,
+   "line": 4,
+   "lines": [
+    [
+     278,
+     4
+    ],
+    [
+     278,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXI. O Nus vallis Visionis. Quid tibi hic? quia vniuersa conscendisti super tecta?"
+  },
+  {
+   "scan": 280,
+   "line": 4,
+   "lines": [
+    [
+     280,
+     4
+    ],
+    [
+     280,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXII. Et reuelabitur experimentum Iuda"
+  },
+  {
+   "scan": 284,
+   "line": 0,
+   "lines": [
+    [
+     284,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXIII"
+  },
+  {
+   "scan": 286,
+   "line": 3,
+   "lines": [
+    [
+     286,
+     3
+    ],
+    [
+     286,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXIIII. Et erit in die illa, vocabo seruum meum Eliakim filium Helkiæ."
+  },
+  {
+   "scan": 289,
+   "line": 4,
+   "lines": [
+    [
+     289,
+     4
+    ],
+    [
+     289,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXV. Et figam eum veluti clavum in loco fideli"
+  },
+  {
+   "scan": 292,
+   "line": 3,
+   "lines": [
+    [
+     292,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXIII"
+  },
+  {
+   "scan": 292,
+   "line": 3,
+   "lines": [
+    [
+     292,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXVI. ONus Tyri. Vlulate naues Tharsis"
+  },
+  {
+   "scan": 295,
+   "line": 2,
+   "lines": [
+    [
+     295,
+     2
+    ],
+    [
+     295,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXVII. Quis consultauit hoc super Tyrum coronatam?"
+  },
+  {
+   "scan": 297,
+   "line": 5,
+   "lines": [
+    [
+     297,
+     5
+    ],
+    [
+     297,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXVIII. Et fiet in die illa, ut Tyrus fit in oblivione septuaginta annis"
+  },
+  {
+   "scan": 300,
+   "line": 4,
+   "lines": [
+    [
+     300,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXIIII"
+  },
+  {
+   "scan": 300,
+   "line": 4,
+   "lines": [
+    [
+     300,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXIX. Ecce Dominus euacuat terram, denudat eam"
+  },
+  {
+   "scan": 303,
+   "line": 4,
+   "lines": [
+    [
+     303,
+     4
+    ],
+    [
+     303,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXX. Idcirco maledictio consumpsit terram, & defecerunt incolæ eius"
+  },
+  {
+   "scan": 306,
+   "line": 3,
+   "lines": [
+    [
+     306,
+     3
+    ],
+    [
+     306,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXI. Propterea in vallibus glorificate Dominum, in insulis maris nomen Domini Dei Israelis."
+  },
+  {
+   "scan": 308,
+   "line": 4,
+   "lines": [
+    [
+     308,
+     4
+    ],
+    [
+     308,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXII. Pauor & fouea & laqueus super tê incola terræ."
+  },
+  {
+   "scan": 310,
+   "line": 3,
+   "lines": [
+    [
+     310,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXV"
+  },
+  {
+   "scan": 310,
+   "line": 4,
+   "lines": [
+    [
+     310,
+     4
+    ],
+    [
+     310,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXIII. Domine, Deus meus es tu: Exaltabo te, celebrabo nomen tuum"
+  },
+  {
+   "scan": 313,
+   "line": 2,
+   "lines": [
+    [
+     313,
+     2
+    ],
+    [
+     313,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXIIII. Nam tu es præsidium pauperi, forte præsidium egeno in afflictione eius"
+  },
+  {
+   "scan": 315,
+   "line": 2,
+   "lines": [
+    [
+     315,
+     2
+    ],
+    [
+     315,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXV. Et destruet in monte isto faciem inuoluci, quo inuoluti sunt populi omnesgentes. Absorbebit mortem in victoria: & abstergeret Dominus Deus lachrymam à cunctis faciebus, & opprobrium populi sui auferet ab vniuersa terra: Quoniam Dominus locutus est."
+  },
+  {
+   "scan": 318,
+   "line": 2,
+   "lines": [
+    [
+     318,
+     2
+    ],
+    [
+     318,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXVI. Et dicetur in die illa: Ecce Deus noster ipse: expectauimus eum"
+  },
+  {
+   "scan": 320,
+   "line": 3,
+   "lines": [
+    [
+     320,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXVI"
+  },
+  {
+   "scan": 320,
+   "line": 4,
+   "lines": [
+    [
+     320,
+     4
+    ],
+    [
+     320,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXVII. IN die illa cantabitur Canticum hoc in terra Iuda: Urbs fortis nobis est"
+  },
+  {
+   "scan": 322,
+   "line": 4,
+   "lines": [
+    [
+     322,
+     4
+    ],
+    [
+     322,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXVIII. Sperate in Domino in perpetuum: quia in Domino petra sæculorum."
+  },
+  {
+   "scan": 325,
+   "line": 1,
+   "lines": [
+    [
+     325,
+     1
+    ],
+    [
+     325,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXIX. Etiam in via iudiciorum tuorum Domine, te expectamus"
+  },
+  {
+   "scan": 327,
+   "line": 2,
+   "lines": [
+    [
+     327,
+     2
+    ],
+    [
+     327,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXX. Impius etsi beneficium accipiat, non discit iustitiam"
+  },
+  {
+   "scan": 329,
+   "line": 2,
+   "lines": [
+    [
+     329,
+     2
+    ],
+    [
+     329,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXXI. Domine, stabilies nobis pacem: nam & omnia opera nostra operatus es nobis."
+  },
+  {
+   "scan": 331,
+   "line": 3,
+   "lines": [
+    [
+     331,
+     3
+    ],
+    [
+     331,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXXII. Addidisti genti Domine, addidisti genti: glorificatus es"
+  },
+  {
+   "scan": 333,
+   "line": 4,
+   "lines": [
+    [
+     333,
+     4
+    ],
+    [
+     333,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXXIII. Mortui tui viuent, qui corpus meum sunt resurgent."
+  },
+  {
+   "scan": 335,
+   "line": 5,
+   "lines": [
+    [
+     335,
+     5
+    ],
+    [
+     335,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXXIIII. Abi popule mi, ingredere in cubicula tua"
+  },
+  {
+   "scan": 338,
+   "line": 4,
+   "lines": [
+    [
+     338,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXVII"
+  },
+  {
+   "scan": 338,
+   "line": 5,
+   "lines": [
+    [
+     338,
+     5
+    ],
+    [
+     338,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXXV. IN die illa visitabit Dominus gladio suo duro, magno & robusto Leviathan serpentem vectem"
+  },
+  {
+   "scan": 341,
+   "line": 1,
+   "lines": [
+    [
+     341,
+     1
+    ],
+    [
+     341,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXXVI. Erit, ut radices agat Iacob, pullulabit & florebit Israel"
+  },
+  {
+   "scan": 343,
+   "line": 3,
+   "lines": [
+    [
+     343,
+     3
+    ],
+    [
+     343,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXXVII. Nam civitas munita erit solitaria, locus habitatus erit desertus ac derelictus"
+  },
+  {
+   "scan": 346,
+   "line": 0,
+   "lines": [
+    [
+     346,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXXVIII"
+  },
+  {
+   "scan": 348,
+   "line": 3,
+   "lines": [
+    [
+     348,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXVIII"
+  },
+  {
+   "scan": 348,
+   "line": 4,
+   "lines": [
+    [
+     348,
+     4
+    ],
+    [
+     348,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXXXIX. VÆ corona superbiæ temulentorum Ephraim"
+  },
+  {
+   "scan": 350,
+   "line": 4,
+   "lines": [
+    [
+     350,
+     4
+    ],
+    [
+     350,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXL. In illa die erit Dominus exercituum corona gloriæ, & diadema decoris reliquijs populi sui"
+  },
+  {
+   "scan": 353,
+   "line": 2,
+   "lines": [
+    [
+     353,
+     2
+    ],
+    [
+     353,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXLI. Quem docebit scientiam? & quem intelligere faciet auscultationem?"
+  },
+  {
+   "scan": 355,
+   "line": 3,
+   "lines": [
+    [
+     355,
+     3
+    ],
+    [
+     355,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXLII. Propterea audite verbum Domini, viri illustres, qui dominamini populo huic"
+  },
+  {
+   "scan": 358,
+   "line": 2,
+   "lines": [
+    [
+     358,
+     2
+    ],
+    [
+     358,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXLIII. Quapropter sic dicit Dominus Deus: Ecce ego pono in Zion lapide, lapidem probationis"
+  },
+  {
+   "scan": 360,
+   "line": 4,
+   "lines": [
+    [
+     360,
+     4
+    ],
+    [
+     360,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXLIIII. Et ponam iudicium ad regulam, & iustitiam ad trutinam."
+  },
+  {
+   "scan": 363,
+   "line": 2,
+   "lines": [
+    [
+     363,
+     2
+    ],
+    [
+     363,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXLV. Ex quo transierit, rapiet vos: nam mane mane transibit die & nocte"
+  },
+  {
+   "scan": 365,
+   "line": 4,
+   "lines": [
+    [
+     365,
+     4
+    ],
+    [
+     365,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXLVI. Nunc igitur ne sitis illusores, ne forte arctiora fiant vincula vestra"
+  },
+  {
+   "scan": 368,
+   "line": 2,
+   "lines": [
+    [
+     368,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXIX"
+  },
+  {
+   "scan": 368,
+   "line": 2,
+   "lines": [
+    [
+     368,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXLVII. Væ Ariel Ariel, civitati, quam expugnavit Dauid"
+  },
+  {
+   "scan": 370,
+   "line": 3,
+   "lines": [
+    [
+     370,
+     3
+    ],
+    [
+     370,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXLVIII. Et erit multitudo dissipantium te, sicut puluis tenuis"
+  },
+  {
+   "scan": 372,
+   "line": 3,
+   "lines": [
+    [
+     372,
+     3
+    ],
+    [
+     372,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXLIX. Obstupefacite vosipsos, & obstupescite"
+  },
+  {
+   "scan": 375,
+   "line": 2,
+   "lines": [
+    [
+     375,
+     2
+    ],
+    [
+     375,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CL. Et dixit Dominus: Propterea quòd populus iste appropinquat mihi ore suo"
+  },
+  {
+   "scan": 377,
+   "line": 5,
+   "lines": [
+    [
+     377,
+     5
+    ],
+    [
+     377,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLI. Væ his qui se in profundum abdunt a Domino, ut abscondant consilium."
+  },
+  {
+   "scan": 380,
+   "line": 3,
+   "lines": [
+    [
+     380,
+     3
+    ],
+    [
+     380,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLII. Tunc addent afflicti lætitiam in Domino, & pauperes hominum exultabunt in Sancto Israelis."
+  },
+  {
+   "scan": 382,
+   "line": 4,
+   "lines": [
+    [
+     382,
+     4
+    ],
+    [
+     382,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLIII. Propterea sic dicit ad domum Iacob Dominus, qui redemit Abrahamum"
+  },
+  {
+   "scan": 385,
+   "line": 1,
+   "lines": [
+    [
+     385,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXX"
+  },
+  {
+   "scan": 385,
+   "line": 1,
+   "lines": [
+    [
+     385,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLIIII. VÆ filijs defectoribus, dicit Dominus"
+  },
+  {
+   "scan": 387,
+   "line": 3,
+   "lines": [
+    [
+     387,
+     3
+    ],
+    [
+     387,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLV. Nam principes eorum fuerunt in Zoan, & legati eorum in Hanes venerunt."
+  },
+  {
+   "scan": 389,
+   "line": 4,
+   "lines": [
+    [
+     389,
+     4
+    ],
+    [
+     389,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLVI. Nunc vade, & scribe hanc visionem in tabula coram ipsis"
+  },
+  {
+   "scan": 391,
+   "line": 6,
+   "lines": [
+    [
+     391,
+     6
+    ],
+    [
+     391,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLVII. Propterea sic dicit Sanctus Israelis: Quia respuistis verbum hoc"
+  },
+  {
+   "scan": 394,
+   "line": 2,
+   "lines": [
+    [
+     394,
+     2
+    ],
+    [
+     394,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLVIII. Quoniam sic dixit Dominus Sanctus Israelis: In conuersione & quiete seruabimini"
+  },
+  {
+   "scan": 396,
+   "line": 3,
+   "lines": [
+    [
+     396,
+     3
+    ],
+    [
+     396,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLIX. Et propterea expectat Dominus, vt misereatur vestri"
+  },
+  {
+   "scan": 398,
+   "line": 5,
+   "lines": [
+    [
+     398,
+     5
+    ],
+    [
+     398,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLX. Equidem dabit vobis Dominus panem angustiæ, & aquam afflictionis"
+  },
+  {
+   "scan": 401,
+   "line": 3,
+   "lines": [
+    [
+     401,
+     3
+    ],
+    [
+     401,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXI. Tunc dabit pluuiam feminî tuo, cum seminaueris terram"
+  },
+  {
+   "scan": 403,
+   "line": 3,
+   "lines": [
+    [
+     403,
+     3
+    ],
+    [
+     403,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXII. Ecce nomen Domini venit e longinquo, facies eius ardens & grauis onus"
+  },
+  {
+   "scan": 406,
+   "line": 2,
+   "lines": [
+    [
+     406,
+     2
+    ],
+    [
+     406,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXIII. Et audiri faciet Dominus maiestatem vocis suæ, & extensionem brachij sui videri faciet cum furore vultus & flamma ignisvorantis cum tempestate, tur- bine & lapide grandinis. Etenim à voce Domini perterrefiet Assur, quem baculo percutiet. Et erit omnis ictus baculi fundatus: quem incutiet illi Dominus cum tympanis & citharis, & prælijs eleuationis pugnabit aduersus illum. Nā & Tophet præparata est ab heslerno, etiam Regi præparata est: quam fecit profun- dam & dilatauit: penetrale eius ignis, vt lignorum multa: flatus Domini, quasi torrens sulphuris, succendit eam."
+  },
+  {
+   "scan": 409,
+   "line": 3,
+   "lines": [
+    [
+     409,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXI"
+  },
+  {
+   "scan": 409,
+   "line": 3,
+   "lines": [
+    [
+     409,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXIIII. VÆ descendentibus in Ægyptum pro auxilio, & qui equis innituntur: quiq; curribus confidunt, quia multi sunt: & equitibus, quia valde robusti sunt."
+  },
+  {
+   "scan": 412,
+   "line": 13,
+   "lines": [
+    [
+     412,
+     13
+    ],
+    [
+     412,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXV. Et certè Ægyptius est homo, non Deus: & equi eorum caro sunt, & non spiritus."
+  },
+  {
+   "scan": 415,
+   "line": 2,
+   "lines": [
+    [
+     415,
+     2
+    ],
+    [
+     415,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXVI. Revertimini ô filij Israel, quantum defectione in profundum descendistis."
+  },
+  {
+   "scan": 418,
+   "line": 3,
+   "lines": [
+    [
+     418,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXII"
+  },
+  {
+   "scan": 418,
+   "line": 4,
+   "lines": [
+    [
+     418,
+     4
+    ],
+    [
+     418,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXVII. ECce ad iustitiam regnabit Rex, & Principes ad iudicium præerunt."
+  },
+  {
+   "scan": 421,
+   "line": 4,
+   "lines": [
+    [
+     421,
+     4
+    ],
+    [
+     421,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXVIII. Stultus non vocabitur amplius liberalis, neque auarus dicetur magnificus."
+  },
+  {
+   "scan": 425,
+   "line": 0,
+   "lines": [
+    [
+     425,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXIX. Mulieres otiosæ surgite, audite vocem meam filiæ confidentes, auscultate eloquium meum."
+  },
+  {
+   "scan": 428,
+   "line": 0,
+   "lines": [
+    [
+     428,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXX. Donec effundatur super nos Spiritus ex alto: & redigetur desertum in Carmel, & Carmel pro sylua reputetur."
+  },
+  {
+   "scan": 430,
+   "line": 4,
+   "lines": [
+    [
+     430,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXIII"
+  },
+  {
+   "scan": 430,
+   "line": 5,
+   "lines": [
+    [
+     430,
+     5
+    ],
+    [
+     430,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXI. VAE qui prædaris, nec tues prædationem passus: & prævaricanti, cum in te non sit prævaricatum."
+  },
+  {
+   "scan": 433,
+   "line": 5,
+   "lines": [
+    [
+     433,
+     5
+    ],
+    [
+     433,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXII. Exaltabitur Dominus, quia habitat in excelso: Implebit Zion iustitia & iudicio."
+  },
+  {
+   "scan": 436,
+   "line": 1,
+   "lines": [
+    [
+     436,
+     1
+    ],
+    [
+     436,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXIII. Audite qui longè abestis, quid fecerim: cognoscite vicini potentiam meam."
+  },
+  {
+   "scan": 438,
+   "line": 3,
+   "lines": [
+    [
+     438,
+     3
+    ],
+    [
+     438,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXIIII. Ambulans in iustitijs: loquens recta, aspernans lucrum ex vi & calumnia, excutiens manus suas ab acceptione muneris."
+  },
+  {
+   "scan": 441,
+   "line": 4,
+   "lines": [
+    [
+     441,
+     4
+    ],
+    [
+     441,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXV. Hic in excelsis habitabit, propugnacula petrarum asylum eius: huic panis dabitur, & aquæ eius certæ erunt."
+  },
+  {
+   "scan": 444,
+   "line": 2,
+   "lines": [
+    [
+     444,
+     2
+    ],
+    [
+     444,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXVI. Spectla Zionem, ciuitatem solennitatum nostrarum: oculi tui videbunt Ierosolymam, habitaculum tutum"
+  },
+  {
+   "scan": 447,
+   "line": 6,
+   "lines": [
+    [
+     447,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXIIII"
+  },
+  {
+   "scan": 447,
+   "line": 6,
+   "lines": [
+    [
+     447,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXVII."
+  },
+  {
+   "scan": 450,
+   "line": 7,
+   "lines": [
+    [
+     450,
+     7
+    ],
+    [
+     450,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXVIII. Quoniam dies vltionis Domino, annus retributionis ad vindicandum Zion."
+  },
+  {
+   "scan": 453,
+   "line": 4,
+   "lines": [
+    [
+     453,
+     4
+    ],
+    [
+     453,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXIX. Succrescent in palatiis eius spinæ & urticæ, & in arcibus eius cardui, eritq; habitatio draconum."
+  },
+  {
+   "scan": 456,
+   "line": 3,
+   "lines": [
+    [
+     456,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXV"
+  },
+  {
+   "scan": 456,
+   "line": 3,
+   "lines": [
+    [
+     456,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXX. Lætabuntur solitudo et desertum, terra arida exultabit, et florebit quasi lilium."
+  },
+  {
+   "scan": 458,
+   "line": 5,
+   "lines": [
+    [
+     458,
+     5
+    ],
+    [
+     458,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXXI. Tunc aperientur oculi cæcorum, & aures surdorum reserabuntur."
+  },
+  {
+   "scan": 461,
+   "line": 3,
+   "lines": [
+    [
+     461,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXVI"
+  },
+  {
+   "scan": 461,
+   "line": 4,
+   "lines": [
+    [
+     461,
+     4
+    ],
+    [
+     461,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXXII. Factum est autem decimo quarto anno Regis Ezechiæ, vt ascenderet Sennacherib Rex Assyrius contra omnes vrbes Iuda munitas, & caperet eas. Tunc misit Rex Assyrius Rapsacem ex Lachis Ierosolymam contra Ezechiam cum manu valida: Is stetit ad aquæductum piscinæ superioris in via agri fullonis. Et egressus est ad eum Eliakim filius Helkiæ, præfectus domus, & Sobna cancellarius, & Ioa filius Asaph secretarius."
+  },
+  {
+   "scan": 464,
+   "line": 2,
+   "lines": [
+    [
+     464,
+     2
+    ],
+    [
+     464,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXXIII. Et dixit illis Rabsakes: Dicite agedum Ezechiæ: Sic dicit Rex magnus, Rex Assyriorum."
+  },
+  {
+   "scan": 466,
+   "line": 5,
+   "lines": [
+    [
+     466,
+     5
+    ],
+    [
+     466,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXXIIII. Quod si dicas mihi, In Domino Deo nostro confidimus: annon hic est, cuius excelsa & aras abstulit Ezechias"
+  },
+  {
+   "scan": 470,
+   "line": 2,
+   "lines": [
+    [
+     470,
+     2
+    ],
+    [
+     470,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXXV. Et dixit Eliakim, & Sobna, & Ioah ad Rabsaken: Loquere quæso ad seruos tuos Syriacè"
+  },
+  {
+   "scan": 473,
+   "line": 1,
+   "lines": [
+    [
+     473,
+     1
+    ],
+    [
+     473,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXXVI. Ne audieritis Ezechiam. Quoniam sic dicit Rex Assyriorum: Facite mecum benedictionem, & egredimini."
+  },
+  {
+   "scan": 476,
+   "line": 2,
+   "lines": [
+    [
+     476,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXVII"
+  },
+  {
+   "scan": 476,
+   "line": 3,
+   "lines": [
+    [
+     476,
+     3
+    ],
+    [
+     476,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXXVII. Factum est autem, vt Ezechias Rex hoc audito scinderet vestimenta sua, & sacco opertus veniret in domum Domini."
+  },
+  {
+   "scan": 478,
+   "line": 3,
+   "lines": [
+    [
+     478,
+     3
+    ],
+    [
+     478,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXXVIII. Et dixerunt ei: Sic dicit Ezechias: Dies angustiæ & increpationis & blasphemiæ est dies hic."
+  },
+  {
+   "scan": 481,
+   "line": 4,
+   "lines": [
+    [
+     481,
+     4
+    ],
+    [
+     481,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CLXXXIX. Reuersus autem Rabsakes inuenit Regem Assyriæ oppugnantem Lobnam: audierat enim quòd à Lachis discessisset."
+  },
+  {
+   "scan": 484,
+   "line": 3,
+   "lines": [
+    [
+     484,
+     3
+    ],
+    [
+     484,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXC. Et accepit Ezechias literas è manu legatorum, & legit eas, & ascendit in domum Domini, ac expandit eas coram Domino."
+  },
+  {
+   "scan": 487,
+   "line": 4,
+   "lines": [
+    [
+     487,
+     4
+    ],
+    [
+     487,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXCI. Tunc misit Isaias filius Amos ad Ezechiam, dicens: Sic dicit Dominus Deus Israelis: Quoniam me precatus es"
+  },
+  {
+   "scan": 490,
+   "line": 3,
+   "lines": [
+    [
+     490,
+     3
+    ],
+    [
+     490,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXCII. Annon audiuisti, quod iam olim istud fecerim, & ab antiquis temporibus hoc formauerim?"
+  },
+  {
+   "scan": 493,
+   "line": 2,
+   "lines": [
+    [
+     493,
+     2
+    ],
+    [
+     493,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXCIII. Et adijciet quod ereptum fuerit de domo Juda, quodq; residuum erit, radicem mittere deorsum, & fructum proferre sursum.Nam ex Jerusalem egredientur reliquiae, & qui seruati fuerint de monte Zion. Hoc faciet Zelus Dominus exercituum. Propterea sic dicit Dominus de Rege Affur: Non ingredietur hanc urbem, neque sagittam illuc iaculabitur: & non occupabit eam clypeo munitus, neque aggerem contra eam excitabit. Per viam, qua venit, reuertetur, neque in hanc urbem introibit, dicit Dominus. Ego protector ero super hanc urbem, vt seruem[?] eam propter me & Dauidem seruum meum."
+  },
+  {
+   "scan": 496,
+   "line": 2,
+   "lines": [
+    [
+     496,
+     2
+    ],
+    [
+     496,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXCIIII. Et egressus Angelus Domini percussit in castris Assyriorum centena octoginta quinque millia"
+  },
+  {
+   "scan": 499,
+   "line": 3,
+   "lines": [
+    [
+     499,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXVIII"
+  },
+  {
+   "scan": 499,
+   "line": 3,
+   "lines": [
+    [
+     499,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXCV. IN diebus illis ægrotauit Ezechias vsque ad mortem."
+  },
+  {
+   "scan": 502,
+   "line": 4,
+   "lines": [
+    [
+     502,
+     4
+    ],
+    [
+     502,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXCVI. Tunc factum fuit Verbum Domini ad Isaiam, dicendo: Vade, & dic Ezechiæ: Sic dicit Dominus Deus Dauid patris tui."
+  },
+  {
+   "scan": 505,
+   "line": 1,
+   "lines": [
+    [
+     505,
+     1
+    ],
+    [
+     505,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXCVII. Scriptum Ezechiæ Regis Iuda cùm ægrotasset & conualuisset à morbo suo: EGO dixi in succisione dierum meorum"
+  },
+  {
+   "scan": 507,
+   "line": 3,
+   "lines": [
+    [
+     507,
+     3
+    ],
+    [
+     507,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXCVIII. A fastigio succidit me, ab aurora ad noctem vsque conficies me. Supputabam vsque ad auroram."
+  },
+  {
+   "scan": 509,
+   "line": 4,
+   "lines": [
+    [
+     509,
+     4
+    ],
+    [
+     509,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CXCIX. Quid loquar? Ipse mihi locutus est, & ipse fecit. Commouebor omnibus diebus vitæ meæ in amaritudine animæ meæ."
+  },
+  {
+   "scan": 512,
+   "line": 2,
+   "lines": [
+    [
+     512,
+     2
+    ],
+    [
+     512,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CC. Quoniam sepulchrum te non laudabit, neq; mors te prædicabit, neque qui in foueam descendunt, fidem tuam expectabunt."
+  },
+  {
+   "scan": 516,
+   "line": 2,
+   "lines": [
+    [
+     516,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXIX"
+  },
+  {
+   "scan": 516,
+   "line": 2,
+   "lines": [
+    [
+     516,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCI. Eodem tempore misit Merodach Baladan, filius Baladan, Rex Babylonis literas & munera ad Ezechiam."
+  },
+  {
+   "scan": 519,
+   "line": 2,
+   "lines": [
+    [
+     519,
+     2
+    ],
+    [
+     519,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCII. Tum venit Ifaias Propheta ad Regem Ezechiam, dixitque illi: Quid dixerunt viri isti? & unde venerunt ad te?"
+  },
+  {
+   "scan": 522,
+   "line": 3,
+   "lines": [
+    [
+     522,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XL"
+  },
+  {
+   "scan": 522,
+   "line": 3,
+   "lines": [
+    [
+     522,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCIII. Consolamini, consolamini populum meum, dicet Deus vester."
+  },
+  {
+   "scan": 525,
+   "line": 4,
+   "lines": [
+    [
+     525,
+     4
+    ],
+    [
+     525,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCIIII. Vox clamantis in deserto: Parate viam Domini, in solitudine planam facite semitam Deo nostro."
+  },
+  {
+   "scan": 528,
+   "line": 2,
+   "lines": [
+    [
+     528,
+     2
+    ],
+    [
+     528,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCV. Vox dicebat, Clama. Et dixi, Quid clamabo? Omnis caro herba, & omnis gratia eius, quasi flos herbæ."
+  },
+  {
+   "scan": 531,
+   "line": 2,
+   "lines": [
+    [
+     531,
+     2
+    ],
+    [
+     531,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCVI. Ascende in montem excelsum tu Euangelizatrix Zion, attolle fortiter vocem tuam tu Euangelizatrix Ierusalem"
+  },
+  {
+   "scan": 534,
+   "line": 2,
+   "lines": [
+    [
+     534,
+     2
+    ],
+    [
+     534,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCVII. Quis mensus est [?] vola sua aquas, & cœlos palmo expandit, & comprehendit tribus digitis pulverem terræ"
+  },
+  {
+   "scan": 536,
+   "line": 3,
+   "lines": [
+    [
+     536,
+     3
+    ],
+    [
+     536,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCVIII. Ecce gentes tanquam gutta situlæ, & vt momentum bilancis reputantur: en infulas quasi puluisculum tollit."
+  },
+  {
+   "scan": 539,
+   "line": 3,
+   "lines": [
+    [
+     539,
+     3
+    ],
+    [
+     539,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCIX. Artifex parat sculptile, aurifaber aurum illi aptat, & cathenas argenteas conflat aurifaber."
+  },
+  {
+   "scan": 542,
+   "line": 3,
+   "lines": [
+    [
+     542,
+     3
+    ],
+    [
+     542,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCX. Attollite in sublime oculos vestros, & spectate. Quis creauit ista, producens ad numerum exercitum eorum"
+  },
+  {
+   "scan": 545,
+   "line": 5,
+   "lines": [
+    [
+     545,
+     5
+    ],
+    [
+     545,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXI. Annefcis ? annon audiuisti ? Deus æternus est Dominus, ipse fines orbis creauit"
+  },
+  {
+   "scan": 548,
+   "line": 2,
+   "lines": [
+    [
+     548,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XLI"
+  },
+  {
+   "scan": 548,
+   "line": 2,
+   "lines": [
+    [
+     548,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXII. Tacete mihi infulae, colligant populi vires: accedant & loquantur: paritèr accedamus ad iudicium."
+  },
+  {
+   "scan": 551,
+   "line": 0,
+   "lines": [
+    [
+     551,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXIII. At tu Israel seruus meus: Iacob quem elegi, semen Abrahami amici mei."
+  },
+  {
+   "scan": 553,
+   "line": 4,
+   "lines": [
+    [
+     553,
+     4
+    ],
+    [
+     553,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXIIII. Ne timeas tu vermis Jacob, & tu Israel, qui pauco es numero: ego auxiliabor tibi, dicit Dominus & redemptor tuus."
+  },
+  {
+   "scan": 557,
+   "line": 1,
+   "lines": [
+    [
+     557,
+     1
+    ],
+    [
+     557,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXV. Adeste causae vestræ, dicit Dominus: afferte firmamenta vestra, dicit Rex Iacob."
+  },
+  {
+   "scan": 560,
+   "line": 0,
+   "lines": [
+    [
+     560,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXVI. Ego autem excitabo quendam ab Aquilone, & venit: ab Oriente Solis vocabit in nomine meo quidam"
+  },
+  {
+   "scan": 562,
+   "line": 4,
+   "lines": [
+    [
+     562,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XLII"
+  },
+  {
+   "scan": 562,
+   "line": 4,
+   "lines": [
+    [
+     562,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXVII."
+  },
+  {
+   "scan": 566,
+   "line": 2,
+   "lines": [
+    [
+     566,
+     2
+    ],
+    [
+     566,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXVIII. Sic dicit Dominus Deus, qui cœlos creauit, & eos expandit, qui expandit terram & germina eius"
+  },
+  {
+   "scan": 569,
+   "line": 3,
+   "lines": [
+    [
+     569,
+     3
+    ],
+    [
+     569,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXIX. Cantate Domino carmen nouum, laudem eius ab extremo terræ: qui in mare descendunt"
+  },
+  {
+   "scan": 572,
+   "line": 5,
+   "lines": [
+    [
+     572,
+     5
+    ],
+    [
+     572,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXX. O surdi audite, & vos caeci intenti estote ad videndum. Quis caecus, nisi seruus meus?"
+  },
+  {
+   "scan": 575,
+   "line": 3,
+   "lines": [
+    [
+     575,
+     3
+    ],
+    [
+     575,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXI. Quis ex vobis hoc auribus percipit? quis aduertit, ut in posterum attendat?"
+  },
+  {
+   "scan": 578,
+   "line": 2,
+   "lines": [
+    [
+     578,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XLIII"
+  },
+  {
+   "scan": 578,
+   "line": 3,
+   "lines": [
+    [
+     578,
+     3
+    ],
+    [
+     578,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXII. Et nunc sic dicit Dominus creator tuus ô Iacob, et formator tuus ô Israel: Ne timeas: quoniam redemi te"
+  },
+  {
+   "scan": 581,
+   "line": 2,
+   "lines": [
+    [
+     581,
+     2
+    ],
+    [
+     581,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXIII. Ne timeas, quia ego tecum sum. Ab Oriente adducam semen tuum, & ab Occidente colligam te."
+  },
+  {
+   "scan": 584,
+   "line": 1,
+   "lines": [
+    [
+     584,
+     1
+    ],
+    [
+     584,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXIIII. Omnes gentes congregentur simul, & colligantur populi. Quis est in eis qui istud annuntiet"
+  },
+  {
+   "scan": 586,
+   "line": 3,
+   "lines": [
+    [
+     586,
+     3
+    ],
+    [
+     586,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXV. Sic dicit Dominus Vindex Vester, Sanctus Israelis: Propter vos misi in Babylonem, & detraxi omnes vectes"
+  },
+  {
+   "scan": 589,
+   "line": 3,
+   "lines": [
+    [
+     589,
+     3
+    ],
+    [
+     589,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXVI. Et tu Iacob non inuocasti me, quin fatigatus es in me Israel: Non adduxisti mihi oues holocaustorum tuorum"
+  },
+  {
+   "scan": 593,
+   "line": 2,
+   "lines": [
+    [
+     593,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XLIIII"
+  },
+  {
+   "scan": 593,
+   "line": 2,
+   "lines": [
+    [
+     593,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXVII. Nunc tamen audi Iacob serue mi, & tu Israel, quem elegi. Sic dicit Dominus factor tuus, formator tuus ab utero, qui tibi auxiliabitur."
+  },
+  {
+   "scan": 596,
+   "line": 0,
+   "lines": [
+    [
+     596,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXVIII. Sic dicit Dominus, Rex Israel & redemptor eius, Dominus exercituum: Ego primus, & idem nouissimus, & praeter me non est Deus."
+  },
+  {
+   "scan": 599,
+   "line": 2,
+   "lines": [
+    [
+     599,
+     2
+    ],
+    [
+     599,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXIX. Faber ferrarius forcipem corripit, operatur in prunis, malleis format illud."
+  },
+  {
+   "scan": 601,
+   "line": 2,
+   "lines": [
+    [
+     601,
+     2
+    ],
+    [
+     601,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXX. Nihil norunt neque intelligunt, quia obleuit oculos eorum, ne videant, & cor eorum ne intelligant."
+  },
+  {
+   "scan": 604,
+   "line": 2,
+   "lines": [
+    [
+     604,
+     2
+    ],
+    [
+     604,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXXI. Iubilate cœli, quia Dominus fecit: iubilate inferiora terræ, erumpite montes in laudem, sylua & omnia ligna eius"
+  },
+  {
+   "scan": 606,
+   "line": 5,
+   "lines": [
+    [
+     606,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XLV"
+  },
+  {
+   "scan": 606,
+   "line": 5,
+   "lines": [
+    [
+     606,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXXII."
+  },
+  {
+   "scan": 609,
+   "line": 4,
+   "lines": [
+    [
+     609,
+     4
+    ],
+    [
+     609,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXXIII. Propter seruum meum Iacob, & Israelem electum meum voco te nomine tuo: & cognominaui te, cùm tu me non nouisses."
+  },
+  {
+   "scan": 612,
+   "line": 0,
+   "lines": [
+    [
+     612,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXXIIII."
+  },
+  {
+   "scan": 615,
+   "line": 2,
+   "lines": [
+    [
+     615,
+     2
+    ],
+    [
+     615,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXXV. Ego excitaui illum in iustitia, & omnes vias eius dirigam: ipse extruet vrbem meam, & captiuitatem meam dimittet"
+  },
+  {
+   "scan": 617,
+   "line": 4,
+   "lines": [
+    [
+     617,
+     4
+    ],
+    [
+     617,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXXVI. Quia sic dicit Dominus, qui cælos creauit: ipse est Deus, qui terram finxit, qui fecit eam & parauit eam"
+  },
+  {
+   "scan": 620,
+   "line": 2,
+   "lines": [
+    [
+     620,
+     2
+    ],
+    [
+     620,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXXVII. Respicite ad me, & salui eritis omnes fines terrae: quia ego Deus, & nullus praeterea."
+  },
+  {
+   "scan": 623,
+   "line": 2,
+   "lines": [
+    [
+     623,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XLVI"
+  },
+  {
+   "scan": 623,
+   "line": 3,
+   "lines": [
+    [
+     623,
+     3
+    ],
+    [
+     623,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXXVIII. Incuruat se Bel, inclinat Nebo: simulachra eorum bestijs & iumentis cedunt"
+  },
+  {
+   "scan": 626,
+   "line": 2,
+   "lines": [
+    [
+     626,
+     2
+    ],
+    [
+     626,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXXXIX. Huius recordemini & erubescite: redite ad cor o praeuaricatores."
+  },
+  {
+   "scan": 629,
+   "line": 1,
+   "lines": [
+    [
+     629,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XLVII"
+  },
+  {
+   "scan": 629,
+   "line": 1,
+   "lines": [
+    [
+     629,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXL. Descende, & fede in puluere, ô virgo filia Babel, fede super terram."
+  },
+  {
+   "scan": 631,
+   "line": 3,
+   "lines": [
+    [
+     631,
+     3
+    ],
+    [
+     631,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXLI. Sede tacita, ingredere in tenebras ô filia Chaldæorū: quia non vocabunt te porrò dominam regnorum."
+  },
+  {
+   "scan": 634,
+   "line": 3,
+   "lines": [
+    [
+     634,
+     3
+    ],
+    [
+     634,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXLII. Sta itaq; cum incantatoribus tuis, cum multitudine praestigiatorum tuorum, in quibus fatigasti te à pueritia tua"
+  },
+  {
+   "scan": 637,
+   "line": 1,
+   "lines": [
+    [
+     637,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XLVIII"
+  },
+  {
+   "scan": 637,
+   "line": 1,
+   "lines": [
+    [
+     637,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXLIII. Audite hoc domus Iacob, qui vocamini nomine Israelis, qui de aquis Iuda egressi sunt, qui iurant in nomine Domini, & Dei Israel recordantur"
+  },
+  {
+   "scan": 640,
+   "line": 2,
+   "lines": [
+    [
+     640,
+     2
+    ],
+    [
+     640,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXLIIII. Audisti: contemplare singula: Et vos nonne annuntiabitis? Porrò in futurum annuntio tibi noua et abscondita"
+  },
+  {
+   "scan": 643,
+   "line": 3,
+   "lines": [
+    [
+     643,
+     3
+    ],
+    [
+     643,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXLV. Audi me Iacob, & tu Israel mi vocate: Ego ipse, ego primus, ego quoq; nouissimus."
+  },
+  {
+   "scan": 646,
+   "line": 1,
+   "lines": [
+    [
+     646,
+     1
+    ],
+    [
+     646,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXLVI. Sic dicit Dominus redemptor tuus, Sanctus Israelis: Ego Dominus Deus tuus, docens te utilia, dirigens te per viam"
+  },
+  {
+   "scan": 648,
+   "line": 4,
+   "lines": [
+    [
+     648,
+     4
+    ],
+    [
+     648,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXLVII. Exite è Babylone, fugite à Chaldæis cum voce exultationis: Annuntiate hoc, diuulgate, efferte vsq; ad extrema terræ"
+  },
+  {
+   "scan": 651,
+   "line": 2,
+   "lines": [
+    [
+     651,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XLIX"
+  },
+  {
+   "scan": 651,
+   "line": 2,
+   "lines": [
+    [
+     651,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXLVIII. Audite me insulæ, & ô populi qui procul abestis attendite. Dominus ex vtero vocauit me, & ex ventre matris meæ recordatus est nominis mei."
+  },
+  {
+   "scan": 653,
+   "line": 4,
+   "lines": [
+    [
+     653,
+     4
+    ],
+    [
+     653,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXLIX. Ego autem dixi: Frustra laboravi, inutiliter & in vanum vires meas consumpsi"
+  },
+  {
+   "scan": 656,
+   "line": 3,
+   "lines": [
+    [
+     656,
+     3
+    ],
+    [
+     656,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCL. Sic dicit Dominus redemptor Israelis, Sanctus eius, ad contemptibilem animam, & quem gentes abominantur"
+  },
+  {
+   "scan": 659,
+   "line": 2,
+   "lines": [
+    [
+     659,
+     2
+    ],
+    [
+     659,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLI. Et dabo te in fœdus populi, vt instaures terram, & vt possideas hæreditates desolatas."
+  },
+  {
+   "scan": 661,
+   "line": 4,
+   "lines": [
+    [
+     661,
+     4
+    ],
+    [
+     661,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLII. Atqui Zion dixit: Dereliquit me Deus, & Dominus oblitus est mei."
+  },
+  {
+   "scan": 664,
+   "line": 3,
+   "lines": [
+    [
+     664,
+     3
+    ],
+    [
+     664,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLIII. Et dices in corde tuo: Quis gemuit mihi istos? Atqui ego sum sterilis & solitaria, relegata & exul."
+  },
+  {
+   "scan": 667,
+   "line": 4,
+   "lines": [
+    [
+     667,
+     4
+    ],
+    [
+     667,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLIIII. Num verò auferetur forti præda? & potestne iusti captiuitas eripi?"
+  },
+  {
+   "scan": 670,
+   "line": 2,
+   "lines": [
+    [
+     670,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput L"
+  },
+  {
+   "scan": 670,
+   "line": 3,
+   "lines": [
+    [
+     670,
+     3
+    ],
+    [
+     670,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLV. Sic dicit Dominus: Vbi est libellus iste repudij matris vestræ, quo eam repudiaui?"
+  },
+  {
+   "scan": 673,
+   "line": 2,
+   "lines": [
+    [
+     673,
+     2
+    ],
+    [
+     673,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLVI. Dominus Deus dedit mihi linguam eruditorum, vt sciam in tempore loqui verbum lasso."
+  },
+  {
+   "scan": 675,
+   "line": 4,
+   "lines": [
+    [
+     675,
+     4
+    ],
+    [
+     675,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLVII. Prope est qui me iustificat: quis mecum litigabit? Stemus simul: Quis est adversarius causae meae? accedat ad me."
+  },
+  {
+   "scan": 678,
+   "line": 4,
+   "lines": [
+    [
+     678,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LI"
+  },
+  {
+   "scan": 678,
+   "line": 5,
+   "lines": [
+    [
+     678,
+     5
+    ],
+    [
+     678,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLVIII. Audite me qui sequimini justitiam, qui quaeritis Dominum: aspicite ad petram excisionis vestrae, & ad cavernam specus"
+  },
+  {
+   "scan": 681,
+   "line": 5,
+   "lines": [
+    [
+     681,
+     5
+    ],
+    [
+     681,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLIX. Attendite ad me populus mi, & o plebs mea audite me: Quoniam Lex à me egredietur, & iudicium meum in lucem populorum"
+  },
+  {
+   "scan": 684,
+   "line": 3,
+   "lines": [
+    [
+     684,
+     3
+    ],
+    [
+     684,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLX. Audite me qui nouistis iustitiam, ô populè, in cuius corde Lex mea."
+  },
+  {
+   "scan": 687,
+   "line": 2,
+   "lines": [
+    [
+     687,
+     2
+    ],
+    [
+     687,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXI. Ego ego sum, qui vos consolor: tu vero quæ es, vt timeas ab homine mortali, à filio hominis, qui vt fœnum consumitur?"
+  },
+  {
+   "scan": 690,
+   "line": 3,
+   "lines": [
+    [
+     690,
+     3
+    ],
+    [
+     690,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXII. Expergisce, expergisce, surge Ierusalem, quae bibisti ex manu Domini, calicem furoris eius"
+  },
+  {
+   "scan": 694,
+   "line": 2,
+   "lines": [
+    [
+     694,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LII"
+  },
+  {
+   "scan": 694,
+   "line": 3,
+   "lines": [
+    [
+     694,
+     3
+    ],
+    [
+     694,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXIII. Euigila, euigila, indue robur tuum Zion, indue vestes decoris tui Ierusalem, ciuitas sancta"
+  },
+  {
+   "scan": 697,
+   "line": 2,
+   "lines": [
+    [
+     697,
+     2
+    ],
+    [
+     697,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXIIII. Quàm speciosi super montes pedes evangelizantis, prædicantis pacem, evangelizantis bonum, prædicantis salutem"
+  },
+  {
+   "scan": 700,
+   "line": 0,
+   "lines": [
+    [
+     700,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXV. Discedite discedite, exite inde, immundum ne attigeritis, exite è medio eius, mundamini qui fertis vasa Domini."
+  },
+  {
+   "scan": 703,
+   "line": 2,
+   "lines": [
+    [
+     703,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LIII"
+  },
+  {
+   "scan": 703,
+   "line": 2,
+   "lines": [
+    [
+     703,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXVI. Quis credidit auditui nostro? et brachium Domini cui revelatum est."
+  },
+  {
+   "scan": 706,
+   "line": 2,
+   "lines": [
+    [
+     706,
+     2
+    ],
+    [
+     706,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXVII. Omnes nos tanquam oues errauimus, quisque in viam suam declinauit."
+  },
+  {
+   "scan": 708,
+   "line": 4,
+   "lines": [
+    [
+     708,
+     4
+    ],
+    [
+     708,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXVIII. Et placuit Domino ipsum infirmando conterere, vt cum posuerit animam suam peccatum, videat semen"
+  },
+  {
+   "scan": 712,
+   "line": 2,
+   "lines": [
+    [
+     712,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LIIII"
+  },
+  {
+   "scan": 712,
+   "line": 3,
+   "lines": [
+    [
+     712,
+     3
+    ],
+    [
+     712,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXIX. EXulta sterilis quæ non paris, exulta & iubila quæ non parturis: quoniam plures filij vidue quàm filij coniugatæ."
+  },
+  {
+   "scan": 715,
+   "line": 3,
+   "lines": [
+    [
+     715,
+     3
+    ],
+    [
+     715,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXX. Quoniam sicuti mulierem dimissam & destitutam spiritu vocabit te Dominus, & veluti vxorem adolescentiæ"
+  },
+  {
+   "scan": 718,
+   "line": 3,
+   "lines": [
+    [
+     718,
+     3
+    ],
+    [
+     718,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXI. Paupercula, tempestatibus iactata, consolatione destituta, ecce ego aedificabo lapides tuos super carbunculum"
+  },
+  {
+   "scan": 721,
+   "line": 5,
+   "lines": [
+    [
+     721,
+     5
+    ],
+    [
+     721,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXII. Porro universi filij tui docti erunt à Domino, paxq; multa filijs tuis."
+  },
+  {
+   "scan": 725,
+   "line": 2,
+   "lines": [
+    [
+     725,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LV"
+  },
+  {
+   "scan": 725,
+   "line": 2,
+   "lines": [
+    [
+     725,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXIII. HEus vos omnes qui sitis, venite ad aquas: & qui non habetis pecuniam, venite, emite & comedite."
+  },
+  {
+   "scan": 728,
+   "line": 2,
+   "lines": [
+    [
+     728,
+     2
+    ],
+    [
+     728,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXIIII. Ecce testem populis dedi eum, principem & præceptorem populis."
+  },
+  {
+   "scan": 731,
+   "line": 3,
+   "lines": [
+    [
+     731,
+     3
+    ],
+    [
+     731,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXV. Certè, quemadmodum descendit pluuia & nix de cœlis, neque illuc reuertitur"
+  },
+  {
+   "scan": 734,
+   "line": 3,
+   "lines": [
+    [
+     734,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LVI"
+  },
+  {
+   "scan": 734,
+   "line": 3,
+   "lines": [
+    [
+     734,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXVI. Sic dicit Dominus: Custodite iudicium, & facite iustitiam: quoniam propinqua est salus mea, ut veniat: & iustitia mea, ut reveletur."
+  },
+  {
+   "scan": 737,
+   "line": 2,
+   "lines": [
+    [
+     737,
+     2
+    ],
+    [
+     737,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXVII. Et ne dicat alienigena aggregatus ad Dominum, dicendo: Separando separauit me Dominus à populo suo"
+  },
+  {
+   "scan": 740,
+   "line": 0,
+   "lines": [
+    [
+     740,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXVIII. Alienigenas autem, qui aggregati fuerint Domino, ut seruiant ei, & diligant nomen Domini"
+  },
+  {
+   "scan": 743,
+   "line": 3,
+   "lines": [
+    [
+     743,
+     3
+    ],
+    [
+     743,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXIX. Omnes bestiæ agri venite vt comedatis, vniuersæ bestiæ syluestres."
+  },
+  {
+   "scan": 747,
+   "line": 1,
+   "lines": [
+    [
+     747,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LVII"
+  },
+  {
+   "scan": 747,
+   "line": 1,
+   "lines": [
+    [
+     747,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXX. Iustus perit, & nemo est qui cor apponat. Viri beneficentiae colliguntur, nec est qui animaduertat."
+  },
+  {
+   "scan": 750,
+   "line": 2,
+   "lines": [
+    [
+     750,
+     2
+    ],
+    [
+     750,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXXI. Et vos huc accedite filij veneficæ, semen adulteri & meretricis. Super quo vos oblectatis?"
+  },
+  {
+   "scan": 753,
+   "line": 2,
+   "lines": [
+    [
+     753,
+     2
+    ],
+    [
+     753,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXXII. Recta quoq; ad Regem profecta es cum oleo & multis aromatibus, misisti legatos tuos in longinquum"
+  },
+  {
+   "scan": 756,
+   "line": 2,
+   "lines": [
+    [
+     756,
+     2
+    ],
+    [
+     756,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXXIII. Qui autem in me sperat, terram haereditate accipiet, & possidebit montem sanctitatis meae."
+  },
+  {
+   "scan": 762,
+   "line": 2,
+   "lines": [
+    [
+     762,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LVIII"
+  },
+  {
+   "scan": 762,
+   "line": 3,
+   "lines": [
+    [
+     762,
+     3
+    ],
+    [
+     762,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXXV. Clama ex gutture, ne parcas: quasi tubam exalta vocem tuam, & annuntia populo meo peccatum suum"
+  },
+  {
+   "scan": 765,
+   "line": 3,
+   "lines": [
+    [
+     765,
+     3
+    ],
+    [
+     765,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXXVI. An tale est ieiunium quod elegi? vt die affligat homo animam suam, & caput suum demittat vt iuncus, saccum & cinerem"
+  },
+  {
+   "scan": 768,
+   "line": 2,
+   "lines": [
+    [
+     768,
+     2
+    ],
+    [
+     768,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXXVII. Tunc proferetur ut aurora lux tua, & sanitas tua protinus germinabit: iustitia anteibit faciem tuam"
+  },
+  {
+   "scan": 771,
+   "line": 1,
+   "lines": [
+    [
+     771,
+     1
+    ],
+    [
+     771,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXXVIII. Et ex te erunt qui instaurent deserta saeculi, excitabis fundamenta ex generatione in generationem"
+  },
+  {
+   "scan": 773,
+   "line": 4,
+   "lines": [
+    [
+     773,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LIX"
+  },
+  {
+   "scan": 773,
+   "line": 5,
+   "lines": [
+    [
+     773,
+     5
+    ],
+    [
+     773,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCLXXXIX. Ecce manus Domini non est decurtata, quo minus seruare possit, neq; aggrauata est auris eius, vt non audiat"
+  },
+  {
+   "scan": 776,
+   "line": 4,
+   "lines": [
+    [
+     776,
+     4
+    ],
+    [
+     776,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXC. Ova basilisci excludunt, telas aranearum texunt: qui comederit ex ovis eorum, morietur"
+  },
+  {
+   "scan": 779,
+   "line": 4,
+   "lines": [
+    [
+     779,
+     4
+    ],
+    [
+     779,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXCI. Propterea longè recessit à nobis iudicium, nec apprehendit nos iustitia."
+  },
+  {
+   "scan": 782,
+   "line": 4,
+   "lines": [
+    [
+     782,
+     4
+    ],
+    [
+     782,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXCII. Et actum est retrorsum iudicium, & iustitia à longè stat: corruit in platea veritas, & æquitas non potest prodire."
+  },
+  {
+   "scan": 785,
+   "line": 2,
+   "lines": [
+    [
+     785,
+     2
+    ],
+    [
+     785,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXCIII. Et timebunt ab Occidente nomen Domini, & ab ortu Solis maiestatem eius, quando hostis sicuti fluuius veniet"
+  },
+  {
+   "scan": 788,
+   "line": 3,
+   "lines": [
+    [
+     788,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LX"
+  },
+  {
+   "scan": 788,
+   "line": 4,
+   "lines": [
+    [
+     788,
+     4
+    ],
+    [
+     788,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXCIIII. Surge, lucida esto: quoniam venit Lux tua, & gloria Domini super te orietur."
+  },
+  {
+   "scan": 791,
+   "line": 2,
+   "lines": [
+    [
+     791,
+     2
+    ],
+    [
+     791,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXCV. Copia camelorum operiet te, & dromedarij Madian & Epha: Omnes de Saba venient, aurum & thus afferent."
+  },
+  {
+   "scan": 794,
+   "line": 1,
+   "lines": [
+    [
+     794,
+     1
+    ],
+    [
+     794,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXCVI. Porta tuæ apertæ erunt iugiter, & nec die nec nocte claudentur"
+  },
+  {
+   "scan": 797,
+   "line": 2,
+   "lines": [
+    [
+     797,
+     2
+    ],
+    [
+     797,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXCVII. Pro eo quod fuisti derelicta & exosa, vt nemo per te transfiret, ponam te in magnificentiam perpetuam"
+  },
+  {
+   "scan": 800,
+   "line": 4,
+   "lines": [
+    [
+     800,
+     4
+    ],
+    [
+     800,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXCVIII. Non erit tibi Sol amplius in lucem interdiu, neque splendor Lunæ lucebit tibi"
+  },
+  {
+   "scan": 803,
+   "line": 5,
+   "lines": [
+    [
+     803,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LXI"
+  },
+  {
+   "scan": 803,
+   "line": 5,
+   "lines": [
+    [
+     803,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCXCIX."
+  },
+  {
+   "scan": 806,
+   "line": 3,
+   "lines": [
+    [
+     806,
+     3
+    ],
+    [
+     806,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCC. Et ædificabunt deserta sæculi, priscas solitudines erigent, instaurabunt vrbes vastatas, solitudines sæculorum multorum. Et stabunt alieni, & pascent oues vestras: & filij alieni erunt agricolæ & vinitores vestri. Vos autem Sacerdotes Domini vocabimini: & dicetur vobis, Ministri Dei nostri. Substantiam gentium comedetis, et in gloria earum exaltabimini. Pro pudore vestro duplex retribuetur: et pro ignominia exultabunt de portione sua: Quia in terra eorum duplicia possidebunt, et erit eis gaudium perpetuum. Quia ego Dominus diligens iudicium, odio habens rapinam in holocausto: et reddam firmum opus eorum, et feriam cum eis fœdus sempiternum."
+  },
+  {
+   "scan": 809,
+   "line": 4,
+   "lines": [
+    [
+     809,
+     4
+    ],
+    [
+     809,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCI. Et cognoscetur in gentibus semen eorum, & germina eorum in medio populorum."
+  },
+  {
+   "scan": 813,
+   "line": 1,
+   "lines": [
+    [
+     813,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LXII"
+  },
+  {
+   "scan": 813,
+   "line": 1,
+   "lines": [
+    [
+     813,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCII. Propter Zion non tacebo, & propter Ierusalem non quiescam: donec egrediatur ut splendor iustitia eius, & salus eius ut lampas ardeat."
+  },
+  {
+   "scan": 815,
+   "line": 3,
+   "lines": [
+    [
+     815,
+     3
+    ],
+    [
+     815,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCIII. Non dicetur tibi amplius, Derelicta: nec terræ tuæ dicetur amplius, Desolata: Quia vocabunt te, Placitum meum in ea"
+  },
+  {
+   "scan": 818,
+   "line": 2,
+   "lines": [
+    [
+     818,
+     2
+    ],
+    [
+     818,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCIIII. Iurauit Dominus per dexteram suam, & per brachium roboris sui: Si dedero frumentum tuum amplius cibum inimicis tuis"
+  },
+  {
+   "scan": 822,
+   "line": 2,
+   "lines": [
+    [
+     822,
+     2
+    ],
+    [
+     822,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCV. Transite transite per portas, repurgate viam populo: complanate, complanate iter: repurgate à faxis, leuate signum ad populos. Ecce Dominus audire faciet vsque ad fines terræ. Dicite filiæ Zion: Ecce Seruator tuus venit. Ecce merces eius cum eo, & opus eius coram eo. Et vocabunt vos populum sanctum, redemptos Domini: & tu vocaberis, Requisita ciuitas, & non derelicta."
+  },
+  {
+   "scan": 824,
+   "line": 4,
+   "lines": [
+    [
+     824,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LXIII"
+  },
+  {
+   "scan": 824,
+   "line": 4,
+   "lines": [
+    [
+     824,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCVI. Quis est iste qui venit ab Edom, rubicundus vestes à Bozra?"
+  },
+  {
+   "scan": 828,
+   "line": 1,
+   "lines": [
+    [
+     828,
+     1
+    ],
+    [
+     828,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCVII. Bonitates Domini memoria repetam, laudes Domini pro omnibus quae nobis contulit Dominus"
+  },
+  {
+   "scan": 832,
+   "line": 0,
+   "lines": [
+    [
+     832,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCVIII."
+  },
+  {
+   "scan": 833,
+   "line": 3,
+   "lines": [
+    [
+     833,
+     3
+    ],
+    [
+     833,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCIX. Aspice igitur de cælo, vide ex habitaculo sanctitatis & gloriæ tuæ. Vbi zelus tuus & fortitudo tua"
+  },
+  {
+   "scan": 836,
+   "line": 3,
+   "lines": [
+    [
+     836,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LXIIII"
+  },
+  {
+   "scan": 836,
+   "line": 3,
+   "lines": [
+    [
+     836,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCX. OSi caelos disrumpas & descendas, ut à facie tua montes diffluant, tanquam ab incendio ignis colliquescant, velut aquae quas ignis bullire fecit"
+  },
+  {
+   "scan": 840,
+   "line": 1,
+   "lines": [
+    [
+     840,
+     1
+    ],
+    [
+     840,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXI. Occurristi lætanti & facienti iustitiam, & ijs qui in vijs tuis tui recordãtur."
+  },
+  {
+   "scan": 842,
+   "line": 2,
+   "lines": [
+    [
+     842,
+     2
+    ],
+    [
+     842,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXII. Et nunc Domine, tu es pater noster, nos lutum, tu figulus noster: opus tuum (inquam) manuum tuarum sumus omnes."
+  },
+  {
+   "scan": 845,
+   "line": 3,
+   "lines": [
+    [
+     845,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LXV"
+  },
+  {
+   "scan": 845,
+   "line": 3,
+   "lines": [
+    [
+     845,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXIII. QÆrar ab his, qui de me non interrogabant: inueniar ab his, qui me non quærebant."
+  },
+  {
+   "scan": 848,
+   "line": 4,
+   "lines": [
+    [
+     848,
+     4
+    ],
+    [
+     848,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXIIII. Ecce scriptum est coram me: non tacebo, quin reddam, & rependam in sinum eorum iniquitates ipsorum & patrum ipsorum"
+  },
+  {
+   "scan": 852,
+   "line": 2,
+   "lines": [
+    [
+     852,
+     2
+    ],
+    [
+     852,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXV. At vos desertores Domini, qui obliuiscimini montis Sanctitatis meæ, qui paratis mensam ipsi Gad"
+  },
+  {
+   "scan": 855,
+   "line": 2,
+   "lines": [
+    [
+     855,
+     2
+    ],
+    [
+     855,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXVI. Propterea sic dicit Dominus Deus: Ecce serui mei comedent, & vos esurietis: Ecce serui mei bibent, & vos sitietis"
+  },
+  {
+   "scan": 858,
+   "line": 2,
+   "lines": [
+    [
+     858,
+     2
+    ],
+    [
+     858,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXVII. Quia ecce ego creabo cœlos nouos, & terram nouam: priorum nō erit memoria, neque in cor ascendent."
+  },
+  {
+   "scan": 861,
+   "line": 2,
+   "lines": [
+    [
+     861,
+     2
+    ],
+    [
+     861,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXVIII. Ædificabunt domos, & inhabitabunt: plantabunt vineas, & comedent fructum earum."
+  },
+  {
+   "scan": 864,
+   "line": 3,
+   "lines": [
+    [
+     864,
+     3
+    ],
+    [
+     864,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXIX. Et erit antequam clament, ego respondebo: & adhuc illis loquentibus ego exaudiam. Lupus & agnus pascentur simul"
+  },
+  {
+   "scan": 868,
+   "line": 2,
+   "lines": [
+    [
+     868,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput LXVI"
+  },
+  {
+   "scan": 868,
+   "line": 2,
+   "lines": [
+    [
+     868,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXX. Sic dicit Dominus: Coelum folium meum, & terra scabellum pedum meorum. Vbi igitur domus ista, quam ædificabitis mihi?"
+  },
+  {
+   "scan": 872,
+   "line": 0,
+   "lines": [
+    [
+     872,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXXI. Qui bouem immolat, hominem occidit: qui sacrificat pecudem, canem iugulat"
+  },
+  {
+   "scan": 875,
+   "line": 3,
+   "lines": [
+    [
+     875,
+     3
+    ],
+    [
+     875,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXXII. Audite Verbum Domini, qui contremiscitis ad Verbum eius: Dixerunt fratres vestri, qui vos odio prosequuntur"
+  },
+  {
+   "scan": 879,
+   "line": 1,
+   "lines": [
+    [
+     879,
+     1
+    ],
+    [
+     879,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXXIII. Antequam parturiret peperit: antequam veniret illi dolor, enixa est masculum."
+  },
+  {
+   "scan": 882,
+   "line": 2,
+   "lines": [
+    [
+     882,
+     2
+    ],
+    [
+     882,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXXIIII. Quoniam sugetis & saturabimini ab vbere consolationis eius: ut mulgeatis & delectemini splendore gloriae eius."
+  },
+  {
+   "scan": 886,
+   "line": 2,
+   "lines": [
+    [
+     886,
+     2
+    ],
+    [
+     886,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXXV. Quoniam ecce Dominus in igne veniet, & quasi turbo quadrigæ eius"
+  },
+  {
+   "scan": 889,
+   "line": 3,
+   "lines": [
+    [
+     889,
+     3
+    ],
+    [
+     889,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXXVI. Eueniet enim, vt congregem omnes gentes & linguas: & venient, & videbunt gloriam meam."
+  },
+  {
+   "scan": 892,
+   "line": 5,
+   "lines": [
+    [
+     892,
+     5
+    ],
+    [
+     892,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Homilia CCCXXVII. Et assumam ex illis aliquos in sacerdotes & Leuitas, dicit Dominus."
+  }
+ ],
+ "book": "Rodolphi Gualtheri (Gwalther), Latin homilies on the prophet Isaiah, Zurich 1583: front matter (dedication to Michael Sailer, preface, verses, indices), then 327 numbered homilies grouped under the 66 chapters of Isaiah, each chapter a level above its homilies.",
+ "series": [
+  {
+   "label": "Caput",
+   "first": "I",
+   "last": "LXVI",
+   "count": 66,
+   "level": 1,
+   "found": 73
+  },
+  {
+   "label": "Homilia",
+   "first": "I",
+   "last": "CCCXXVII",
+   "count": 327,
+   "level": 2,
+   "found": 326
+  }
+ ],
+ "taste": 25,
+ "doubt": "",
+ "input": 168949,
+ "output": 165551
+}
