@@ -6,6 +6,8 @@ translate.py, translate_toc.py, profile.py and genre_haiku.py each built themsel
 translate.py. MODEL_HAIKU is the one name of the model that translates and transcribes (CLAUDE.md).
 """
 
+from common.paths import AGY  # noqa: F401  (the agy command, for agy_command)
+
 MODEL_HAIKU = "claude-haiku-5-5"
 # Only for the second reading of the Opera's scan check, of what Haiku left undecided (owner, 25-11:
 # opera_calvini/check_haiku.py second), and for correcting the works of CORRECT_SONNET (below). Nothing translates or
@@ -50,6 +52,62 @@ def correct_model(work: str) -> str:
     if work[:6] in CORRECT_SONNET:
         return MODEL_SONNET
     raise PermissionError(f"{work}: no model corrects this work; Sonnet only on the owner's word (common/llm.CORRECT_SONNET)")
+
+
+# The route of transcription/correct.py through the Antigravity CLI (owner, 2-12: "Doe een controlerun door Google's
+# verschillende llm's", on the Google AI Pro subscription, agy): Gemini 4 Neon, Carbon and Hydrogen at an effort.
+# The subscription pays: no price per token (cost_of gives 0), but a weekly and a five-hour quota (agy_quota). A trial
+# may ask about any work; a run that writes a work's corrections only for a work named here, on the owner's yes.
+AGY_MODELS = {f"gemini-4-{m}-{e}" for m in ("neon", "carbon", "hydrogen") for e in ("low", "medium", "high", "xhigh")}
+CORRECT_AGY: dict[str, str] = {}
+
+
+def correct_agy(work: str, model: str, trial: bool) -> str:
+    """The Google model that corrects a work beside its scans through agy; PermissionError where it may not."""
+    if model not in AGY_MODELS:
+        raise PermissionError(f"{model}: not one of Google's models for agy (common/llm.AGY_MODELS)")
+    if not trial and work[:6] not in CORRECT_AGY and "*" not in CORRECT_AGY:
+        raise PermissionError(f"{work}: no run through agy without the owner's yes (common/llm.CORRECT_AGY); a trial with --out may")
+    return model
+
+
+def agy_command(prompt: str, model: str, add_dirs=(), schema: dict | None = None, timeout_s: int = 0) -> list[str]:
+    """The agy command that asks one question and prints the answer as JSON: in its sandbox (no shell outside it), the
+    folders it may read added, the answer held to schema."""
+    import json
+    if model not in AGY_MODELS:
+        raise PermissionError(f"{model}: not one of Google's models for agy (common/llm.AGY_MODELS)")
+    cmd = [str(AGY), "-p", prompt, "--model", model, "--output-format", "json", "--sandbox",
+           "--disable-slash-commands"]
+    for d in add_dirs:
+        cmd += ["--add-dir", str(d)]
+    if schema:
+        cmd += ["--json-schema", json.dumps(schema)]
+    if timeout_s:
+        cmd += ["--print-timeout", f"{timeout_s}s"]
+    return cmd
+
+
+def agy_usage(result: dict):
+    """agy's usage as the API counts it: input_tokens without the cached part, which is cache_read_input_tokens;
+    output_tokens with the thinking (thinking_tokens apart as well)."""
+    from types import SimpleNamespace
+    u = result.get("usage") or {}
+    cached = u.get("cache_read_tokens") or 0
+    return SimpleNamespace(input_tokens=max(0, (u.get("input_tokens") or 0) - cached), cache_read_input_tokens=cached,
+                           cache_creation_input_tokens=0, output_tokens=u.get("output_tokens") or 0,
+                           thinking_tokens=u.get("thinking_tokens") or 0)
+
+
+def agy_quota(text: str) -> dict:
+    """What is left of the Gemini quota, in percent, from `agy usage`: {"weekly": 99, "five_hour": 42}."""
+    import re
+    out = {}
+    for line in text.splitlines():
+        m = re.match(r"Gemini Models\t(Weekly|Five Hour) Limit Remaining\t(\d+)%", line)
+        if m:
+            out["weekly" if m[1] == "Weekly" else "five_hour"] = int(m[2])
+    return out
 
 
 def client(workspace: str | None = None, **options):
