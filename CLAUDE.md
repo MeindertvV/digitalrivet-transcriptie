@@ -21,6 +21,10 @@ It stops by itself when the subscription's usage limit is reached; report how ma
 Check first with `--limit 1` that a work comes through (book.json in out/<work>/, pages ok in its transcribe.log).
 More shards (`--shard i --of N`) or more `--workers` only while pages stay ok and nothing hits a rate limit.
 
+The list (10-12): `works.tsv` holds the works with only an OCR layer that are free to transcribe, plain ones first, then
+columns, then heavy margin notes, the smallest first. `run.py` reads the works of `profile_works.tsv` with `--profile` by
+itself, and fetches the OCR layer of the works of `layer_works.tsv` (their PDF has no text) from `$PDF_BASE/ocr_layers/`.
+
 A second session on shards that already run (owner, 1-12: more of the weekly credit): the same `--shard i --of N`
 with `--reverse`. It works each shard from the bottom up and pushes to the same `results-<shard>`; before every work
 it takes the other session's pushes, so the two meet in the middle and stop there.
@@ -40,17 +44,22 @@ Run it in the background and keep it going; it pushes each finished layer to the
 with `--limit 1` that a work comes through (a line with pages, words and s/p.). `--workers` defaults to the number
 of cores. Report how many works and pages were done, and the seconds per page.
 
-## Interlinear steps 1 and 2 (a third, separate job)
+## Interlinear links (a third, separate job)
 
-`cloud/interlinear_prep.py` pairs the sentences of the works already translated (Bertalign/LaBSE) and looks
-their words up (Whitaker's Words) for the interlinear text: no model, no credit. `cloud/run.py` does the same
-for new works as step 6. Haiku (step 3) is not run here. Do not change the code in `backend/`.
+`cloud/interlinear_prep.py` links the works already translated for the interlinear text, without a model (owner,
+2-12): it pairs the Latin and English sentences and links each Latin word to the English word it is rendered by
+(`backend/sentences/link.py`: first the sure words, whose dictionary senses are in the English, then the rest). No
+model, no credit, no LaBSE, only `requirements.txt`. `cloud/run.py` does the same for new works as step 6. No model
+is asked here, also not Haiku. Do not change the code in `backend/`.
 
 ```bash
-pip install -r requirements.txt -r requirements-interlinear.txt
+pip install -r requirements.txt
 python cloud/interlinear_prep.py --shard 0 --of 4 --base "$PDF_BASE"
 ```
 
-Run it in the background and keep it going; it pushes each finished work to the branch `interlinear-<shard>`.
-Check first with `--limit 1` (a line with rc=0 prep.json=True). LaBSE (~1.9 GB) is downloaded on the first run.
-Report how many works were done, how many failed, and the minutes per 10,000 words.
+Run it in the background and keep it going; it pushes each finished work to the branch `interlinear-<shard>`
+(`interlinear_out/<work>/links.json.gz`, a few hundred kB). It runs the works of its shard `--workers` at a time
+(default: the cores but one; ~250 MB each) in this one process: never start a second `interlinear_prep.py` in the
+same clone (they would switch each other's branch); for more speed, another session with another `--shard`.
+Check first with `--limit 1` (a line with rc=0 links=True). Report how many works were done, how many failed, and
+the minutes per 100,000 words.
