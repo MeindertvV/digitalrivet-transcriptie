@@ -76863,7 +76863,7 @@
    "warnings": [
     {
      "type": "missing_page",
-     "text": "page 179 was not transcribed: invalid XML: not well-formed (invalid token): line 19, column 0"
+     "text": "page 179 was not transcribed: invalid XML: junk after document element: line 32, column 0"
     }
    ]
   },
@@ -298213,13 +298213,451 @@
   },
   {
    "n": 634,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "610",
+   "running_head": "CLEMENTINA",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 634 was not transcribed: invalid XML: not well-formed (invalid token): line 7, column 445"
+     "type": "doubtful",
+     "text": "\"...\" in the text: a passage was skipped or a remark written as print"
+    },
+    {
+     "type": "merged_lines",
+     "text": "4 line(s) contain several printed lines merged together (longest 173 chars, median 48); line numbering is unreliable"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "nuociabam, cui assiduò de te loquebar. Ultrò",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "igitur ingredere ; quoniam quæ in te bona sunt,",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "verè illi enarravi, simulque manifestum feci propo-",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "situm tuum, ita ut ipse etiam te videre aveat. Ma-",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "gnum ergo ei munus te manibus meis offero.",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "Quod cùm dixisset, oblato me, ait ; Hic est Cle-",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "mens, Petre.",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "XVI. At bonus Petrus, simul ac nomen audi-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "vit, prosiluit & osculatus est, ac sedere me fecit,",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "statimque dixit ; Recte fecisti, præconem veritatis",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "Barnabam hospitem excipiendo, magno animo,",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "furorem imperitæ multitudinis non veritus. Bea-",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "tus eris. Quemadmodum enim tu veritatis legatum",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "ita cum omni honore excepisti hospitio ; ipsa",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "quoque te veritas hospitem, suæ urbis civem con-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "stituet ; tunc magnopere lætaberis : quia enim",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "nunc parvum sæneratus[?] es gratum ; bonorum, dico[?],",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "sermonum voluntatem ; bonorum æternorum,",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "quæque auferri nequeunt, hæres efficieris. Nec",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "verò laborem subeas refereodi[?] mihi mores tuos ;",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "siquidem omnia tua nobis edisseruit qui mentiri",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "oeckit[?] Barnabas, ferè quotidie bonam eorum men-",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "tionem faciens. Utque tibi, tamquam sincero[?]",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "amico, id quod res est, breviter dicam ; nisi tibi",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "aliquid impedimento est, iter nobiscum habe, ac",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "percipe sermonem veritatis, quem per singulas ci-",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "vitates, ipsam usque Romam, babeturus sum. Tu",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "porrò, si aliquid cupis, effare.",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "XVII. Ego quid ab initio propositi gestsenim[?]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 30,
+     "text": "exposui, & quo modo in quæstiones inexplicabiles",
+     "heading": 0
+    },
+    {
+     "n": 31,
+     "text": "exhaustus fuerim, cæterasque quæ tibi principiò",
+     "heading": 0
+    },
+    {
+     "n": 32,
+     "text": "antea declaravi, ut[?] ne eadem iterum scribam.",
+     "heading": 0
+    },
+    {
+     "n": 33,
+     "text": "Dixi autem; Paratus quidem sum tecum proficisci:",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 34,
+     "text": "hoc enim nescio quo modo cupio lætus: ve-",
+     "heading": 0
+    },
+    {
+     "n": 35,
+     "text": "rùm prius volo certior de veritate fieri, ut sciam",
+     "heading": 0
+    },
+    {
+     "n": 36,
+     "text": "utrùm anima mortalis sit, an immortalis ; & si",
+     "heading": 0
+    },
+    {
+     "n": 37,
+     "text": "sempiterna sit, an ob ea quæ hic gessit, judicari",
+     "heading": 0
+    },
+    {
+     "n": 38,
+     "text": "debeat : item an & quid sit justum[?], ac Deo gra-",
+     "heading": 0
+    },
+    {
+     "n": 39,
+     "text": "tum : præterea factusne sit mundus, & quare fa-",
+     "heading": 0
+    },
+    {
+     "n": 40,
+     "text": "ctus ; & utrùm non dissolvetur, vel dissolvetur,",
+     "heading": 0
+    },
+    {
+     "n": 41,
+     "text": "& an melior futurus, an nec futurus omnino : ac",
+     "heading": 0
+    },
+    {
+     "n": 42,
+     "text": "ne singula prosequar, hæc atque consequentia,",
+     "heading": 0
+    },
+    {
+     "n": 43,
+     "text": "dixi me velle edoceri. At ille ad ea respondit; Bre-",
+     "heading": 0
+    },
+    {
+     "n": 44,
+     "text": "viter tibi, ō Clemens, rerum scientiam exhibebo ;",
+     "heading": 0
+    },
+    {
+     "n": 45,
+     "text": "& jam nunc audi.",
+     "heading": 0
+    },
+    {
+     "n": 46,
+     "text": "XVIII. Dei voluntas multas ob rationes oc-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 47,
+     "text": "culta fuit. Primùm quidem prava institutio, con-",
+     "heading": 0
+    },
+    {
+     "n": 48,
+     "text": "victus vitiosus, consuetudo perniciosa, mala col-",
+     "heading": 0
+    },
+    {
+     "n": 49,
+     "text": "loquia, non recta opinionum anticipatio, & ea",
+     "heading": 0
+    },
+    {
+     "n": 50,
+     "text": "propter error; deinde contemptus, incredulitas, for-",
+     "heading": 0
+    },
+    {
+     "n": 51,
+     "text": "nicatio, avaritia, inanis gloria, aliaque similia in-",
+     "heading": 0
+    },
+    {
+     "n": 52,
+     "text": "numera mala, velut ingens fumus, unam domum",
+     "heading": 0
+    },
+    {
+     "n": 53,
+     "text": "mundum incolentia, intus habitantium hominum",
+     "heading": 0
+    },
+    {
+     "n": 54,
+     "text": "visum offuscârunt, nec siverunt aspicere, atque",
+     "heading": 0
+    },
+    {
+     "n": 55,
+     "text": "mundi creatorem Deum intelligere ex iis in quibus",
+     "heading": 0
+    },
+    {
+     "n": 56,
+     "text": "ipse se pinxit, neque cognoscere quod ei placet.",
+     "heading": 0
+    },
+    {
+     "n": 57,
+     "text": "Quocirca oportet ut veritatis studiosi intus ex pec-",
+     "heading": 0
+    },
+    {
+     "n": 58,
+     "text": "tore clament, auxiliumque advocent, ratione stu-",
+     "heading": 0
+    },
+    {
+     "n": 59,
+     "text": "dium veritatis decente ; quò aliquis intra domum",
+     "heading": 0
+    },
+    {
+     "n": 60,
+     "text": "fumo plenam consistens, accedat foresque aperiat,",
+     "heading": 0
+    },
+    {
+     "n": 61,
+     "text": "ut lumen solis extrà positum in domum possit in-",
+     "heading": 0
+    },
+    {
+     "n": 62,
+     "text": "tromitti, ignis verò fumus, qui intrò est, ejici.",
+     "heading": 0
+    },
+    {
+     "n": 63,
+     "text": "XIX. Hunc igitur adjutorem hominem, ve-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 64,
+     "text": "rum Prophetam dico, qui solus animas hominum",
+     "heading": 0
+    },
+    {
+     "n": 65,
+     "text": "poterit illuminare, quò ipsis oculis viam æternæ",
+     "heading": 0
+    },
+    {
+     "n": 66,
+     "text": "salutis inspicere possimus. Aliter enim fieri nequit,",
+     "heading": 0
+    },
+    {
+     "n": 67,
+     "text": "ut nosti, utque[?] paulo ante dicebas, quòd nempe",
+     "heading": 0
+    },
+    {
+     "n": 68,
+     "text": "omne argumentum destruitur & adstruitur, atque",
+     "heading": 0
+    },
+    {
+     "n": 69,
+     "text": "[illegible Greek, ~30 letters] [illegible Greek, ~28 letters] [illegible Greek, ~26 letters] [illegible Greek, ~24 letters] [illegible Greek, ~22 letters]",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    },
+    {
+     "n": 70,
+     "text": "Ο᾽ ὁ ἀρχὴς ἀποστολῆς ἅμα τῷ ἀπο-στόλῳ, καὶ ἐπιλαθὲν ἡμῖν, καὶ ἐπιλαθὲν μὲ πάσης, ἐξ αὐτῆς ἔφη· καλῶς ἐποίησας ἢ ὁ ἀληθὴς κύριος ὁ Θεός[?], μεγαλοφρόνως, οὐκ ἀληθῶς. [?]",
+     "heading": 0,
+     "merged": true
+    },
+    {
+     "n": 71,
+     "text": "Ἐγὼ ἐξεφώνησα ἢ ἐξ ἀρχῆς μου ἀποκρίσεων, ἢ οὐκ ἔχει ἀγαπῆσαι οὐ[?] ἡμῖν ἀποκαλύψει, ὡς ἐπὶ ἀληθείας ἡμῶν ἐγὼ ἀληθῶς ἐδίδαξεν. [illegible, ~40 letters]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 72,
+     "text": "Ἡ δὲ Θεοῦ βουλὴ ἐστὶν ἄλλο γένος, ὅτι ἐστὶν ἡ ἀληθὴς διδασκαλία, ἡ ἐν τοῖς ἀνθρώποις ὁ Θεὸς[?] ἐστὶν ἐν τῷ κόσμῳ, ἀλλὰ τὴν φιλοσοφίαν ἐν τῷ ἀληθινῷ. [illegible, ~60 letters]",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    },
+    {
+     "n": 73,
+     "text": "Τὸν μὲν οὖν βασιλέα ἀλλὰ ἡ ἀληθὴς ἀγαθὴ φύσις ἐστὶ[?] ἀντὶ τοῦ λόγου ἐν ἐμοὶ αὐτῷ, ἐπὶ τοῦ[?] ἀληθείᾳ ἡ[?] διδαχὴ μὴ ἐξ[?] [illegible, ~50 letters] ὁ Θεὸς[?] ἐστὶν ἐν ἡμῖν.",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    },
+    {
+     "n": 74,
+     "text": "{7} Ὧ, ἐν τῷ πατρὶ ] In MS. Clementinorum scri-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 75,
+     "text": "ptum habetur, ut nunc, e quo formari potest, sed rectius[?]",
+     "heading": 0
+    },
+    {
+     "n": 76,
+     "text": "ut vulgo[?]: gredere igitur, ut verba Rufini ... cognoscitur per[?] scrip[?] CO I.",
+     "heading": 0
+    },
+    {
+     "n": 77,
+     "text": "{8} Ὁ ἀρχὴς ἀποστολικῶς. ] Omittere operae lemma",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 78,
+     "text": "marginis, scilicet Verba Petri ad Clementem exhortatio. Ibid.",
+     "heading": 0
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "Dixi autem",
+     "line_from": 33,
+     "line_to": 33,
+     "text": "Clementis ad Petrum rogatio de anima, & de aliis rebus."
+    },
+    {
+     "side": "left",
+     "at": "Dei voluntas",
+     "line_from": 46,
+     "line_to": 46,
+     "text": "Petri ad Clementem de Trinitate, quo modo hominis a voluntate Dei defecerunt[?]."
+    },
+    {
+     "side": "left",
+     "at": "Hunc igitur",
+     "line_from": 63,
+     "line_to": 63,
+     "text": "Quid ante omnia, & Prophetæ sit discendum."
+    }
+   ],
+   "notes": "Greek column at the top right: only the first lines are visible; the letters are too small to read, so they are marked illegible. Doubtful readings are marked [?] in the text, e.g. \"gestsenim\", \"jostnm\" (given as \"justum[?]\") and \"oeckit\". Hyphenated line-end words are kept as printed. The scan is low resolution and the Greek is only partly legible; accents and many words are doubtful and marked [?] or illegible. The right-margin notes are small Greek italic lines that could not be read reliably, so they are not transcribed as separate <note> elements. The footnote numbers 7 and 8 are read from the scan; a footnote mark \"9\" appears at lower right. No page number or running head is visible in this part."
   },
   {
    "n": 635,
@@ -303572,13 +304010,493 @@
   },
   {
    "n": 646,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "632",
+   "running_head": "CLEMENTINA",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 646 was not transcribed: invalid XML: junk after document element: line 14, column 0"
+     "type": "incomplete",
+     "text": "only 68% as many letters as the OCR layer: a block may be missing"
+    },
+    {
+     "type": "incomplete",
+     "text": "9 lines hold only a marker: a block was given up"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "XLI. Et ego Clemens eo audito, dixi;",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "Revera gaudeo, & gratias habeo beneficio profusis Deo.",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "Qui etiam scit, me aliud sentire non posse, nisi",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "cuncta pro eo. Quocirca ne credas, me, quasi de",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "Dei verbis, vel de iis quae dicuntur dubitem,",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "interrogare; sed ut audiendo, ipse quoque alium",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "eundem audire desiderantem, docere valeam. Idcirco",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "expone mihi quaenam sint mendacia in",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "Scripturis exstantia, & quo modo vere mendacia",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "sint. Ac Petrus respondit; Licet me non interrogasses,",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "ego ordinem prosequens, sermonum exhibuissem",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "demonstrationem, quam promiseram. Igitur audi,",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "quo pacto multa in Deum mentiantur Scripturae;",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "quemadmodum eas legendo intelliges.",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "XLII. Exempli autem gratia, quae dicebatur",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 16,
+     "text": "sufficient. Et vero, amice Clemens,",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "oeconomio[?] an quisquam, qui vel exigeram[?] erga Deum caritatem",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "& benevolentiam conservet, poterit recipere,",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "vel etiam audire quae contra eum dicuntur. Qui",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "enim ratione idem, animam monarchicam habet, &",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "sanctè vivat, praeventus opinione, multos esse Deos,",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "non unum? Vel si unus est; eum in multis",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "defectibus inveniens, qui niteretur esse sanctus, quando",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "quidem sperabit, omnium principium Deum,",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "propter naturae suae vitia, non vitiosum sumpturum",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "de aliorum delictis?",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "XLIII. Quare absit, ut credatur, quod",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 28,
+     "text": "omnium rerum Dominus, qui coelum ac terram om-",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "niaque illis contenta condidit, cum aliis imperet; aut",
+     "heading": 0
+    },
+    {
+     "n": 30,
+     "text": "quod mentiatur; nam si mentitur, quis verum",
+     "heading": 0
+    },
+    {
+     "n": 31,
+     "text": "dicit? aut quod tentet quasi ignorans; quis enim",
+     "heading": 0
+    },
+    {
+     "n": 32,
+     "text": "praecognoscet? Si autem consideret, & poenitentiâ",
+     "heading": 0
+    },
+    {
+     "n": 33,
+     "text": "ducitur; ecquis mente perfectus, atque",
+     "heading": 0
+    },
+    {
+     "n": 34,
+     "text": "confisus stabilis? Si aemulatur, quis incomprehensibilis? Si",
+     "heading": 0
+    },
+    {
+     "n": 35,
+     "text": "indurat corda, quis erudit? Si caecitatem &",
+     "heading": 0
+    },
+    {
+     "n": 36,
+     "text": "surditatem inducit, quis dedit visum & auditum? Si",
+     "heading": 0
+    },
+    {
+     "n": 37,
+     "text": "fraudare suadet, quis justitiam adimit? Si",
+     "heading": 0
+    },
+    {
+     "n": 38,
+     "text": "illudit, quis est fiocerus[?]? Si invalidus est, quis",
+     "heading": 0
+    },
+    {
+     "n": 39,
+     "text": "est omnipotens? Si injustus est, quis justus? Si",
+     "heading": 0
+    },
+    {
+     "n": 40,
+     "text": "mala creat, quis bona facit? Si mala facit, quis bona?",
+     "heading": 0
+    },
+    {
+     "n": 41,
+     "text": "XLIV. Si vero montem pinguem apperit;",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 42,
+     "text": "cujusnam erunt cuncta? Si mentitur, quis verax est?",
+     "heading": 0
+    },
+    {
+     "n": 43,
+     "text": "Si in tabernaculo habitat, quis immensus? Si de-",
+     "heading": 0
+    },
+    {
+     "n": 44,
+     "text": "siderat nidorem, sacrificia, victimas, & libatio-",
+     "heading": 0
+    },
+    {
+     "n": 45,
+     "text": "nes; & quis nullius indigens, quis sanctus, quis",
+     "heading": 0
+    },
+    {
+     "n": 46,
+     "text": "purus, quis perfectus? Si luminibus ac lucernis",
+     "heading": 0
+    },
+    {
+     "n": 47,
+     "text": "delectatur, quis luminaria in coelo constituit? Si in",
+     "heading": 0
+    },
+    {
+     "n": 48,
+     "text": "caligine, ac tenebris, & procella, atque fumo",
+     "heading": 0
+    },
+    {
+     "n": 49,
+     "text": "versatur; quis, lumen cum sit, maximum aevum il-",
+     "heading": 0
+    },
+    {
+     "n": 50,
+     "text": "luminat? Si cum rubis, & vociferationibus,",
+     "heading": 0
+    },
+    {
+     "n": 51,
+     "text": "& jaculis, & sagittis advenit; quis est omnium",
+     "heading": 0
+    },
+    {
+     "n": 52,
+     "text": "exspectata tranquillitas? Si ipse bella diligit, quis pacem",
+     "heading": 0
+    },
+    {
+     "n": 53,
+     "text": "vult? Si mala ipse condit, quis facit bona? Si dorus[?]",
+     "heading": 0
+    },
+    {
+     "n": 54,
+     "text": "ipse, quis humanus? Si fidelis non est in pro-",
+     "heading": 0
+    },
+    {
+     "n": 55,
+     "text": "missis, cui credetur? Si malos amat, & adulteros,",
+     "heading": 0
+    },
+    {
+     "n": 56,
+     "text": "& homicidas; quis erit justus judex? Si",
+     "heading": 0
+    },
+    {
+     "n": 57,
+     "text": "eum poenitet, quis est constans? Si denique malos eligit;",
+     "heading": 0
+    },
+    {
+     "n": 58,
+     "text": "quisquam admittit bonos?",
+     "heading": 0
+    },
+    {
+     "n": 59,
+     "text": "XLV. Quocirca, ô fili Clemens, inhibe te, [illegible Greek, ~40 letters]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 60,
+     "text": "[illegible Greek, ~60 letters]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 61,
+     "text": "[illegible Greek, ~8 letters]",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 62,
+     "text": "[illegible Greek, ~200 letters]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 63,
+     "text": "[illegible Greek, ~150 letters]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 64,
+     "text": "[illegible Greek, ~250 letters]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 65,
+     "text": "[illegible Greek, ~220 letters]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 66,
+     "text": "[illegible Greek, ~180 letters]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 67,
+     "text": "[illegible Greek, ~160 letters]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 68,
+     "text": "ne unus de Deo tenuas, quam quod ipse solus",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 69,
+     "text": "ut Deus, & dominus, & pater, bonus ac iustus,",
+     "heading": 0
+    },
+    {
+     "n": 70,
+     "text": "creator, patrius, misericors, nostror, beneficus,",
+     "heading": 0
+    },
+    {
+     "n": 71,
+     "text": "humanitatis legislator, caelestis confiditionis,",
+     "heading": 0
+    },
+    {
+     "n": 72,
+     "text": "aeternitatis auctor, incomparabilis, in",
+     "heading": 0
+    },
+    {
+     "n": 73,
+     "text": "bonorum animis habitans, imperceptus & perceptus,",
+     "heading": 0
+    },
+    {
+     "n": 74,
+     "text": "qui in infinito magnum avum ramquam centrum",
+     "heading": 0
+    },
+    {
+     "n": 75,
+     "text": "habit, qui coelum expandit, & terram compegit,",
+     "heading": 0
+    },
+    {
+     "n": 76,
+     "text": "aquam recondidit, altra in coelo disposuit, terram",
+     "heading": 0
+    },
+    {
+     "n": 77,
+     "text": "fecit sciatere fonibus, fructus producit, montes",
+     "heading": 0
+    },
+    {
+     "n": 78,
+     "text": "in altum sustulit, mari terminos dedit, ventos ac sta-",
+     "heading": 0
+    },
+    {
+     "n": 79,
+     "text": "{y} [illegible Greek, ~12 letters] Monachicum animum ep-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 80,
+     "text": "pellat, vel eum qui dominetur in corpus, vel qui Monarchiae",
+     "heading": 0
+    },
+    {
+     "n": 81,
+     "text": "& unius principatus fuerat. COT.",
+     "heading": 0
+    },
+    {
+     "n": 82,
+     "text": "[illegible Greek, ~10 letters]",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "Exempli autem gratia",
+     "line_from": 15,
+     "line_to": 15,
+     "text": "Petri doctrina, Quoniam de Deo mendacia exstant in Scripturis; ad Clementem, de iis quae erat quaestio Clementis[?]."
+    },
+    {
+     "side": "left",
+     "at": "Si injustus est",
+     "line_from": 39,
+     "line_to": 39,
+     "text": "Is. 45. 7."
+    },
+    {
+     "side": "left",
+     "at": "Si vero montem",
+     "line_from": 41,
+     "line_to": 41,
+     "text": "Ps. 67. 19."
+    },
+    {
+     "side": "left",
+     "at": "Si in caligine",
+     "line_from": 47,
+     "line_to": 47,
+     "text": "Ps. 17."
+    },
+    {
+     "side": "right",
+     "at": "[illegible Greek]",
+     "line_from": 62,
+     "line_to": 62,
+     "text": "[illegible Greek, ~30 letters]"
+    },
+    {
+     "side": "left",
+     "at": "Deo tenuas",
+     "line_from": 68,
+     "line_to": 68,
+     "text": "Deo tenuas"
+    }
+   ],
+   "notes": "Several words in the small marginal notes and in the text at the right edges of the lines are hard to read at this scale; they are marked [?]. The margin notes are copied as far as they can be read. The last line of the page is incomplete in this part and continues on the next part. The Greek text is small, dense and blurred; most of it could not be read letter by letter and is marked as illegible with an estimated letter count. The Greek margin notes on the right are likewise illegible. The Latin lines at the bottom are read only in part and are doubtful, notably the words of the sentence beginning \"ne unus\", which carry [?]-level uncertainty throughout. The footnote numbers and the Greek note mark at the bottom right are not clear enough to copy with confidence. No page number or running head is legible on this half."
   },
   {
    "n": 647,
