@@ -249,7 +249,9 @@ class Analyzer:
                 senses = "; ".join(a.lexeme.senses or [])
                 for infl in a.inflections:
                     for code in gerund_split(code_of(infl, a.lexeme)):
-                        key = (lemma, code, enc)
+                        # the senses too: fides is faith and fides a lyre string, one form of two words; until 2-12
+                        # the one that came first in Python's set order was kept, and fide lost its faith
+                        key = (lemma, code, enc, senses)
                         if key in seen:
                             continue
                         seen.add(key)
