@@ -1,0 +1,732 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620</h1>
+<p>209 scans met tekst, 10 met bruikbare OCR, waarvan 3 waar de OCR de pagina slecht volgt. 255 regels vergeleken, gemiddelde overeenkomst 75%.</p>
+<div class=bar><i style='width:38.03921568627451%;background:var(--goed)' title='goed: 97'></i><i style='width:53.72549019607843%;background:var(--redelijk)' title='redelijk: 137'></i><i style='width:0.39215686274509803%;background:var(--afwijkend)' title='afwijkend: 1'></i><i style='width:7.8431372549019605%;background:var(--geen)' title='geen: 20'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 97</span><span style='color:var(--redelijk)'>redelijk: 137</span><span style='color:var(--afwijkend)'>afwijkend: 1</span><span style='color:var(--geen)'>geen: 20</span><span>OCR-regels zonder transcriptie: 9</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=5' target=_blank>scan 5</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>EXPLICATIO <mark>NUMERORUM</mark></td><td class=o>EXPLICATIO <mark>NUl</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>HUIUS</mark> Canonis.</td><td class=o>Canonis.</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>IN unaquaq; pagina huius Canonis</mark> sunt <mark>quatuor</mark> ordines <mark>numerorum. Pri-</mark></td><td class=o><mark>N unaqua^ patina buius Canonit I</mark> funt <mark>quatuer</mark> ordines <mark>numerorum.Vri-</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>4</td><td>mus <mark>ordo</mark> continet <mark>gradus &amp; scrupula pri-</mark></td><td class=o>mus <mark>»rdo</mark> continet <mark>grains&amp;fcrupitUpri^</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>ma quadrantis. Gradus</mark> in <mark>capite pagina</mark></td><td class=o><mark>Gradtts</mark> in <mark>capitepaging</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>sinistra, &amp; in</mark> calce pagina <mark>dextra</mark></td><td class=o><mark>finiftr^cytn</mark> calce pagina <mark>dextr4f)j^m</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>charactere crassiusculo, prænotati sunt: scrupu-</mark></td><td class=o><mark>Here crapufiub, fr^notatijum [crupu~</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>la prima subsequuntur: <mark>deorsum in pag-</mark></td><td class=o>la prima fubfequuntur</td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>ina sinistra, sursum</mark> in <mark>pagina dextra</mark></td><td class=o><mark>pna fimfira^furfum</mark> in <mark>pagMdextra</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>crescentes: quâ dispositione</mark> effectum <mark>est,</mark> ut</td><td class=o><mark>crtfcmts quk diJpojtttMt</mark> effectum <mark>efi ,</mark> ut</td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>pagina <mark>altera semper alterius complemen-</mark></td><td class=o>pagina <mark>dltera ftm^trdttrm complemeH-</mark></td><td class=s>73%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>tumeregioHCitifendum jfnbeap. .tiliqw</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>12</td><td>tum è regione videndum prabeat. Reliqui</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>tres ordines</mark> numerorum continent Sinus,</td><td class=o><mark>tresordines</mark> numerorum continent Sinus,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Tangentes, <mark>&amp; Secantes,</mark> ad <mark>similitudinem</mark></td><td class=o>Tangentes, <mark>&amp;S$(dntes9</mark> ad <mark>(imilitudinem</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>scrupulorum primorum</mark> in <mark>sinistra</mark> pagi-</td><td class=o><mark>fcrupulerum fmtorum</mark> in <mark>finiftri</mark> pagi-</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>16</td><td>na deorsum, in <mark>dextra</mark> sursum <mark>crescentes.</mark></td><td class=o>na deorfum, in <mark>d^etrd</mark> furfum <mark>crefcetues,</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Radius ubiq; subintelligitur</mark> partium</td><td class=o><mark>fubinteht^itur^</mark> partium</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>100000: qui</mark> abunde sufficit <mark>illis, qui</mark></td><td class=o><mark>tjui</mark> abunde fufficit</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>ultra <mark>scrupula prima calculum extendere</mark></td><td class=o>ultra <mark>fctupulii primacalculum ^Mlttre</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>[?] non cupiunt: quales</mark> omnes eos fore credo,</td><td class=o><mark>ttoncupiuntiquales</mark> omnes eos fore credo <mark>%</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>qui</mark> hoc Canone uti volent.</td><td class=o><mark>qut</mark> hoc Canone uti volent.</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>Porrò, si quem</mark> sinum <mark>calculo</mark> tuo in-</td><td class=o><mark>Pone,ft quern</mark> finum <mark>ulculo</mark> tuo in-</td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>ventum, in <mark>Canone non repereris: pro eo acci-</mark></td><td class=o>ventum^ in <mark>Cwontnon repertris</mark></td><td class=s>73%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=7' target=_blank>scan 7</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>pias sinum proxime minorem</mark> vel</td><td class=o><mark>accipiofftnum proximeminorem</mark> vel <mark>wa-</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>maiorem.</mark> v. <mark>g.</mark> si <mark>per calculum inveneris Si-</mark></td><td class=o><mark>mm.</mark> v. <mark>g.fi per calculuminvennis</mark> Si-</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>num 50786, <mark>confer illum</mark> cum <mark>Sinibus</mark></td><td class=o>num <mark>^07S6</mark> , <mark>unfir ilium</mark> cum <mark>Sinibrn</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>50779 <mark>&amp;</mark> 50804 in Canone <mark>positis,</mark></td><td class=o>^9779 <mark>&amp;s</mark> ^ in Canone <mark>frfids $ fob-</mark></td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>subtrahendo unum ab altero, sic:</mark></td><td class=o><mark>(rabendo ununmJt aUtro 9Jic</mark></td><td class=s>67%</td></tr>
+<tr><td class=n>6</td><td>50786 | 5c804</td><td class=o></td><td class=s></td></tr>
+<tr><td class=n>7</td><td>50779 | 50786</td><td class=o></td><td class=s></td></tr>
+<tr><td class=n>8</td><td>7 | 18</td><td class=o></td><td class=s></td></tr>
+<tr class=geen><td class=n>9</td><td>Cum ergo videas sinum illum 50786 minu-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>10</td><td>s <mark>distare à sinu 50779 quàm à sinu 50804, dic illi</mark> convenire arcum vel an-</td><td class=o>\S <mark>tQ4.y dif tUt</mark> convenire arcum vel an^</td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>gulum</mark> 30. <mark>gr. 31. quem arcum</mark> vel <mark>angu-</mark></td><td class=o><mark>Igultm</mark> 30 <mark>.gr.^i. quern mum</mark> vel <mark>anga-</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>12</td><td>lum in <mark>Canone</mark> ad Sinum 50779 <mark>ad-</mark></td><td class=o>lum in <mark>Canont</mark> ad Sinum <mark>s</mark> 779</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>13</td><td>scriptum esse cernis. <mark>Eadem</mark> ratio in <mark>usu</mark></td><td class=o>fcriptum effe cernis. <mark>Eddm</mark> ratio in <mark>ufii</mark></td><td class=s>91%</td></tr>
+<tr class=geen><td class=n>14</td><td>Tangentium &amp; Secantium est observanda.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=8' target=_blank>scan 8</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=9' target=_blank>scan 9</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=10' target=_blank>scan 10</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=11' target=_blank>scan 11</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=12' target=_blank>scan 12</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=13' target=_blank>scan 13</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=14' target=_blank>scan 14</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=15' target=_blank>scan 15</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=16' target=_blank>scan 16</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=17' target=_blank>scan 17</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=18' target=_blank>scan 18</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=19' target=_blank>scan 19</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=20' target=_blank>scan 20</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=21' target=_blank>scan 21</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=22' target=_blank>scan 22</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=23' target=_blank>scan 23</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=24' target=_blank>scan 24</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=25' target=_blank>scan 25</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=26' target=_blank>scan 26</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=27' target=_blank>scan 27</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=28' target=_blank>scan 28</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=29' target=_blank>scan 29</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=30' target=_blank>scan 30</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=31' target=_blank>scan 31</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=32' target=_blank>scan 32</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=33' target=_blank>scan 33</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=34' target=_blank>scan 34</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=35' target=_blank>scan 35</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=36' target=_blank>scan 36</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=37' target=_blank>scan 37</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=38' target=_blank>scan 38</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=39' target=_blank>scan 39</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=40' target=_blank>scan 40</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=41' target=_blank>scan 41</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=42' target=_blank>scan 42</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=43' target=_blank>scan 43</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=44' target=_blank>scan 44</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=45' target=_blank>scan 45</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=46' target=_blank>scan 46</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=47' target=_blank>scan 47</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=48' target=_blank>scan 48</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=49' target=_blank>scan 49</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=50' target=_blank>scan 50</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=51' target=_blank>scan 51</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=52' target=_blank>scan 52</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=53' target=_blank>scan 53</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=54' target=_blank>scan 54</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=55' target=_blank>scan 55</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=56' target=_blank>scan 56</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=57' target=_blank>scan 57</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=58' target=_blank>scan 58</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=59' target=_blank>scan 59</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=60' target=_blank>scan 60</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=61' target=_blank>scan 61</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=62' target=_blank>scan 62</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=63' target=_blank>scan 63</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=64' target=_blank>scan 64</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=65' target=_blank>scan 65</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=66' target=_blank>scan 66</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=67' target=_blank>scan 67</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=68' target=_blank>scan 68</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=69' target=_blank>scan 69</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=70' target=_blank>scan 70</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=71' target=_blank>scan 71</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=72' target=_blank>scan 72</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=73' target=_blank>scan 73</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=74' target=_blank>scan 74</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=75' target=_blank>scan 75</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=76' target=_blank>scan 76</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=77' target=_blank>scan 77</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=78' target=_blank>scan 78</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=79' target=_blank>scan 79</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=80' target=_blank>scan 80</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=81' target=_blank>scan 81</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=82' target=_blank>scan 82</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=83' target=_blank>scan 83</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=84' target=_blank>scan 84</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=85' target=_blank>scan 85</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=86' target=_blank>scan 86</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=87' target=_blank>scan 87</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=88' target=_blank>scan 88</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=89' target=_blank>scan 89</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=90' target=_blank>scan 90</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=91' target=_blank>scan 91</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=92' target=_blank>scan 92</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=93' target=_blank>scan 93</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=94' target=_blank>scan 94</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=95' target=_blank>scan 95</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=96' target=_blank>scan 96</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=97' target=_blank>scan 97</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=98' target=_blank>scan 98</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=99' target=_blank>scan 99</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=100' target=_blank>scan 100</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=101' target=_blank>scan 101</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=102' target=_blank>scan 102</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=103' target=_blank>scan 103</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=104' target=_blank>scan 104</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=105' target=_blank>scan 105</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=106' target=_blank>scan 106</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=107' target=_blank>scan 107</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=108' target=_blank>scan 108</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=109' target=_blank>scan 109</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=110' target=_blank>scan 110</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=111' target=_blank>scan 111</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=112' target=_blank>scan 112</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=113' target=_blank>scan 113</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=114' target=_blank>scan 114</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=115' target=_blank>scan 115</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=116' target=_blank>scan 116</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=117' target=_blank>scan 117</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=118' target=_blank>scan 118</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=119' target=_blank>scan 119</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=120' target=_blank>scan 120</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=121' target=_blank>scan 121</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=122' target=_blank>scan 122</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=123' target=_blank>scan 123</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=124' target=_blank>scan 124</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=125' target=_blank>scan 125</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=126' target=_blank>scan 126</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=127' target=_blank>scan 127</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=128' target=_blank>scan 128</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=129' target=_blank>scan 129</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=130' target=_blank>scan 130</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=131' target=_blank>scan 131</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=132' target=_blank>scan 132</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=133' target=_blank>scan 133</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=134' target=_blank>scan 134</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=135' target=_blank>scan 135</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=136' target=_blank>scan 136</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=137' target=_blank>scan 137</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=138' target=_blank>scan 138</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=139' target=_blank>scan 139</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=140' target=_blank>scan 140</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=141' target=_blank>scan 141</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=142' target=_blank>scan 142</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=143' target=_blank>scan 143</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=144' target=_blank>scan 144</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=145' target=_blank>scan 145</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=146' target=_blank>scan 146</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=147' target=_blank>scan 147</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=148' target=_blank>scan 148</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=149' target=_blank>scan 149</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=150' target=_blank>scan 150</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=151' target=_blank>scan 151</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=152' target=_blank>scan 152</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=153' target=_blank>scan 153</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=154' target=_blank>scan 154</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=155' target=_blank>scan 155</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=156' target=_blank>scan 156</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=157' target=_blank>scan 157</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=158' target=_blank>scan 158</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=159' target=_blank>scan 159</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=160' target=_blank>scan 160</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=161' target=_blank>scan 161</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=162' target=_blank>scan 162</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=163' target=_blank>scan 163</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=164' target=_blank>scan 164</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=165' target=_blank>scan 165</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=166' target=_blank>scan 166</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=167' target=_blank>scan 167</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=168' target=_blank>scan 168</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=169' target=_blank>scan 169</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=170' target=_blank>scan 170</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=171' target=_blank>scan 171</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=172' target=_blank>scan 172</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=173' target=_blank>scan 173</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=174' target=_blank>scan 174</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=175' target=_blank>scan 175</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=176' target=_blank>scan 176</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=177' target=_blank>scan 177</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=178' target=_blank>scan 178</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=179' target=_blank>scan 179</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=180' target=_blank>scan 180</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=181' target=_blank>scan 181</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=182' target=_blank>scan 182</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=183' target=_blank>scan 183</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=184' target=_blank>scan 184</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=185' target=_blank>scan 185</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=186' target=_blank>scan 186</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=187' target=_blank>scan 187</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=188' target=_blank>scan 188</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=189' target=_blank>scan 189</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=190' target=_blank>scan 190</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=191' target=_blank>scan 191</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=192' target=_blank>scan 192</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=193' target=_blank>scan 193</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=194' target=_blank>scan 194</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=195' target=_blank>scan 195</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=196' target=_blank>scan 196</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=197' target=_blank>scan 197</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=198' target=_blank>scan 198</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=199' target=_blank>scan 199</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=200' target=_blank>scan 200</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>LECTORI <mark>S.</mark></td><td class=o>LECTORI</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>QUIA hæ pagellæ</mark> alias <mark>vacatu-</mark></td><td class=o><mark>Ui A h2 pagdl^</mark> alias <mark>vacata-</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>iæ fuissent,</mark> visum est iis man-</td><td class=o><mark>ix fuiflcnt,</mark> vifum eft iis man-</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>4</td><td>dare axiomata <mark>proportionum,</mark></td><td class=o>dare axiomata <mark>proportionu,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>per <mark>quæ</mark> omnis <mark>solutio triang-</mark></td><td class=o>per <mark>qu*</mark> omnis <mark>iolutio triaa-</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>ulorum tàm</mark> planorum <mark>quàm sphæri-</mark></td><td class=o>planorum <mark>quam</mark></td><td class=s>55%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>corum absolvitur:</mark> tanquam <mark>brevissimum</mark></td><td class=o><mark>(ph^ri-</mark> tanquam <mark>brcviflimu</mark></td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>8</td><td>totius <mark>trigonometriæ compendium:</mark> in</td><td class=o>totius <mark>trigonometria: coaipcndium</mark> :in</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>gratiam eorum,</mark> qui <mark>neq; memoriâ</mark> sunt</td><td class=o><mark>gratiara corum,</mark> qui <mark>ncqj memoria</mark> funt</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>magnâ; &amp; in maximè serio trigonometriæ</mark></td><td class=o><mark>magnai&amp;inmarimeicriotrigonomctri*</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>11</td><td>usu nullum magnum librum ad manum</td><td class=o>ufu nullum magnum librum ad manum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>habere <mark>possunt.</mark></td><td class=o>habere <mark>podunt.</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>AXIOMATA <mark>PROPOR-</mark></td><td class=o>AXIOMATA</td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>TIONUM</mark> IN TRIANGULIS</td><td class=o>IN TRIANGULIS</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>planis existentium.</mark></td><td class=o><mark>planiscxiftcntium.</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>16</td><td>AXIOMA <mark>PRIMUM</mark></td><td class=o>AXIOM.A <mark>PKIMVM</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>17</td><td>planorum.</td><td class=o>planorum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>IN triangulis</mark> planis <mark>rectangulis</mark> unum-</td><td class=o><mark>Ntriangulis</mark> planis <mark>rfdlangulis</mark> unum&gt;</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>quodque latus</mark> pro radio <mark>poni</mark> potest, ad</td><td class=o><mark>quodqjlatus</mark> pro radio <mark>pom</mark> poteft <mark>,</mark> ad</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Canonem triangulorum convenienter.</mark></td><td class=o><mark>Ganoncm tiiangulorum cofiTcaicntcr.</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Nam:</mark></td><td class=o><mark>Namt&#x27;</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>22</td><td>Si latus subtendens <mark>rectum</mark> pro radio</td><td class=o>Si latus fubtendens <mark>rc&lt;H:uin</mark> pro radio</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>posueris, latera includentia rectum sunt</mark></td><td class=o><mark>pofucris , latcra includcncia redum (line</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>24</td><td>sinus oppositorum <mark>ipsis acutorum.</mark></td><td class=o>finus oppofitorum <mark>ipfisacucorum.</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>Si vero <mark>alterum includentium rectum</mark></td><td class=o>Si vero <mark>altcrum includcndum return,</mark></td><td class=s>82%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>, alteram eft targens</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>26</td><td>pro radio <mark>posueris, alterum est tangens,</mark></td><td class=o>pro radio <mark>pofucris</mark></td><td class=s>61%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>hyooccnuUfccansacud ex advcilb taa-</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>geucis conQicuci.</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>27</td><td>hypotenusa secans acuti ex adverso[?]</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>28</td><td>tangentis constituti.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=201' target=_blank>scan 201</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Consectarium primum.</mark></td><td class=o><mark>Confcftarium primucn.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>2</td><td>Datis igitur angulis (hoc <mark>est,</mark> dato <mark>præ-</mark></td><td class=o>Datis igitur angulis (hoc <mark>cftj</mark> dato <mark>pra-</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td>ter <mark>rectum</mark> unico acutorum. Nam uno</td><td class=o>ter <mark>return</mark> unico acutorum. Nam uno</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>acuto dato, etiam</mark> alter datus <mark>est: quippe</mark></td><td class=o><mark>acutodaco»cciain</mark> alter datus <mark>cfl</mark></td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>illius <mark>complementum;</mark> per <mark>32. p.i.) datur</mark></td><td class=o>illius <mark>complcmcntam</mark> per</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>6</td><td>ratio <mark>laterum tripliciter:</mark> nempe <mark>vel sic,</mark> ut</td><td class=o>ratio <mark>latcrum triplicitcr.-</mark> nempe <mark>vcl fie</mark> ,ut</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td>hypotenusa sit radius, <mark>perpendiculū</mark> &amp; basis</td><td class=o>hypotenufa fit radius, <mark>pcrpcdiculu</mark> &amp; bafis</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>sinus. vel sic, ut basis sit radius,</mark> perpendi-</td><td class=o><mark>(inus. vcl f\c, utbafis ficradius&gt;</mark> perpendi-</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>culum <mark>tangens, hypotenusa secans, vel</mark> de-</td><td class=o>culum <mark>ta ngcnSyhypoccnuGi (ecanSjTcl</mark> de</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>niq; sic, ut perpendiculum sit</mark> radius, <mark>basis</mark></td><td class=o><mark>niqi (ic&gt;uc pcrpaidiculum fie</mark> radius, <mark>bads</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>tangens, hypotenusa secans..</mark></td><td class=o><mark>taneensjhypoccnafa (ecans.-</mark></td><td class=s>78%</td></tr>
+<tr class=geen><td class=n>12</td><td>Et per consequens :</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Dato præter</mark> angulos unico latere, da-</td><td class=o><mark>- Dataprxtcr</mark> angulos unico latere, da-</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>tur <mark>reliquorum laterum</mark> quodlibet <mark>triplici pr-</mark></td><td class=o>tur <mark>rcliquotumlaterum</mark> quodliBet <mark>tcipuci</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>oportione:</mark> prout <mark>scilicet vel</mark> hoc vel <mark>il-</mark></td><td class=o><mark>pcoporcione:</mark> prout <mark>(cilicetvcl</mark> hoc vel</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>16</td><td>lud <mark>vel tertium</mark> latus pro radio <mark>posueris.</mark></td><td class=o>lud <mark>ycI certium</mark> latUs pro radio <mark>polueris-</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Commodissimè</mark> autem <mark>semper</mark> pro ra-</td><td class=o><mark>Commodiflim^</mark> autem <mark>(emper</mark> pro ra-</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>dio <mark>ponesl atus datum[?].</mark></td><td class=o>dio <mark>pones lacu&amp;datara^</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>19</td><td>EXEMPLVM. Sit data <mark>distantia</mark> ad ali-</td><td class=o>Exemplum. Sit data <mark>diltantia</mark> ad ali-</td><td class=s>97%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>iam carrim zoo.pcd. una</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>20</td><td>quam turrim 200. ped. unà cum angulo</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>altitudinis 30.gr. quæratur autem</mark> tum al-</td><td class=o><mark>ticudinis je.gr.quzratur aueem</mark> tum al-</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>titudo tum hypotenusa ab</mark> oculo ad <mark>sum-</mark></td><td class=o><mark>ticudo turn hyp tcnuGiab</mark> oculo ad <mark>ium&lt;</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>mitatem</mark> turris <mark>ducta.</mark></td><td class=o><mark>micacem</mark> turris <mark>duda.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>24</td><td>Posita <mark>distantia</mark> pro <mark>radio,</mark> altitudo <mark>erit</mark></td><td class=o>Pofita <mark>diftancia</mark> pro <mark>ra&lt;lio,</mark> altitudo <mark>crii</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>25</td><td>tangens, hypotenusa <mark>secans</mark> anguli 30. <mark>gr.</mark></td><td class=o>tangens, hypotenufa <mark>fccans</mark> anguli 3</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>Tangens <mark>autem illa</mark> est 57735. <mark>Secans</mark> 115470.</td><td class=o>Tangens <mark>autc ilia</mark> eft 5 / <mark>7 j j Secansi 1/47 o,</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Dicam igitur:</mark></td><td class=o><mark>Dicamigicur:</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Ut</mark> radius 100000. <mark>ad tangentem 57735</mark></td><td class=o><mark>lit</mark> radius <mark>100000.ad WDgentem j77</mark> 3</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>ita distantia 200. ped.</mark> ad <mark>altitudinem</mark></td><td class=o><mark>diHantia iqo, pcd.</mark> ad <mark>alticudincn</mark></td><td class=s>69%</td></tr>
+<tr><td class=n>30</td><td>47</td><td class=o></td><td class=s></td></tr>
+<tr><td class=n>31</td><td>115 =</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>32</td><td>100 pedum.</td><td class=o>100 pedum.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>33</td><td><mark>Item, ut radius 100000</mark> ad <mark>secantem</mark></td><td class=o><mark>lrcm t ucradius icoooo</mark> ad <mark>fccantem</mark></td><td class=s>67%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Digitized by Google</mark></td><td class=s>alleen OCR</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=202' target=_blank>scan 202</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>115470.ita distantia 100. ped. ad hypotenusam. 94.</mark></td><td class=o><mark>iippo.itadiftantia ioo.pcd. adSypoK-</mark></td><td class=s>66%</td></tr>
+<tr><td class=n>2</td><td>z,o</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>100.ped.</mark></td><td class=o><mark>looped.</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>Consectarium secundum.</mark></td><td class=o><mark>Confcflariura (ccundum^</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Datis duobus quibuscunque lateribus,</mark></td><td class=o><mark>Datisduobuscjuibufcunquciatcribus,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>datur utrēq;acutorū,duplici proportione:</mark></td><td class=o><mark>datut utcrqiacutoru.daplici proportionc:</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>prout <mark>scilicet vel</mark> hoc <mark>vel illud</mark> datorum</td><td class=o>prout <mark>Cdlicec vcl</mark> hoc <mark>vci iliud</mark> datorum</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>laterum</mark> pro radio <mark>posueris.</mark></td><td class=o><mark>lareKum</mark> pro radio <mark>pofticris.</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>9</td><td>EXEMPLVM <mark>Sint</mark> data duo <mark>latera circa</mark></td><td class=o>Exemplum <mark>Sin t</mark> data duo <mark>latcra cifca</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>rectum, unum 400, alterum</mark> 300 pedum:</td><td class=o><mark>rc^tum,unum4o,aJtcrum</mark> 300 pedum</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>quaerantur autem anguli acuti?</mark></td><td class=o><mark>^ cjuairanturautcmanguliacuti?</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>Si maius <mark>latus</mark> pro <mark>radio posuero,</mark></td><td class=o>Si majus <mark>lacils</mark> pro <mark>raHio pofucro , erit :</mark></td><td class=s>78%</td></tr>
+<tr class=geen><td class=n>13</td><td>erit: Vt latus 400 pedum ad latus 300 pedū,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>14</td><td>ita radius <mark>100000. ad tangentem anguli, la-</mark></td><td class=o>ita radius <mark>roaooo. at! tangcatcm angirii</mark></td><td class=s>66%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>teri</mark> 400 <mark>pedū oppositi 7500. cui tangēti in Canone respondet angulus 36.g.52. proximē, cuius complementū est</mark> alter acutus 53.g.8.</td><td class=o><mark>iateri</mark> 400 <mark>pedGoppefit1.7500.cui tang i inCanonere/podtt anguius -g.^-ptoxi mc^cujus coplcm geu c tt</mark> alter acutus 3.g.8</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>Sin <mark>minus latus</mark> pro radio <mark>posuero, erit:</mark> Vt <mark>latus</mark> 300 <mark>pedū</mark> ad latus <mark>400 pedum,</mark> ita radius 100000 ad <mark>tangentē anguli, lateri 400 pedū oppositi 103333.</mark> cui <mark>tangēti</mark></td><td class=o>..Sin <mark>mmu v I At us</mark> pro radio <mark>pa(uer,cm</mark> Ut <mark>latas-</mark> 3 <mark>oo.pedu</mark> ad latus <mark>49pcduK^</mark> ita radius 100000 ad <mark>tangente anguJi, la- tcri 4.pcdu oppouci r3</mark> 3}3cui <mark>tanged</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>in Canone respondet</mark> angulus 53 g.8. cuius</td><td class=o><mark>inCanonc rcfpondec</mark> angulus 53 g. 8.cujus</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>complementum est alter acutus 36.g.52.</mark></td><td class=o><mark>compiemcncum eftalreracucus 36.grr.</mark></td><td class=s>79%</td></tr>
+<tr class=geen><td class=n>19</td><td>Vel:</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>20</td><td>Sint <mark>data duo latera</mark> circa <mark>acutum: nempe</mark></td><td class=o>Sint <mark>dataduoJatcra</mark> circa <mark>acutummcm*.</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>basis</mark> 400 pedum &amp; <mark>hypotenusa 500</mark></td><td class=o><mark>pc bads</mark> 400 pedum &amp; <mark>hypotcau(a 5C0.</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>pedum. Quaeratur autem angulus àbasi &amp;</mark></td><td class=o><mark>pedmn Q^arraturautem anpulusabifific</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>hypotenusa comprehensus?</mark></td><td class=o><mark>hypottaufa coraprcheHfus?</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>24</td><td>Si <mark>hypotenusam</mark> pro radio <mark>posuero, erit:</mark></td><td class=o>Si <mark>bypotenu(am</mark> pro radio <mark>prucro,-crit:</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>ut hypotenusa 500 ad basin 400 ita radio</mark></td><td class=o><mark>uc hypotcnuC1yoo.adbafi11400.ita radi9</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>26</td><td>100000. ad sinum anguli basi oppositi.</td><td class=o>100000. ad finum anguli bafi oppofiti^</td><td class=s>100%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Digitized by Google</mark></td><td class=s>alleen OCR</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=203' target=_blank>scan 203</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>8oooo[?] Cui sinus in tabulis respondet an-</mark></td><td class=o><mark>80000 Cuifinusin tabu!is?c{ponflcran</mark></td><td class=s>72%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>bafi &amp; hypoccuufi coin^rchcurus cru</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>2</td><td>gulus 36 gr 52 proxime Angulus igitur</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>3</td><td>à basi &amp; hypotenusa comprehensus erit</td><td class=o></td><td class=s>geen</td></tr>
+<tr><td class=n>4</td><td>53 gr 8.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>5</td><td>Si <mark>basin ponam</mark> pro <mark>radio, erit:</mark> ut basis</td><td class=o>Si <mark>bafia potnm</mark> pro <mark>radio,crit :</mark> ut bafis</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>400. ad hypotenusâ, 500. ita radius 100000 ad secantem 125000.</mark></td><td class=o><mark>400.ai hypotcnusa^oo.ica radiusiooooo</mark></td><td class=s>57%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>adiccaatcm njooo</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>7</td><td>cui <mark>secanti in tabulis respondet proximè angulus</mark> 36. gr. 52.</td><td class=o>cui <mark>(ecantnn cabu- lis rclpondcc pcoxiir^ aogulus 3</mark> 6. gr. 5 <mark>2.</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>8</td><td>AXIOMA SECUNDUM</td><td class=o>AXiOMA SECUNDUM</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>planorum.</td><td class=o>planorum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>IN triangulis planis universis. Latera se</mark></td><td class=o><mark>|N triangulisplanisunivctfis. Latcra fc</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>habent ad invicem, ut sinus</mark> angulorum</td><td class=o><mark>Xhabcntad inYicem,uefinus</mark> angulorum</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>ipsis oppositorum.</mark></td><td class=o><mark>ip(is oppoiicorum.</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Consectarium primum.</mark></td><td class=o><mark>Con(c6larium primiim.</mark></td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>Datis igitur</mark> angulis datur <mark>ratio laterum:</mark></td><td class=o><mark>Dacis igicut</mark> angulis datur <mark>, cum</mark></td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Et per consequens:</mark></td><td class=o><mark>Etper confetjucns:</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Dato praeter angulos</mark> unico latere da-</td><td class=o><mark>Dataprxcerangulos</mark> unico latere da-</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>tur reliquorum laterum quodlibet.</mark></td><td class=o><mark>correliquorum^atcrum quodlibec.</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>EXEMPLUM. Esto</mark> triangulum pla-</td><td class=o><mark>£z em plum. Edo</mark> triangulum pla-</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>num <mark>obliquangulum ABG. sintque ang-</mark></td><td class=o>num <mark>obliquanguium ABC. uutque aii-</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>uli, ad A. 20. gr :0.</mark></td><td class=o><mark>gali,ad A.io.gr</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>21</td><td>ad B <mark>99 gr 27.</mark></td><td class=o>ad B59 <mark>gri7.</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>ad C</mark> 60 gr <mark>23.</mark></td><td class=o><mark>adC</mark> 60 gr <mark>xi</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>23</td><td>Angulorum illorum sinus <mark>sunt.</mark></td><td class=o>Angulorum illorum finus <mark>fimt.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Anguli ad A. sinus est.</mark> -34475.</td><td class=o><mark>Anguliad A.finuscft.</mark> -34475.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>25</td><td>ad B <mark>——— 98643.</mark></td><td class=o>ad B</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>26</td><td>ad C ——— 88935.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>27</td><td>Hos <mark>numeros</mark> sinuum angulorum da-</td><td class=o>Hos <mark>numtros</mark> finuum angulorum da^</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>torum si <mark>lateribus oppositis afferipseris, erunt.</mark></td><td class=o>torum fi <mark>iatcnbus oppoficis.a(Ierip£cHS,</mark></td><td class=s>69%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=204' target=_blank>scan 204</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Latus BC. <mark>34475</mark></td><td class=o>Latus BC</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Latus</mark> AC. 98643.</td><td class=o><mark>.I^tus</mark> AC .</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>3</td><td>Latus AB .86935.</td><td class=o>Latus AB .8693</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>Ergo latus AB <mark>habet se ad latus BC. ut</mark></td><td class=o>Ergo latus AB <mark>habccfcadlacus B C. uc</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>numerus 86935. ad numerum 34475. &amp;</mark></td><td class=o><mark>numcrus 8tf935.ad numcrum 3447j.&amp;</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>6</td><td>contra &amp;c.</td><td class=o>contra &amp;c.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>Dato <mark>igitur v.g. latere</mark> AB. <mark>34. pedum,</mark></td><td class=o>Dato <mark>igitar v.g.latcrc</mark> AB</td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>si <mark>quæratur</mark> latus <mark>BC. dicam.</mark></td><td class=o>fi <mark>quastatur</mark> latus <mark>B C.Hicant.</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>Ut AB</mark> 86935. ad BC. <mark>34475. ita AB.</mark></td><td class=o><mark>UcA B</mark> 86535. ad BC</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>34. pedum ad BC. peractâ debitâ</mark> opera-</td><td class=o><mark>34-pcdum adB C. peradta debita</mark> opera-</td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>tione provenit BC.</mark></td><td class=o><mark>lioncprovcnitBC.</mark></td><td class=s>80%</td></tr>
+<tr><td class=n>12</td><td>42</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>13</td><td>13 <mark>——— pedum.</mark></td><td class=o><mark>13—pedum</mark> .</td><td class=s>100%</td></tr>
+<tr><td class=n>14</td><td>87</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Quod si divisione uti piget, dimisso ex</mark></td><td class=o><mark>Ouod fidivifiotveuti pigctjdimiflbcx</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>16</td><td>angulo <mark>maximo</mark> B <mark>perpendiculo, &amp; trian-</mark></td><td class=o>angulo <mark>roaximo</mark> B <mark>pcrpcndiculo,&amp; triaa-</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>17</td><td>gulo obliquangulo in duo <mark>rectangula dis-</mark></td><td class=o>gulo obliquangulo in duo <mark>rcdbangula d\C~</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>locato, per axioma primum quæcunque</mark></td><td class=o><mark>Iocato,pcr aiioma primam quascunquc</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>19</td><td>voles <mark>absque omni divisione inveneris.</mark></td><td class=o>voles <mark>abfquc orani divifionc inyeneris.</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Esto id perpendiculum BD. Dicam.</mark></td><td class=o><mark>Eftoid pcrpcndiculum BD.Dicam.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>21</td><td>I. <mark>Ut AB.</mark> radius 100000. ad BD. sinum</td><td class=o>I. <mark>UcAB.</mark> radius 100000 .ad BD. finum</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>anguli BAC.</mark> 34475. <mark>ita AB.</mark> latus 34. pe-</td><td class=o>. <mark>itaAB.</mark> latus 34 pe-</td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>dum ad <mark>BD. perpendiculû 7215</mark></td><td class=o>dum ad <mark>BDpcrpetidiculu</mark></td><td class=s>82%</td></tr>
+<tr class=geen><td class=n>24</td><td>11 ——— ped.</td><td class=o></td><td class=s>geen</td></tr>
+<tr><td class=n>25</td><td>10000</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>26</td><td><mark>II. Ut BD. radius</mark> 100000. ad BC. <mark>secan-</mark></td><td class=o><mark>UtBD.radlius</mark> 100000 ad BC. <mark>(ecan-</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>27</td><td>tem <mark>complementi</mark> anguli <mark>BCD.</mark> 115028.</td><td class=o>tem <mark>complcmcnti</mark> anguli <mark>B C D,</mark> 115018.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>ita BC.</mark> 117215 <mark>[?]</mark></td><td class=o><mark>itaBC. n</mark> 72.15</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>———</mark> pedum</td><td class=o>————pedum</td><td class=s>100%</td></tr>
+<tr><td class=n>30</td><td>10000</td><td class=o></td><td class=s></td></tr>
+<tr><td class=n>31</td><td>46</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>ad BC. 13. ———</mark> pedum.</td><td class=o>pedum.</td><td class=s>71%</td></tr>
+<tr><td class=n>33</td><td>100</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>34</td><td><mark>Consectarium secundum.</mark></td><td class=o><mark>Confedarium fccundum.</mark></td><td class=s>87%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=205' target=_blank>scan 205</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Datis duobus lateribus cum angulo u-</mark></td><td class=o><mark>DaQsduobuslaceribus cumaagulou-</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>ni eorum opposito, datur etiam angulus</mark></td><td class=o><mark>nieoram oppotico. dacur ctiam anguius</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>alteri eorum oppositus.</mark> Nam, ut <mark>latus</mark> ad</td><td class=o><mark>alceri corum oppoticus.</mark> Nam, ut <mark>lacus</mark> ad</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>latus, ita sinus</mark> anguli <mark>noti</mark> ad <mark>finum</mark> an-</td><td class=o><mark>lacus.ita (iaus</mark> anguli <mark>noci</mark> ad <mark>(inam</mark> an-</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>5</td><td>guli <mark>ignoti.</mark></td><td class=o>guli <mark>igaoti.</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Sed &amp; hujus</mark> generis <mark>quæstiones per so-</mark></td><td class=o><mark>Scd &amp;hujus</mark> generis <mark>quscftiones petfo-</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>7</td><td>lum <mark>primum axioma solvere possis:trian-</mark></td><td class=o>lum <mark>primumaxiomafolYcrc pofTis crian-</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>8</td><td>gulo <mark>scilicet,</mark> obliquangulo per <mark>dimissio-</mark></td><td class=o>gulo <mark>fcilicct,</mark> obliquangulo per <mark>dimiflio-</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>nem <mark>perpendiculi</mark> in <mark>duo rectangula dis-</mark></td><td class=o>nem <mark>perpcndiculi</mark> in</td><td class=s>64%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>locato.</mark></td><td class=o><mark>locaco.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>AXIOMA</mark> TERTIUM</td><td class=o><mark>AX IOM A</mark> TERTIUM</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>planorum.</mark></td><td class=o><mark>planocum.</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>VT summa</mark> duorum <mark>laterum</mark> ad <mark>diffe-</mark></td><td class=o><mark>T furnma</mark> duorum <mark>Iatcrum</mark> ad <mark>difFc-</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>rentiam eorundem: ita</mark> tangens dimi-</td><td class=o><mark>ica</mark> tangens dimi-</td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>15</td><td>dii <mark>summæ duorum</mark> angulorum ipsis op-</td><td class=o>dii <mark>fumma: duotura</mark> angulorum ipfis op-</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>16</td><td>positorum <mark>ad</mark> tangentem infra <mark>vel</mark> supra</td><td class=o>pofitorum <mark>M</mark> tangentem infra <mark>vcl</mark> fupra</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>17</td><td>dimidium.</td><td class=o>dimidium.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Consectarium.</mark></td><td class=o><mark>.Conftftarium.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Igitur in triangulo plano</mark> obliquangu-</td><td class=o><mark>Igiturintriangulo piano</mark> obliquangu-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>lo, datis</mark> duobus <mark>lateribus</mark> cum angulo ab</td><td class=o><mark>lo,datis</mark> duobus <mark>latcribus</mark> cum angulo ab</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>ipsis <mark>comprehenso, dantur etiam reliqui</mark></td><td class=o>ipfis <mark>comprchcnfo fdantui: ctiam</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>22</td><td>duo anguli.</td><td class=o>duo anguli.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Etiam</mark> hujus generis triangula per</td><td class=o><mark>Enam</mark> hujus generis triangula per <mark>(b-</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>solum axioma</mark> primum <mark>solvi possunt, admi-</mark></td><td class=o><mark>lum azioma</mark> primum <mark>lolvi poiiunr,adrai-</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>25</td><td>niculo <mark>perpendiculi, ex angulo</mark> aliquo i-</td><td class=o>niculo <mark>perpcndiculi »cx angalo</mark> aliquo i-</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>26</td><td>gnoto in latus oppositum <mark>satis</mark> prolonga-</td><td class=o>gnoto in latus oppofitum <mark>(atis</mark> prolonga-</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>tum <mark>demissi. Itaque, si</mark> cui <mark>hoc[?] axioma vi-</mark></td><td class=o>tum <mark>dimifli. icaque , (i</mark> cui <mark>noc axiorna yi -</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>detur</mark> captu <mark>difficile, omittat illud.</mark></td><td class=o><mark>detue</mark> captu <mark>diiHcilc,omittat iilud.</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>AXIOMA</mark> QUARTUM</td><td class=o>Q^UARTUM</td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>planorum.</mark></td><td class=o><mark>pisnorum.</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>IN triangulis</mark> planis universis, <mark>ut latus</mark></td><td class=o><mark>N triangalis</mark> planis univerfis</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>32</td><td>maximum ad summam <mark>reliquorum</mark> la-</td><td class=o><mark>i</mark> maximum ad fummam <mark>rcliquorum</mark> la-</td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=206' target=_blank>scan 206</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>terum ita</mark> differentia <mark>reliquorum laterum</mark></td><td class=o><mark>tcrurn.ita</mark> differentia <mark>rditjuomm larcrirm</mark></td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>ad <mark>segmentum lateris maximi: quo demto,</mark></td><td class=o>ad <mark>fegmemu latccis mazirai: c^uo Jem to,</mark></td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>in reliqui</mark> dimidium <mark>perpendiculum cadit.</mark></td><td class=o><mark>iGjrclidj</mark> dimidium <mark>pcrpcudiculum cad^c.</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>Consectarium.</mark></td><td class=o><mark>Con^£Hrium.</mark></td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Datis igitur tribus trianguli plani</mark> obli-</td><td class=o><mark>i)atisigitui tnbai tn&#x27;ang-iJi plan;</mark> obli-</td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>quanguli lateribus, datur uniuus segmentum,</mark></td><td class=o><mark>quanguh latciibus.diair uttfivis iegme-</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>maximi lateris,</mark> in quod <mark>ex angulo</mark></td><td class=o><mark>ra,raaximi Iatctis,</mark> in quod <mark>./rx a cgillo</mark></td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>maximo perpendiculum cadit; quibus</mark></td><td class=o><mark>aiaaimo pcrpcndtculum caHirj qubus £c-</mark></td><td class=s>71%</td></tr>
+<tr class=geen><td class=n>9</td><td>segmentis datis, triangulum obliquangulum</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>in duo rectangula dislocatum, &amp; sic</mark></td><td class=o><mark>Imn induo ic&lt;ft.inguJa dislocatum&amp; He</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>ad <mark>primum axioma reducta est, per</mark> quod</td><td class=o>ad <mark>primuiii ax.omarcduiSlu cft,pcr</mark> quod</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>postea</mark> facile <mark>anguli reperiuntur.</mark></td><td class=o><mark>poftca</mark> facile <mark>an^uii rcpeniintur.</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>AXIOMATA <mark>PROPORTIONUM</mark></td><td class=o>AXIOMATA</td><td class=s>57%</td></tr>
+<tr class=geen><td class=n>14</td><td>in triangulis sphæricis existentium.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>IN triangulis sphæricis rectangulis plu-</mark></td><td class=o><mark>lNtriangulis f|&gt;ha!ricisrcftaDgulis pin-</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>ribus, acutum ad</mark> bases <mark>eundem</mark> haben-</td><td class=o><mark>lribas,acucuniiaci</mark> bafes <mark>cundcm</mark> haben-</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>17</td><td>tibus:</td><td class=o>tibus</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>Sinus <mark>hypotenusarum</mark> &amp; <mark>perpendicu-</mark></td><td class=o>Sinus <mark>hyporcnafarufti</mark> &amp; <mark>perpeadieu-</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>lorum omnes <mark>sunt</mark> inter <mark>se proportionales.</mark></td><td class=o>lorum omnes <mark>(unt</mark> inter <mark>fefe proporpo-</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>II. In ijsdem triangulis</mark> Sinus <mark>basium</mark> &amp;</td><td class=o><mark>!n tjsdemtriangulls</mark> Sinus <mark>bafiura</mark> &amp;</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>tangentes perpendiculorum omnes sunt</mark></td><td class=o><mark>tangemes pcrpcncjiculbrum onlncs fupc</mark></td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>inter <mark>se proportionales.</mark></td><td class=o>inter <mark>{e(c pr&lt;^porti</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>III.</mark> In <mark>triangulis Sphæricis universis: Sinus</mark></td><td class=o>In <mark>cnangulis Nplwrricis unive/fis:Si-</mark></td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>laterum finibus oppositorum angulorum</mark></td><td class=o><mark>miblucTum fimbijs oppofitoru angulo-*</mark></td><td class=s>73%</td></tr>
+<tr class=geen><td class=n>25</td><td>dicentur sunt proportionales.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>26</td><td>IV. In iisdem triangulis: Si duo latera si-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=afwijkend><td class=n>27</td><td><mark>gillatim quadrantibus minora primum</mark> inter <mark>se, deinde latus minus cum eo</mark></td><td class=o><mark>-«.&#x27;U3 &lt;ir.inubus minors primumi gilUtim I (&gt;la</mark> inter <mark>(cfc i&lt;ictucic i&amp;ius 111111us ctun co</mark></td><td class=s>52%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=207' target=_blank>scan 207</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>plemento majoris componas: Et sinus</mark> ar-</td><td class=o><mark>risc rrponasEt anus</mark> ar-</td><td class=s>63%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>cus <mark>compositi posterioris finum arcus</mark></td><td class=o>cus <mark>compofiu poftci.ons (inam arcus&lt;D-</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>compositi prioris subtrahas, vel sinû excessus</mark></td><td class=o><mark>poHti prions iubtrahuSyV! unuexccnUs</mark></td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>4</td><td>addas:</td><td class=o>addas:</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>5</td><td>Est</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Ut radius ad medietatem rectæ per il-</mark></td><td class=o><mark>lltradias-admcdictatemrc^as</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>lam sive <mark>subtractionem sive additionem</mark></td><td class=o>lam five <mark>fubnadlioncm</mark></td><td class=s>57%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>factæ, ita</mark> sinus <mark>versus anguli à dictis duo-</mark></td><td class=o><mark>fadlz.itk</mark> finus <mark>vctfusanfruii a diAisduo-</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>bus lateribus comprehensi ad rectam, quâ</mark></td><td class=o><mark>bas latcribus comprehe(iad rcflam , qua</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>subtractâ de sinu</mark> arcus <mark>compositi posteri-</mark></td><td class=o><mark>fubtraft^a definu</mark> arcus <mark>corapoiiti poftcri-</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>oris, relinquitur sinus complementi tertii</mark></td><td class=o><mark>oris^chnquitur flnus complcmcnti tertu</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>lateris: vel, de quâ subtractus sinus</mark> arcus</td><td class=o><mark>iaccris: vel,dc(|ua (ubcraiftus (inus</mark> arcus</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>compositi posterioris reliquit sinum</mark></td><td class=o><mark>conrp riti poftcrioris rclifii]aitfittutnci-</mark></td><td class=s>67%</td></tr>
+<tr class=geen><td class=n>14</td><td>excessus tertii lateris.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>vel</mark> contra.</td><td class=o><mark>» cl</mark> contra.</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>Ut medietas rectæ ad radium, ita recta</mark></td><td class=o><mark>lit meJictas re&lt;fix adradiumita rc£ta</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>ex sinu arcus compositi posterioris vel</mark> per</td><td class=o><mark>cx finaarcuicoinpottti poftrrioris vcl</mark> per</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>subtractionem</mark> sinus <mark>complementi</mark></td><td class=o>finus <mark>co&#x27;nplcmcnti</mark></td><td class=s>58%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>tertii lateris, vel per additionem</mark> sinus <mark>excessus ejusdem tertii</mark></td><td class=o><mark>tcrtii vcl prr add eionem</mark> finus <mark>cxccflas later&#x27;.,</mark></td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>lateris facta, ad sinum</mark> versum <mark>anguli à reliquis</mark> duo-</td><td class=o><mark>cjutiicm tacii latcris</mark> verfum <mark>angali a rrlicjuis</mark> duo-</td><td class=s>59%</td></tr>
+<tr class=geen><td class=n>21</td><td>bus lateribus compreh-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>ensi</mark></td><td class=o><mark>hcnfi</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>FINIS</mark></td><td class=o><mark>F-I N</mark></td><td class=s>75%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=208' target=_blank>scan 208</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=209' target=_blank>scan 209</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=210' target=_blank>scan 210</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=211' target=_blank>scan 211</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=212' target=_blank>scan 212</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W05891_Pitiscus_Sinuum_tangentium_et_secantium_canon_manualis_accommodatus_a_1620.pdf#page=213' target=_blank>scan 213</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
