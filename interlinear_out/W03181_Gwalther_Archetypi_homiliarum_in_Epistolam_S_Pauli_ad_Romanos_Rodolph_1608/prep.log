@@ -29,17 +29,6 @@ W03181: 3075 units; loading LaBSE and Whitaker's Words
    2700/3075 units aligned and analysed
    2800/3075 units aligned and analysed
    2900/3075 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 48)
+   3000/3075 units aligned and analysed
+   3075/3075 units aligned and analysed
+written: /root/interlinear/interlinear_out/W03181_Gwalther_Archetypi_homiliarum_in_Epistolam_S_Pauli_ad_Romanos_Rodolph_1608/links.json.gz
