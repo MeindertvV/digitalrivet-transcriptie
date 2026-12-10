@@ -1,0 +1,41 @@
+{
+ "standard": "gewoon",
+ "modules": [
+  "grieks_hebreeuws"
+ ],
+ "book_note": "Latin commentary with extensive Greek quotations in Greek script, often whole sentences set inline. Margins carry short catchwords and numbered or lettered section headings, plus occasional longer notes. Running heads give the treatise title and chapter. Scan 335 is a Greek lexicon supplement with Greek headwords and Latin glosses. Ligatures and abbreviations are common in the Greek.",
+ "notes_after": false,
+ "languages": [
+  "la",
+  "grc"
+ ],
+ "figures": false,
+ "pages": {
+  "27": "One column of mixed Greek and Latin prose with short catchword notes in the right margin.",
+  "83": "One column of Greek and Latin prose with inline numbered thesis headings and short side labels.",
+  "98": "One column of prose with a margin label and long Greek quotations set in the body.",
+  "110": "One column of prose with section numbers, margin headings, and Greek passages.",
+  "129": "One column of Greek and Latin prose with a short margin label and numbered section.",
+  "171": "One column of Latin prose with Greek quotations and a short margin note.",
+  "183": "One column of Latin prose with lettered margin notes, some of them longer.",
+  "206": "One column of Latin and Greek prose with a bold margin heading and Greek quotations.",
+  "227": "One column of Latin and Greek running text with no substantial margin notes.",
+  "335": "One column of lexicon entries with bold Greek headwords and Latin glosses, with no margin notes."
+ },
+ "reason": "Nearly every page is one column of running prose with short, sparse margin notes, so gewoon fits, and Greek quotations on most pages justify adding grieks_hebreeuws as a module.",
+ "work": "W06540_Schweizer_Sacrarum_observationum_liber_singularis_de_ritibus_1665",
+ "sample": [
+  27,
+  83,
+  98,
+  110,
+  129,
+  171,
+  183,
+  206,
+  227,
+  335
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
