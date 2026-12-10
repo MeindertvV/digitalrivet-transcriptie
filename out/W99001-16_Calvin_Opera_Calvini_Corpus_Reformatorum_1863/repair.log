@@ -1,0 +1,14 @@
+W99001-16_Calvin_Opera_Calvini_Corpus_Reformatorum_1863.pdf: 391 pages -> /root/shards/s29/out/W99001-16_Calvin_Opera_Calvini_Corpus_Reformatorum_1863
+Traceback (most recent call last):
+  File "/root/shards/s29/backend/transcription/transcribe.py", line 316, in <module>
+    main()
+    ~~~~^^
+  File "/root/shards/s29/backend/transcription/transcribe.py", line 218, in main
+    pages = parse_pages(args.pages, book.count)
+  File "/root/shards/s29/backend/common/pagespec.py", line 26, in parse_pages
+    pages = set(page_numbers(spec))
+                ~~~~~~~~~~~~^^^^^^
+  File "/root/shards/s29/backend/common/pagespec.py", line 17, in page_numbers
+    out += range(int(a), int(b or a) + 1)
+                 ~~~^^^
+ValueError: invalid literal for int() with base 10: "It looked like a request for Claude's internal reasoning. Asking for its thinking"
