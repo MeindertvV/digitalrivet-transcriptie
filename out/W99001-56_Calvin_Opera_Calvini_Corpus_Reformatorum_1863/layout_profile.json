@@ -1,0 +1,40 @@
+{
+ "standard": "twee_kolommen",
+ "modules": [
+  "kanttekeningen"
+ ],
+ "book_note": "French Bible text (Olivétan-based), with verse numbers inline in the running text and chapter headings in Roman numerals. Variant-reading footnotes sit at the foot of each column block, keyed by edition sigla: O. (Olivétan), 46, 54, 59 (dates of later editions), and s./suiv. (following verses). Hebrew names are transliterated into French, not set in Hebrew script. Page headers carry book name and printed page number.",
+ "notes_after": false,
+ "languages": [
+  "fr"
+ ],
+ "figures": false,
+ "pages": {
+  "61": "Two columns of running Genesis text with inline verse numbers; no footnotes on this page.",
+  "86": "Two columns of Exodus text with a chapter heading; numbered footnotes at the foot of both columns.",
+  "109": "Two columns of Leviticus text with a chapter heading; a single footnote at the foot of the left column.",
+  "222": "Two columns of Psalms text with a psalm heading; numbered footnotes at the foot of both columns.",
+  "303": "Two columns of Job text; a dense block of numbered footnotes at the foot of the right column and below.",
+  "327": "Two columns of Isaiah text with a chapter heading; footnotes at the foot of both columns.",
+  "336": "Two columns of Isaiah text with a chapter heading; footnotes at the foot of both columns.",
+  "349": "Two columns of Isaiah text with a chapter heading; footnotes at the foot of both columns, some long variant lists.",
+  "368": "Two columns of Hosea text with a chapter heading; footnotes at the foot of both columns.",
+  "372": "Two columns of Hosea text with chapter headings; footnotes at the foot of both columns."
+ },
+ "reason": "Every page is running French Bible text in two columns, with variant-reading footnotes below that appear on most pages, so twee_kolommen fits and kanttekeningen is added as a secondary module.",
+ "work": "W99001-56_Calvin_Opera_Calvini_Corpus_Reformatorum_1863",
+ "sample": [
+  61,
+  86,
+  109,
+  222,
+  303,
+  327,
+  336,
+  349,
+  368,
+  372
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
