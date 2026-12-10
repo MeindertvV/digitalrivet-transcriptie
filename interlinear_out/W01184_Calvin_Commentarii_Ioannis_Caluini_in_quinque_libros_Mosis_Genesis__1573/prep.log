@@ -85,17 +85,5 @@ W01184: 8511 units; loading LaBSE and Whitaker's Words
    8300/8511 units aligned and analysed
    8400/8511 units aligned and analysed
    8500/8511 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 40)
+   8511/8511 units aligned and analysed
+written: /root/interlinear/interlinear_out/W01184_Calvin_Commentarii_Ioannis_Caluini_in_quinque_libros_Mosis_Genesis__1573/links.json.gz
