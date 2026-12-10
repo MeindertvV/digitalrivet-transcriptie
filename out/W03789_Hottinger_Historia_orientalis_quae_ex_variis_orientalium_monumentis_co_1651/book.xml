@@ -6779,8 +6779,24 @@ Scan is a single printed page, index page in the running head is "De Muhammedis 
     </marginalia>
     <notes>The Hebrew-script block (Arabic, Koran and commentators) is too blurred to read letter by letter, so each line is marked illegible with an estimated letter count. The line counts and letter counts are approximate. The Latin gloss "id est," stands at the end of the last Arabic line. The catchword "Kobadus autem filius" is read from the lower right corner; the margin marks "Liber 1. de orig. Muh." and "16. Kobadus Balas frater" are small and smudged. Several words are doubtful: "substitisserint", "Siribunt" and "Patricides". The first paragraph is a fragment that continues from the previous page. Page is stained and foxed on the right side.</notes>
   </page>
-  <page type="missing" n="159">
-    <warning type="missing_page">page 159 was not transcribed: invalid XML: not well-formed (invalid token): line 10, column 2671</warning>
+  <page type="text" lines="none" n="159" model="subscription/claude-haiku-5-5">
+    <warning type="doubtful">"..." in the text: a passage was skipped or a remark written as print</warning>
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>One page of text in a single column, with notes in the right margin (narrow column beside the text, printed as margin notes). Running head at top. Page number 125 at top right. Signature Q 2 at foot. Margin notes: "Liber 1. de orig. Muh." beside the upper lines, and "17. Cosroes." beside the middle of the page.</layout>
+    <page_number>125</page_number>
+    <running_head>DE MUHAMMEDIS GENEALOGIA.</running_head>
+    <bottom_margin>
+      <signature>Q 2</signature>
+    </bottom_margin>
+    <main_text>
+      <l n="1">filiis Phirnz, Rex Persarum adeo male se gesssit, opprimendo, p- sad ando subditorum facultates rapiendo, oncera seu angarias imponendo, ut homines Imperio ejus subesse recusarent. Voluerunt itaque occidere eum, sed Consiliarium ejus Sergu (Patricides eum Sovachar appellat) metuerunt. Convenit igitur inter eos prius se e medio sublatturos Consiliarium. Et incitaverunt Kobadum contra eum, falsis eum opinionibus, et mendaciis tamdiu opprimentes, quoad interfecisset eum. Cumque trucidasset eum, tumultuari coepit quidam ex primoribus Persiae, cui nomen Mardek (Patricides מרזיק Morzeikum, רזק cibavit, sustentavit, portionem dedit), propterea quod doceret, אן אללה אנמא נעל אלארץ פי אלארזאק על לתקסמהא i.e. Deum posuisse dona sua in terra, ut aequaliter inter homines dividerentur, Schikhardus p. 141. Mezdakum, appellat, ejusque dogmata fuse recenset) ad quem magnus catus congregatus est, et potiti sunt rege, eumque ab hominibus abscónderunt. Et invaserunt opes hominum, iisque abstulerunt facultates eorum, possessiones eorum, jumenta eorum, supellectilia eorum, dicentes: Quis est qui vobis haec beneficia propria fecerit extra nos? (Unde haec potestas, quod vestra magis, quam nostra sint, quae vobis vendicatis?) Nos utique volumus omnia pariter esse distributa. Imploravit autem Hormoz, filius Sargu, Consiliarii, aliorum auxilium, congregataque numerosa multitudine oppugnavit Mardekum, eumque occidit, cum plerisque sociis ejus: Postea vero cum Kobadus reversus esset in locum suum, obiit anno regni absoluto quadragesimo tertio. Idem &amp; plura adhuc habet Patricid. p. 29. Reliquit autem Kobadus successorem filium, quem communi Regum Persarum nomine Cosroes vocant. Patricid. p. 219. תכם מלך בערה כסרה אבן קבאד והו אלרי יקאל לה אנושרואן ומלך סנעה וארבעין סנה וסתה אשהר Postea regnavit Kosra, filius Kobad: Ejusque is ipsus, qui Anu-schirvan (Schikhardus habet נושין רואן Nuschir-ravvan. Elmacin. p. 267. אבו שרואן Abuscharvan) vocatur: Praefuitque annos 47 mensis sex. Incidit Imperium ejus in annum quartum Imperatoris Justiniani. De studiis &amp; eruditione, ludo Schachico (quem ab Indis inventoribus primum tum ipsi exhibitum nonnulli volunt: alii a שטרנג Schatrangba Philosopho &amp; Mathematico Persarum celeberrimo excogitatum scribunt. Vide Hist. Tim. p. 68. &amp; Fabric. spec. Arab. p. 144. A Persis certe Europaei, &amp; lusum &amp; terminos mutuarunt) fuse loquitur Schikhar. p. 146. &amp; deinceps, ex Procopio. Nos ... tantum ex Elmacino ex</l>
+      <l n="2" type="foot" para="true">{ } Q 2</l>
+    </main_text>
+    <marginalia>
+      <note side="right" at="filius Phirnz" line_from="1" line_to="1">Liber 1. de orig. Muh.</note>
+      <note side="right" at="Imploravit autem" line_from="1" line_to="1">17. Cosroes.</note>
+    </marginalia>
+    <notes>Hebrew and Arabic-in-Hebrew-letters lines are copied as far as legible; the Greek word after "Nos" on the last line is not reliably read and is marked by the ellipsis-free fragment above, so it should be checked against the scan. Right margin notes: "Liber 1. de orig. Muh." and "17. Cosroes." Several words at the page edges and in the faded stain areas are uncertain and not marked individually; the right-edge word "ex" at the end is a line-end fragment. The left-edge page bleed and stains are not transcribed. The "Q 2" signature at the foot is taken as printed; the footnote line is only the signature and should be checked, since it may not be a true footnote.</notes>
   </page>
   <page type="text" lines="ocr" n="160" model="subscription/claude-haiku-5-5">
     <warning type="merged_lines">1 line(s) contain several printed lines merged together (longest 319 chars, median 7); line numbering is unreliable</warning>
@@ -13918,8 +13934,45 @@ The page's right margin notes beside the first paragraph: "Liber 1. de Pseudopr.
     </main_text>
     <notes>Hebrew-script line at top is Arabic printed in Hebrew characters; transcribed as seen, letters approximate. The line "אלכבר בתמאמה" and the Hebrew letters in the first lines are low-resolution; the Hebrew words "הרע הטורא..." read uncertainly. The Greek "ⲑ" glyph in item 7 is rendered as the printed Greek/ symbol ("ॐ" stands in for the printed Greek ὁ Θεός; original Greek letters are not clearly legible, so [?] applies: ὁ Θεός[?]). Marginal note at top right: "Liber 1. de Pseudopr. Muham." (running head/side title, not a content note). Items 1–35 are numbered precepts set in running text, not headings. Text ends mid-list at item 35; the page continues in the next page. Catchword "Cla-" is repeated in the foot paragraph as printed.</notes>
   </page>
-  <page type="missing" n="296">
-    <warning type="missing_page">page 296 was not transcribed: invalid XML: not well-formed (invalid token): line 10, column 359</warning>
+  <page type="text" lines="ocr" n="296" model="subscription/claude-haiku-5-5">
+    <warning type="merged_lines">1 line(s) contain several printed lines merged together (longest 778 chars, median 65); line numbering is unreliable</warning>
+    <warning type="line_split">only 37% of the letters found in the OCR layer: line breaks partly missing</warning>
+    <layout>Printed page 250 with running head at top. Left margin: short marginal notes beside lines 36-40 and an Arabic-side note "3. Ex" and "2. De Deo" in the left margin. Main text: one block of Latin paragraphs (with Latin numbered verses 36-40 and a Hebrew-character Arabic passage), followed by Hebrew-character lines in the main column. Below the text: one Latin line in italic beginning "Quod Deus". Page number at head. No catchword. Greek and Hebrew lines printed in the main column. Ruled as a single text column with marginal notes at left.</layout>
+    <page_number>250</page_number>
+    <running_head>HISTORIÆ ORIENTALIS LIB. II. C. III.</running_head>
+    <bottom_margin>
+      <catchword>[?]</catchword>
+      <signature />
+    </bottom_margin>
+    <main_text>
+      <l n="1">36. Clamorem audit unon suppresseris. 37. Familiam tuam &amp; liberos</l>
+      <l n="2">tuos sic instituerris, in iis quæ usui ipsis esse possunt</l>
+      <l n="3">apud Deum, eósque Deo ter opt.</l>
+      <l n="4">Max. adduxeris. 38. Si vicinus tuus benefeceris, neque ab iis, si miserucordia</l>
+      <l n="5">tua egent, eam cohibueris. 39. Nulli creaturæ maledixeris. 40. Laudes Dei</l>
+      <l n="6">jubilationes, celebrationes,</l>
+      <l n="7">&amp; magnificationes (detur venia novo voca-</l>
+      <l n="8">bulo ad Emphasin Arabismi exprimendam nobis extorto) si multi⁠</l>
+      <l n="9">plicaveris. Si in Alkorano in omni statu semper legeris,</l>
+      <l n="10">nisi cum fueris</l>
+      <l n="11">immundus. Si non deservieris septa cœlus. Si tandem feceris alii, quicquid gratum</l>
+      <l n="12">esset, si tibi fieret.</l>
+      <l n="13" para="true">Absolutissimum vero Religionis Muhammedicæ compendium</l>
+      <l n="14">suppeditat nobis author sæpe citatus libri, כתאב אלרסאלה</l>
+      <l n="15">quem ex Bibliotheca Bongartiana, sincerus noster amicus D. Samuel Rhor-</l>
+      <l n="16">ius, aliquando nobis communicavit. Primi capitis titulus est: כאב מא תנטק כה אלאלסנ״ה ותעתקד״ה</l>
+      <l n="17">אלאפד״ה מן ואנב אמור אלדיאנאר״ת Caput continens ea, quæ confiteri debent lingua, &amp; credere</l>
+      <l n="18">corda de rebus religionem concernentibus. Articulus primus est de Deo,</l>
+      <l n="19">nominibus, attributis, operibus Dei, creatione cumprimis &amp; providentia;</l>
+      <l n="20" para="true">אן אללה אלאה ואחד לא אלה עירה ולא שביה לה ולה ולא נטיר ולד לה ולא צאחבה לה ולא שריך לה ליס לאולית אבתרא</l>
+      <l n="21" para="true" merged="true">ולא אולית אנקצא לא יבלע כנה צפה אלאצפון לא יחיט באמרה אלמנתרון יעתבר אלמתפכרון באיתה ולא יתפכרון פי מאייה דאתה ולא יחיטון בשי מן עלמה אלא במא שא וסע כרסיה ללסמואר ואלארץ ולא יודה חפטהמא פהו אלעליי אלעטים אלעלים אלכביר אלמדבר אלקדיר אלסמיע אלעלמי אלבציר אלמכביר ואנו״ה פוק ערשה אלמניר בראתו״ה והו פי כל מכאן בעלמה כלק אלאנסאן ויעלם מא תוסום בה נפסה והו אקרב אליה מן חבל אלוריד ומא תסקט מן ורקה אלא יעלמהא ולא חבה פי טלמאת אלארץ ולא רטב ולא יאנס אלא פי כתאב מבין עלי אלעריש אסתולי ועלי אלמלך אחתי ולה אלאסמא אלחסני ואלצפאר אלעלי לכם יזל בגמיע צפאתה ואסמאיה תעאלי אן תכון צפאתה מבלוקה ואסמאה מחדתה כלם מוסי בכלאמה אלדי הו צפה דאתו״ה לא כלק מן כלקה ותנלא ללנבל ונאר דכא מן גלאלה Quòd Deus sit Deus unicus, extra quem nullus alius: qui nec similem habeat, nec partem, nec filium, nec</l>
+    </main_text>
+    <marginalia>
+      <note side="left" at="Clamorem" line_from="1" line_to="1">Liber 2. de Pseudopr. Muham.</note>
+      <note side="left" at="Absolutissimum" line_from="13" line_to="13">3. Ex</note>
+      <note side="left" at="Quod Deus" line_from="20" line_to="20">2. De Deo.</note>
+    </marginalia>
+    <notes>The Hebrew-character passages are Arabic transcribed in Hebrew letters and are copied as printed; the Arabic reading is uncertain in places and may contain errors. The Latin italic line at the foot is a gloss on the Arabic. The page is partly damaged at the right edge and near the foot; the final words of the Latin line are cut off. Notes in the left margin are short; the note "Clamorem" and the lines 36-40 are small italic text. The page number 250 and the running head are printed at top. Some Hebrew words may be imperfectly read and are not marked with [?] in every instance.</notes>
   </page>
   <page type="text" lines="ocr" n="297" model="subscription/claude-haiku-5-5">
     <warning type="merged_lines">2 line(s) contain several printed lines merged together (longest 287 chars, median 73); line numbering is unreliable</warning>
