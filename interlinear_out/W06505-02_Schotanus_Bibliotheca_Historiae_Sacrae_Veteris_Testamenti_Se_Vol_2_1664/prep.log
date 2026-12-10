@@ -37,17 +37,22 @@ W06505: 5419 units; loading LaBSE and Whitaker's Words
    3500/5419 units aligned and analysed
    3600/5419 units aligned and analysed
    3700/5419 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 40)
+   3800/5419 units aligned and analysed
+   3900/5419 units aligned and analysed
+   4000/5419 units aligned and analysed
+   4100/5419 units aligned and analysed
+   4200/5419 units aligned and analysed
+   4300/5419 units aligned and analysed
+   4400/5419 units aligned and analysed
+   4500/5419 units aligned and analysed
+   4600/5419 units aligned and analysed
+   4700/5419 units aligned and analysed
+   4800/5419 units aligned and analysed
+   4900/5419 units aligned and analysed
+   5000/5419 units aligned and analysed
+   5100/5419 units aligned and analysed
+   5200/5419 units aligned and analysed
+   5300/5419 units aligned and analysed
+   5400/5419 units aligned and analysed
+   5419/5419 units aligned and analysed
+written: /root/interlinear/interlinear_out/W06505-02_Schotanus_Bibliotheca_Historiae_Sacrae_Veteris_Testamenti_Se_Vol_2_1664/links.json.gz
