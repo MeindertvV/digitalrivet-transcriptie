@@ -8,17 +8,5 @@ W01885: 876 units; loading LaBSE and Whitaker's Words
    600/876 units aligned and analysed
    700/876 units aligned and analysed
    800/876 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 96)
+   876/876 units aligned and analysed
+written: /root/interlinear/interlinear_out/W01885_Decker_De_Staurolatria_Romana_Libri_Duo_Quorum_priore_demonstratur__1617/links.json.gz
