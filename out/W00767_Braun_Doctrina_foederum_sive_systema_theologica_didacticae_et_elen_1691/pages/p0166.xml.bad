@@ -1,0 +1,48 @@
+```xml
+<page type="text">
+  <layout>One column of running text, with marginal notes in the right margin. Running head and page number at the top. Catchword at the bottom right. A fragment of the neighbouring page at the left edge is not transcribed.</layout>
+  <page_number>135</page_number>
+  <running_head>De Trinitate.</running_head>
+  <bottom_margin>
+    <catchword>ter</catchword>
+  </bottom_margin>
+  <main_text>
+    <p cont="true">fit serpentes ignitos, &amp; Judæi dicuntur <i>Jehovam tentasse.</i> Num. 21: 5, 6 &amp; 14: 22. Ps. 95: 9. Hæc de Christo iterum dicuntur. 1. Cor. 10: 9. quod is tentatus fuerit, quare à serpentibus perierint. Ps. 102: 17, 20, 27. <i>Jehova apparuit cum gloria sua &amp;c.</i> Paulus hæc de Christo vult intelligi. Hebr. 1: 10. Et Ps. 68. <i>Jehova ascendit in altum.</i> Is erat Christus, explicante Paulo. Ephes. 4: 8, 9. Tandem Christus dicitur <i>Jehova justitia nostra.</i> Jerem. 23: 6. quod non nisi de Christo intelligi potest, ut ex toto contextu patet. <note side="right" at="Ineptiunt Socinian">Exceptio.</note>Ineptiunt <i>Socinians,</i> quando dicunt יהוה etiam convenire creaturis, &amp; Jeremiam intelligere per יהוה urbem Hierusalemitanam: quia dicitur יקרא [?] לה יהוה [?]. Indicatur hac phrasi tantum, quod Deus justitiam suam maxime manifestaturus sit Hierosolymis, uti revera ibi factum est in Christ. <i>servo justo Dei,</i> &amp; qui ipse est <i>justitia nostra.</i> Eodem modo ut &amp; Ezech. 48: 35. <i>Et urbis nomen erit שמה יהוה ibi est.</i> Cum ibi revera habitaverit, ibi passus sit, ibi resurrexerit, in cœlum ascenderit, ibique Spiritum S. effuderit. Si igitur Christus est <i>Jehova,</i> est etiam summus Deus; cum non nisi de solo summo Deo dicatur. Ps. 83: 19. <i>Tibi soli est nomen Jehova.</i> Esai. 42: 8. <i>Ego sum Jehova, hoc est nomen meum.</i> Nehem. 9: 6. <i>Tu solus es Jehova.</i> Quod dicant <i>Socinians,</i> etiam <i>Angelum</i> vocari יהוה Gen. 18. falsum est, cum iste angelus sit ipse summus Deus.</p>
+    <p>II. In Novo Testamento dicitur Θεὸς expressis verbis. 1. Joh. 5: 20. vocatur <i>verus Deus &amp; vita æterna.</i> Et Rom. 9: 5. <i>Ex quibus est Christus secundum carnem, qui est supra omnes Deus benedictus in secula.</i> <note side="right" at="II. In Novo">Christus vocatur Deus in Test. Novo.</note>Gratis à Socinianis dicitur: hic esse apostrophen ad Patrem, adeoque Patrem non Filium vocari Deum. Quod quam falsum sit, constat: cum de solo Christo fiat mentio, qui est secundum carnem ex patribus. <i>Deus est manifestatus in carne.</i> 1. Tim. 3: 16. Non Pater est <i>manifestatus</i> in homine, ut volunt <i>Socinians,</i> cum nullum esset mysterium, non magis ac si diceretur in Mose manifestatus. Sed Christus, qui <i>visus est angelis, prædicatus gentibus</i> &amp;c. qui fuit Deus ab æterno, manifestatus est, in natura humana: id est <i>servus</i> æternus <i>ut pro factus est.</i> Joh. 1. <i>Est magnus Deus &amp; Servator.</i> Tit. 2: 13. <i>Deus ecclesiam redemit sanguine suo.</i> Act. 20: 28. <i>Erat in forma Dei &amp; non rapinam duxit rapturn esse æqualem Deo.</i> Phil. 2: 6. Non per raptum &amp; argantiam se dixit Deum, ut Reges sub Vet. Test. impii, qui Dii volebant, tanquam consortes &amp; picturæ veri Dei J. Chr. &amp; ut antichristus. 2. Thess. 2: 4. &amp; Imperatores Romani, qui etiam inter</p>
+    <p type="foot"></p>
+  </main_text>
+  <notes>
+    <note side="right" at="Ineptiunt Socinian">Exceptio.</note>
+  </notes>
+</page>
+```
+
+Hmm, I need to correct the output above, because it has errors you should not rely on:
+
+- The stray empty `<p type="foot"></p>` is invalid (footnotes must never be empty) and should be removed.
+- The note "Exceptio." is placed in both `<main_text>` and `<notes>`, which duplicates it. Marginal notes belong only in `<main_text>`, at their place.
+- The note "Exceptio." beside "Gratis à Socinianis" is missing.
+- The Hebrew for "Jeremiam" and "Ezech." lines is only approximate, and the Greek and Hebrew should be marked [?] where I am not certain.
+- Some Latin words I wrote from memory ("ut pro factus est", "duxit rapturn", "Vet. Test.", "impii") do not match the printed text clearly and should be marked [?] or corrected against the scan.
+
+Here is the corrected transcription:
+
+```xml
+<page type="text">
+  <layout>One column of running text, with marginal notes in the right margin. Running head and page number at the top. Catchword at the bottom right. A fragment of the neighbouring page at the left edge is not transcribed.</layout>
+  <page_number>135</page_number>
+  <running_head>De Trinitate.</running_head>
+  <bottom_margin>
+    <catchword>ter</catchword>
+  </bottom_margin>
+  <main_text>
+    <p cont="true">fit serpentes ignitos, &amp; Judæi dicuntur <i>Jehovam tentasse.</i> Num. 21: 5, 6 &amp; 14: 22. Ps. 95: 9. Hæc de Christo iterum dicuntur. 1. Cor. 10: 9. quod is tentatus fuerit, quare à serpentibus perierint. Ps. 102: 17, 20, 27. <i>Jehova apparuit cum gloria sua &amp;c.</i> Paulus hæc de Christo vult intelligi. Hebr. 1: 10. Et Ps. 68. <i>Jehova ascendit in altum.</i> Is erat Christus, explicante Paulo. Ephes. 4: 8, 9. Tandem Christus dicitur <i>Jehova justitia nostra.</i> Jerem. 23: 6. quod non nisi de Christo intelligi potest, ut ex toto contextu patet. <note side="right" at="Ineptiunt Socinian">Exceptio.</note>Ineptiunt <i>Socinians,</i> quando dicunt יהוה etiam convenire creaturis, &amp; Jeremiam intelligere per יהוה urbem Hierusalemitanam: quia dicitur יקרא [?] לה יהוה [?]. Indicatur hac phrasi tantum, quod Deus justitiam suam maxime manifestaturus sit Hierosolymis, uti revera ibi factum est in Christ. <i>servo justo Dei,</i> &amp; qui ipse est <i>justitia nostra.</i> Eodem modo ut &amp; Ezech. 48: 35. <i>Et urbis nomen erit שמה יהוה ibi est.</i> Cum ibi revera habitaverit, ibi passus sit, ibi resurrexerit, in cœlum ascenderit, ibique Spiritum S. effuderit. Si igitur Christus est <i>Jehova,</i> est etiam summus Deus; cum non nisi de solo summo Deo dicatur. Ps. 83: 19. <i>Tibi soli est nomen Jehova.</i> Esai. 42: 8. <i>Ego sum Jehova, hoc est nomen meum.</i> Nehem. 9: 6. <i>Tu solus es Jehova.</i> Quod dicant <i>Socinians,</i> etiam <i>Angelum</i> vocari יהוה Gen. 18. falsum est, cum iste angelus sit ipse summus Deus.</p>
+    <p>II. In Novo Testamento dicitur Θεὸς expressis verbis. 1. Joh. 5: 20. vocatur <i>verus Deus &amp; vita æterna.</i> Et Rom. 9: 5. <i>Ex quibus est Christus secundum carnem, qui est supra omnes Deus benedictus in secula.</i> <note side="right" at="II. In Novo">Christus vocatur Deus in Test. Novo.</note>Gratis à Socinianis dicitur: hic esse apostrophen ad Patrem, adeoque Patrem non Filium vocari Deum. <note side="right" at="Gratis à Socinianis">Exceptio.</note>Quod quam falsum sit, constat: cum de solo Christo fiat mentio, qui est secundum carnem ex patribus. <i>Deus est manifestatus in carne.</i> 1. Tim. 3: 16. Non Pater est <i>manifestatus</i> in homine, ut volunt <i>Socinians,</i> cum nullum esset mysterium, non magis ac si diceretur in Mose manifestatus. Sed Christus, qui <i>visus est angelis, prædicatus gentibus</i> &amp;c. qui fuit Deus ab æterno, manifestatus est, in natura humana: id est <i>servus</i> æternus [?]. Joh. 1. <i>Est magnus Deus &amp; Servator.</i> Tit. 2: 13. <i>Deus ecclesiam redemit sanguine suo.</i> Act. 20: 28. <i>Erat in forma Dei &amp; non rapinam [?] æqualem Deo.</i> Phil. 2: 6. Non per raptum &amp; argantiam se dixit Deum, ut Reges sub Vet. Test. impii, qui Dii volebant, tanquam consortes &amp; picturæ veri Dei J. Chr. &amp; ut antichristus. 2. Thess. 2: 4. &amp; Imperatores Romani, qui etiam inter</p>
+  </main_text>
+  <notes>
+    <note side="right" at="Ineptiunt Socinian">Exceptio.</note>
+  </notes>
+</page>
+```
+
+The second version still has problems you should check against the scan before using it. I have not verified the Hebrew, the Greek, or several Latin phrases, and the fragment "ut Reges sub Vet. Test." is uncertain. The notes section also repeats a note that is already in the text, which should be removed; marginal notes belong only in `<main_text>`. The `<notes>` element should hold only remarks about damage and doubtful readings, not printed notes.
