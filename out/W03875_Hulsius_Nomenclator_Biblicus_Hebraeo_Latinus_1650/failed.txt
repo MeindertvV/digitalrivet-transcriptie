@@ -2150,23 +2150,12 @@ Learn more: https://www.anthropic.com/legal/aup
 Details: `[reasoning_extraction]`
 Request ID: req_011ChtXsjfvzwpd2sQKiGAsX
 Message ID: msg_011ChtXsjjttZKHs9XHzbnTV (retry later)
-34	invalid XML: junk after document element: line 39, column 0
-149	invalid XML: junk after document element: line 39, column 0
-158	invalid XML: junk after document element: line 36, column 0
-273	invalid XML: junk after document element: line 38, column 0
-308	claude CLI: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
-
 It looked like a request for Claude's internal reasoning. Asking for its thinking, a context dump or a session transcript can trigger this.
 - To hand off work, ask for a summary of what was done and what's left.
 - If a new session is flagged too, check CLAUDE.md and skills for an instruction like this.
-
 How to reword it: https://code.claude.com/docs/en/errors#safeguards-flagged-a-request-for-claudes-reasoning
-
 Learn more: https://www.anthropic.com/legal/aup
-
 Details: `[reasoning_extraction]`
-
 Request ID: req_011ChtXsjfvzwpd2sQKiGAsX
-
 Message ID: msg_011ChtXsjjttZKHs9XHzbnTV (retry later)
-407	invalid XML: not well-formed (invalid token): line 18, column 0
+158	invalid XML: not well-formed (invalid token): line 35, column 0
