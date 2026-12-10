@@ -1,0 +1,21 @@
+W04416_Le_Fevre_Syntagma_triplex_juris_civilis_et_criminalis_canonici_et_feu_1643.pdf: 648 pages -> /root/shards/s47/out/W04416_Le_Fevre_Syntagma_triplex_juris_civilis_et_criminalis_canonici_et_feu_1643
+Traceback (most recent call last):
+  File "/root/shards/s47/backend/transcription/transcribe.py", line 316, in <module>
+    main()
+    ~~~~^^
+  File "/root/shards/s47/backend/transcription/transcribe.py", line 246, in main
+    prof = profile.choose(args.source.stem, None if args.via == "claude" else profile.client_(), via=args.via)
+  File "/root/shards/s47/backend/transcription/layout_profile.py", line 158, in choose
+    d = parse(text)
+  File "/root/shards/s47/backend/transcription/layout_profile.py", line 135, in parse
+    d = json.loads(m.group(0))
+  File "/root/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/root/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Unterminated string starting at: line 1 column 1358 (char 1357)
