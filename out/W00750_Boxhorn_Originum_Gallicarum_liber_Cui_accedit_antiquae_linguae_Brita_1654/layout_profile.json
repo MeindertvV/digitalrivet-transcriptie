@@ -1,0 +1,45 @@
+{
+ "standard": "gewoon",
+ "modules": [
+  "grieks_hebreeuws"
+ ],
+ "book_note": "Latin humanist treatise on Gallic and British etymology, with Hebrew-script words (Hebrew, Chaldaic, Arabic-as-Hebrew-letters), Greek, Welsh and Old English/German forms inline. Some pages carry Greek or Hebrew lines. Margins are almost empty. Pages 162 and 188 are a three-column Welsh-English-Latin glossary, and page 235 is two columns of Latin verse. Running heads and page numbers recur.",
+ "notes_after": false,
+ "languages": [
+  "la",
+  "grc",
+  "he",
+  "cy",
+  "en",
+  "de"
+ ],
+ "figures": false,
+ "pages": {
+  "43": "One column of Latin prose with inline Greek and Hebrew words, plus a short paragraph break.",
+  "45": "One column of Latin prose with inline Hebrew words and a numbered list item.",
+  "50": "One column of Latin prose with inline Greek and Hebrew words.",
+  "62": "One column of Latin prose with inline Hebrew words and a short passage of Hebrew.",
+  "69": "One column of Latin prose, no inline Greek or Hebrew beyond a few words.",
+  "82": "One column of Latin prose, no marginal notes.",
+  "114": "One column of Latin prose with inline Greek words and a quoted passage.",
+  "162": "Three columns of Welsh headwords with English and Latin glosses, running down the page.",
+  "188": "Three columns of Welsh headwords with English and Latin glosses, running down the page.",
+  "235": "Two columns of Latin verse, with lines broken into short units."
+ },
+ "reason": "Most pages are one column of running Latin prose with few margin notes, so gewoon fits best, and Greek and Hebrew appear inline on enough pages to warrant the grieks_hebreeuws module.",
+ "work": "W00750_Boxhorn_Originum_Gallicarum_liber_Cui_accedit_antiquae_linguae_Brita_1654",
+ "sample": [
+  43,
+  45,
+  50,
+  62,
+  69,
+  82,
+  114,
+  162,
+  188,
+  235
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
