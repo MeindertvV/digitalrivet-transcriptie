@@ -3,17 +3,126 @@ W03187: 12486 units; loading LaBSE and Whitaker's Words
    100/12486 units aligned and analysed
    200/12486 units aligned and analysed
    300/12486 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 40)
+   400/12486 units aligned and analysed
+   500/12486 units aligned and analysed
+   600/12486 units aligned and analysed
+   700/12486 units aligned and analysed
+   800/12486 units aligned and analysed
+   900/12486 units aligned and analysed
+   1000/12486 units aligned and analysed
+   1100/12486 units aligned and analysed
+   1200/12486 units aligned and analysed
+   1300/12486 units aligned and analysed
+   1400/12486 units aligned and analysed
+   1500/12486 units aligned and analysed
+   1600/12486 units aligned and analysed
+   1700/12486 units aligned and analysed
+   1800/12486 units aligned and analysed
+   1900/12486 units aligned and analysed
+   2000/12486 units aligned and analysed
+   2100/12486 units aligned and analysed
+   2200/12486 units aligned and analysed
+   2300/12486 units aligned and analysed
+   2400/12486 units aligned and analysed
+   2500/12486 units aligned and analysed
+   2600/12486 units aligned and analysed
+   2700/12486 units aligned and analysed
+   2800/12486 units aligned and analysed
+   2900/12486 units aligned and analysed
+   3000/12486 units aligned and analysed
+   3100/12486 units aligned and analysed
+   3200/12486 units aligned and analysed
+   3300/12486 units aligned and analysed
+   3400/12486 units aligned and analysed
+   3500/12486 units aligned and analysed
+   3600/12486 units aligned and analysed
+   3700/12486 units aligned and analysed
+   3800/12486 units aligned and analysed
+   3900/12486 units aligned and analysed
+   4000/12486 units aligned and analysed
+   4100/12486 units aligned and analysed
+   4200/12486 units aligned and analysed
+   4300/12486 units aligned and analysed
+   4400/12486 units aligned and analysed
+   4500/12486 units aligned and analysed
+   4600/12486 units aligned and analysed
+   4700/12486 units aligned and analysed
+   4800/12486 units aligned and analysed
+   4900/12486 units aligned and analysed
+   5000/12486 units aligned and analysed
+   5100/12486 units aligned and analysed
+   5200/12486 units aligned and analysed
+   5300/12486 units aligned and analysed
+   5400/12486 units aligned and analysed
+   5500/12486 units aligned and analysed
+   5600/12486 units aligned and analysed
+   5700/12486 units aligned and analysed
+   5800/12486 units aligned and analysed
+   5900/12486 units aligned and analysed
+   6000/12486 units aligned and analysed
+   6100/12486 units aligned and analysed
+   6200/12486 units aligned and analysed
+   6300/12486 units aligned and analysed
+   6400/12486 units aligned and analysed
+   6500/12486 units aligned and analysed
+   6600/12486 units aligned and analysed
+   6700/12486 units aligned and analysed
+   6800/12486 units aligned and analysed
+   6900/12486 units aligned and analysed
+   7000/12486 units aligned and analysed
+   7100/12486 units aligned and analysed
+   7200/12486 units aligned and analysed
+   7300/12486 units aligned and analysed
+   7400/12486 units aligned and analysed
+   7500/12486 units aligned and analysed
+   7600/12486 units aligned and analysed
+   7700/12486 units aligned and analysed
+   7800/12486 units aligned and analysed
+   7900/12486 units aligned and analysed
+   8000/12486 units aligned and analysed
+   8100/12486 units aligned and analysed
+   8200/12486 units aligned and analysed
+   8300/12486 units aligned and analysed
+   8400/12486 units aligned and analysed
+   8500/12486 units aligned and analysed
+   8600/12486 units aligned and analysed
+   8700/12486 units aligned and analysed
+   8800/12486 units aligned and analysed
+   8900/12486 units aligned and analysed
+   9000/12486 units aligned and analysed
+   9100/12486 units aligned and analysed
+   9200/12486 units aligned and analysed
+   9300/12486 units aligned and analysed
+   9400/12486 units aligned and analysed
+   9500/12486 units aligned and analysed
+   9600/12486 units aligned and analysed
+   9700/12486 units aligned and analysed
+   9800/12486 units aligned and analysed
+   9900/12486 units aligned and analysed
+   10000/12486 units aligned and analysed
+   10100/12486 units aligned and analysed
+   10200/12486 units aligned and analysed
+   10300/12486 units aligned and analysed
+   10400/12486 units aligned and analysed
+   10500/12486 units aligned and analysed
+   10600/12486 units aligned and analysed
+   10700/12486 units aligned and analysed
+   10800/12486 units aligned and analysed
+   10900/12486 units aligned and analysed
+   11000/12486 units aligned and analysed
+   11100/12486 units aligned and analysed
+   11200/12486 units aligned and analysed
+   11300/12486 units aligned and analysed
+   11400/12486 units aligned and analysed
+   11500/12486 units aligned and analysed
+   11600/12486 units aligned and analysed
+   11700/12486 units aligned and analysed
+   11800/12486 units aligned and analysed
+   11900/12486 units aligned and analysed
+   12000/12486 units aligned and analysed
+   12100/12486 units aligned and analysed
+   12200/12486 units aligned and analysed
+   12300/12486 units aligned and analysed
+   12400/12486 units aligned and analysed
+   12486/12486 units aligned and analysed
+written: /root/interlinear/interlinear_out/W03187_Gwalther_Archetypi_homiliarum_in_quatuor_evangelia_dn_nostri_Iesu_Chr_1601/links.json.gz
