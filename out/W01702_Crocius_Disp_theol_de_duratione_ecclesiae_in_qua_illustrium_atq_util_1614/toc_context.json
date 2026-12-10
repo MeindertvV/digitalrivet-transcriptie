@@ -1,12 +1,16 @@
 {
  "work": "W01702_Crocius_Disp_theol_de_duratione_ecclesiae_in_qua_illustrium_atq_util_1614",
- "made": "2026-11-24T14:23:07",
+ "made": "2026-12-10T20:02:32",
  "model": "claude-haiku-5-5",
  "prompt": "655260ce46aa8978",
  "candidates": 19,
- "cost_usd": 0.00433,
+ "cost_usd": 0.00443,
  "dropped": [
-  "no scans for 5 wanted"
+  "'Conclusio prima' found on scan 3",
+  "'Conclusio secunda' found on scan 8",
+  "'Conclusio tertia' not on scans 3-8",
+  "'Conclusio quarta' not on scans 3-8",
+  "'Conclusio quinta' not on scans 3-8"
  ],
  "toc": [
   {
@@ -19,7 +23,7 @@
     ]
    ],
    "level": 1,
-   "title": "Illustri & generosissimo comiti ac domino, Dn. Antonio Gunthero, Comiti in Oldenburg & Delmenhorst, dynastae in Jever &"
+   "title": "Illustri & generosissimo comiti ac domino, Dn. Antonio Gunthero, Comiti in Oldenburg & Delmenhorst, dynastæ in Jever"
   },
   {
    "scan": 3,
@@ -32,6 +36,25 @@
    ],
    "level": 1,
    "title": "Thesis I."
+  },
+  {
+   "scan": 3,
+   "line": 0,
+   "lines": [],
+   "level": 2,
+   "title": "Thesis I. Tertia veræ ac visibilis in his terris ecclesiæ nota est duratio diuturna, nec unquam interrupta"
+  },
+  {
+   "scan": 8,
+   "line": 2,
+   "lines": [
+    [
+     8,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Conclusio secunda est. Constantia non est vera doctrina indicium."
   },
   {
    "scan": 36,
@@ -55,7 +78,7 @@
     ]
    ],
    "level": 2,
-   "title": "Conclusio septima. Constantiam doctrinae nostrae probamus ex scriptura sacra."
+   "title": "Conclusio septima. Constantiam doctrinæ nostræ probamus ex scriptura sacra."
   },
   {
    "scan": 38,
@@ -67,7 +90,7 @@
     ]
    ],
    "level": 2,
-   "title": "Conclusio octava. Praeconium doctrinae reformatae publicum injuria temporum & malitia crudelissimorum hostium aliquamd"
+   "title": "Conclusio octava. Praeconium doctrinae reformatae publicum injuria temporum & malitia crudelissimorum hostium"
   },
   {
    "scan": 47,
@@ -106,7 +129,7 @@
    "title": "Abrahamo Ulrico Servesta-Anhaltino"
   }
  ],
- "book": "Ludovicus Crocius, Disputatio theologica de duratione ecclesiae (Bremae, 1614): a single Latin academic disputation with a dedicatory epistle, one thesis divided into ten conclusions, and a Greek poem to the respondent Abraham Ulricus Servesta-Anhaltinus.",
+ "book": "A single Latin theological disputation (Crocius, De duratione ecclesiae, 1614) with a dedication to Count Anton Günther, one thesis divided into ten conclusions, and commendatory Greek verses at the end.",
  "series": [
   {
    "label": "Thesis",
@@ -122,11 +145,11 @@
    "last": "decima",
    "count": 10,
    "level": 2,
-   "found": 5
+   "found": 7
   }
  ],
  "taste": 50,
- "doubt": "5 of 10 of series 'Conclusio'",
- "input": 4957,
- "output": 6669
+ "doubt": "",
+ "input": 4947,
+ "output": 6505
 }
