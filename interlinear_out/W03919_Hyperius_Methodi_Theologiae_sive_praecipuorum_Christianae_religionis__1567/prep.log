@@ -15,17 +15,10 @@ W03919: 2065 units; loading LaBSE and Whitaker's Words
    1300/2065 units aligned and analysed
    1400/2065 units aligned and analysed
    1500/2065 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 39)
+   1600/2065 units aligned and analysed
+   1700/2065 units aligned and analysed
+   1800/2065 units aligned and analysed
+   1900/2065 units aligned and analysed
+   2000/2065 units aligned and analysed
+   2065/2065 units aligned and analysed
+written: /root/interlinear/interlinear_out/W03919_Hyperius_Methodi_Theologiae_sive_praecipuorum_Christianae_religionis__1567/links.json.gz
