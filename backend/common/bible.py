@@ -4,9 +4,13 @@ The list stood in both, the same 66 in the same order (REFACTOR_PLAN.md step 69)
 
 build_frontpage.BIBLE_BOOKS is not this list: it finds a book in a catalogue title, by a pattern, and has 56
 names (Samuel, Koningen, Korintiers ... without their number).
+
+A work's Bible books where the catalogue has them wrong are in one file (paths.BIBLE_BOOK_OVERRIDES), read here
+by book_overrides() for the register (build_register.py) and the start page (build_frontpage.py) alike.
 """
 
 import re
+from pathlib import Path
 
 # book -> number of chapters (Joel and Malachi as the Vulgate counts them)
 CHAPTERS = {
@@ -91,6 +95,37 @@ def canonical(name: str) -> str | None:
 
 
 _NAMES = _names()
+
+
+# ---------------------------------------------------------------- a work's books where the catalogue errs
+
+def book_overrides(path: Path) -> dict[str, list[str]]:
+    """{work or volume: its Bible books in the order of the canon ([]: it treats none)} from the corrections file
+    (work, books separated by ", " or a single -, note; tab-separated, # a comment). A name that is none of the 66
+    BOOKS is an error: a line that silently did nothing would leave the work where the catalogue has it."""
+    out = {}
+    if not Path(path).is_file():
+        return out
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        cells = line.split("\t")
+        if line.startswith("#") or len(cells) < 2 or cells[0] == "work":
+            continue
+        said = {b.strip() for b in cells[1].split(",")} - {"-", ""}
+        if said - set(BOOKS):
+            raise ValueError(f"{path}: {cells[0]}: no Bible book: {sorted(said - set(BOOKS))}")
+        out[cells[0].strip()] = [b for b in BOOKS if b in said]
+    return out
+
+
+def corrected_books(overrides: dict, wid: str) -> list[str] | None:
+    """The corrected books of a work or volume (W01234-02): its own line, else its work's; None: the file does not
+    name it, the catalogue stands."""
+    return overrides.get(wid, overrides.get(wid[:6]))
+
+
+def title_names(books: list[str]) -> list[str]:
+    """The books as a title gives them (build_frontpage.BIBLE_BOOKS): the numbered ones without their number, once."""
+    return list(dict.fromkeys(re.sub(r"^\d ", "", b) for b in books))
 
 
 # ---------------------------------------------------------------- a title that treats many books
