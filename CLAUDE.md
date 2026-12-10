@@ -63,3 +63,14 @@ Run it in the background and keep it going; it pushes each finished work to the 
 same clone (they would switch each other's branch); for more speed, another session with another `--shard`.
 Check first with `--limit 1` (a line with rc=0 links=True). Report how many works were done, how many failed, and
 the minutes per 100,000 words.
+
+## Contents once more (a fourth, separate job)
+
+`cloud/toc_redo.py` asks Haiku again (`claude -p`, the subscription; owner, 10-12) for the contents of the works on
+the `results-*` branches whose `toc_context.json` is missing or holds a doubt, with `backend/contents/toc_context.py
+--redo` as `cloud/run.py` runs it, up to `--tries` times. An outline without a doubt is committed on top of each
+branch that holds the work, without a checkout, and pushed (never a force-push). `--dry` only lists the works.
+
+```bash
+python cloud/toc_redo.py --base "$PDF_BASE"
+```
