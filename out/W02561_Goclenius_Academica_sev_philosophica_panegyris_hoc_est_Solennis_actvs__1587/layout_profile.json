@@ -1,0 +1,37 @@
+{
+ "standard": "gewoon",
+ "modules": [
+  "regels"
+ ],
+ "book_note": "Early modern Latin academic print with italic and roman type. Verse passages are set in short lines, often centered, with poet names above or below. Scan 18 has a side heading in the margin ('Grammatica artium clavis'). Scan 52 has a few Greek words in its prose. Scan 86 has a colour calibration card covering the text, and scan 1 is the binding with a shelfmark label.",
+ "notes_after": false,
+ "languages": [
+  "la",
+  "grc"
+ ],
+ "figures": false,
+ "pages": {
+  "1": "Binding cover with shelfmark label, no text block.",
+  "11": "One column of italic Latin prose, no margin notes.",
+  "18": "Latin verse in short lines, with a short marginal side heading.",
+  "28": "Latin verse in short lines, one column.",
+  "52": "Verse heading and Latin verse at top, then one column of roman prose with a few Greek words.",
+  "66": "Centered Latin verse with author names, one column.",
+  "81": "Blank leaf.",
+  "86": "One column of Latin prose, mostly covered by a colour calibration target."
+ },
+ "reason": "Prose pages in one column are the most common text layout, with verse pages handled by the regels module.",
+ "work": "W02561_Goclenius_Academica_sev_philosophica_panegyris_hoc_est_Solennis_actvs__1587",
+ "sample": [
+  1,
+  11,
+  18,
+  28,
+  52,
+  66,
+  81,
+  86
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
