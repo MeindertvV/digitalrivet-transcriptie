@@ -106,7 +106,9 @@ def main() -> None:
             print(f"download failed {w}: {e}", flush=True)
             continue
         wid = w.split("_")[0]
-        rc = step(w, "transcribe", ["transcription/transcribe.py", str(pdf), "--via", "claude", "--workers", str(a.workers)], env)
+        # --geen-proef: the check whether the library has the text already needs the server's index and books, not here
+        rc = step(w, "transcribe", ["transcription/transcribe.py", str(pdf), "--via", "claude", "--geen-proef",
+                                    "--workers", str(a.workers)], env)
         push(w, branch)
         failed = OUT / w / "failed.txt"
         if failed.exists() and failed.read_text().strip():
