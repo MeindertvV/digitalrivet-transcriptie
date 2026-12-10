@@ -52,17 +52,19 @@ W01216: 6695 units; loading LaBSE and Whitaker's Words
    5000/6695 units aligned and analysed
    5100/6695 units aligned and analysed
    5200/6695 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 60)
+   5300/6695 units aligned and analysed
+   5400/6695 units aligned and analysed
+   5500/6695 units aligned and analysed
+   5600/6695 units aligned and analysed
+   5700/6695 units aligned and analysed
+   5800/6695 units aligned and analysed
+   5900/6695 units aligned and analysed
+   6000/6695 units aligned and analysed
+   6100/6695 units aligned and analysed
+   6200/6695 units aligned and analysed
+   6300/6695 units aligned and analysed
+   6400/6695 units aligned and analysed
+   6500/6695 units aligned and analysed
+   6600/6695 units aligned and analysed
+   6695/6695 units aligned and analysed
+written: /root/interlinear/interlinear_out/W01216_Calvin_Mosis_libri_V_cum_Iohannis_Caluini_commentariis_Genesis_seor_1563/links.json.gz
