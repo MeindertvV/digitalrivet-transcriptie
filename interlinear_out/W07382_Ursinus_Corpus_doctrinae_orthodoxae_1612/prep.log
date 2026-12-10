@@ -51,17 +51,9 @@ W07382: 5568 units; loading LaBSE and Whitaker's Words
    4900/5568 units aligned and analysed
    5000/5568 units aligned and analysed
    5100/5568 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 49)
+   5200/5568 units aligned and analysed
+   5300/5568 units aligned and analysed
+   5400/5568 units aligned and analysed
+   5500/5568 units aligned and analysed
+   5568/5568 units aligned and analysed
+written: /root/interlinear/interlinear_out/W07382_Ursinus_Corpus_doctrinae_orthodoxae_1612/links.json.gz
