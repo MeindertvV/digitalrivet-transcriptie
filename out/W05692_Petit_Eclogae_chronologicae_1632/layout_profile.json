@@ -1,0 +1,43 @@
+{
+ "standard": "gewoon",
+ "modules": [
+  "tabel",
+  "grieks_hebreeuws"
+ ],
+ "book_note": "Latin chronological treatise with Greek and Hebrew quotations, some given as whole lines of text, mostly inline. Greek appears on several pages, Hebrew on at least one. Running head 'Samuelis Petiti Eclogae' with page numbers. Chapter headings such as 'CAPUT X'. Calendar and date computation tables appear with Anni, Dies, Feriae and Horae columns. No marginal notes are visible.",
+ "notes_after": false,
+ "languages": [
+  "la",
+  "grc",
+  "he"
+ ],
+ "figures": false,
+ "pages": {
+  "33": "One column of Latin prose, with Greek and Hebrew quotation lines at the foot of the column.",
+  "51": "One column of Latin prose with a Greek quotation set as lines within the text.",
+  "169": "One column of Latin prose with running head and page number.",
+  "181": "One column of Latin prose with a short inline Greek quotation.",
+  "209": "One column of Latin prose with a 'CAPUT X' chapter heading.",
+  "210": "One column of Latin prose with a running head and page number.",
+  "283": "Calendar computation table (Anni, Dies, Feriae, Horae) above a short Latin paragraph.",
+  "355": "Two-column list of Antiochene months beside Julian dates, followed by Latin prose.",
+  "365": "Table of Julian dates in two short columns, then a short Latin paragraph and signature.",
+  "400": "Calendar computation table (Anni, Dies, Feriae, Horae) above Latin prose."
+ },
+ "reason": "Most pages are a single column of running Latin prose, which is the gewoon standard, while the tabel and grieks_hebreeuws modules cover the recurring date tables and the inline Greek and Hebrew.",
+ "work": "W05692_Petit_Eclogae_chronologicae_1632",
+ "sample": [
+  33,
+  51,
+  169,
+  181,
+  209,
+  210,
+  283,
+  355,
+  365,
+  400
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
