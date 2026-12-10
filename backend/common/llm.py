@@ -59,7 +59,9 @@ def correct_model(work: str) -> str:
 # The subscription pays: no price per token (cost_of gives 0), but a weekly and a five-hour quota (agy_quota). A trial
 # may ask about any work; a run that writes a work's corrections only for a work named here, on the owner's yes.
 AGY_MODELS = {f"gemini-4-{m}-{e}" for m in ("neon", "carbon", "hydrogen") for e in ("low", "medium", "high", "xhigh")}
-CORRECT_AGY: dict[str, str] = {}
+CORRECT_AGY: dict[str, str] = {
+    "W05886": "owner, 2-12: \"Ja, W05886 (445 pag.)\": Piscator, Volumen thesium, all pages with Gemini 4 Hydrogen-high",
+}
 
 
 def correct_agy(work: str, model: str, trial: bool) -> str:
