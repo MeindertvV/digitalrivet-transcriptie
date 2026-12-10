@@ -3,17 +3,15 @@ W01316: 1346 units; loading LaBSE and Whitaker's Words
    100/1346 units aligned and analysed
    200/1346 units aligned and analysed
    300/1346 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 43)
+   400/1346 units aligned and analysed
+   500/1346 units aligned and analysed
+   600/1346 units aligned and analysed
+   700/1346 units aligned and analysed
+   800/1346 units aligned and analysed
+   900/1346 units aligned and analysed
+   1000/1346 units aligned and analysed
+   1100/1346 units aligned and analysed
+   1200/1346 units aligned and analysed
+   1300/1346 units aligned and analysed
+   1346/1346 units aligned and analysed
+written: /root/interlinear/interlinear_out/W01316_Casaubon_Historiae_augustae_scriptores_sex_Aelius_Spartianus_Iulius_C_1603/links.json.gz
