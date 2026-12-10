@@ -13,6 +13,8 @@ one another into out/<work>/, all with Haiku on the subscription (claude -p):
   6. sentences/interlinear.py --via none --pair lexical --links-only: the interlinear links without a model (owner,
      2-12): the sentences paired and each Latin word linked to the English, the sure words first, then the rest
      (interlinear_en/links.json.gz, prep.json; no model, no credit, no LaBSE). The server makes the reader's files.
+A work of layer_works.tsv has a PDF without (all of) its text: its OCR layer comes from <base>/ocr_layers/ into
+out/<work>/ocr_layer/, where the steps look for it, and is not pushed; without it the work is not begun.
 Then it deletes the PDF, and commits and pushes out/<work>/ to the branch results-<shard> (also after step 1,
 so a stop loses little). A step that fails is logged in out/<work>/<step>.log; the next steps still run. A work whose out/<work>/book.json is already there is skipped,
 so a stopped run just starts again. Stops when the subscription's usage limit is reached.
@@ -35,7 +37,7 @@ def sh(*cmd, check=True):
 
 
 def push(work: str, branch: str) -> None:
-    sh("git", "add", "-f", f"out/{work}")
+    sh("git", "add", "-f", "--", f"out/{work}", f":(exclude)out/{work}/ocr_layer")   # the layer is the server's own
     if sh("git", "diff", "--cached", "--quiet", check=False).returncode == 0:
         return
     sh("git", "commit", "-q", "-m", f"transcribed {work}")
@@ -45,6 +47,23 @@ def push(work: str, branch: str) -> None:
         sh("git", "pull", "-q", "--rebase", "origin", branch, check=False)
         time.sleep(10)
     print(f"push failed for {work}; it stays committed here", flush=True)
+
+
+def fetch(url: str, to: Path) -> None:
+    # Cloudflare refuses Python's own User-Agent (403), so name ourselves
+    req = urllib.request.Request(url, headers={"User-Agent": "digitalrivet-transcriptie/1.0"})
+    to.parent.mkdir(parents=True, exist_ok=True)
+    part = to.with_name(to.name + ".part")
+    with urllib.request.urlopen(req, timeout=300) as r, open(part, "wb") as fh:
+        while chunk := r.read(1 << 20):
+            fh.write(chunk)
+    part.replace(to)
+
+
+def listed(name: str) -> set[str]:
+    """The works of a list beside works.tsv (their first column); none when the list is not there."""
+    f = ROOT / name
+    return {l.split("\t")[0] for l in f.read_text().splitlines() if l.strip()} if f.exists() else set()
 
 
 def step(work: str, name: str, cmd: list[str], env: dict) -> int:
@@ -92,8 +111,7 @@ def main() -> None:
         link.parent.mkdir(exist_ok=True)
         link.unlink(missing_ok=True)
         link.symlink_to(PDFS.resolve())
-    special = ROOT / "profile_works.tsv"
-    special = {l.split("\t")[0] for l in special.read_text().splitlines() if l.strip()} if special.exists() else set()
+    special, layered = listed("profile_works.tsv"), listed("layer_works.tsv")
     env = {**os.environ, "PRDL_DATA": str(OUT), "PYTHONIOENCODING": "utf-8"}
     env.pop("ANTHROPIC_API_KEY", None)          # the subscription, never the API
     done = 0
@@ -105,12 +123,10 @@ def main() -> None:
         pdf = PDFS / f"{w}.pdf"
         t0 = time.time()
         try:
-            # Cloudflare refuses Python's own User-Agent (403), so name ourselves
-            req = urllib.request.Request(f"{a.base.rstrip('/')}/{w}.pdf",
-                                         headers={"User-Agent": "digitalrivet-transcriptie/1.0"})
-            with urllib.request.urlopen(req, timeout=300) as r, open(pdf, "wb") as fh:
-                while chunk := r.read(1 << 20):
-                    fh.write(chunk)
+            layer = OUT / w / "ocr_layer" / f"{w}.pdf"
+            if w in layered and not layer.exists():
+                fetch(f"{a.base.rstrip('/')}/ocr_layers/{w}.pdf", layer)
+            fetch(f"{a.base.rstrip('/')}/{w}.pdf", pdf)
         except Exception as e:
             print(f"download failed {w}: {e}", flush=True)
             continue
