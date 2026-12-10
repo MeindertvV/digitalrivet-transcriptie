@@ -8,17 +8,9 @@ W03899: 1257 units; loading LaBSE and Whitaker's Words
    600/1257 units aligned and analysed
    700/1257 units aligned and analysed
    800/1257 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 51)
+   900/1257 units aligned and analysed
+   1000/1257 units aligned and analysed
+   1100/1257 units aligned and analysed
+   1200/1257 units aligned and analysed
+   1257/1257 units aligned and analysed
+written: /root/interlinear/interlinear_out/W03899_Hyperius_Calendarium_Sacrae_Scipturae_1563/links.json.gz
