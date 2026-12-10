@@ -1,0 +1,51 @@
+W04389: 4188 units; loading LaBSE and Whitaker's Words
+   LaBSE on nothing (--pair lexical); 0 pairings in the cache
+   100/4188 units aligned and analysed
+   200/4188 units aligned and analysed
+   300/4188 units aligned and analysed
+   400/4188 units aligned and analysed
+   500/4188 units aligned and analysed
+   600/4188 units aligned and analysed
+   700/4188 units aligned and analysed
+   800/4188 units aligned and analysed
+   900/4188 units aligned and analysed
+   1000/4188 units aligned and analysed
+   1100/4188 units aligned and analysed
+   1200/4188 units aligned and analysed
+   1300/4188 units aligned and analysed
+   1400/4188 units aligned and analysed
+   1500/4188 units aligned and analysed
+   1600/4188 units aligned and analysed
+   1700/4188 units aligned and analysed
+   1800/4188 units aligned and analysed
+   1900/4188 units aligned and analysed
+   2000/4188 units aligned and analysed
+   2100/4188 units aligned and analysed
+   2200/4188 units aligned and analysed
+   2300/4188 units aligned and analysed
+   2400/4188 units aligned and analysed
+   2500/4188 units aligned and analysed
+   2600/4188 units aligned and analysed
+   2700/4188 units aligned and analysed
+   2800/4188 units aligned and analysed
+   2900/4188 units aligned and analysed
+   3000/4188 units aligned and analysed
+   3100/4188 units aligned and analysed
+   3200/4188 units aligned and analysed
+   3300/4188 units aligned and analysed
+   3400/4188 units aligned and analysed
+   3500/4188 units aligned and analysed
+Traceback (most recent call last):
+  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
+    main()
+    ~~~~^^
+  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
+    built.append(prepare_unit(u, aligner, analyzer))
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
+    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
+                   ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/root/interlinear/backend/sentences/link.py", line 577, in align
+    prev = best[at][1]
+           ~~~~^^^^
+KeyError: (2, 53)
