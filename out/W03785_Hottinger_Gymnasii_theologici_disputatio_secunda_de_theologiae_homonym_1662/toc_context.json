@@ -1,12 +1,20 @@
 {
  "work": "W03785_Hottinger_Gymnasii_theologici_disputatio_secunda_de_theologiae_homonym_1662",
- "made": "2026-11-25T18:42:43",
+ "made": "2026-12-10T21:02:43",
  "model": "claude-haiku-5-5",
  "prompt": "655260ce46aa8978",
  "candidates": 28,
- "cost_usd": 0.00766,
+ "cost_usd": 0.01992,
  "dropped": [
-  "no scans for 9 wanted"
+  "'Thesis II' not on scans 4-9",
+  "'Thesis III' found on scan 5",
+  "'Thesis IV' found on scan 5",
+  "'Thesis V' found on scan 6",
+  "'Thesis VI' not on scans 4-9",
+  "'Thesis VII' not on scans 4-9",
+  "'Thesis VIII' not on scans 4-9",
+  "'Thesis XII' found on scan 29",
+  "'Thesis XIII' found on scan 29"
  ],
  "toc": [
   {
@@ -32,10 +40,14 @@
     [
      3,
      11
+    ],
+    [
+     3,
+     18
     ]
    ],
    "level": 1,
-   "title": "Reverendis, Clarissimis, Doctissimisque Viris: Dn. Joh. Henrico Zellero, Dn. Joh. Caspar Suicero, Dn. Joh. Caspar Hirzelio, Dn. Joh. Conrado Holzhalbio"
+   "title": "Reverendis, clarissimis, doctissimisque viris: Dn. Joh. Henrico Zellero, Dn. Joh. Casparo Suicero, Dn. Joh. Casparo Hirzelio, Dn. Joh. Conrado Holzhalbio"
   },
   {
    "scan": 4,
@@ -47,7 +59,43 @@
     ]
    ],
    "level": 1,
-   "title": "Thesis I."
+   "title": "Thesis I"
+  },
+  {
+   "scan": 5,
+   "line": 6,
+   "lines": [
+    [
+     5,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Thesis III."
+  },
+  {
+   "scan": 5,
+   "line": 15,
+   "lines": [
+    [
+     5,
+     15
+    ]
+   ],
+   "level": 1,
+   "title": "IV."
+  },
+  {
+   "scan": 6,
+   "line": 28,
+   "lines": [
+    [
+     6,
+     28
+    ]
+   ],
+   "level": 1,
+   "title": "V."
   },
   {
    "scan": 23,
@@ -59,7 +107,7 @@
     ]
    ],
    "level": 1,
-   "title": "IX. In loco de Providentia"
+   "title": "Thesis IX. In loco de Providentia"
   },
   {
    "scan": 26,
@@ -71,7 +119,7 @@
     ]
    ],
    "level": 1,
-   "title": "X. In loco de peccato distinctionem"
+   "title": "Thesis X. In loco de peccato distinctionem"
   },
   {
    "scan": 27,
@@ -83,7 +131,31 @@
     ]
    ],
    "level": 1,
-   "title": "XI. Circa legem notandum."
+   "title": "Thesis XI. Circa Legem notandum"
+  },
+  {
+   "scan": 29,
+   "line": 5,
+   "lines": [
+    [
+     29,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "XII. De Evangelio monemus,"
+  },
+  {
+   "scan": 29,
+   "line": 14,
+   "lines": [
+    [
+     29,
+     14
+    ]
+   ],
+   "level": 1,
+   "title": "XIII. De Christo, ejus persona & officio, distinctiones & regula non modo vitiosæ ab Adversariis adhibentur, sed & commodæ, rejiciuntur."
   },
   {
    "scan": 31,
@@ -99,10 +171,10 @@
     ]
    ],
    "level": 1,
-   "title": "XIV. De Ecclesia notandum"
+   "title": "Thesis XIV. De Ecclesia notandum"
   }
  ],
- "book": "Printed Latin disputation (Zürich, 1662) by Johann Rudolf Hirzel under Johann Heinrich Hottinger, De theologiae homonymia, falsisque sophistarum distinctionibus theologicis, built as a dedication to the professors followed by numbered theses I to XIV, each with lettered points.",
+ "book": "Gymnasium theologicum disputatio secunda, Tigurum 1662: a printed disputation by Hottinger's student Hirzel, opening with a dedicatory address and then a body of numbered theses (Thesis I onward), each with its commentary on the distinctions of theological homonymy and sophistical distinctions.",
  "series": [
   {
    "label": "Thesis",
@@ -110,11 +182,11 @@
    "last": "XIV",
    "count": 14,
    "level": 1,
-   "found": 6
+   "found": 11
   }
  ],
  "taste": 50,
- "doubt": "6 of 14 of series 'Thesis'",
- "input": 5957,
- "output": 13527
+ "doubt": "",
+ "input": 5710,
+ "output": 11150
 }
