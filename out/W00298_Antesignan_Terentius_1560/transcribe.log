@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/root/shards/s2/backend/transcription/transcribe.py", line 48, in <module>
+    from transcription.pdf_source import IMAGE_EXTS, Book  # noqa: E402,F401  (step 72)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/shards/s2/backend/transcription/pdf_source.py", line 24, in <module>
+    class Book:
+    ...<90 lines>...
+                return pix.tobytes("jpeg", jpg_quality=90)
+  File "/root/shards/s2/backend/transcription/pdf_source.py", line 89, in Book
+    def grid(self, n: int, pieces: int) -> list[parts.Part]:
+                                                ^^^^^^^^^^
+AttributeError: 'function' object has no attribute 'Part'
