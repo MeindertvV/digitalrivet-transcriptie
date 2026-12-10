@@ -48,6 +48,9 @@ BIBLE_SRC = Path("/data/prdl/bijbel/src")           # the Bible's texts as fetch
 BIBLE_TEXT = FRONTEND / "data" / "bible"            # <book 0..65>/<chapter>.json: the verses in five versions (bible_text/build.py)
 BIBLE_BOOK_OVERRIDES = BACKEND / "contents" / "bible_books_overrides.tsv"   # a work's Bible books where the catalogue errs
 VERSIFICATION = BACKEND / "references" / "versification.json"   # the numberings, in the repo (bible_text/build.py --table)
+GOLD = BACKEND / "eval" / "gold"                    # what was judged by hand, in the repo: the measure of a step
+# the commentaries' places as judged on 30-11-2026 (600 of 120 works): sitebuild/check_places.py --gold holds a register against them
+COMMENTARY_PLACES_GOLD = GOLD / "commentaries" / "places_2026-11-30.json"
 
 
 def ocr_layer(work: str) -> Path:
@@ -169,6 +172,48 @@ def duplicates_seen(home: Path = ROOT) -> Path:
     return home / "backend" / "enrich" / "dubbelen_gezien.txt"
 
 
+def twin_figures(home: Path = ROOT) -> Path:
+    """The candidate pairs with both sides transcribed, compared word for word (duplicates/twins.py)."""
+    return home / "backend" / "enrich" / "tweelingen_woorden.csv"
+
+
+def twin_forms(home: Path = ROOT) -> Path:
+    """Per pair of twins the word pairs that are an abbreviation or a long s read as f (duplicates/twins.py), and the
+    table of all of them (enrich/tweelingen_vormen.tsv, read by enrich/vormen.py)."""
+    return build_cache(home) / "dubbelen" / "tweelingen"
+
+
+def forms_table(home: Path = ROOT) -> Path:
+    return home / "backend" / "enrich" / "tweelingen_vormen.tsv"
+
+
+def abbreviations_list(home: Path = ROOT) -> Path:
+    """Every abbreviated word form of the transcriptions with what it stands for (enrich/vormen.py)."""
+    return home / "backend" / "enrich" / "afkortingen.tsv"
+
+
+def f_s_list(home: Path = ROOT) -> Path:
+    """Words in which f and s are read for one another (enrich/vormen.py)."""
+    return home / "backend" / "enrich" / "f_s_woorden.tsv"
+
+
+def same_text_index(home: Path = ROOT) -> Path:
+    """The sampled shingles of every transcribed work, for the probe of a transcription (common/same_text.py; written
+    by duplicates/scan.py)."""
+    return build_cache(home) / "dubbelen" / "_zelfde_tekst.npz"
+
+
+def same_text_stops(home: Path = ROOT) -> Path:
+    """The works whose transcription stopped: their text is another's (common/same_text.py, transcribe.py):
+    werk;zelfde_als;gevonden;woorden;geschat;woorden_ander;proef;datum. The gate holds them, twins.py merges them."""
+    return home / "backend" / "enrich" / "transcriptie_gestopt.csv"
+
+
+def merges(home: Path = ROOT) -> Path:
+    """The works the site shows as one: werk;hoort_bij;reden (duplicates/twins.py, read by build_frontpage.py)."""
+    return home / "backend" / "enrich" / "samenvoegen.csv"
+
+
 def duplicate_decisions(home: Path = ROOT) -> Path:
     """The owner's decisions on the screen of duplicates/screen.py."""
     return home / "PRDL" / "dubbelen_besluiten.csv"
@@ -194,3 +239,5 @@ CLAUDE_LOCAL = Path.home() / ".local" / "bin" / ("claude.exe" if os.name == "nt"
 # The desktop app on Windows is an MSIX package: outside the app its %APPDATA% lives under Packages\Claude_*.
 CLAUDE_DESKTOP = (r"%APPDATA%\Claude\claude-code\*\*\claude.exe",
                   r"%LOCALAPPDATA%\Packages\Claude_*\LocalCache\Roaming\Claude\claude-code\*\*\claude.exe")
+# --- the agy command (Antigravity CLI), for Google's models on the subscription (common/llm.agy_command) ---
+AGY = Path(os.environ.get("AGY") or Path.home() / ".local" / "bin" / ("agy.exe" if os.name == "nt" else "agy"))
