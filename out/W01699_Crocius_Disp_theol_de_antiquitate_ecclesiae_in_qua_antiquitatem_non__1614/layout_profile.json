@@ -1,0 +1,25 @@
+{
+ "standard": "gewoon",
+ "modules": [
+  "regels"
+ ],
+ "book_note": "Latin text in italic and roman type, with a few Greek words set in Greek script (e.g. ἐκκλησία on scan 6). Scripture citations appear inline in the running text, not as margin notes. Scan 24 is a dedicatory Latin poem under an ornamental 'Ad Eundem' heading, ending with a signature line naming Johannes Wallenberg of Groningen. Catchwords and page numbers are present.",
+ "notes_after": false,
+ "languages": [
+  "la",
+  "el"
+ ],
+ "figures": false,
+ "pages": {
+  "6": "One column of dense Latin prose in italic and roman type, with scripture citations inline, a single Greek word, and no real margin notes.",
+  "24": "Ornamental heading over a short Latin verse dedication set as lines of verse, followed by a signature and place line."
+ },
+ "reason": "Scan 6 is one column of running prose with few notes, so gewoon fits; scan 24 is verse where line order matters, so regels is kept as a module.",
+ "work": "W01699_Crocius_Disp_theol_de_antiquitate_ecclesiae_in_qua_antiquitatem_non__1614",
+ "sample": [
+  6,
+  24
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
