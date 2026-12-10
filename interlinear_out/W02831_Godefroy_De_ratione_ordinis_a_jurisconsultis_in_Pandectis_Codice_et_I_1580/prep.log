@@ -1,0 +1,110 @@
+W02831: 13458 units; loading LaBSE and Whitaker's Words
+   LaBSE on nothing (--pair lexical); 0 pairings in the cache
+   100/13458 units aligned and analysed
+   200/13458 units aligned and analysed
+   300/13458 units aligned and analysed
+   400/13458 units aligned and analysed
+   500/13458 units aligned and analysed
+   600/13458 units aligned and analysed
+   700/13458 units aligned and analysed
+   800/13458 units aligned and analysed
+   900/13458 units aligned and analysed
+   1000/13458 units aligned and analysed
+   1100/13458 units aligned and analysed
+   1200/13458 units aligned and analysed
+   1300/13458 units aligned and analysed
+   1400/13458 units aligned and analysed
+   1500/13458 units aligned and analysed
+   1600/13458 units aligned and analysed
+   1700/13458 units aligned and analysed
+   1800/13458 units aligned and analysed
+   1900/13458 units aligned and analysed
+   2000/13458 units aligned and analysed
+   2100/13458 units aligned and analysed
+   2200/13458 units aligned and analysed
+   2300/13458 units aligned and analysed
+   2400/13458 units aligned and analysed
+   2500/13458 units aligned and analysed
+   2600/13458 units aligned and analysed
+   2700/13458 units aligned and analysed
+   2800/13458 units aligned and analysed
+   2900/13458 units aligned and analysed
+   3000/13458 units aligned and analysed
+   3100/13458 units aligned and analysed
+   3200/13458 units aligned and analysed
+   3300/13458 units aligned and analysed
+   3400/13458 units aligned and analysed
+   3500/13458 units aligned and analysed
+   3600/13458 units aligned and analysed
+   3700/13458 units aligned and analysed
+   3800/13458 units aligned and analysed
+   3900/13458 units aligned and analysed
+   4000/13458 units aligned and analysed
+   4100/13458 units aligned and analysed
+   4200/13458 units aligned and analysed
+   4300/13458 units aligned and analysed
+   4400/13458 units aligned and analysed
+   4500/13458 units aligned and analysed
+   4600/13458 units aligned and analysed
+   4700/13458 units aligned and analysed
+   4800/13458 units aligned and analysed
+   4900/13458 units aligned and analysed
+   5000/13458 units aligned and analysed
+   5100/13458 units aligned and analysed
+   5200/13458 units aligned and analysed
+   5300/13458 units aligned and analysed
+   5400/13458 units aligned and analysed
+   5500/13458 units aligned and analysed
+   5600/13458 units aligned and analysed
+   5700/13458 units aligned and analysed
+   5800/13458 units aligned and analysed
+   5900/13458 units aligned and analysed
+   6000/13458 units aligned and analysed
+   6100/13458 units aligned and analysed
+   6200/13458 units aligned and analysed
+   6300/13458 units aligned and analysed
+   6400/13458 units aligned and analysed
+   6500/13458 units aligned and analysed
+   6600/13458 units aligned and analysed
+   6700/13458 units aligned and analysed
+   6800/13458 units aligned and analysed
+   6900/13458 units aligned and analysed
+   7000/13458 units aligned and analysed
+   7100/13458 units aligned and analysed
+   7200/13458 units aligned and analysed
+   7300/13458 units aligned and analysed
+   7400/13458 units aligned and analysed
+   7500/13458 units aligned and analysed
+   7600/13458 units aligned and analysed
+   7700/13458 units aligned and analysed
+   7800/13458 units aligned and analysed
+   7900/13458 units aligned and analysed
+   8000/13458 units aligned and analysed
+   8100/13458 units aligned and analysed
+   8200/13458 units aligned and analysed
+   8300/13458 units aligned and analysed
+   8400/13458 units aligned and analysed
+   8500/13458 units aligned and analysed
+   8600/13458 units aligned and analysed
+   8700/13458 units aligned and analysed
+   8800/13458 units aligned and analysed
+   8900/13458 units aligned and analysed
+   9000/13458 units aligned and analysed
+   9100/13458 units aligned and analysed
+   9200/13458 units aligned and analysed
+   9300/13458 units aligned and analysed
+   9400/13458 units aligned and analysed
+Traceback (most recent call last):
+  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
+    main()
+    ~~~~^^
+  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
+    built.append(prepare_unit(u, aligner, analyzer))
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
+    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
+                   ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/root/interlinear/backend/sentences/link.py", line 577, in align
+    prev = best[at][1]
+           ~~~~^^^^
+KeyError: (2, 76)
