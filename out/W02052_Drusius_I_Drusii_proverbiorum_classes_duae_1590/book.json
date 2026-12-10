@@ -1495,6 +1495,10 @@
     {
      "type": "word_doubled",
      "text": "the word broken over the page written whole here: Textum -> xtum"
+    },
+    {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: potest"
     }
    ],
    "lines": [
@@ -2110,11 +2114,6 @@
      "n": 122,
      "text": "obiisse 6. annis ante Diluvium. Quod verum esse non",
      "heading": 0
-    },
-    {
-     "n": 123,
-     "text": "potest",
-     "heading": 0
     }
    ],
    "catchword": "potest",
@@ -2123,13 +2122,598 @@
   },
   {
    "n": 16,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "4",
+   "running_head": "CHRONOLOGIÆ S.TABULA. I",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 16 was not transcribed: invalid XML: junk after document element: line 13, column 0"
+     "type": "repaired_xml",
+     "text": "missing or unbalanced tag(s) repaired by the script; the words are unchanged"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "potest nisi pro 167. legatur 187. uti mox demonstra-",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "bitur.",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "Et sanè Africanus (qui secutus est Translationem",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "LXX. Interp.) aupud Eusebium in Chronico Græco,",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "dicit, Mathusalam genuisse Lamechum anno ætatis",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "suæ 187. ubi omnino erroris Librarii vel Typographi",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "scriptum est ἐπὶ pro ἐπ', hoc est, 185. pro 187. Mani-",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "festum hoc est ex Georgio Syncello, quem citat Scali-",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "ger in notis suis ad Eusebium pag. 242. his verbis:",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "[illegible Greek, ~60 letters] <i>hoc est: Sunt qui 187. Ma-</i>",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "<i>thusalæ anno assignant nativitatem Lamechi, quos se-</i>",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "<i>cutus Africanus Diluvium quod sub Noacho contigit,</i>",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "<i>anno ære mundi 2262. assignavit.</i> Rursus idem Syn-",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "cellus ibidem pag. 243. [illegible Greek,",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "~70 letters] <i>hoc est, Ab Adam ad</i>",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "<i>Diluvium usque sunt anni 2242. Sic enim & Eusebius</i>",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "<i>habet, & vera suppputatio, & plerique librorum</i>",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "<i>Mosaicorum codices, juxta Translationem LXX. Interp.</i>",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "<i>Africanus autem annos computat 2262. ex paucis non-</i>",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "<i>nullis exemplaribus quæ sic habent. Item</i> [illegible Greek, ~45",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "letters] <i>hoc est, Africanus differt ab Eusebio annis 20, in summa an-</i>",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "<i>norum ab Adam usque ad Diluvium.</i> Ex his manife-",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "stum est Africanum secutum quasdam Translationis",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "LXX Interp. exemplaria, computasse ab Adam ad",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "Diluvium annos 2262. annos nimirum 20. plures,",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "quàm Eusebius ex aliis ejusdem Translationis exem-",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "plaribus numerat, idque non aliunde esse quàm quod",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "Africanus in quibusdam codicibus Græcis invenit",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "scriptum, Mathusalam natum fuisse annos 187. cùm",
+     "heading": 0
+    },
+    {
+     "n": 30,
+     "text": "genuit Lamechum, cùm alii plerique omnes codice-",
+     "heading": 0
+    },
+    {
+     "n": 31,
+     "text": "s (quos Eusebius & Syncellus secuti sunt) numerent",
+     "heading": 0
+    },
+    {
+     "n": 32,
+     "text": "duntaxat 167. Sed nec solus Africanus ab Adam ad",
+     "heading": 0
+    },
+    {
+     "n": 33,
+     "text": "Diluvium annos numerat 2262. verùm etiam Epipha-",
+     "heading": 0
+    },
+    {
+     "n": 34,
+     "text": "nius, (citante ibidem eodem Scaligero) & Falti[?] etiam",
+     "heading": 0
+    },
+    {
+     "n": 35,
+     "text": "Siculi, quod verum esse (uti dixi) non potest, nisi",
+     "heading": 0
+    },
+    {
+     "n": 36,
+     "text": "Mathusala natus annos 187. quàm genuit La-",
+     "heading": 0
+    },
+    {
+     "n": 37,
+     "text": "mechum.",
+     "heading": 0
+    },
+    {
+     "n": 38,
+     "text": "Ex his omnibus liquet, non omnes omnino co-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 39,
+     "text": "dices Translationis LXX. Interp. habuisse 167. an-",
+     "heading": 0
+    },
+    {
+     "n": 40,
+     "text": "nos, uti volunt Eusebius & Syncellus, sed quosdam",
+     "heading": 0
+    },
+    {
+     "n": 41,
+     "text": "falsò (fatente vel invito ipso Syncello) habuisse 187.",
+     "heading": 0
+    },
+    {
+     "n": 42,
+     "text": "Quod & ipse Eusebius videtur agnovisse, nam post-",
+     "heading": 0
+    },
+    {
+     "n": 43,
+     "text": "quam de Mathusala dixit [illegible",
+     "heading": 0
+    },
+    {
+     "n": 44,
+     "text": "Greek, ~50 letters] <i>hoc est, Is secundum omnes qui ubi-</i>",
+     "heading": 0
+    },
+    {
+     "n": 45,
+     "text": "<i>que sunt codices supervixit Diluvium annos 15, sed quia</i>",
+     "heading": 0
+    },
+    {
+     "n": 46,
+     "text": "<i>difficile sit explicatu, ubinam tempore Diluvii serva-</i>",
+     "heading": 0
+    },
+    {
+     "n": 47,
+     "text": "<i>tus sit ab aquarum inundatione.</i> Immediatè deinde subjicit",
+     "heading": 0
+    },
+    {
+     "n": 48,
+     "text": "[illegible Greek, ~40 letters] <i>hoc est, Nonnulli tamen codices</i>",
+     "heading": 0
+    },
+    {
+     "n": 49,
+     "text": "<i>habent, ipsum annos 782. vixisse post quam genuit. Ex</i>",
+     "heading": 0
+    },
+    {
+     "n": 50,
+     "text": "<i>his colligere licet, codices illos qui Mathusalæ annos</i>",
+     "heading": 0
+    },
+    {
+     "n": 51,
+     "text": "<i>tribuunt 782. post genitum Lamechum, tribuisse illi</i>",
+     "heading": 0
+    },
+    {
+     "n": 52,
+     "text": "<i>annos 187. antea cum genuit, quia aliqui Mathusa-</i>",
+     "heading": 0
+    },
+    {
+     "n": 53,
+     "text": "<i>læ annos vixisse annos 60. (qui tamen est conjectura[?]</i>",
+     "heading": 0
+    },
+    {
+     "n": 54,
+     "text": "mos annorum vitæ ipsius numerus.) sed duntaxat 949.",
+     "heading": 0
+    },
+    {
+     "n": 55,
+     "text": "quod absurdum est, sic enim Mathusalam non fuisse Pa-",
+     "heading": 0
+    },
+    {
+     "n": 56,
+     "text": "triarcharum omnium [illegible Greek, ~30 letters] quin Noë & Ja-",
+     "heading": 0
+    },
+    {
+     "n": 57,
+     "text": "red eum annorum numero, etiam secundum LXX. In-",
+     "heading": 0
+    },
+    {
+     "n": 58,
+     "text": "terp. fuerunt. Falluntur autem Eusebius [?]",
+     "heading": 0
+    },
+    {
+     "n": 59,
+     "text": "Syncellus) quum rejiciens lectionem illam, quæ tri-",
+     "heading": 0
+    },
+    {
+     "n": 60,
+     "text": "buit Mathusalæ annos 782. post genitum Lamechum,",
+     "heading": 0
+    },
+    {
+     "n": 61,
+     "text": "dicit sic futurum esse, ut numerus annorum vitæ Ma-",
+     "heading": 0
+    },
+    {
+     "n": 62,
+     "text": "thusalæ sit duntaxat 949. Minimè verò, inquam, id",
+     "heading": 0
+    },
+    {
+     "n": 63,
+     "text": "sequitur, quia proculdubiò exemplaria illa tribuebant",
+     "heading": 0
+    },
+    {
+     "n": 64,
+     "text": "ante genitum Lamech annos 187, non verò 167. Ex",
+     "heading": 0
+    },
+    {
+     "n": 65,
+     "text": "his itaque paucis exemplaribus debuerant Eusebius &",
+     "heading": 0
+    },
+    {
+     "n": 66,
+     "text": "Syncellus deprehendere vitium reliquorum codicum,",
+     "heading": 0
+    },
+    {
+     "n": 67,
+     "text": "qui annos duntaxat 167. tribuunt Mathusalæ, potiùs",
+     "heading": 0
+    },
+    {
+     "n": 68,
+     "text": "quàm ut ea exemplaria vitii & erroris redargueret.",
+     "heading": 0
+    },
+    {
+     "n": 69,
+     "text": "Certum est, etiam illa exemplaria tria Græca cum uno",
+     "heading": 0
+    },
+    {
+     "n": 70,
+     "text": "Latino & uno Syro, in quibus (ut novimus) Augusti-",
+     "heading": 0
+    },
+    {
+     "n": 71,
+     "text": "nus dicit inveniri Mathusalam obiisse annis sex ante",
+     "heading": 0
+    },
+    {
+     "n": 72,
+     "text": "Diluvium. Certum, inquam, est ea tribuisse Mathusa-",
+     "heading": 0
+    },
+    {
+     "n": 73,
+     "text": "læ annos 187. ante genitum Lamech, aliter enim ve-",
+     "heading": 0
+    },
+    {
+     "n": 74,
+     "text": "rum non erit Mathusalam obiisse 6. annis autem Dilu-",
+     "heading": 0
+    },
+    {
+     "n": 75,
+     "text": "vium. Acsi illi dicerent 167. anni, manifestum est ex",
+     "heading": 0
+    },
+    {
+     "n": 76,
+     "text": "tabula, obiisse eum annis sex ante Diluvium, obiierit",
+     "heading": 0
+    },
+    {
+     "n": 77,
+     "text": "nempe anno mundi 2256 [?]. Diluvium autem contigerit",
+     "heading": 0
+    },
+    {
+     "n": 78,
+     "text": "anno mundi 2262 [?]. Denique editiones nonnullæ",
+     "heading": 0
+    },
+    {
+     "n": 79,
+     "text": "Græcæ hodiernæ Translationis LXX. Interp. totidem",
+     "heading": 0
+    },
+    {
+     "n": 80,
+     "text": "annos Mathusalæ tribuunt, quot Textus Hebræus illi",
+     "heading": 0
+    },
+    {
+     "n": 81,
+     "text": "tribuit, nempe 187. ante genitum Lamech, 782. verò",
+     "heading": 0
+    },
+    {
+     "n": 82,
+     "text": "post eum genitum. Sic enim habet (Genesios v. 25.)",
+     "heading": 0
+    },
+    {
+     "n": 83,
+     "text": "editio Basileensis apud Hervagium anno Christi 1545.",
+     "heading": 0
+    },
+    {
+     "n": 84,
+     "text": "& illa quæ est Wecheli anno Christi 1597. quæ poste-",
+     "heading": 0
+    },
+    {
+     "n": 85,
+     "text": "rior editio nequidem hic annorum variam ullam lectio-",
+     "heading": 0
+    },
+    {
+     "n": 86,
+     "text": "nem, quasi omnes codices & editiones hic consenti-",
+     "heading": 0
+    },
+    {
+     "n": 87,
+     "text": "rent. Cum tamen editio Bibliorum Regia Antuerpien-",
+     "heading": 0
+    },
+    {
+     "n": 88,
+     "text": "sis Plantini sequatur item illam Eusebianam le-",
+     "heading": 0
+    },
+    {
+     "n": 89,
+     "text": "ctionem, in ea tamen mendum est, nam ibi <i>τὰ</i> pro",
+     "heading": 0
+    },
+    {
+     "n": 90,
+     "text": "<i>ἐπὶ</i> scriptum est, quod vitium hæret & in Latina ver-",
+     "heading": 0
+    },
+    {
+     "n": 91,
+     "text": "sione, quæ est illi ex adverso facta ex Græco, unde li-",
+     "heading": 0
+    },
+    {
+     "n": 92,
+     "text": "queret, non esse vitium Typographicum, sed errorem &",
+     "heading": 0
+    },
+    {
+     "n": 93,
+     "text": "hallucinationem illius, qui præerat illi editioni, qui",
+     "heading": 0
+    },
+    {
+     "n": 94,
+     "text": "non animadvertit vitium esse in voce illa <i>τὰ</i> pro <i>ἐπὶ</i>.",
+     "heading": 0
+    },
+    {
+     "n": 95,
+     "text": "Hæc menda sublata est in editione Parisiensi Græco-",
+     "heading": 0
+    },
+    {
+     "n": 96,
+     "text": "latina, <i>τῶν</i> LXX. facta anno Christi 1618.",
+     "heading": 0
+    },
+    {
+     "n": 97,
+     "text": "Ex his omnibus planum est, falsam esse, & adulte-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 98,
+     "text": "rinam illam, quam Eusebius, Hieronymus & Augusti-",
+     "heading": 0
+    },
+    {
+     "n": 99,
+     "text": "nus ajunt fuisse omnium fere tum temporis codicum",
+     "heading": 0
+    },
+    {
+     "n": 100,
+     "text": "Græcorum lectionem, quæ Mathusalæ annos dunta-",
+     "heading": 0
+    },
+    {
+     "n": 101,
+     "text": "xat 167. tribuit ante natum Lamechum. Verum con-",
+     "heading": 0
+    },
+    {
+     "n": 102,
+     "text": "tra & genuinam esse illam, quam secuti est Africa-",
+     "heading": 0
+    },
+    {
+     "n": 103,
+     "text": "nus, quamque habuerunt pauca quædam exemplaria,",
+     "heading": 0
+    },
+    {
+     "n": 104,
+     "text": "quorum & Augustinus & Eusebius & Syncellus me-",
+     "heading": 0
+    },
+    {
+     "n": 105,
+     "text": "minerunt, quæque confirmatur hodiernis quibusdam",
+     "heading": 0
+    },
+    {
+     "n": 106,
+     "text": "Græcæ Bibliorum <i>τῶν</i> LXX. Translationis editio- ni-",
+     "heading": 0
+    },
+    {
+     "n": 107,
+     "text": "bus. Quis enim putet LXX. Interp. tam imprudentes",
+     "heading": 0
+    },
+    {
+     "n": 108,
+     "text": "fuisse, ne stupidos dicam, ut sic rationes & calculum",
+     "heading": 0
+    },
+    {
+     "n": 109,
+     "text": "suum instituerint, ut ex eo inveniatur Mathusala ali-",
+     "heading": 0
+    },
+    {
+     "n": 110,
+     "text": "quot annos vixisse post Diluvium, nec fuisse tamen in",
+     "heading": 0
+    },
+    {
+     "n": 111,
+     "text": "arca cum Noacho receptum: & Eusebius quidem hic,",
+     "heading": 0
+    },
+    {
+     "n": 112,
+     "text": "tanquam in pice mus hæret, & Syncellus quidlibet ma-",
+     "heading": 0
+    },
+    {
+     "n": 113,
+     "text": "vult <i>τεχνάσματα</i>, quàm ut codicum suorum Græco-",
+     "heading": 0
+    },
+    {
+     "n": 114,
+     "text": "rum vitium & errorem hic agnoscat, aut cottigere & emen-",
+     "heading": 0
+    },
+    {
+     "n": 115,
+     "text": "[illegible, ~40 letters]",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "notes": "Greek lines in both columns are too small and blurred to read letter by letter; they are marked as illegible with approximate letter counts. Doubtful readings marked [?]: \"Falti\", the final word of the left column, and \"Falluntur autem Eusebius\" at the foot of the right column, which runs on beyond this part. Printing error kept as printed: \"ἐπ'\" for \"ἐπὶ\" and the year \"185\" in the Greek note. The first paragraph of the page continues from the previous page. Printed text is cut off at the left and the page foot is partly blanked. The line at the bottom left, running across the gutter, is too faint to read and is marked illegible. Doubtful numerals in the chronology (2256, 2262) are marked [?]. Greek words are copied as far as they can be seen; the accents on the first Greek word in each phrase are uncertain."
   },
   {
    "n": 17,
@@ -251472,33 +252056,1569 @@
   },
   {
    "n": 498,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "444",
+   "running_head": "JOHANNIS PRISII[?]",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 498 was not transcribed: invalid XML: no element found: line 23, column 7"
+     "type": "catchword_in_word",
+     "text": "catchword taken out of the broken word: tenerius -> tene-"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "discutit. Porrò Musicam in mœrore adhiberi ioliram",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "docent aliquot exempla sacra, ut Saulis 2. Sam. 16. 14.",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "& aliorum. Nihilominus in contraria sententia sunt",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "plerique expositores, qui memoratum locum enarrant",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "hoc modo, ut vestea in frigore intempestive & cum in-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "commodo valetudinis detrahuntur, & quemadmodum",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "aceto nitrum asperius reddirur, sic mœstua animus car-",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "mine sive Musica exacerbatur. Pro hac sententia facit",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "primum verbum מערה quod in communi Chaldaici",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "sermonis usu significat removere; deinde quod apud",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "Sirachi F. Musica in luctu intempestiva narratio. Cui",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "assensum præbet Autor gravis Plutarchus, scribens Mu-",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "sicam luctui non convenire, Sympos. 7. quæst. 7. hia",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "verbis, <i>Mihi quidem, inquit, aliquoi[?] charus Euripides</i>",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "<i>suam legem neutiquam persuasit, Musicam ad luctum</i>",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "<i>& tristitiam transferendam statuens. Ibi enim medi-</i>",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "<i>ci loco assidere debet sobria & industria oratio. Huius-</i>",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "<i>modi vero Baccho admisere voluptates, & ludum jo-</i>",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "<i>cumque deputare convenit.</i>",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "<i>LI.</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 21,
+     "text": "Aperit aquas initium co-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 22,
+     "text": "ntentionis.",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "מוֹסִיף מַיִם רֵאשִׁית מָדוֹן[?], i. <i>Aperit aquas initium contentionis: h. e. qui initium facit. (vel sic, Aquas aperit,</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 24,
+     "text": "<i>qui litem incipit. In litium avidos, significat au-</i>",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "<i>tem ex parvis initiis magnas sæpe oriri contentiones)</i>",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "<i>sensus est, Qui primus occasionem dat litigandi, similis</i>",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "<i>est ei, qui aquam in agrum aliquem rupto aggere intro-</i>",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "<i>mittit. Quapropter quia ex parvis initiis adeo excrescit</i>",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "<i>sæpe lis, ut ea difficulter possit sedari possit, vel po-</i>",
+     "heading": 0
+    },
+    {
+     "n": 30,
+     "text": "<i>tius nullo modo sedari possit.</i>",
+     "heading": 0
+    },
+    {
+     "n": 31,
+     "text": "<i>LII.</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 32,
+     "text": "Ventum abscondit.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 33,
+     "text": "צוֹפֵן רוּחַ[?], <i>Occultat ventum; de eo qui occultat quod</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 34,
+     "text": "<i>occultari suâ naturâ non potest. Nam ventus, cùm sit</i>",
+     "heading": 0
+    },
+    {
+     "n": 35,
+     "text": "<i>levis ac inflabilis, modóque huc, modò illuc diffluat,</i>",
+     "heading": 0
+    },
+    {
+     "n": 36,
+     "text": "<i>fieri nequit, ut aliquo in loco abscondatur. Salomo usur-</i>",
+     "heading": 0
+    },
+    {
+     "n": 37,
+     "text": "<i>pat de rixosa muliere. Prov. 27.16. Qui abscondit eam,</i>",
+     "heading": 0
+    },
+    {
+     "n": 38,
+     "text": "<i>abscondit ventum, & unguentum in dextera ejus clamabit.</i>",
+     "heading": 0
+    },
+    {
+     "n": 39,
+     "text": "<i>Nam ut ventus murmure, & unguentum odore; ita</i>",
+     "heading": 0
+    },
+    {
+     "n": 40,
+     "text": "<i>mulier clamore se prodit ac parefacit, ubicunque fuerit.</i>",
+     "heading": 0
+    },
+    {
+     "n": 41,
+     "text": "<i>LIII.</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 42,
+     "text": "Ventum possidet.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 43,
+     "text": "יִנְחַל רוּחַ[?], <i>Possidebit ventum, h. e. Nihil omninò.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 44,
+     "text": "<i>Prov. 11.29. Qui conturbat domum suam, possidebit</i>",
+     "heading": 0
+    },
+    {
+     "n": 45,
+     "text": "<i>ventum. Nam decocto patrimonio, bonisque omnibus</i>",
+     "heading": 0
+    },
+    {
+     "n": 46,
+     "text": "<i>dilapidatis, quid aliud restat misero nepoti nisi ut vento</i>",
+     "heading": 0
+    },
+    {
+     "n": 47,
+     "text": "<i>se suosque pascat? Ac eo pasci, alive[?], nec ipse, nec alius</i>",
+     "heading": 0
+    },
+    {
+     "n": 48,
+     "text": "<i>quispiam poterit. Indicatur ergo summa egestas, rerum-</i>",
+     "heading": 0
+    },
+    {
+     "n": 49,
+     "text": "<i>que omnium penuria, præcipuè cùm ea desunt sine qui-</i>",
+     "heading": 0
+    },
+    {
+     "n": 50,
+     "text": "<i>bus ægrè, aut potiùs nullo modo vivitur.</i>",
+     "heading": 0
+    },
+    {
+     "n": 51,
+     "text": "<i>LIV.</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 52,
+     "text": "In ventum laborat.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 53,
+     "text": "יָגֵעַ לְרוּחַ[?], <i>i. Laborat in ventum: pro in vanum,</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 54,
+     "text": "seu frustrà. Quidam referunt, laborat vento. Cohel.",
+     "heading": 0
+    },
+    {
+     "n": 55,
+     "text": "c. 1 5. Ecquid emolumenti est ei, qui laborat in vento?",
+     "heading": 0
+    },
+    {
+     "n": 56,
+     "text": "Graeca translatio, μοχθεῖ εἰς ἄνεμον[?]. Chaldaica, Labo-",
+     "heading": 0
+    },
+    {
+     "n": 57,
+     "text": "rat ad percipiendum ventum, i. rem nihili.",
+     "heading": 0
+    },
+    {
+     "n": 58,
+     "text": "LV.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 59,
+     "text": "Manus innocentia lavare.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 60,
+     "text": "Qui operam dat, ut castis integrisque moribus, & à",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 61,
+     "text": "peccati labe purus sit, hunc Ebraei dicunt manus ablue-",
+     "heading": 0
+    },
+    {
+     "n": 62,
+     "text": "rinnocentia. Psalm. 73. 13. Certè frustrà expurgavi",
+     "heading": 0
+    },
+    {
+     "n": 63,
+     "text": "cor meum, & lavi innocentia manus meas. Graece, <i>νιπτόμην ἐν ἀθῴοις</i>",
+     "heading": 0
+    },
+    {
+     "n": 64,
+     "text": "<i>τὰς χεῖράς μου, ἤτοι ἐν μέσοις ἀθῴοις[?]</i>, id est, inter innoxios.",
+     "heading": 0
+    },
+    {
+     "n": 65,
+     "text": "Suidas annotat adagium esse, quod in voce ἀθῷος expli-",
+     "heading": 0
+    },
+    {
+     "n": 66,
+     "text": "cat his verbis, <i>ναῦ ἐν ἀθῴοις[?]</i>,",
+     "heading": 0
+    },
+    {
+     "n": 67,
+     "text": "h.e. Lavi manus meas inter innocentes. Proverbium,",
+     "heading": 0
+    },
+    {
+     "n": 68,
+     "text": "pro innocentia affectui[?], nec factorum sui factus. Manus",
+     "heading": 0
+    },
+    {
+     "n": 69,
+     "text": "lavabat forensi consuetudine judex aut senator, qui cae-",
+     "heading": 0
+    },
+    {
+     "n": 70,
+     "text": "dis culpam a se removebant cum testificatione inno-",
+     "heading": 0
+    },
+    {
+     "n": 71,
+     "text": "centiae suae. Deut. 21. 6. Matth. 27. 24. Manus quoque",
+     "heading": 0
+    },
+    {
+     "n": 72,
+     "text": "lavabant sacerdotes factuti sacra. Quo respiciens Pro-",
+     "heading": 0
+    },
+    {
+     "n": 73,
+     "text": "pheta David Psal. 26. 6. inquit, <i>Lavabo manus meas in in-</i>",
+     "heading": 0
+    },
+    {
+     "n": 74,
+     "text": "<i>nocentia, & altare tuum, Domine, circumdabo.</i> Atque",
+     "heading": 0
+    },
+    {
+     "n": 75,
+     "text": "hinc puritas manuum, Psal. 18. 21, 25. i. morum innocentia.",
+     "heading": 0
+    },
+    {
+     "n": 76,
+     "text": "LVI.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 77,
+     "text": "<i>Qui malum quaerit, id ei eveniet.</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 78,
+     "text": "Prov. 11. 27. דורש רעה תבואנו <i>Qui quaerit malum,</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 79,
+     "text": "<i>id veniet ipsi.</i> Malum quaerit, qui temerè & incon-",
+     "heading": 0
+    },
+    {
+     "n": 80,
+     "text": "sideratè periculis objicit; quod Graeco verbo dicitur",
+     "heading": 0
+    },
+    {
+     "n": 81,
+     "text": "φιλοκινδυνεῖ[?]. Idem cum illo, <i>Qui amat periculum, in-</i>",
+     "heading": 0
+    },
+    {
+     "n": 82,
+     "text": "<i>cidet in illud.</i>",
+     "heading": 0
+    },
+    {
+     "n": 83,
+     "text": "LVII.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 84,
+     "text": "<i>Ligna ad ignem.</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 85,
+     "text": "עצים לאש <i>Ligna ad ignem.</i> In jurgiosos & susur-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 86,
+     "text": "rones. Sic ait, <i>Absque ligno exstinguitur ignis: absque</i>",
+     "heading": 0
+    },
+    {
+     "n": 87,
+     "text": "<i>susurrone cessat contentio.</i> Planum est.",
+     "heading": 0
+    },
+    {
+     "n": 88,
+     "text": "LVIII.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 89,
+     "text": "<i>Carbo ad prunas.</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 90,
+     "text": "פחם לגחלים <i>Carbo ad prunas.</i> Proverb. 26. 20.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 91,
+     "text": "<i>Carbo ad prunas, & ligna ad ignem, & vir contentio-</i>",
+     "heading": 0
+    },
+    {
+     "n": 92,
+     "text": "<i>sus ad suscendendam litem.</i> Vult dicere, uti prunas car-",
+     "heading": 0
+    },
+    {
+     "n": 93,
+     "text": "bo, & ignem ligna, sic homo jurgiosus litem accen-",
+     "heading": 0
+    },
+    {
+     "n": 94,
+     "text": "dit.",
+     "heading": 0
+    },
+    {
+     "n": 95,
+     "text": "LIX.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 96,
+     "text": "<i>Domus aranei.</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 97,
+     "text": "בית עכביש <i>Domus aranei.</i> In Proverbio est de re",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 98,
+     "text": "imbecilla & fragili. Sumptum à telis aranearum (ut",
+     "heading": 0
+    },
+    {
+     "n": 99,
+     "text": "ferè Latini vocant autore Servio) quibus nihil tene-",
+     "heading": 0
+    }
+   ],
+   "catchword": "rius",
+   "notes": "Running head and some Hebrew vowel points and letters near the lower lines are uncertain and marked [?]. Several Latin words in the Plutarch quotation and the Prov. 27.16 passage are doubtful. The Hebrew line under LI is partly unclear. Greek and Hebrew readings marked [?] are uncertain at this scan resolution. The Proverbs citation 11. 27 is also uncertain."
   },
   {
    "n": 499,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "445",
+   "running_head": "PROVERBIA SACRA.",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 499 was not transcribed: invalid XML: no element found: line 25, column 7"
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: Latinè"
+    },
+    {
+     "type": "doubtful",
+     "text": "\"...\" in the text: a passage was skipped or a remark written as print"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "rius, nihil fragilius. Græcè ἀράχνη aut ἰσὸς ἀράχνη, aut simpliciter ἀράχνη ut",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "Latinè Aranea, pro aranei vestè apud Ovidium. Job. 8. 14. Impii fiducia do-",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "mus est aranei. Cui domui si quis innitatur, non stabit,",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "sicut apprehendet, non consistet. Hos. 2. 6. in vulgata",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "JOH. I",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "PROVERBIA",
+     "heading": 1,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "CLASSIS",
+     "heading": 1
+    },
+    {
+     "n": 8,
+     "text": "LIBER",
+     "heading": 1
+    },
+    {
+     "n": 9,
+     "text": "Ubi cadaver, ibi aquila.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "Οὗ τὸ πτῶμα, ἐκεῖ συναχθήσονται οἱ ἀετοί [?]. <i>Ubi cadaver, illuc congregabuntur aquila.</i> Exstat Matth. 24. 28. & Luc. 17. 37.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "nisi quòd σῶμα in Luca quomodo legisse olim videtur interpres vetus, etiam a-",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "pud Matthæum. Nam vertit, <i>Ubicunque fuerit corpus,</i>",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "<i>illuc congregabuntur aquila:</i> corpus inquam; non ca-",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "daver. Meno proverbii. Ubi Christus, illuc aggrega-",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "buntur pii. Sumptum à natura aquilæ, quæ perniciissimè",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "advolat eò ubi cadavera futura sunt, quod illi com-",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "mune cum vulture: unde apud Senecam Philosophum",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "Epist. 1. l. 15. <i>Vultur est, cadaver exspectat:</i> Prover-",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "bium in heredipetas, eósque qui defunctorum bonis in-",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "hiant. Tales enim Vultures & Aquilæ vocantur. Ori-",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "gines Hom. 7. in Leviticum, <i>Ego puto & illos ho-</i>",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "<i>mines qui alienis imminent morbis, & arte quadam</i>",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "<i>& fraude testamenta subjiciunt.</i> Hujusmodi enim ho-",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "mines Vultures & Aquila merito appellantur, velut",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "mortuorum cadaveribus inhiantes. Porrò aquilam ca-",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "daveribus vesci testis idem in eodem loco, ita scribens,",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "<i>Non manducabitis hæc, quia immunda sunt, aquilam &</i>",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "<i>vulturem, & his similia: hæc enim avibus semper mor-</i>",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "<i>tuorum corporum mimicus est, & ex mortuis cadaveribus</i>",
+     "heading": 0
+    },
+    {
+     "n": 30,
+     "text": "<i>vivunt.</i> Addit Hieron. eâ sagacitate esse, ut cadavera etiam",
+     "heading": 0
+    },
+    {
+     "n": 31,
+     "text": "trans mare odorentur. <i>Aquila & Vultures, inquit,</i>",
+     "heading": 0
+    },
+    {
+     "n": 32,
+     "text": "<i>etiam trans mare discunt sentire cadavera, & ad eam</i>",
+     "heading": 0
+    },
+    {
+     "n": 33,
+     "text": "<i>hujusmodi congregari.</i> Cæterùm Aquilæ genus esse ju-",
+     "heading": 0
+    },
+    {
+     "n": 34,
+     "text": "dico quo Arabes eodem cum Aquila nomine <i>pesir</i> ap-",
+     "heading": 0
+    },
+    {
+     "n": 35,
+     "text": "pellant: de quo Joh. Leo in descriptione Africæ. <i>Ne-</i>",
+     "heading": 0
+    },
+    {
+     "n": 36,
+     "text": "<i>sir maxima Africæ volucrum, inter volandum adeò</i>",
+     "heading": 0
+    },
+    {
+     "n": 37,
+     "text": "<i>excelsè in æremsè attollit, ne conspici nequeat, & si quod</i>",
+     "heading": 0
+    },
+    {
+     "n": 38,
+     "text": "<i>animal mortuum videat, subito ad se demittit. Itali vul-</i>",
+     "heading": 0
+    },
+    {
+     "n": 39,
+     "text": "<i>turi appellatione nuncupandum censent, cujus tamen</i>",
+     "heading": 0
+    },
+    {
+     "n": 40,
+     "text": "<i>diversum sensu. Habitant in altissimis rupibus,</i>",
+     "heading": 0
+    },
+    {
+     "n": 41,
+     "text": "<i>& summae arbus in cultorum montium, præcipuè in Atl-</i>",
+     "heading": 0
+    },
+    {
+     "n": 42,
+     "text": "<i>ante.</i> De vulturibus Plinius & Elianus ita dicunt eos",
+     "heading": 0
+    },
+    {
+     "n": 43,
+     "text": "præsagio quodam naturali, biduò aut triduò convolare,",
+     "heading": 0
+    },
+    {
+     "n": 44,
+     "text": "ubi cadavera sunt futura: & est genus aquilæ; quam",
+     "heading": 0
+    },
+    {
+     "n": 45,
+     "text": "γυψαετὸν vocant, q. <i>vulturinam aquilam</i> dicas. Hanc",
+     "heading": 0
+    },
+    {
+     "n": 46,
+     "text": "solam ex aquilis ferunt cadaverum pabulo assuetam,",
+     "heading": 0
+    },
+    {
+     "n": 47,
+     "text": "maria; b. e. tam fragilis, quàm est atenea. Quod",
+     "heading": 0
+    },
+    {
+     "n": 48,
+     "text": "Ebræus dicit יהוה שכבים redigetur in",
+     "heading": 0
+    },
+    {
+     "n": 49,
+     "text": "scobem.",
+     "heading": 0
+    },
+    {
+     "n": 50,
+     "text": "...RUSII",
+     "heading": 1,
+     "para": true
+    },
+    {
+     "n": 51,
+     "text": "...BIORUM",
+     "heading": 1,
+     "para": true
+    },
+    {
+     "n": 52,
+     "text": "...S PRIMÆ:",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 53,
+     "text": "...R III.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 54,
+     "text": "Aristotelis testimonio usi, qui scribit eam examinata",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 55,
+     "text": "fetre corpora. Sed viderint qui hoc tradunt. Noaex Sa-",
+     "heading": 0
+    },
+    {
+     "n": 56,
+     "text": "lomone etiam colligimus aquilam cadaveribus pasci",
+     "heading": 0
+    },
+    {
+     "n": 57,
+     "text": "solitam. Verba ejus, ex quibus hoc, quod dixi colligi-",
+     "heading": 0
+    },
+    {
+     "n": 58,
+     "text": "tur, habentur Prov. 30. 17. Oculum qui patrem irridet,",
+     "heading": 0
+    },
+    {
+     "n": 59,
+     "text": "aut matris rugas spernit, effodient corvi torrentis,",
+     "heading": 0
+    },
+    {
+     "n": 60,
+     "text": "& comedent filii aquila. Quibus ambagibus verborum",
+     "heading": 0
+    },
+    {
+     "n": 61,
+     "text": "innuit eum qui parentes irridet tandem esca futurum",
+     "heading": 0
+    },
+    {
+     "n": 62,
+     "text": "corvis & aquilis. Pro clausula addam locum Jobi, ex",
+     "heading": 0
+    },
+    {
+     "n": 63,
+     "text": "quo proverbium, quod de agitur, sumptum nonnullis vi-",
+     "heading": 0
+    },
+    {
+     "n": 64,
+     "text": "detur. Locus iste est Job. 39. 30, ubi occisi, ibi ipse est;",
+     "heading": 0
+    },
+    {
+     "n": 65,
+     "text": "aquila videlicet. Non de aquila ibi sermo. Ergo ex il-",
+     "heading": 0
+    },
+    {
+     "n": 66,
+     "text": "lo loco, Ebraicè dices,",
+     "heading": 0
+    },
+    {
+     "n": 67,
+     "text": "באשר חללים שם הנשר",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 68,
+     "text": "באשר פגרים הנשרים",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 69,
+     "text": "<i>Ubi saucii, (bello cæsi) ibi Aquila. Nisi malis, Ubi</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 70,
+     "text": "<i>cadavera ibi aquilæ.</i>",
+     "heading": 0
+    },
+    {
+     "n": 71,
+     "text": "II.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 72,
+     "text": "<i>Ne date sanctum canibus.</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 73,
+     "text": "Proverbium hoc exstat Matth. 7. 6. μὴ δῶτε τὸ ἅγιον",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 74,
+     "text": "τοῖς κυσὶν, Ne date sanctum canibus. Admonet non es-",
+     "heading": 0
+    },
+    {
+     "n": 75,
+     "text": "se doctrinam cœlestem proponendam iis qui eam con-",
+     "heading": 0
+    },
+    {
+     "n": 76,
+     "text": "temnunt, ac pro nihilo ducunt. Neque enim assentiot",
+     "heading": 0
+    },
+    {
+     "n": 77,
+     "text": "Theophylacto, qui canes interpretatur ἀπίστους, infideles:",
+     "heading": 0
+    },
+    {
+     "n": 78,
+     "text": "potius ita assentior, qui hoc loco intelligunt significari",
+     "heading": 0
+    },
+    {
+     "n": 79,
+     "text": "homines profanos ac impuros, qui veritatis doctrinam",
+     "heading": 0
+    },
+    {
+     "n": 80,
+     "text": "non solùm non recipiunt, sed etiam irrident ac despi-",
+     "heading": 0
+    },
+    {
+     "n": 81,
+     "text": "cari habent, palámque in ejus præcones debacchantur,",
+     "heading": 0
+    },
+    {
+     "n": 82,
+     "text": "impiòque Dei contemptu imbuti eos convicíis lace-",
+     "heading": 0
+    },
+    {
+     "n": 83,
+     "text": "rant aut occidunt, ut non homines, sed canes esse vi-",
+     "heading": 0
+    },
+    {
+     "n": 84,
+     "text": "deantur rabie percitos.",
+     "heading": 0
+    },
+    {
+     "n": 85,
+     "text": "III.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 86,
+     "text": "<i>Ne projicite margaritas coram porcis.</i>",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 87,
+     "text": "In eodem loco μὴ βάλητε τὰ μαργαρίτας ἔμπροσθεν τῶν χοίρων, Ne projicite margaritas coram porcis. [Margarites, vel margarita, aut, si placet,",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 88,
+     "text": "margaritarum,",
+     "heading": 0
+    }
+   ],
+   "catchword": "Latinè",
+   "signature": "Hhh 3",
+   "notes": "Small italic passages within the column are set as text, not as marginal notes. Several Greek and Latin words in the top block and the first paragraph are uncertain and marked [?]. The Greek opening line of the first paragraph is only partly legible. Scan cut off at the left edge; the left column and the top of the page are missing, so the title lines are fragments. The page number and running head are not visible. \"Noaex\" is doubtful as printed. The Greek in the Matthew line and the second Greek line are read with some uncertainty and may be incomplete. The Hebrew is copied as printed. The catchword \"Latinè\" and the signature \"Hhh 3\" are at the foot."
   },
   {
    "n": 500,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "446",
+   "running_head": "JOHANN / ISDRUSII",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 500 was not transcribed: invalid XML: no element found: line 19, column 7"
+     "n": 1,
+     "text": "Latinè dicitur unio, quæ Cleopatræ olim æstimata",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "2 poono.coronatorum.[?] Significat mysteria religionis",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "non esse credenda hominibus obstinatæ impuritatis,",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "à quibus periculum ne vel ea derideant, vel conversi nos",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "invadant & occidant, aut conviciis lacerent. Nam por-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "ci non solum non æstimant margaritas, quas homines",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "in tanto pretio habent, sed etiam pedibus eas proterunt",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "& conculcant, cœnóque ac simo immergunt. Tale-",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "s sunt imprimis, qui verbo Dei utuntur pro toboranda",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "impietate sua, ut Epicurei, & similes. Ambrosius de",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "iis exponit, qui Sacramenta credunt indignis: & exstat",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "glossa pro utroque sensu à Nicolao, quæ sic habet. <i>Non</i>",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "<i>sunt Sacramenta ministranda, vel secreta fidei reve-</i>",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "<i>landa infidelibus obstinatis, quia ex prædictis sequitur</i>",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "<i>contemptus Sacramentorum Ecclesiæ, & derisio fidei</i>",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "<i>Catholicæ, & occisio manifestorum;</i> & mox, <i>Divina Sa-</i>",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "<i>cramenta vel fidei secreta dicuntur hic Margaritæ,</i>",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "<i>propter earum pretiositatem, & peccatores dicuntur</i>",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "<i>Porci propter eorum immunditiem.</i> De arcanis fidei",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "usus est eleganter Romanus martyr apud Prudentium",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "⁊ῳᾶ̈ν hymno 10.",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "<i>Dixisse pauca satis de mysticis,</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 23,
+     "text": "<i>Nostra salutis, deque processu spei.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 24,
+     "text": "<i>Jam jam silebo: Margaritas spargere</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 25,
+     "text": "<i>Christi vetamur inter immundas sues,</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 26,
+     "text": "<i>Lutulenta sanctum ne terant animalia.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 27,
+     "text": "Poterimus etiam usurpare, quoties significabimus",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 28,
+     "text": "de Virtute aut sapientia non esse disputandum apud homines",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "desperatæ malitiæ atque impœnitentiæ.",
+     "heading": 0
+    },
+    {
+     "n": 30,
+     "text": "IV.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 31,
+     "text": "Aerem verberat.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 32,
+     "text": "Aërem ferit, cujus labor incassus & irritus est; aut",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 33,
+     "text": "qui non assequitur, quod assequi studet. Proprie pugiles,",
+     "heading": 0
+    },
+    {
+     "n": 34,
+     "text": "cum adversarium feriunt irritis ictibus, dicuntur <i>aerem</i>",
+     "heading": 0
+    },
+    {
+     "n": 35,
+     "text": "<i>verberare</i>. 1.Cor. 9.26, <i>οὕτω πυκτεύω, ὡς οὐκ ἀέρα</i>",
+     "heading": 0
+    },
+    {
+     "n": 36,
+     "text": "<i>δέρων. Sic pugilem ago, ut aërem non cædens.</i> Mens Apostoli;",
+     "heading": 0
+    },
+    {
+     "n": 37,
+     "text": "si laboramus in Evangelio multa perfero, non in cassum",
+     "heading": 0
+    },
+    {
+     "n": 38,
+     "text": "ea perfero: credibo enim fore ut Evangelii fiam partic-",
+     "heading": 0
+    },
+    {
+     "n": 39,
+     "text": "ipeps, h. e. ut assequar immortalem coronam, quam E-",
+     "heading": 0
+    },
+    {
+     "n": 40,
+     "text": "vangelium omnibus fideliter certantibus promittit. D.",
+     "heading": 0
+    },
+    {
+     "n": 41,
+     "text": "Chrysostomus quoddam in loco post admonitionem",
+     "heading": 0
+    },
+    {
+     "n": 42,
+     "text": "unam atque alteram, hæreticum hominem, qui apertus",
+     "heading": 0
+    },
+    {
+     "n": 43,
+     "text": "veritatis hostis sit, relinquendum esse præcipiens, subjungit, [illegible",
+     "heading": 0
+    },
+    {
+     "n": 44,
+     "text": "Greek, ~6 words]; <i>quid frustrà laborat? quid aërem verberas?</i> Prompsit",
+     "heading": 0
+    },
+    {
+     "n": 45,
+     "text": "haud dubiè ex allegato supra loco Apostoli. Hodie",
+     "heading": 0
+    },
+    {
+     "n": 46,
+     "text": "non pauci reperiuntur, qui se ipsis, ut exerceantur, ad-",
+     "heading": 0
+    },
+    {
+     "n": 47,
+     "text": "versus aërem pugnie, brachiis, armisque certant, vel",
+     "heading": 0
+    },
+    {
+     "n": 48,
+     "text": "quando adversarius abest, vel quando à nemine videri",
+     "heading": 0
+    },
+    {
+     "n": 49,
+     "text": "amant.",
+     "heading": 0
+    },
+    {
+     "n": 50,
+     "text": "V.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 51,
+     "text": "Frustrà currit.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 52,
+     "text": "Cognationem habet cum superiore <i>οὐκ εἰς κενὸν</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 53,
+     "text": "<i>τρέχω</i>[?] <i>in vanum currit;</i> de eo, qui aliquid agit inutiliter &",
+     "heading": 0
+    },
+    {
+     "n": 54,
+     "text": "nullo cum fructu. Sumptum ab iis, qui in stadio currunt",
+     "heading": 0
+    },
+    {
+     "n": 55,
+     "text": "absque praemio. Nam tales videntur operam & oleum",
+     "heading": 0
+    },
+    {
+     "n": 56,
+     "text": "perdere,ut est in proverbio. Reperitur Gal. 2.2. Ne",
+     "heading": 0
+    },
+    {
+     "n": 57,
+     "text": "quo modo frustra currerem,aut cucurrissem. Huc facit",
+     "heading": 0
+    },
+    {
+     "n": 58,
+     "text": "vetus Graecus.",
+     "heading": 0
+    },
+    {
+     "n": 59,
+     "text": "'Ανὴρ ἄζυ[?] εἰς κενὸν μοχθεῖ τρίχων[?].",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 60,
+     "text": "VI.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 61,
+     "text": "Messis multa, operarii pauci.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 62,
+     "text": "<i>Messis multa,& operarii pauci.</i> Legitur Matth. p. 37. ὁ μὲν θερισμὸς πο⁠λὺς ὁ δὲ ἐργάται ὀλίγοι.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 63,
+     "text": "Syriace הקציר רב והפועלים מעטים [?] <i>est autem sensus,multos ea maturitate esse,ut possint re-</i>",
+     "heading": 0
+    },
+    {
+     "n": 64,
+     "text": "<i>cipere Evangelium,sed paucos esse,qui illud populum</i>",
+     "heading": 0
+    },
+    {
+     "n": 65,
+     "text": "<i>doceant.</i> Nam operarios vocant ministros ac praeco-",
+     "heading": 0
+    },
+    {
+     "n": 66,
+     "text": "nes verbi,ut dignum est operarius alimento suo. Glossa",
+     "heading": 0
+    },
+    {
+     "n": 67,
+     "text": "Nicolai, operarii, doctores & praedicatores verbi. Sic",
+     "heading": 0
+    },
+    {
+     "n": 68,
+     "text": "etiam glossa interlinearis. Res caret omni contro-",
+     "heading": 0
+    },
+    {
+     "n": 69,
+     "text": "versia.",
+     "heading": 0
+    },
+    {
+     "n": 70,
+     "text": "VII.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 71,
+     "text": "Sus lota ad volutabrum caeni.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 72,
+     "text": "Adagium esse docet Apostolus Petrus,2. Per.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 73,
+     "text": "2.22. Idem utitur de iis, qui ex vitiorum faeculentis elapsi",
+     "heading": 0
+    },
+    {
+     "n": 74,
+     "text": "rursus iisdem implicantur, nec perseverant in via vi-",
+     "heading": 0
+    },
+    {
+     "n": 75,
+     "text": "rtutis, aut in sancta doctrina ipsis traditâ. Graecè",
+     "heading": 0
+    },
+    {
+     "n": 76,
+     "text": "effertur hoc modo, ὡς ὗς λουσαμένη εἰς κυλισμὸν βορβόρου. deest",
+     "heading": 0
+    },
+    {
+     "n": 77,
+     "text": "tamen ἐπιστροφὴν, quod repetendum ex praecedentibus,",
+     "heading": 0
+    },
+    {
+     "n": 78,
+     "text": "<i>Canis reversus ad vomitum,& sus lota in volutabrum</i>",
+     "heading": 0
+    },
+    {
+     "n": 79,
+     "text": "<i>caeni,sub.reversa.</i> Vetus edit. legit, <i>Sus lota in voluta-</i>",
+     "heading": 0
+    },
+    {
+     "n": 80,
+     "text": "<i>bro luti:</i> corruptè ut opinor, cum scripsisse interpres",
+     "heading": 0
+    },
+    {
+     "n": 81,
+     "text": "potius videatur,<i>in volutabrum.</i> [<i>In volutabro: forte ut</i>",
+     "heading": 0
+    },
+    {
+     "n": 82,
+     "text": "<i>alibi,in carne una,pro in carnem unam.</i> Sic sequitur",
+     "heading": 0
+    },
+    {
+     "n": 83,
+     "text": "interpres vetus.] Ut ut sit,vulgatam lectionem enarrat",
+     "heading": 0
+    },
+    {
+     "n": 84,
+     "text": "glossa, quam ordinariam vocant, per haec verba, <i>Sus</i>",
+     "heading": 0
+    },
+    {
+     "n": 85,
+     "text": "<i>dum in luto lavatur</i> (Heraclius Ephesius scribit <i>sus</i>",
+     "heading": 0
+    },
+    {
+     "n": 86,
+     "text": "<i>cum lavaris,ut cor talet avere pulvere & cineri</i>) <i>foedatur</i>",
+     "heading": 0
+    },
+    {
+     "n": 87,
+     "text": "<i>reddit ur.</i> Sic qui peccatum plangit,nec tamen desi-",
+     "heading": 0
+    },
+    {
+     "n": 88,
+     "text": "stit,poena gravior se subjicit: quia & ipsam quam",
+     "heading": 0
+    },
+    {
+     "n": 89,
+     "text": "fugiendo impetrare potuit venia m contemp tis, & quasi inlu-",
+     "heading": 0
+    },
+    {
+     "n": 90,
+     "text": "sa aqua se ipsum volvit. Nam dum flentibus suis",
+     "heading": 0
+    },
+    {
+     "n": 91,
+     "text": "vitae mundiss im subtrahit, ante Dei oculos foedidas etiam",
+     "heading": 0
+    },
+    {
+     "n": 92,
+     "text": "lacrymas facit. Haec ibi. Porrò autem caeni aut luti",
+     "heading": 0
+    },
+    {
+     "n": 93,
+     "text": "appellatione venit actae turpitudo vitae. Atque hinc",
+     "heading": 0
+    },
+    {
+     "n": 94,
+     "text": "facta est proverbio, quod apud Tertullianum, <i>de caelo in</i>",
+     "heading": 0
+    },
+    {
+     "n": 95,
+     "text": "<i>caenum.</i> Cujus sententia, ut si dicas,<i>de coelesti vita</i>",
+     "heading": 0
+    },
+    {
+     "n": 96,
+     "text": "<i>in coelestiam.</i> Huc pertinet illud Ciceronis, <i>Nam nos qui-</i>",
+     "heading": 0
+    },
+    {
+     "n": 97,
+     "text": "<i>dem quid facimus in Verre,quem in luto volutatum tot</i>",
+     "heading": 0
+    },
+    {
+     "n": 98,
+     "text": "<i>sinus corporis vestigio invenimus.</i>",
+     "heading": 0
+    },
+    {
+     "n": 99,
+     "text": "VIII.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 100,
+     "text": "Durum contra stimulos calcitrare.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 101,
+     "text": "<i>Contra stimulum calcitrat,</i>qui cum potente litigat,",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 102,
+     "text": "aut eum provocat,qui lacessitus nocere potest, velut qui",
+     "heading": 0
+    },
+    {
+     "n": 103,
+     "text": "Deo restitit,quod vetamur facere Graeco proverbio πρὸς κέντρα λακτίζειν, i. <i>durum tibi est adversus stimulum.</i> Legitur hoc sensu, Act. 9. v. & 26. 14. σκληρόν σοί ἐστι πρὸς κέντρα λακτίζειν, i. <i>durum tibi est adversus stimulum.</i>",
+     "heading": 0
     }
-   ]
+   ],
+   "notes": "Marginal and running-text readings are uncertain in places: the small line after \"Latinè dicitur unio\" (marked [?]), the Greek of 1 Cor. 9.26 and the Greek in the Chrysostom passage, and the Greek after \"cognationem habet\". The Greek after \"ὡς\" in the Prudentius reference is doubtful. The Greek and Hebrew readings should be checked against the scan. Only the Greek fragment in the Chrysostom passage is marked as illegible. Right-hand column of text only; no page number or catchword is printed on this part. Several readings are uncertain: the Greek and Syriac/Hebrew lines in section VI and the Greek quotations in section VII and VIII, and some words of the Tertullian and Heraclius passages in VII, are read with low confidence and should be checked against the scan. The running head \"ISDRUSII\" is spaced capitals in print and may be read differently."
   },
   {
    "n": 501,
@@ -315491,6 +317611,12 @@
    "model": "subscription/claude-haiku-5-5",
    "number": "562 [?]",
    "running_head": "PROVERBIA SACRA.",
+   "warnings": [
+    {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: solent"
+    }
+   ],
    "lines": [
     {
      "n": 1,
@@ -316084,11 +318210,6 @@
      "n": 115,
      "text": "<i>dochnandos: & inde vel homines, vel bestiolae, quae insidiari</i>",
      "heading": 0
-    },
-    {
-     "n": 116,
-     "text": "<i>solent</i>",
-     "heading": 0
     }
    ],
    "catchword": "folens",
@@ -316097,13 +318218,555 @@
   },
   {
    "n": 624,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "170",
+   "running_head": "JOHANNIS DRUSII PROV. SACRA.",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 624 was not transcribed: invalid XML: not well-formed (invalid token): line 6, column 320"
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text (a heading): INDEX"
+    },
+    {
+     "type": "doubtful",
+     "text": "\"...\" in the text: a passage was skipped or a remark written as print"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "solent natis frugibus, abiguntsćum autem ablata fue-",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "rint istiusmodi genuina, remanent arentia fruticum",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "umbraculaque casulaque, recedente quae non",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "habet ultra quod feruet. Notabo in transcursu men-",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "dum, quod in editione Chaldaica, libris Bonbergacu-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "fia. Nam in iis perspicuè בקשש [?] scripsum: ru emen-",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "da addacter. &c repone בקשש [?] ex comment. R. P. Sa-",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "lomonis, tum etiam ex Lexico Eliae. Scire licet Chal-",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "daeos mutare ט Ebraeorum in ט sic dicunt קוקמפ [?] cucu-",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "mer: unde Cathe apud Medicos. Glossa Arabicae Ca-",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "the, vel Cathe, cucurruo. Legetim Cate vel Cete Ebraeo קישואים [?].",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "128. Pannus menstruatus.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 13,
+     "text": "<i>Iefa.64.4. Ut pannus menstruatus omnes</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 14,
+     "text": "<i>omnes iustitiae nostrae.</i> בגד עדים [?] est pannus san-",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "guine menstruo pelluus: dictus ita, ut conijcio, עדה [?]",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "removebit, ut Graece ῥύξω [?] ἀποκαθάρω [?]. Vocatur etiam",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "ἀποκαθάμενος [?] mulier cui menses profluunt, videlicet a",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "verbo ἀποκαθαίρω [?]. Idem valet עדה onde עדים [?] q.",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "pannus abjectus, aut quem omnes aversantur & à fere-",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "movent. Conjecturam meam juvat etiam Thargum,",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "h.e. interpretatio Chaldaica, מרוח לבוש [?]. Nam",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "verbum è verbo, precul amovendus. In eadem Lingua",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "מדוח [?] est ἀλάμειον [?], quod Ebraice נדה [?] dicitur, i. men-",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "struum sive menses, sed quid sibi vult cum ait, <i>justitia no-</i>",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "<i>ftra ut pannus menstruatus?</i> Sanguis menstruatus",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "detestabilis est iis maxime qui rerum naturalium periti-",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "am habent: Nec injuriâ. Nam experientiâ cognitum",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "evadere interdum putum venenum. Menstrui virus de-",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "scribit lib. 7 cap. 15 Plinius, quem te adire volo. Vide",
+     "heading": 0
+    },
+    {
+     "n": 30,
+     "text": "quae scripsimus in proverbio. <i>Vel tunicam edit.</i> Hoc",
+     "heading": 0
+    },
+    {
+     "n": 31,
+     "text": "igitur vult dicere, Justitiae nostrae Deo abominationi",
+     "heading": 0
+    },
+    {
+     "n": 32,
+     "text": "sunt: Ita dico, detestatur penitus virtutes ooftras, & a-",
+     "heading": 0
+    },
+    {
+     "n": 33,
+     "text": "versus est planè ab iis, non aliter quàm homo ave.sus est",
+     "heading": 0
+    },
+    {
+     "n": 34,
+     "text": "à panno mulierum labe infecto.",
+     "heading": 0
+    },
+    {
+     "n": 35,
+     "text": "129. Pannus pragnantium.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 36,
+     "text": "Quid prohibet alii as interpretationes veterum ad-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 37,
+     "text": "ducere? Igitur Simmnachus עדים [?] vertit Κυνσίων [?]. Idex-",
+     "heading": 0
+    },
+    {
+     "n": 38,
+     "text": "pono ut lignificent <i>pannum quo utuntur mulieres in</i>",
+     "heading": 0
+    },
+    {
+     "n": 39,
+     "text": "<i>partu ad accipiendum foetum.</i> Κυνσίων [?] id est עדין [?] à ver-",
+     "heading": 0
+    },
+    {
+     "n": 40,
+     "text": "bo Aramaeo, עד [?] de quo diximus, quòd inter alia etiam",
+     "heading": 0
+    },
+    {
+     "n": 41,
+     "text": "<i>concipere</i>: Unde עדה [?] <i>mulier gravida & pragnans</i>.",
+     "heading": 0
+    },
+    {
+     "n": 42,
+     "text": "130. Pannus testimonii.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 43,
+     "text": "Caeterum עדים [?] μαρτύριον [?] cùm transferret Aquila",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 44,
+     "text": "Ponticus, videtur mihi legisse עדים [?] aut saltem positum",
+     "heading": 0
+    },
+    {
+     "n": 45,
+     "text": "existimasse עדים [?] pro עדים [?] i. μαρτύριον [?]. עד [?] ut testem si-",
+     "heading": 0
+    },
+    {
+     "n": 46,
+     "text": "gnificent, sciunt omnes, pro testimonio paucis notum.",
+     "heading": 0
+    },
+    {
+     "n": 47,
+     "text": "Sic in Genesi נלעד [?] acervus testimonii; & in decalogo,",
+     "heading": 0
+    },
+    {
+     "n": 48,
+     "text": "<i>Non dicet עדשין [?] testimonium falsum</i> sed quid <i>pannus</i>",
+     "heading": 0
+    },
+    {
+     "n": 49,
+     "text": "<i>testimonis?</i> Autore Hieronymo, est Pannus quo sanguis",
+     "heading": 0
+    },
+    {
+     "n": 50,
+     "text": "in primo coitu Marsiali approbatur. Addam pro corol-",
+     "heading": 0
+    },
+    {
+     "n": 51,
+     "text": "lario in scriptis Magistrorum reperiri עדים [?] <i>veste vetere</i>",
+     "heading": 0
+    },
+    {
+     "n": 52,
+     "text": "<i>lacera ac derrita</i>: Cujus scholion מרשות [?] à Nathane",
+     "heading": 0
+    },
+    {
+     "n": 53,
+     "text": "justo interpretatur <i>frustum panni veteris</i>.",
+     "heading": 0
+    },
+    {
+     "n": 54,
+     "text": "131. Omnes defluimus ut folia.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 55,
+     "text": "Quam sit vita hominum fluxa & caduca ostendit",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 56,
+     "text": "elegans Homeri versus proverbialis ex Iliad.",
+     "heading": 0
+    },
+    {
+     "n": 57,
+     "text": "<i>Οἵη περ φύλλων γενεή, τοίη δὲ καὶ ἀνδρῶν.</i> In hanc sententiam laudare poteris locum similimum ex",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 58,
+     "text": "Jef.64.6. <i>כלנו כעלה נבל [?] defluimus ut folia omnes nos. Dice-</i>",
+     "heading": 0
+    },
+    {
+     "n": 59,
+     "text": "res Homerum locum hunc exprimere voluisse.",
+     "heading": 0
+    },
+    {
+     "n": 60,
+     "text": "132. <i>Pellicanus deserti</i> (<i>alias Pelicanus unico L.</i> reperio & <i>Pelecanus.</i>)",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 61,
+     "text": "Psal. 102.7. κορωνα[?]ξ πελεκα[?]ν ἐρημικὸς. <i>Similes fui Pelicano deserti: Alia platea desertis.</i> Sed qua in",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 62,
+     "text": "re similis? aut quòd ab omnibus distingueretur an poti-",
+     "heading": 0
+    },
+    {
+     "n": 63,
+     "text": "ùs quod vocem ederet gemebundam similem voci pel-",
+     "heading": 0
+    },
+    {
+     "n": 64,
+     "text": "icani? ΠΞ[?] interpretatione Græcâ πελεκᾶν, quam ve-",
+     "heading": 0
+    },
+    {
+     "n": 65,
+     "text": "ram arbitror, appellatio <i>vomendo.</i> Id huic avi non male",
+     "heading": 0
+    },
+    {
+     "n": 66,
+     "text": "convenit, si vetum quod historiæ animalium scriptores",
+     "heading": 0
+    },
+    {
+     "n": 67,
+     "text": "memoriæ prodiderunt. Scribunt eam conchas devorantes,",
+     "heading": 0
+    },
+    {
+     "n": 68,
+     "text": "postquam calore stomachi concoctùs fuerunt, rur-",
+     "heading": 0
+    },
+    {
+     "n": 69,
+     "text": "sum evomere, ut facilius carnem à testa se liget. In Misna",
+     "heading": 0
+    },
+    {
+     "n": 70,
+     "text": "vocatur פֵּ֖ פ Syrè [?].",
+     "heading": 0
+    },
+    {
+     "n": 71,
+     "text": "133. <i>Noctua vastitatum.</i> כוס",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 72,
+     "text": "חרבות <i>Noctua vastitatum:</i> h.e. degens in",
+     "heading": 0
+    },
+    {
+     "n": 73,
+     "text": "locis vastis ac destructis. Pro Hieronymus edi derat <i>sub solitudinum.</i> In",
+     "heading": 0
+    },
+    {
+     "n": 74,
+     "text": "Græcis ὀρνεὸν [?] ἐρημικὸν ... i. interprete Augustino, <i>in parsetimis,</i> sane ὀρνεόν [?] ex-",
+     "heading": 0
+    },
+    {
+     "n": 75,
+     "text": "ponitur in Lexicis solùm <i>domus diruta</i> sive <i>vudera a.</i>",
+     "heading": 0
+    },
+    {
+     "n": 76,
+     "text": "<i>d siciscollapsi.</i> Idem annotat ad h.l. quæ citata invenies in Glossa",
+     "heading": 0
+    },
+    {
+     "n": 77,
+     "text": "ordinaria. <i>Verus pradicator si venit inter</i>",
+     "heading": 0
+    },
+    {
+     "n": 78,
+     "text": "<i>eos ubi Christiani nondum sunt, pellicanus est in solitudine. Si ad eos qui suerunt & ceciderunt,</i>",
+     "heading": 0
+    },
+    {
+     "n": 79,
+     "text": "<i>tunc nycticorax est in paretinis, quia nec tenebras eorum deseris, sed vult eos</i>",
+     "heading": 0
+    },
+    {
+     "n": 80,
+     "text": "<i>incrari, si venit ad eos qui crediderunt nec ceciderunt, manentes in domo, sed tepide agentes, passeres in tecto.</i>",
+     "heading": 0
+    },
+    {
+     "n": 81,
+     "text": "Opinor vos animadvertere quàm hæc sint aliena à mente Davidis, & parum solida, vel etiam Augustino digna.",
+     "heading": 0
+    },
+    {
+     "n": 82,
+     "text": "134. <i>Fimus terra.</i> לאדמה",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 83,
+     "text": "דמן <i>Firmus aut stercus, terra.</i> Hoc prover-",
+     "heading": 0
+    },
+    {
+     "n": 84,
+     "text": "biale (si proverbiale appellari potest) explicatur de iis,",
+     "heading": 0
+    },
+    {
+     "n": 85,
+     "text": "qui insepulti in agris relinquuntur, cadaveribus ibi put-",
+     "heading": 0
+    },
+    {
+     "n": 86,
+     "text": "rescentibus, & humum stercorantibus. Cui simile in",
+     "heading": 0
+    },
+    {
+     "n": 87,
+     "text": "Græcorum adagiis, ϐίκους κοπρίων ἐκϐληθῆναι [?]. Exstat Psal.83.12.",
+     "heading": 0
+    },
+    {
+     "n": 88,
+     "text": "135. <i>Umbra sicut vox.</i> כליל <i>Umbra sicut nox sive umbra nostis,</i> sicut di-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 89,
+     "text": "cimus <i>umbra mibis,</i> pro densa & opaca. Jes. 16.3. <i>pone</i>",
+     "heading": 0
+    },
+    {
+     "n": 90,
+     "text": "<i>sicut noctem</i> (vel <i>sicut noctis: ut umbra intelligatur</i>)",
+     "heading": 0
+    },
+    {
+     "n": 91,
+     "text": "<i>umbram tuam in media meridie.</i> Hoc ait, præstì ei va-",
+     "heading": 0
+    },
+    {
+     "n": 92,
+     "text": "lidum præsidium in astu rerum adversarum. <i>Ponere</i>",
+     "heading": 0
+    },
+    {
+     "n": 93,
+     "text": "<i>umbram</i> pro præsidio esse; & <i>in meridie,</i> quando sol",
+     "heading": 0
+    },
+    {
+     "n": 94,
+     "text": "maximè fervet, pro in adversis, metaphorae sunt non",
+     "heading": 0
+    },
+    {
+     "n": 95,
+     "text": "minùs usitatæ quàm elegantes.",
+     "heading": 0
+    },
+    {
+     "n": 96,
+     "text": "Atque hic finis sit Paræmiarum factarum: quas",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 97,
+     "text": "non omnes adduxi faceot (neque enim temporis im-",
+     "heading": 0
+    },
+    {
+     "n": 98,
+     "text": "pensarúmque ratio id permittebat.) sed tamen ex iis",
+     "heading": 0
+    },
+    {
+     "n": 99,
+     "text": "quos adduxi facilè cuivis iudicium facere de reliquis,",
+     "heading": 0
+    },
+    {
+     "n": 100,
+     "text": "fortasse aliquando addendis, si Deus otium cum valetu-",
+     "heading": 0
+    },
+    {
+     "n": 101,
+     "text": "dine concesserit, & si viris eruditis hósce meos labores",
+     "heading": 0
+    },
+    {
+     "n": 102,
+     "text": "non displiceret intellexero.",
+     "heading": 0
+    },
+    {
+     "n": 103,
+     "text": "F I N I S.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "INDEX",
+   "notes": "Hebrew and Greek words marked [?] are doubtful readings of the scan; the Hebrew and Greek in 128 to 131 and in the top right passage may contain errors of letters or points. The top right passage is set in italic type and is taken as the start of the right column. No marginal notes stand beside the text on this part of the page. The Hebrew in the first paragraph is hard to read and is copied as far as it can be seen. Greek and Hebrew words at the start of entries are copied as far as legible; uncertain letters are marked [?]. The top line continues from the previous part of the page."
   },
   {
    "n": 625,
