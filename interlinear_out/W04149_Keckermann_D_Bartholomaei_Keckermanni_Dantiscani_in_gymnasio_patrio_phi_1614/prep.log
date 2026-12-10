@@ -185,17 +185,182 @@ W04149: 36202 units; loading LaBSE and Whitaker's Words
    18300/36202 units aligned and analysed
    18400/36202 units aligned and analysed
    18500/36202 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 39)
+   18600/36202 units aligned and analysed
+   18700/36202 units aligned and analysed
+   18800/36202 units aligned and analysed
+   18900/36202 units aligned and analysed
+   19000/36202 units aligned and analysed
+   19100/36202 units aligned and analysed
+   19200/36202 units aligned and analysed
+   19300/36202 units aligned and analysed
+   19400/36202 units aligned and analysed
+   19500/36202 units aligned and analysed
+   19600/36202 units aligned and analysed
+   19700/36202 units aligned and analysed
+   19800/36202 units aligned and analysed
+   19900/36202 units aligned and analysed
+   20000/36202 units aligned and analysed
+   20100/36202 units aligned and analysed
+   20200/36202 units aligned and analysed
+   20300/36202 units aligned and analysed
+   20400/36202 units aligned and analysed
+   20500/36202 units aligned and analysed
+   20600/36202 units aligned and analysed
+   20700/36202 units aligned and analysed
+   20800/36202 units aligned and analysed
+   20900/36202 units aligned and analysed
+   21000/36202 units aligned and analysed
+   21100/36202 units aligned and analysed
+   21200/36202 units aligned and analysed
+   21300/36202 units aligned and analysed
+   21400/36202 units aligned and analysed
+   21500/36202 units aligned and analysed
+   21600/36202 units aligned and analysed
+   21700/36202 units aligned and analysed
+   21800/36202 units aligned and analysed
+   21900/36202 units aligned and analysed
+   22000/36202 units aligned and analysed
+   22100/36202 units aligned and analysed
+   22200/36202 units aligned and analysed
+   22300/36202 units aligned and analysed
+   22400/36202 units aligned and analysed
+   22500/36202 units aligned and analysed
+   22600/36202 units aligned and analysed
+   22700/36202 units aligned and analysed
+   22800/36202 units aligned and analysed
+   22900/36202 units aligned and analysed
+   23000/36202 units aligned and analysed
+   23100/36202 units aligned and analysed
+   23200/36202 units aligned and analysed
+   23300/36202 units aligned and analysed
+   23400/36202 units aligned and analysed
+   23500/36202 units aligned and analysed
+   23600/36202 units aligned and analysed
+   23700/36202 units aligned and analysed
+   23800/36202 units aligned and analysed
+   23900/36202 units aligned and analysed
+   24000/36202 units aligned and analysed
+   24100/36202 units aligned and analysed
+   24200/36202 units aligned and analysed
+   24300/36202 units aligned and analysed
+   24400/36202 units aligned and analysed
+   24500/36202 units aligned and analysed
+   24600/36202 units aligned and analysed
+   24700/36202 units aligned and analysed
+   24800/36202 units aligned and analysed
+   24900/36202 units aligned and analysed
+   25000/36202 units aligned and analysed
+   25100/36202 units aligned and analysed
+   25200/36202 units aligned and analysed
+   25300/36202 units aligned and analysed
+   25400/36202 units aligned and analysed
+   25500/36202 units aligned and analysed
+   25600/36202 units aligned and analysed
+   25700/36202 units aligned and analysed
+   25800/36202 units aligned and analysed
+   25900/36202 units aligned and analysed
+   26000/36202 units aligned and analysed
+   26100/36202 units aligned and analysed
+   26200/36202 units aligned and analysed
+   26300/36202 units aligned and analysed
+   26400/36202 units aligned and analysed
+   26500/36202 units aligned and analysed
+   26600/36202 units aligned and analysed
+   26700/36202 units aligned and analysed
+   26800/36202 units aligned and analysed
+   26900/36202 units aligned and analysed
+   27000/36202 units aligned and analysed
+   27100/36202 units aligned and analysed
+   27200/36202 units aligned and analysed
+   27300/36202 units aligned and analysed
+   27400/36202 units aligned and analysed
+   27500/36202 units aligned and analysed
+   27600/36202 units aligned and analysed
+   27700/36202 units aligned and analysed
+   27800/36202 units aligned and analysed
+   27900/36202 units aligned and analysed
+   28000/36202 units aligned and analysed
+   28100/36202 units aligned and analysed
+   28200/36202 units aligned and analysed
+   28300/36202 units aligned and analysed
+   28400/36202 units aligned and analysed
+   28500/36202 units aligned and analysed
+   28600/36202 units aligned and analysed
+   28700/36202 units aligned and analysed
+   28800/36202 units aligned and analysed
+   28900/36202 units aligned and analysed
+   29000/36202 units aligned and analysed
+   29100/36202 units aligned and analysed
+   29200/36202 units aligned and analysed
+   29300/36202 units aligned and analysed
+   29400/36202 units aligned and analysed
+   29500/36202 units aligned and analysed
+   29600/36202 units aligned and analysed
+   29700/36202 units aligned and analysed
+   29800/36202 units aligned and analysed
+   29900/36202 units aligned and analysed
+   30000/36202 units aligned and analysed
+   30100/36202 units aligned and analysed
+   30200/36202 units aligned and analysed
+   30300/36202 units aligned and analysed
+   30400/36202 units aligned and analysed
+   30500/36202 units aligned and analysed
+   30600/36202 units aligned and analysed
+   30700/36202 units aligned and analysed
+   30800/36202 units aligned and analysed
+   30900/36202 units aligned and analysed
+   31000/36202 units aligned and analysed
+   31100/36202 units aligned and analysed
+   31200/36202 units aligned and analysed
+   31300/36202 units aligned and analysed
+   31400/36202 units aligned and analysed
+   31500/36202 units aligned and analysed
+   31600/36202 units aligned and analysed
+   31700/36202 units aligned and analysed
+   31800/36202 units aligned and analysed
+   31900/36202 units aligned and analysed
+   32000/36202 units aligned and analysed
+   32100/36202 units aligned and analysed
+   32200/36202 units aligned and analysed
+   32300/36202 units aligned and analysed
+   32400/36202 units aligned and analysed
+   32500/36202 units aligned and analysed
+   32600/36202 units aligned and analysed
+   32700/36202 units aligned and analysed
+   32800/36202 units aligned and analysed
+   32900/36202 units aligned and analysed
+   33000/36202 units aligned and analysed
+   33100/36202 units aligned and analysed
+   33200/36202 units aligned and analysed
+   33300/36202 units aligned and analysed
+   33400/36202 units aligned and analysed
+   33500/36202 units aligned and analysed
+   33600/36202 units aligned and analysed
+   33700/36202 units aligned and analysed
+   33800/36202 units aligned and analysed
+   33900/36202 units aligned and analysed
+   34000/36202 units aligned and analysed
+   34100/36202 units aligned and analysed
+   34200/36202 units aligned and analysed
+   34300/36202 units aligned and analysed
+   34400/36202 units aligned and analysed
+   34500/36202 units aligned and analysed
+   34600/36202 units aligned and analysed
+   34700/36202 units aligned and analysed
+   34800/36202 units aligned and analysed
+   34900/36202 units aligned and analysed
+   35000/36202 units aligned and analysed
+   35100/36202 units aligned and analysed
+   35200/36202 units aligned and analysed
+   35300/36202 units aligned and analysed
+   35400/36202 units aligned and analysed
+   35500/36202 units aligned and analysed
+   35600/36202 units aligned and analysed
+   35700/36202 units aligned and analysed
+   35800/36202 units aligned and analysed
+   35900/36202 units aligned and analysed
+   36000/36202 units aligned and analysed
+   36100/36202 units aligned and analysed
+   36200/36202 units aligned and analysed
+   36202/36202 units aligned and analysed
+written: /root/interlinear/interlinear_out/W04149_Keckermann_D_Bartholomaei_Keckermanni_Dantiscani_in_gymnasio_patrio_phi_1614/links.json.gz
