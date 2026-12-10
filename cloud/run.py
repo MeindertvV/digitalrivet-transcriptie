@@ -44,7 +44,7 @@ def push(work: str, branch: str) -> None:
     for _ in range(5):
         if sh("git", "push", "-q", "origin", f"HEAD:{branch}", check=False).returncode == 0:
             return
-        sh("git", "pull", "-q", "--rebase", "origin", branch, check=False)
+        sh("git", "pull", "-q", "--no-rebase", "--no-edit", "origin", branch, check=False)
         time.sleep(10)
     print(f"push failed for {work}; it stays committed here", flush=True)
 
@@ -117,7 +117,7 @@ def main() -> None:
     done = 0
     for w in mine:
         # another session on this shard (--reverse) may have done it meanwhile: take its pushes first
-        sh("git", "pull", "-q", "--rebase", "origin", branch, check=False)
+        sh("git", "pull", "-q", "--no-rebase", "--no-edit", "origin", branch, check=False)
         if all((OUT / w / f).exists() for f in done_files):
             continue
         pdf = PDFS / f"{w}.pdf"
