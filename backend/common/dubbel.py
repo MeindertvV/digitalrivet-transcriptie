@@ -17,6 +17,9 @@ Translation (not_to_translate):
   not the reading edition; and a work of an open pair in band "zelfde scan" or "waarschijnlijk zelfde werk" whose
   twin is already translated.
 
+Transcription stopped (common/same_text.py, owner 9-12): a work whose probe showed its text is another's
+(enrich/transcriptie_gestopt.csv) is held as well; duplicates/twins.py merges it into that work.
+
 Decisions (PRDL/dubbelen_besluiten.csv, written by duplicates/screen.py): verschillend, deel_van and bundel close a
 pair; zelfde_scan, zelfde_druk and andere_druk keep it (one of the two is enough); verkeerde_scan holds that work until
 there is a right scan. --ook-dubbel on transcribe.py or translate.py overrides all this. A work that already has a
@@ -328,6 +331,10 @@ def held(name: str | Path) -> str | None:
     st = _state()
     if w in st["done"]:
         return None
+    from common import same_text   # numpy and the word alignment only when it is asked
+    if (twin := same_text.stopped().get(w)):
+        return (f"{w}: dezelfde tekst als {twin}; de transcriptie stopte na de proef (enrich/{same_text.STOPS.name}), "
+                f"het werk wordt samengevoegd met {twin}")
     if (r := st["hold"].get(w)):
         return f"{w}: {r}; zie enrich/{CANDIDATES.name} en een besluit in tools/dubbelen_server.py"
     return _step0(w, st)

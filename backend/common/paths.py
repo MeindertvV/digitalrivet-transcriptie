@@ -172,6 +172,48 @@ def duplicates_seen(home: Path = ROOT) -> Path:
     return home / "backend" / "enrich" / "dubbelen_gezien.txt"
 
 
+def twin_figures(home: Path = ROOT) -> Path:
+    """The candidate pairs with both sides transcribed, compared word for word (duplicates/twins.py)."""
+    return home / "backend" / "enrich" / "tweelingen_woorden.csv"
+
+
+def twin_forms(home: Path = ROOT) -> Path:
+    """Per pair of twins the word pairs that are an abbreviation or a long s read as f (duplicates/twins.py), and the
+    table of all of them (enrich/tweelingen_vormen.tsv, read by enrich/vormen.py)."""
+    return build_cache(home) / "dubbelen" / "tweelingen"
+
+
+def forms_table(home: Path = ROOT) -> Path:
+    return home / "backend" / "enrich" / "tweelingen_vormen.tsv"
+
+
+def abbreviations_list(home: Path = ROOT) -> Path:
+    """Every abbreviated word form of the transcriptions with what it stands for (enrich/vormen.py)."""
+    return home / "backend" / "enrich" / "afkortingen.tsv"
+
+
+def f_s_list(home: Path = ROOT) -> Path:
+    """Words in which f and s are read for one another (enrich/vormen.py)."""
+    return home / "backend" / "enrich" / "f_s_woorden.tsv"
+
+
+def same_text_index(home: Path = ROOT) -> Path:
+    """The sampled shingles of every transcribed work, for the probe of a transcription (common/same_text.py; written
+    by duplicates/scan.py)."""
+    return build_cache(home) / "dubbelen" / "_zelfde_tekst.npz"
+
+
+def same_text_stops(home: Path = ROOT) -> Path:
+    """The works whose transcription stopped: their text is another's (common/same_text.py, transcribe.py):
+    werk;zelfde_als;gevonden;woorden;geschat;woorden_ander;proef;datum. The gate holds them, twins.py merges them."""
+    return home / "backend" / "enrich" / "transcriptie_gestopt.csv"
+
+
+def merges(home: Path = ROOT) -> Path:
+    """The works the site shows as one: werk;hoort_bij;reden (duplicates/twins.py, read by build_frontpage.py)."""
+    return home / "backend" / "enrich" / "samenvoegen.csv"
+
+
 def duplicate_decisions(home: Path = ROOT) -> Path:
     """The owner's decisions on the screen of duplicates/screen.py."""
     return home / "PRDL" / "dubbelen_besluiten.csv"
