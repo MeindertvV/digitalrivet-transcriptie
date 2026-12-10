@@ -21,6 +21,10 @@ It stops by itself when the subscription's usage limit is reached; report how ma
 Check first with `--limit 1` that a work comes through (book.json in out/<work>/, pages ok in its transcribe.log).
 More shards (`--shard i --of N`) or more `--workers` only while pages stay ok and nothing hits a rate limit.
 
+The list (10-12): `works.tsv` holds the works with only an OCR layer that are free to transcribe, plain ones first, then
+columns, then heavy margin notes, the smallest first. `run.py` reads the works of `profile_works.tsv` with `--profile` by
+itself. The works of `works_wait_layer.tsv` have a PDF without text and need the server's OCR layer: do not run them.
+
 A second session on shards that already run (owner, 1-12: more of the weekly credit): the same `--shard i --of N`
 with `--reverse`. It works each shard from the bottom up and pushes to the same `results-<shard>`; before every work
 it takes the other session's pushes, so the two meet in the middle and stop there.
