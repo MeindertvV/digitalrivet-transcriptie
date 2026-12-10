@@ -1,0 +1,42 @@
+{
+ "standard": "regels",
+ "modules": [
+  "tabel"
+ ],
+ "book_note": "Calvin's Instruction et confession de foy (French catechism) with Latin variant footnotes, followed by indexes. Scans 48-49 are French running text with numbered footnotes at page foot, not margin notes. Index pages mix Latin headwords with volume and page numbers (e.g. '1, 168' = volume 1, page 168). Index locorum pages list scripture references. Page 261 is a Greek-headword index. Superscript numbers in the text link to the footnotes.",
+ "notes_after": false,
+ "languages": [
+  "fr",
+  "la",
+  "grc"
+ ],
+ "figures": false,
+ "pages": {
+  "48": "Two columns of French running text, numbered footnotes at page foot.",
+  "49": "Two columns of French running text with headings and footnotes at page foot.",
+  "90": "Two columns of Latin index entries with volume and page numbers.",
+  "115": "Two columns of Latin index entries with volume and page numbers.",
+  "164": "Two columns of Latin index entries of names and places with numbers.",
+  "245": "Two columns of Latin index entries of names with numbers.",
+  "261": "Two columns of Greek-headword index entries with numbers.",
+  "291": "Two columns of Psalm references with verse numbers and volume/page numbers.",
+  "319": "Two columns of scripture references (Romans and 1 Corinthians) with chapter and verse numbers.",
+  "330": "Two columns of scripture references (1 and 2 Timothy) with chapter and verse numbers."
+ },
+ "reason": "Eight of the ten scans are index pages made of short list-like entries whose order matters, so regels fits most pages, with tabel for the scripture concordance pages.",
+ "work": "W99001-22_Calvin_Opera_Calvini_Corpus_Reformatorum_1863",
+ "sample": [
+  48,
+  49,
+  90,
+  115,
+  164,
+  245,
+  261,
+  291,
+  319,
+  330
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
