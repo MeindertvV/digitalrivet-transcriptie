@@ -129,17 +129,14 @@ W01083: 13852 units; loading LaBSE and Whitaker's Words
    12700/13852 units aligned and analysed
    12800/13852 units aligned and analysed
    12900/13852 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 77)
+   13000/13852 units aligned and analysed
+   13100/13852 units aligned and analysed
+   13200/13852 units aligned and analysed
+   13300/13852 units aligned and analysed
+   13400/13852 units aligned and analysed
+   13500/13852 units aligned and analysed
+   13600/13852 units aligned and analysed
+   13700/13852 units aligned and analysed
+   13800/13852 units aligned and analysed
+   13852/13852 units aligned and analysed
+written: /root/interlinear/interlinear_out/W01083_Beze_Jesu_Christi_D_N_Novum_Testamentum_sive_Novum_Foedus_Cuius_g_1565/links.json.gz
