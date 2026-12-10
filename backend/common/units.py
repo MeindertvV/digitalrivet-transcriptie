@@ -34,6 +34,7 @@ class Unit:
         # every printed line of the unit: [scan page, line n, letters of the Latin before it]
         self.lines = [[page, line, 0]]
         self.block, self.sha = None, None   # blocks.sync()
+        self._letters = letters(la)   # of la so far: counted on as lines are added (counting it anew was quadratic)
 
     @property
     def id(self) -> str:
@@ -44,7 +45,7 @@ class Unit:
 
     def add_line(self, page: int, line: int, text: str):
         """Join the next printed line, rejoining a word hyphenated at the line end."""
-        self.lines.append([page, line, letters(self.la)])
+        self.lines.append([page, line, self._letters])
         m = re.search(r"[-¬⸗]((?:</(?:i|hi)>)*)$", self.la)
         if m and not self.heading:
             self.la = re.sub(r"</(i|hi)><\1>", "", self.la[:m.start()] + m.group(1) + text)
@@ -52,6 +53,7 @@ class Unit:
             self.la += " " + text
         self.la = re.sub(r"</(i|hi)>(\s+)<\1>", r"\2", self.la)  # one italic stretch over two lines
         self.end = [page, line]
+        self._letters += letters(text)   # a hyphen or a tag taken away is no letter: the count adds up
 
     def json(self, tr: str, req: str) -> dict:
         return {"id": self.id, "block": self.block, "la_sha": self.sha, "start": self.start, "end": self.end,
