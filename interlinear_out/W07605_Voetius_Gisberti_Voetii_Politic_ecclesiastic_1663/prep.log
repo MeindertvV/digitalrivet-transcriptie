@@ -1,0 +1,72 @@
+W07605: 24736 units; loading LaBSE and Whitaker's Words
+   LaBSE on nothing (--pair lexical); 0 pairings in the cache
+   100/24736 units aligned and analysed
+   200/24736 units aligned and analysed
+   300/24736 units aligned and analysed
+   400/24736 units aligned and analysed
+   500/24736 units aligned and analysed
+   600/24736 units aligned and analysed
+   700/24736 units aligned and analysed
+   800/24736 units aligned and analysed
+   900/24736 units aligned and analysed
+   1000/24736 units aligned and analysed
+   1100/24736 units aligned and analysed
+   1200/24736 units aligned and analysed
+   1300/24736 units aligned and analysed
+   1400/24736 units aligned and analysed
+   1500/24736 units aligned and analysed
+   1600/24736 units aligned and analysed
+   1700/24736 units aligned and analysed
+   1800/24736 units aligned and analysed
+   1900/24736 units aligned and analysed
+   2000/24736 units aligned and analysed
+   2100/24736 units aligned and analysed
+   2200/24736 units aligned and analysed
+   2300/24736 units aligned and analysed
+   2400/24736 units aligned and analysed
+   2500/24736 units aligned and analysed
+   2600/24736 units aligned and analysed
+   2700/24736 units aligned and analysed
+   2800/24736 units aligned and analysed
+   2900/24736 units aligned and analysed
+   3000/24736 units aligned and analysed
+   3100/24736 units aligned and analysed
+   3200/24736 units aligned and analysed
+   3300/24736 units aligned and analysed
+   3400/24736 units aligned and analysed
+   3500/24736 units aligned and analysed
+   3600/24736 units aligned and analysed
+   3700/24736 units aligned and analysed
+   3800/24736 units aligned and analysed
+   3900/24736 units aligned and analysed
+   4000/24736 units aligned and analysed
+   4100/24736 units aligned and analysed
+   4200/24736 units aligned and analysed
+   4300/24736 units aligned and analysed
+   4400/24736 units aligned and analysed
+   4500/24736 units aligned and analysed
+   4600/24736 units aligned and analysed
+   4700/24736 units aligned and analysed
+   4800/24736 units aligned and analysed
+   4900/24736 units aligned and analysed
+   5000/24736 units aligned and analysed
+   5100/24736 units aligned and analysed
+   5200/24736 units aligned and analysed
+   5300/24736 units aligned and analysed
+   5400/24736 units aligned and analysed
+   5500/24736 units aligned and analysed
+   5600/24736 units aligned and analysed
+Traceback (most recent call last):
+  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
+    main()
+    ~~~~^^
+  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
+    built.append(prepare_unit(u, aligner, analyzer))
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
+    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
+                   ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/root/interlinear/backend/sentences/link.py", line 577, in align
+    prev = best[at][1]
+           ~~~~^^^^
+KeyError: (2, 83)
