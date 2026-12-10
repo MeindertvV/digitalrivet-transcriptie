@@ -1,0 +1,31 @@
+W03919: 2065 units; loading LaBSE and Whitaker's Words
+   LaBSE on nothing (--pair lexical); 0 pairings in the cache
+   100/2065 units aligned and analysed
+   200/2065 units aligned and analysed
+   300/2065 units aligned and analysed
+   400/2065 units aligned and analysed
+   500/2065 units aligned and analysed
+   600/2065 units aligned and analysed
+   700/2065 units aligned and analysed
+   800/2065 units aligned and analysed
+   900/2065 units aligned and analysed
+   1000/2065 units aligned and analysed
+   1100/2065 units aligned and analysed
+   1200/2065 units aligned and analysed
+   1300/2065 units aligned and analysed
+   1400/2065 units aligned and analysed
+   1500/2065 units aligned and analysed
+Traceback (most recent call last):
+  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
+    main()
+    ~~~~^^
+  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
+    built.append(prepare_unit(u, aligner, analyzer))
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
+    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
+                   ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/root/interlinear/backend/sentences/link.py", line 577, in align
+    prev = best[at][1]
+           ~~~~^^^^
+KeyError: (2, 39)
