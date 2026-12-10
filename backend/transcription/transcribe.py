@@ -19,6 +19,7 @@ Needs ANTHROPIC_API_KEY in the environment (never put the key in this file).
 """
 
 import argparse
+import json
 import os
 import sys
 from pathlib import Path
@@ -26,7 +27,7 @@ from pathlib import Path
 import anthropic
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # backend/: common/ and the other stages
-from common import dubbel, llm  # noqa: E402
+from common import dubbel, llm, same_text  # noqa: E402
 from common.env import saved_env  # noqa: E402
 # these stood here; older callers still take them from this file
 from common.bookfile import INLINE, book_json, flag_merged_lines, letters, line_markup, mark_numbered  # noqa: E402,F401
@@ -67,6 +68,69 @@ from transcription.runners import MAX_BATCH_BYTES, redo_diagrams, run_batch, run
 
 
 # ---------------------------------------------------------------- main
+
+def _texts(out, pages) -> list[str]:
+    return [same_text.page_text((out.pages / f"{tag(n)}.xml").read_text(encoding="utf-8")) for n in pages if out.transcribed(n)]
+
+
+def _stop(out, work, v) -> bool:
+    print(f"Proef: {v['why']}")
+    if v["same"]:
+        same_text.record_stop(work, v)
+    (out.root / "proef.json").write_text(json.dumps(v, ensure_ascii=False, indent=1), encoding="utf-8")
+    return bool(v["same"])
+
+
+def probe(client, args, book, prompt, out, model) -> tuple[bool, list]:
+    """The probe of a new transcription (owner, 9-12: "wanneer tekst hetzelfde blijkt te zijn als al bestaande dat je
+    dan stopt en werken samenvoegt"; common/same_text.py): first PROBE_PAGES pages from a quarter into the book, then
+    the library is asked whether a transcribed work has that text. (True, []) when it has, and the work is as big: the
+    work goes on the list of works stopped (the gate holds it, duplicates/twins.py merges it), nothing more is
+    transcribed. Else (False, the works to follow: FOLLOW % or more of the probe in them, see watched()). The verdict is
+    kept in proef.json, so a run that goes on later does not ask again but follows the same works."""
+    mark = out.root / "proef.json"
+    pages = same_text.probe_pages(book.count)
+    if mark.exists():
+        v = json.loads(mark.read_text(encoding="utf-8"))
+        return bool(v.get("same")), v.get("follow", [])
+    if not pages:
+        return False, []
+    todo = [n for n in pages if not out.transcribed(n)]
+    if todo:
+        print(f"Proef: eerst {len(todo)} pagina's ({pages[0]}-{pages[-1]}), dan de vergelijking met de bibliotheek")
+        (run_batch if args.batch else run_sync)(client, args, book, prompt, out, todo, model)
+    work = dubbel.work_id(args.source.stem) or args.source.stem
+    v = same_text.check(work, _texts(out, pages), book.count, args.out, len(pages))
+    if v["why"].startswith("geen index"):   # without the index: ask again next time (the pages are there)
+        print(f"Proef: {v['why']}")
+        return False, []
+    return _stop(out, work, v), v["follow"]
+
+
+def watched(client, args, book, prompt, out, pages, model, follow) -> bool:
+    """The rest of the book in pieces, cut at a quarter, a half and three quarters (same_text.checkpoints): after each
+    piece all that is transcribed so far is compared again with the works followed (owner, 9-12: "Je kunt ook naarmate
+    de transcriptie verderkomt blijven controleren"). True when it stopped: SAME_PCT % in one of them. A work under
+    FOLLOW % is no longer followed; with none left the rest is read in one go."""
+    work = dubbel.work_id(args.source.stem) or args.source.stem
+    run = run_batch if args.batch else run_sync
+    left = sorted(pages)
+    for cut in same_text.checkpoints(book.count):
+        piece = [n for n in left if n <= cut]
+        left = [n for n in left if n > cut]
+        if piece:
+            run(client, args, book, prompt, out, piece, model)
+        if not follow or not left:
+            break
+        done = [n for n in range(1, cut + 1) if out.transcribed(n)]
+        v = same_text.check(work, _texts(out, done), book.count, args.out, len(done), others=follow)
+        if _stop(out, work, v):
+            return True
+        follow = v["follow"]
+    if left:
+        run(client, args, book, prompt, out, left, model)
+    return False
+
 
 def workers_for(via: str, given: int | None) -> int:
     """Parallel requests: as given, else 4, and 2 through the subscription (gentle with its limits unless asked)."""
@@ -111,7 +175,13 @@ def main():
     ap.add_argument("--revalidate", action="store_true",
                     help="re-check failed pages (.xml.bad) with the current rules, no API calls")
     ap.add_argument("--ook-dubbel", action="store_true",
-                    help="transcribe even if the work is held as a probable duplicate (common/dubbel.py)")
+                    help="transcribe even if the work is held as a probable duplicate (common/dubbel.py); no probe either")
+    ap.add_argument("--alleen-proef", action="store_true",
+                    help="only the probe of a work not transcribed: its pages, the verdict (proef.json, and the list of works "
+                         "stopped when the text is another's), no more pages and no book.json; also for a work the gate holds "
+                         "(owner, 9-12: the works with only an OCR layer checked for duplicates, transcription/probe_run.py)")
+    ap.add_argument("--geen-proef", action="store_true",
+                    help="no probe of a new transcription: do not first ask whether the library has its text (same_text.py)")
     args = ap.parse_args()
     args.workers = workers_for(args.via, args.workers)
     refuse_foreign(args.out)
@@ -119,7 +189,9 @@ def main():
     # A probable duplicate of a work in the library waits for a decision (backend/docs/DUBBELEN.md); a work that is
     # already transcribed is never held, so its repairs go on. Only runs that call the API are held.
     free = args.merge_only or args.resplit or args.long_s or args.revalidate or args.render_only
-    if not free and not args.ook_dubbel and not (args.out / args.source.stem / "book.json").exists() \
+    if args.alleen_proef and (args.pages or args.force or (args.out / args.source.stem / "book.json").exists()):
+        sys.exit("--alleen-proef: alleen voor een werk zonder book.json, zonder --pages en --force")
+    if not free and not args.ook_dubbel and not args.alleen_proef and not (args.out / args.source.stem / "book.json").exists() \
             and (why := dubbel.held(args.source.stem)):
         sys.exit(f"wacht, waarschijnlijk dubbel: {why}. Na een besluit de regel weghalen, of --ook-dubbel.")
     book = Book(args.source)
@@ -177,6 +249,11 @@ def main():
               f" (prompt {prompt_sha(prompt)}; from scans {prof.get('sample')})")
     client = llm.client(workspace, max_retries=5)
     model = args.model
+    # a new transcription of the whole book first reads a probe and asks whether the library has the text already
+    wants_probe = args.alleen_proef or not (args.compare or args.retry_failed_with or args.redo_diagrams or args.force
+                                            or args.pages or args.ook_dubbel or args.geen_proef
+                                            or (out.root / "book.json").exists())
+    stopped = False
 
     try:
         if args.compare:
@@ -194,7 +271,11 @@ def main():
         elif not args.force:
             # A page marked as missing (a failed page, or one skipped earlier) is tried again.
             pages = [n for n in pages if not out.transcribed(n)]
-        if args.redo_diagrams:
+        follow = []
+        if wants_probe and pages:
+            stopped, follow = probe(client, args, book, prompt, out, model)
+            pages = [] if stopped or args.alleen_proef else [n for n in pages if not out.transcribed(n)]
+        if args.redo_diagrams or stopped or args.alleen_proef:
             pass
         elif not pages:
             print("Nothing to do: all selected pages are already transcribed.")
@@ -202,7 +283,10 @@ def main():
             print(f"Retrying {len(pages)} failed page(s)" if args.retry_failed_with else
                   f"Transcribing {len(pages)} page(s) with {model}, effort {args.effort}"
                   f"{', batch' if args.batch else ''}")
-            if args.batch:
+            if follow:
+                print(f"Gevolgd: {', '.join(follow)}; opnieuw vergeleken op een kwart, de helft en driekwart")
+                stopped = watched(client, args, book, prompt, out, pages, model, follow)
+            elif args.batch:
                 run_batch(client, args, book, prompt, out, pages, model)
             else:
                 run_sync(client, args, book, prompt, out, pages, model)
@@ -219,7 +303,12 @@ def main():
             out.write_failed()
         print(f"Spent this run: ${out.spent:.2f}")
 
-    if not args.compare:
+    if stopped:
+        print(f"Gestopt: dezelfde tekst als een werk dat er al is; zie {same_text.STOPS}. Het werk wordt "
+              "samengevoegd (duplicates/twins.py); --ook-dubbel om het toch te transcriberen.")
+    elif args.alleen_proef:
+        print("Alleen de proef: geen pagina meer, geen book.json")
+    elif not args.compare:
         out.merge(book)
 
 

@@ -113,7 +113,7 @@ def render(doc) -> str:
             body.append(columns(b["tokens"]))
             body.append(f'</div><p class="ensent">{esc(b["en"])}</p></div>')
         if u["notes_la"]:
-            body.append(f'<p class="notes">{" · ".join(esc(n) for n in u["notes_la"])}</p>')
+            body.append(f'<p class="notes">{"; ".join(esc(n) for n in u["notes_la"])}</p>')
         body.append("</section>")
     legend = ('<p class="legend">Codes: V verb (tense P present, I imperfect, F future, R perfect, L pluperfect, '
               'T future perfect; voice A active, P passive, D deponent; mood I indicative, S subjunctive, '
