@@ -94,17 +94,45 @@ W02831: 13458 units; loading LaBSE and Whitaker's Words
    9200/13458 units aligned and analysed
    9300/13458 units aligned and analysed
    9400/13458 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 76)
+   9500/13458 units aligned and analysed
+   9600/13458 units aligned and analysed
+   9700/13458 units aligned and analysed
+   9800/13458 units aligned and analysed
+   9900/13458 units aligned and analysed
+   10000/13458 units aligned and analysed
+   10100/13458 units aligned and analysed
+   10200/13458 units aligned and analysed
+   10300/13458 units aligned and analysed
+   10400/13458 units aligned and analysed
+   10500/13458 units aligned and analysed
+   10600/13458 units aligned and analysed
+   10700/13458 units aligned and analysed
+   10800/13458 units aligned and analysed
+   10900/13458 units aligned and analysed
+   11000/13458 units aligned and analysed
+   11100/13458 units aligned and analysed
+   11200/13458 units aligned and analysed
+   11300/13458 units aligned and analysed
+   11400/13458 units aligned and analysed
+   11500/13458 units aligned and analysed
+   11600/13458 units aligned and analysed
+   11700/13458 units aligned and analysed
+   11800/13458 units aligned and analysed
+   11900/13458 units aligned and analysed
+   12000/13458 units aligned and analysed
+   12100/13458 units aligned and analysed
+   12200/13458 units aligned and analysed
+   12300/13458 units aligned and analysed
+   12400/13458 units aligned and analysed
+   12500/13458 units aligned and analysed
+   12600/13458 units aligned and analysed
+   12700/13458 units aligned and analysed
+   12800/13458 units aligned and analysed
+   12900/13458 units aligned and analysed
+   13000/13458 units aligned and analysed
+   13100/13458 units aligned and analysed
+   13200/13458 units aligned and analysed
+   13300/13458 units aligned and analysed
+   13400/13458 units aligned and analysed
+   13458/13458 units aligned and analysed
+written: /root/interlinear/interlinear_out/W02831_Godefroy_De_ratione_ordinis_a_jurisconsultis_in_Pandectis_Codice_et_I_1580/links.json.gz
