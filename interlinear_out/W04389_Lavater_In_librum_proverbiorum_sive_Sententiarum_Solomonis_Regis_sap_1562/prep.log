@@ -35,17 +35,11 @@ W04389: 4188 units; loading LaBSE and Whitaker's Words
    3300/4188 units aligned and analysed
    3400/4188 units aligned and analysed
    3500/4188 units aligned and analysed
-Traceback (most recent call last):
-  File "/root/interlinear/backend/sentences/interlinear.py", line 685, in <module>
-    main()
-    ~~~~^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 541, in main
-    built.append(prepare_unit(u, aligner, analyzer))
-                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/interlinear.py", line 290, in prepare_unit
-    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
-                   ~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/root/interlinear/backend/sentences/link.py", line 577, in align
-    prev = best[at][1]
-           ~~~~^^^^
-KeyError: (2, 53)
+   3600/4188 units aligned and analysed
+   3700/4188 units aligned and analysed
+   3800/4188 units aligned and analysed
+   3900/4188 units aligned and analysed
+   4000/4188 units aligned and analysed
+   4100/4188 units aligned and analysed
+   4188/4188 units aligned and analysed
+written: /root/interlinear/interlinear_out/W04389_Lavater_In_librum_proverbiorum_sive_Sententiarum_Solomonis_Regis_sap_1562/links.json.gz
