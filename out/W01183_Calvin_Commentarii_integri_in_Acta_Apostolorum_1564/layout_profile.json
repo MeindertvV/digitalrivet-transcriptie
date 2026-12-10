@@ -1,0 +1,41 @@
+{
+ "standard": "twee_kolommen",
+ "modules": [
+  "regels"
+ ],
+ "book_note": "Latin commentary on Acts, printed in the 17th century, with long s and ligatures. Running heads give the book name and CAPVT with the chapter number. Scripture verses appear as italic lines with verse numbers, followed by commentary on each verse, keyed by italic lemma words (e.g. 'Dic mihi.', 'Teftes autem.'). Greek words and transliterated Hebrew appear inline now and then. Marginal notes are absent; citations are in the running text.",
+ "notes_after": false,
+ "languages": [
+  "la",
+  "grc"
+ ],
+ "figures": false,
+ "pages": {
+  "56": "two columns of Latin commentary, no scripture block",
+  "87": "italic scripture verses 7-11 as a block of short lines on top, two columns of commentary below",
+  "137": "two columns of commentary, with italic scripture verses 59-61 as a block at the bottom",
+  "152": "two columns of Latin commentary, each item opened by an italic lemma",
+  "167": "two columns of commentary with verse numbers set inline",
+  "266": "two columns of commentary",
+  "271": "italic scripture verses 12-18 as a block, with two columns of commentary",
+  "306": "two columns of commentary",
+  "345": "two columns of commentary above, italic scripture verses 35-40 as a block below",
+  "385": "two columns of commentary above, a scripture verse line at the bottom"
+ },
+ "reason": "Every page is set as two columns of running Latin commentary, with scripture verses in short italic lines on about half the pages, so twee_kolommen fits most of the book and regels covers those verse blocks.",
+ "work": "W01183_Calvin_Commentarii_integri_in_Acta_Apostolorum_1564",
+ "sample": [
+  56,
+  87,
+  137,
+  152,
+  167,
+  266,
+  271,
+  306,
+  345,
+  385
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
