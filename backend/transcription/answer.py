@@ -13,6 +13,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # backend/: common/ and the other stages
+from common import tekens  # noqa: E402
 from common.bookfile import INLINE, flag_merged_lines  # noqa: E402
 from common.via_claude import Usage  # noqa: E402
 from transcription import parts  # noqa: E402
@@ -51,6 +52,7 @@ def parse_page(text: str) -> tuple[str | None, str | None, str | None]:
     whole = m.group(0) if m else f'<page type="text">{bare.group(0)}</page>'
     xml = escape_notes(BARE_LT.sub("&lt;", BARE_AMP.sub("&amp;", NO_VALUE.sub("", whole.replace("<?>", "[?]"))))).replace("ſ", "s")  # the prompt asks for s
     xml = xml.replace("\u00ad", "-").translate(LOOKALIKES)  # a soft hyphen is the printed hyphen of a broken word
+    xml = tekens.apply(xml)[0]   # the characters of common/tekens.tsv: the ct ligature as c, the verse sign as v, ... (4-12)
     repaired = False
     try:
         page = ET.fromstring(xml)

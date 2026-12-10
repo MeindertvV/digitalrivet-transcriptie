@@ -1,0 +1,118 @@
+# Every character the transcriptions may have that is not plain ASCII, and what becomes of it (backend/docs/TEKENS.md).
+# common/tekens.py reads it: transcription/answer.py on every new answer, transcription/repairs/fix_tekens.py on what
+# was transcribed before, and the nightly report of characters that are in neither this table nor an allowed script.
+# teken<TAB>wordt<TAB>wanneer<TAB>groep<TAB>waarom
+# wanneer: altijd; voor_t (just before a t); los (a word of its own, maybe with f. or . after it); los_punt (los, with a
+# full stop after it); na_q (after q at the end of a word); in_grieks (next to a Greek letter); bewaard (stays as
+# printed, known); nakijken (stays until looked at on the scan, known).
+ſ	s	altijd	lange s	owner 4-12: overal s, as the prompt asks since 5-11
+ƈ	c	altijd	ct-ligatuur	the c of the ct ligature (W01216 scan 40); 97% before t
+Ƈ	C	altijd	ct-ligatuur	as ƈ
+ć	c	voor_t	ct-ligatuur	noćte, paćto: 84% before t
+ĉ	c	voor_t	ct-ligatuur	noĉte, sanĉti: 91% before t
+ċ	c	voor_t	ct-ligatuur	luċta, sanċti: 91% before t
+č	c	voor_t	ct-ligatuur	cunčta, fačta: 71% before t
+š	s	voor_t	st-ligatuur	noštræ, faštu: 46% before t
+ş	s	voor_t	st-ligatuur	noştri: 40% before t
+ꝟ	v	los	versteken	the verse sign is a plain v (CLAUDE.md): ꝟ. ꝟf.
+ȳ	v	los	versteken	ȳ. ȳf. (common/abbreviations.py reads ȳ as the verse sign too)
+ŷ	v	los	versteken	ŷ. ŷf.
+ɣ	v	los	versteken	ɣ. ɣf.
+ṽ	v	los	versteken	ṽ. ṽf.
+ṿ	v	los	versteken	ṿ. ṿf.
+ÿ	v	los_punt	versteken	ÿ. alone; in a word ÿ is the Dutch ij and stays
+ʒ	;	na_q	que-teken	atqʒ, quoqʒ: q; (alone ʒ is the drachm of the physicians and stays)
+ș	;	na_q	que-teken	atqș, neqș
+į	;	na_q	que-teken	neqį, atqį
+ȝ	;	na_q	que-teken	as ʒ
+µ	μ	in_grieks	grieks-lookalike	the micro sign in a Greek word (τίθηµι)
+ʹ	ʹ	in_grieks	grieks-lookalike	the Greek numeral sign is U+0374 (ιβʹ)
+ℵ	א	altijd	hebreeuws-lookalike	the alef symbol of mathematics for the Hebrew alef
+ı	i	altijd	cijfer-letter	dotless i: ııı for iii
+ɪ	I	altijd	cijfer-letter	small capital I: ɪɪɪ for III
+æ		bewaard	bewaard	the print's spelling
+Æ		bewaard	bewaard	
+œ		bewaard	bewaard	
+Œ		bewaard	bewaard	
+ß		bewaard	bewaard	German
+ꝑ		bewaard	bewaard	abbreviation sign (common/abbreviations.py)
+Ꝑ		bewaard	bewaard	
+ꝓ		bewaard	bewaard	
+Ꝓ		bewaard	bewaard	
+ꝗ		bewaard	bewaard	
+ꝙ		bewaard	bewaard	
+ꝯ		bewaard	bewaard	
+ꝰ		bewaard	bewaard	
+ꝫ		bewaard	bewaard	
+ꝝ		bewaard	bewaard	
+ꝛ		bewaard	bewaard	r rotunda (ꝛc. in German)
+ↄ		nakijken	twijfel	reversed C: transcription/repairs/fix_numerals.py
+Ↄ		nakijken	twijfel	
+ɔ		nakijken	twijfel	
+Ɔ		nakijken	twijfel	
+đ		nakijken	twijfel	sometimes the whole ct (ſanđi)
+ț		nakijken	twijfel	sometimes the t of the ct (instrucți)
+ł		nakijken	twijfel	Objecł., Repubł.
+ᴄ		nakijken	twijfel	small capital c
+ʃ		nakijken	twijfel	
+ƒ		nakijken	twijfel	
+ɛ		nakijken	twijfel	
+Ɛ		nakijken	twijfel	
+ɑ		nakijken	twijfel	
+ə		nakijken	twijfel	
+ǫ		nakijken	twijfel	
+ð		nakijken	twijfel	
+þ		nakijken	twijfel	
+ʀ		nakijken	twijfel	
+ꝏ		nakijken	twijfel	runs of ꝏ: an ornament read as letters
+ꞏ		nakijken	twijfel	
+ꞌ		nakijken	twijfel	
+ᴗ		nakijken	twijfel	metrical mark in grammars
+ʼ		bewaard	bewaard	Greek elision
+₣	v	voor_vers	versteken	Psal.19. ₣.8. (W05886, owner 7-12): 80% before a verse number
+¥	v	voor_vers	versteken	¥. ¥f.: 92% before a verse number
+♆	v	voor_vers	versteken	the sign of Neptune: 90%
+∛	v	voor_vers	versteken	the cube root: 93%
+∀	v	voor_vers	versteken	for all: 91%
+℣	v	voor_vers	versteken	the versicle sign: 75%; a plain v (CLAUDE.md)
+₰	v	voor_vers	versteken	the German penny: 95%
+∜	v	voor_vers	versteken	94%
+⚲	v	voor_vers	versteken	84%
+♇	v	voor_vers	versteken	36%
+♱	v	voor_vers	versteken	86%
+☩	v	voor_vers	versteken	49%
+℩	v	voor_vers	versteken	90%
+∇	v	voor_vers	versteken	85%
+∆	v	voor_vers	versteken	19%
+♪	v	voor_vers	versteken	61%
+✝	v	voor_vers	versteken	43%: elsewhere the cross stays
+✡	v	voor_vers	versteken	24%
+⅌	v	voor_vers	versteken	86%
+¦	v	voor_vers	versteken	7%
+♀		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♂		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♄		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♃		bewaard	bewaard	astronomy and the physicians' signs: in the print
+☿		bewaard	bewaard	astronomy and the physicians' signs: in the print
+☉		bewaard	bewaard	astronomy and the physicians' signs: in the print
+☽		bewaard	bewaard	astronomy and the physicians' signs: in the print
+☾		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♁		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♈		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♉		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♊		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♋		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♌		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♍		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♎		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♏		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♐		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♑		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♒		bewaard	bewaard	astronomy and the physicians' signs: in the print
+♓		bewaard	bewaard	astronomy and the physicians' signs: in the print
+☊		bewaard	bewaard	astronomy and the physicians' signs: in the print
+☋		bewaard	bewaard	astronomy and the physicians' signs: in the print
+℥		bewaard	bewaard	astronomy and the physicians' signs: in the print
+℞		bewaard	bewaard	astronomy and the physicians' signs: in the print
+℔		bewaard	bewaard	astronomy and the physicians' signs: in the print
+℈		bewaard	bewaard	astronomy and the physicians' signs: in the print
