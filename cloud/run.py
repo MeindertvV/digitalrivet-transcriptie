@@ -4,7 +4,8 @@
 
 Each shard takes every N-th work of works.tsv (from the top), downloads its PDF and runs the steps after
 one another into out/<work>/, all with Haiku on the subscription (claude -p):
-  1. transcribe.py --via claude (pictures are cut as part of it)
+  1. transcribe.py --via claude (pictures are cut as part of it); a work of profile_works.tsv (columns, heavy margin
+     notes) with --profile: Haiku first chooses its layout standard from a few pages (layout_profile.json)
   2. the pages in failed.txt once more
   3. ocr_check/line_compare.py: every line beside the scan's OCR (ocr_regels.json; no model)
   4. contents/toc_context.py: the contents (toc_context.json)
@@ -85,6 +86,14 @@ def main() -> None:
     if a.reverse:
         mine.reverse()
     PDFS.mkdir(parents=True, exist_ok=True)
+    # layout_profile.py (--profile) looks for the PDF in frontend/pdfs (common/paths.PDF_DIR)
+    link = ROOT / "frontend" / "pdfs"
+    if not link.exists():
+        link.parent.mkdir(exist_ok=True)
+        link.unlink(missing_ok=True)
+        link.symlink_to(PDFS.resolve())
+    special = ROOT / "profile_works.tsv"
+    special = {l.split("\t")[0] for l in special.read_text().splitlines() if l.strip()} if special.exists() else set()
     env = {**os.environ, "PRDL_DATA": str(OUT), "PYTHONIOENCODING": "utf-8"}
     env.pop("ANTHROPIC_API_KEY", None)          # the subscription, never the API
     done = 0
@@ -106,15 +115,16 @@ def main() -> None:
             print(f"download failed {w}: {e}", flush=True)
             continue
         wid = w.split("_")[0]
+        profile = ["--profile"] if w in special else []
         # --geen-proef: the check whether the library has the text already needs the server's index and books, not here
         rc = step(w, "transcribe", ["transcription/transcribe.py", str(pdf), "--via", "claude", "--geen-proef",
-                                    "--workers", str(a.workers)], env)
+                                    *profile, "--workers", str(a.workers)], env)
         push(w, branch)
         failed = OUT / w / "failed.txt"
         if failed.exists() and failed.read_text().strip():
             pages = ",".join(l.split("\t")[0] for l in failed.read_text().splitlines() if l.strip())
             step(w, "repair", ["transcription/transcribe.py", str(pdf), "--via", "claude", "--pages", pages,
-                               "--workers", str(a.workers)], env)
+                               *profile, "--workers", str(a.workers)], env)
         if (OUT / w / "book.json").exists():
             if not (OUT / w / "ocr_regels.json").exists():
                 step(w, "ocr_regels", ["ocr_check/line_compare.py", str(OUT / w), "--pdf", str(pdf)], env)
