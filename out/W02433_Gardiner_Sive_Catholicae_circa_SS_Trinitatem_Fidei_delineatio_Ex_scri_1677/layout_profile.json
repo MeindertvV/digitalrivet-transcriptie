@@ -1,0 +1,41 @@
+{
+ "standard": "gewoon",
+ "modules": [
+  "kanttekeningen"
+ ],
+ "book_note": "Early modern Latin in long-s roman type with ligatures, italics for quotations, and Greek words inline (some Greek passages as short block quotes). Running heads give part and chapter names with page numbers. Margins hold short patristic references, edition page numbers, chapter and year markers, and brief topic labels, not long notes. Scans 252 and 136 show fragments of adjacent pages at the edge. The last page is a list of errata (page and line corrections).",
+ "notes_after": false,
+ "languages": [
+  "la",
+  "grc"
+ ],
+ "figures": false,
+ "pages": {
+  "11": "Preface page in one column of Latin prose, with italics and no margin notes.",
+  "30": "One column of Latin and inline Greek with short margin labels and references beside it.",
+  "99": "One column of running Latin with margin references to Origen and Huetius.",
+  "127": "One column of running Latin with short margin references and topic labels.",
+  "136": "One column of running Latin with short margin labels for chapters and references.",
+  "164": "One column of running Latin with margin references to scripture and letters.",
+  "167": "Chapter opening in one column with a centered heading and a few margin dates and references.",
+  "199": "One column of Latin with a short Greek passage set in lines and margin references.",
+  "252": "One column of Latin with margin references to Lactantius; a cut-off fragment of an adjacent page at the right edge.",
+  "269": "Errata list in short paragraphs of plain text, no columns or margin notes."
+ },
+ "reason": "Most pages are one column of running Latin prose with only short margin references, so gewoon fits, and the margin references appear on most content pages, justifying the kanttekeningen module.",
+ "work": "W02433_Gardiner_Sive_Catholicae_circa_SS_Trinitatem_Fidei_delineatio_Ex_scri_1677",
+ "sample": [
+  11,
+  30,
+  99,
+  127,
+  136,
+  164,
+  167,
+  199,
+  252,
+  269
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
