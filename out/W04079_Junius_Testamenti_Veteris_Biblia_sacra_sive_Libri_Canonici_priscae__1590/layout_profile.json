@@ -1,0 +1,42 @@
+{
+ "standard": "twee_kolommen",
+ "modules": [
+  "kanttekeningen"
+ ],
+ "book_note": "Latin early modern Bible with Hebrew and Greek terms in notes. Running heads give book name and Cap. number. Verse numbers are superscript and inline. Marginal notes use letters and superscript keys. ANNOTATIO sections in smaller type follow each chapter, with numbered notes. Scan 1388 has Greek and Hebrew words in the notes.",
+ "notes_after": true,
+ "languages": [
+  "la",
+  "he",
+  "el"
+ ],
+ "figures": false,
+ "pages": {
+  "299": "two main text columns with a narrow marginal-note column on the right, then ANNOTATIO in small type below",
+  "497": "two text columns with short marginal references, then ANNOTATIO and a new chapter heading below",
+  "511": "two text columns with a marginal-note column on the right and small-type notes under the text",
+  "570": "two text columns with marginal notes at the sides, then ANNOTATIO in small type",
+  "703": "two text columns with a marginal-note column on the right and ANNOTATIO in small type below",
+  "792": "two text columns at top, then ANNOTATIO as a long single block in small type",
+  "819": "one dense column of running text with no marginal notes",
+  "1043": "single column with a title block and a decorative header, then the argumentum and chapter opening",
+  "1091": "single column of running text, with a long ANNOTATIO block in small type at the bottom",
+  "1388": "single column of Latin text with dense small-type notes below, including Greek and Hebrew words"
+ },
+ "reason": "Most pages set running text in two columns with notes, and the rest are a single main column, so twee_kolommen fits best, with the heavy annotations flagged as a module.",
+ "work": "W04079_Junius_Testamenti_Veteris_Biblia_sacra_sive_Libri_Canonici_priscae__1590",
+ "sample": [
+  299,
+  497,
+  511,
+  570,
+  703,
+  792,
+  819,
+  1043,
+  1091,
+  1388
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
