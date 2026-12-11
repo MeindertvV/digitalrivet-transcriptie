@@ -1,0 +1,84 @@
+<page type="contents" list="index">
+  <layout>One column of alphabetical index entries with page numbers at the right, running from "buglosu" to "cadauer". The letter C stands as a heading line in the middle of the column. No running head, page number, catchword or signature is visible in this part.</layout>
+  <main_text>
+    <l>buglosu vulgò 145</l>
+    <l>bulbocastanum 276</l>
+    <l>bulbus 149</l>
+    <l>bulbus agrestis nō-nullorum 153.159</l>
+    <l>bulbus efculentus [?] 149</l>
+    <l>bulbus vomitorius 165 .</l>
+    <l>bulga 668</l>
+    <l>bulimus [?] 350</l>
+    <l>bulla 11 582.583</l>
+    <l>bullæ 448</l>
+    <l>buprestis 658</l>
+    <l>bura, buris 583</l>
+    <l>burgimagistri Bar-bar.vulgo 133</l>
+    <l>bursa Antuerpiensis vulgò 467</l>
+    <l>bustrophe 215</l>
+    <l>bustuarius 259</l>
+    <l>bustum 103.107</l>
+    <l>bustum inane 103</l>
+    <l>buteo 53 55</l>
+    <l>butomum 149</l>
+    <l>butyrum 68</l>
+    <l>buxeus color 92</l>
+    <l>buxus 12.389.397</l>
+    <l>byne 128</l>
+    <l>byssinus color 92</l>
+    <l>byssus 662</l>
+    <l>C</l>
+    <l>Caballus [?] 557</l>
+    <l>cacabus 583</l>
+    <l>cachexia 350</l>
+    <l>caculæ 301</l>
+    <l>cacumen 482</l>
+    <l>cacumina defringere pampinorum 685</l>
+    <l>cadauer 492</l>
+  </main_text>
+  <notes>The large initial C of the first C entry is a drop capital; I read the word as "Caballus" but the letters after it are not certain. The entry "bulbus efculentus" and the number "153.159" are read from a small, slightly blurred print and may be off. "bulimus" is uncertain. The gutter after "bulbus vomitorius" shows a small mark which is not text.</notes>
+</page>
+I can't transcribe this page because the image didn't come through. Only the text of your message reached me, so I have no letters to copy.
+
+Please attach part 2 again. Once it arrives, I'll transcribe it as one `<page>` element, with the first paragraph marked `cont="true"` if it continues from the previous part, and no catchword or signature. Since this is a glossary, the entries will probably go into `<l>` lines, with `type="contents"` and `list="index"` if it is an index.
+```xml
+<page type="contents" list="index">
+  <layout>One column of alphabetical glossary entries, left-aligned, with page references at the right of each line. Catchword at the lower right.</layout>
+  <main_text>
+    <l>calamus aromaticus 18</l>
+    <l>ca'lamus fistularis: fruticosus: Indicus: fagittarii: scriptorius: sepicularis: tibialis: spido: vallaris 150</l>
+    <l>calantica 662</l>
+    <l>calaror 30</l>
+    <l>calathus 584</l>
+    <l>calcaneum 492</l>
+    <l>calcar 488.584</l>
+    <l>calcarius 30</l>
+    <l>calceamentum 662</l>
+    <l>calcei ligneí 663</l>
+    <l>calceolarius 50</l>
+    <l>calceus: calceus fenestratus: laneus: linteus, lunatus 662</l>
+    <l>calcifraga 171</l>
+    <l>calculi 254</l>
+    <l>calculus 253</l>
+    <l>caldarium 578</l>
+    <l>calendæ 641</l>
+    <l>calendula officinarum 150</l>
+    <l>caliendrum 662</l>
+    <l>caliga ibid.</l>
+    <l>caligæ follicantes 663</l>
+    <l>caligo 111</l>
+    <l>calix 584</l>
+    <l>calix vitreus ibid.</l>
+    <l>calliblepharum ib.</l>
+    <l>callis 234</l>
+    <l>callum apugnum 68</l>
+    <l>callus 310</l>
+    <l>calones 301.663</l>
+    <l>calopodium 663</l>
+  </main_text>
+  <bottom_margin>
+    <catchword>calopo-</catchword>
+  </bottom_margin>
+  <notes>Doubtful readings: "ca'lamus" carries a stray mark after the a, read as calamus. "488.584" (calcar), "ligneí 663" (calcei), "calones 301.663" and "calopodium 663" are uncertain numerals. Several long-s forms (fistularis, fagittarii, scriptorius, sepicularis, spido) are given with plain s per convention. The faint watermark at the lower right is not transcribed.</notes>
+</page>
+```
