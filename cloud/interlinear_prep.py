@@ -33,6 +33,8 @@ def sh(*cmd, check=True):
 
 
 def push(work: str, branch: str) -> None:
+    if not (OUT / work).exists():               # a failed download leaves no folder: nothing to push
+        return
     with GIT:
         sh("git", "add", "-f", f"interlinear_out/{work}")
         if sh("git", "diff", "--cached", "--quiet", check=False).returncode == 0:
@@ -111,7 +113,10 @@ def main() -> int:
         if not one(w, n, a.base, env):
             failed[0] += 1
         if not a.no_push:
-            push(w, branch)
+            try:
+                push(w, branch)
+            except subprocess.CalledProcessError as e:     # one work's git trouble does not end the whole run
+                print(f"{w[:6]}: push failed: {(e.stderr or '').strip()[:200]}", flush=True)
         done[0] += 1
 
     with ThreadPoolExecutor(a.workers) as pool:
