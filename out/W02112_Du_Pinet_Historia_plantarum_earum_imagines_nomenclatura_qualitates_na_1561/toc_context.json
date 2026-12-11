@@ -1,0 +1,5892 @@
+{
+ "work": "W02112_Du_Pinet_Historia_plantarum_earum_imagines_nomenclatura_qualitates_na_1561",
+ "made": "2026-12-11T01:00:02",
+ "model": "claude-haiku-5-5",
+ "prompt": "655260ce46aa8978",
+ "candidates": 3073,
+ "cost_usd": 0.08823,
+ "dropped": [
+  "title 'Iris' moved from 'PLANTARVM.' to 'SPLENDIDISS.'",
+  "title 'Cyperus' moved from 'HISTORIA PLANTARVM' to 'Acorum falsum: Gallis, Flambe de'",
+  "title 'Nardus Indica, siue Spica Nardi' moved from 'PLANTARVM.' to 'Piper Indicum, siue Siliquastrum:'",
+  "title 'Populus alba' moved from 'HISTORIA PLANTARVM' to 'Dictamus albus: Gallis, Dictam blanc.'",
+  "title 'Mala Armeniaca, siue Præcocia' moved from 'Gab[illegible, ~3 letters] de facu[illegible, ~3 letters]' to 'Mala Limonia: Italis, Lomie, siue Limo-'",
+  "title 'Arbutus' moved from 'Ga[?] sin[?]' to 'Vbique feruntur, & restibili fertilitate crescunt: in montibus tamen non'",
+  "title 'Triticum' moved from 'HISTORIA' to 'HISTORIA Persea, Latinis, & Græcis.'",
+  "title 'Lapathum, siue Rumex' moved from 'Huc refer quæ dicta sunt de Sisaro.' to 'Hippolapathum, siue Reubarbarum Monachorum: Græcis, ἱππολάπαθον[?]: Germanis, Munch Rabarbaren: Gallis, Reubarbe de Mara'",
+  "title 'Brassica crispa' moved from 'HISTORIA' to 'Brassica capitata: Italis, Cauolo'",
+  "title 'Portulaca' moved from 'Huc refer qua de Beta nigra dicta sunt.' to 'Brassica Marina: Græcis, κράμβη θαλασσία: Officinis, Soldanella: Italis, Cauolo marino: Gallis, Chou de Mer.'",
+  "title 'Asparagus' moved from 'HISTORIA' to 'HISTORIA Beta candida: Gallis, Blanche Porrée.'",
+  "title 'Coronopus, Serpentina, siue Sanguinaria' moved from 'Qualitates.' to 'Crithmum alterum, siue Crista marina: Gallis, Creste marine, espece de Bassille.'",
+  "title 'Melones, siue Pepones' moved from 'Qualitates.' to 'Cucumer satiuus: Græcis, σικυος ἡμέρος[?]: Arabibus, Chathe, siue, Chetha: Italis, Cocomero, & Cedruolo: Germanis, Cucum'",
+  "title 'Thymum, siue Serpillum Romanum' moved from 'Qualitates' to 'Nascitur in campestribus, asperis, praesertimque in locis aquosis.'",
+  "title 'Artemisia' moved from 'PLANTARVM.' to 'Alliaris,siue Alliaria, aut Pes'",
+  "title 'Leucoium, siue Viola alba: Græcis, λευκόιον: Arabibus, Keiri, Cheiri, seu Alcheir, Germanis' is not in 'HISTORIA': to the scan",
+  "title 'Rubia satiua, seu Rubea tinctorum: Græcis, ἐρυθρόδανον: Arabibus, Pane, seu Fue alsa:' is not in 'Huc refer omnem Lithospermi maioris historiam.': to the scan",
+  "title 'Betonica, seu, Vetonica: Græcis, νέσφον, καὶ' is not in 'Qualitates.': to the scan",
+  "title 'Anchusa, Onoclæa, seu Calyx: Græcis, ἀγχοῦσα: Italis, Ancusa: Germanis, Rott chsen zung:' moved from 'Anchu[illegible, ~4 letters]' to 'Gladiolus segetalis, aut Macharonion: Græcis, ξιφιον: Arabibus, kasiflon: Italis, Gladiolo, seu Monacuccie: Germanis, Sc'",
+  "title 'Helxine cissampelos, Conuoluulus minor, Volubilis media, siue Vitealis: Græcis, ξξιυη ηιωάμπελος' is not in 'HISTORIA PLANTARVM': to the scan",
+  "title 'Eupatorium Græcorum, Hepatorium, siue, Agrimonia: Græcis, ἀπατώρειον[?]: Arabibus, Cafat, Cifit, seu,' is not in 'PLANTARVM': to the scan",
+  "title 'Solanum quintum, siue Solatrum maius: Gallis, Solatrum dormitif commun, Italis, Herba bella' is not in 'HISTORIA PLANTARVM': to the scan",
+  "title 'Mandragoras mas, siue candidus, Antimelus, aut Circea: Græcis, μανδραγόρας: Arabibus, Iabora, &' is not in 'HISTORIA': to the scan",
+  "title 'Cicuta: Græcis, κώνειον: Arabibus, Sucaran: Italis, Cicuta: Germanis, Ziger kraut,' is not in 'cum priore Napello est.': to the scan",
+  "title 'Taxus: Græcis, σμίλαξ: Italis, Tasso: Germanis, Eiden baum: Hispanis, Texo: Gallis, If.' moved from 'HISTORIA PLANTARVM' to 'Nerium, Rhododendrū, siue, Oleander: Græcis, [illegible Greek, ~6 letters], Italis, Oleandro: Germanis, [?] Hispanis Ade'",
+  "title 'Helxine, Parietaria, Vitriola, siue Perdicium: Græcis, ἑλξίνη[?]: Italis, Parietaria, aut Vitriola: Germanis,' is not in 'Locus ex Fuchsio. Frequentissimum nascitur in montibus, pratis, & sylvis. Qualitates. Radix adstringens est, & boni odor': to the scan",
+  "title 'Sedum maius, aut Sempervivum maius: Græcis, ἀείζωον μέγα: Arabibus, Feia halalen, seu' moved from 'HISTORIA' to 'Semperuiuum tertium, seu Illecebra: Græcis, ἀεισὼν ἐιδ Φίτυρ: Arabibus, Alsebram, Handrachabara, seu, Tilafon: Ilalis, S'",
+  "title 'Galiopsis, vrtica Labeo, vrtica fœtida siue Ortica mortua: Græcis, γαληόψις. Italis Ortica fœtida: Germanis, Vvelschnessel: Hispanis, […]' is not in 'HISTORIA PLANTARVM': to the scan",
+  "title 'Muscus marinus, siue Corallina:' moved from 'Qualitates:' to 'Scrophularia maior, Millemorbia, Ficaria, Ferraria, siue, Castrangula: Germanis Braun Wvurtz[?]: Gallis, Grande scrofula'",
+  "title 'Fumaria, siue, Fumus Terræ' moved from 'Qualitates.' to 'alsò dicta Petasites: Germanis, Pestilentz'",
+  "title 'Aster Atticus, Bubonium, siue Inguinalis:' moved from 'Vires.' to 'Alchimilla, Stellaria, sive Patta Leonis: Italis, Piè di Leone, seu Alchimilla: Germanis, Synnavv: Gallis, Piè de Lyon.'",
+  "title 'Hippoglossum, Lingua Equina, Lingua pagana, Bislingua, seu Bonifacia: Græcis, ἱππογλωσσον: Italis, Bislingua,' is not in 'HISTORIA PLANTARVM': to the scan",
+  "title 'Adiantum, Capillus Veneris, seu Polytrichon: Græcis, ἀδίαντον: Arabibus, Berscegua scen, Bersaufan,' moved from 'HISTORIA' to 'Trichomanes, Politrychon, seu Callitrychon: Græcis, τριχόμανες [?]: Itali, Politrico: Germanis, Steinbrech: Hispanis, Po'",
+  "'Laurus […]andrina' off the catchword 'Laurus'",
+  "title 'Veratrum album, siue Elleborus' is not in 'Qualitates.': to the scan",
+  "title 'Elleborus niger, seu Veratrum nigrum: Græcis, ἐλλέβορος μέλας: Arabibus, Cherbachen, seu Charbech' is not in 'HISTORIA PLANTARVM': to the scan",
+  "title 'Ophris, quibusdam, Elleborus albus, sed falsò: Germanis, Zvveyblatt.' is not in 'PLANTARVM': to the scan",
+  "title 'Cucumer syluestris, anguinus, erraticus, siue, Asininus: Græcis, σίκυς ἄγριος: Arabibus, Chefe allimar, Khate' is not in 'HISTORIA': to the scan",
+  "title 'Epithymum […] Latinis, & Græcis: Arabi & Efichemo: Italis, Epiti Cabellos, & flores de' is not in 'ISTORIA': to the scan",
+  "title 'Dryopteris, siue Filix quercus: Græcis, ἀλφὼ ψεφις:' is not in 'Qualitates.': to the scan",
+  "order: {'ids': [644.5], 'level': 1, 'title': 'Portulaca'}",
+  "order: {'ids': [747.5], 'level': 1, 'title': 'Melones, siue Pepones'}",
+  "order: {'ids': [1195], 'level': 1, 'title': 'Thymum, siue Serpillum Romanum'}",
+  "order: {'ids': [1808.5], 'level': 1, 'title': 'Anchusa, Onoclæa, seu Calyx: Græcis, ἀγχοῦσα: Italis, Ancusa: Germanis, Rott chsen zung:'}",
+  "order: {'ids': [2066], 'level': 1, 'title': 'Apocynum, Cynocrambe, Cynomorū, siue, Brassica Canina: Graecis, ἀπόκυνον: Syris, Periploca repens.'}",
+  "order: {'ids': [2146.5], 'level': 1, 'title': 'Muscus marinus, siue Corallina:'}",
+  "order: {'ids': [2221.5], 'level': 1, 'title': 'Fumaria, siue, Fumus Terræ'}",
+  "'Leucoium, siue Viola alba: Græcis, λευκόιον: Arabibus, Keiri, Cheiri, seu Alcheir, Germanis' found on scan 403",
+  "'Rubia satiua, seu Rubea tinctorum: Græcis, ἐρυθρόδανον: Arabibus, Pane, seu Fue alsa:' not on scans 425-425",
+  "'Betonica, seu, Vetonica: Græcis, νέσφον, καὶ' not on scans 441-441",
+  "'Helxine cissampelos, Conuoluulus minor, Volubilis media, siue Vitealis: Græcis, ξξιυη ηιωάμπελος' found on scan 482",
+  "'Eupatorium Græcorum, Hepatorium, siue, Agrimonia: Græcis, ἀπατώρειον[?]: Arabibus, Cafat, Cifit, seu,' found on scan 484",
+  "'Solanum quintum, siue Solatrum maius: Gallis, Solatrum dormitif commun, Italis, Herba bella' found on scan 519",
+  "'Mandragoras mas, siue candidus, Antimelus, aut Circea: Græcis, μανδραγόρας: Arabibus, Iabora, &' found on scan 521",
+  "'Cicuta: Græcis, κώνειον: Arabibus, Sucaran: Italis, Cicuta: Germanis, Ziger kraut,' not on scans 530-530",
+  "'Helxine, Parietaria, Vitriola, siue Perdicium: Græcis, ἑλξίνη[?]: Italis, Parietaria, aut Vitriola: Germanis,' not on scans 537-537",
+  "'Galiopsis, vrtica Labeo, vrtica fœtida siue Ortica mortua: Græcis, γαληόψις. Italis Ortica fœtida: Germanis, Vvelschnessel: Hispanis, […]' found on scan 550",
+  "'Hippoglossum, Lingua Equina, Lingua pagana, Bislingua, seu Bonifacia: Græcis, ἱππογλωσσον: Italis, Bislingua,' found on scan 587",
+  "'Veratrum album, siue Elleborus' not on scans 602-602"
+ ],
+ "toc": [
+  {
+   "scan": 12,
+   "line": 1,
+   "lines": [
+    [
+     12,
+     1
+    ],
+    [
+     12,
+     2
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     12,
+     4
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     12,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Splendidiss. viro D. Nicolao Henry, D. à Cremyeu, Treuoulx, Feurs, &c. Vienna Galliarum Praetori"
+  },
+  {
+   "scan": 12,
+   "line": 1,
+   "lines": [
+    [
+     12,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Iris"
+  },
+  {
+   "scan": 15,
+   "line": 1,
+   "lines": [
+    [
+     15,
+     1
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Iris syluestris: Italis, Giglio saluatico, Gallis, Flambe sauuage"
+  },
+  {
+   "scan": 16,
+   "line": 1,
+   "lines": [
+    [
+     16,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Iris syluestris altera"
+  },
+  {
+   "scan": 17,
+   "line": 1,
+   "lines": [
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     17,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Acorum: Græcis, ἄκορον; Arabibus, Vage, siue Vgi; Calamus odoratus"
+  },
+  {
+   "scan": 18,
+   "line": 1,
+   "lines": [
+    [
+     18,
+     1
+    ],
+    [
+     18,
+     2
+    ],
+    [
+     18,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Acorum falsum: Gallis, Flambe de rivieres, ou de marais"
+  },
+  {
+   "scan": 18,
+   "line": 1,
+   "lines": [
+    [
+     18,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cyperus"
+  },
+  {
+   "scan": 21,
+   "line": 1,
+   "lines": [
+    [
+     21,
+     1
+    ],
+    [
+     21,
+     2
+    ],
+    [
+     21,
+     3
+    ],
+    [
+     21,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Piper Indicum, siue Siliquastrum: Italis, Pepe Indico; Gallis, Poyure d'Inde"
+  },
+  {
+   "scan": 21,
+   "line": 1,
+   "lines": [
+    [
+     21,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Nardus Indica, siue Spica Nardi"
+  },
+  {
+   "scan": 23,
+   "line": 1,
+   "lines": [
+    [
+     23,
+     1
+    ],
+    [
+     23,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Nardus Italica, siue Nardus mas: Italis, Spigo; Gallis, Aspic"
+  },
+  {
+   "scan": 24,
+   "line": 1,
+   "lines": [
+    [
+     24,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lauendula, siue Nardus Fœmina"
+  },
+  {
+   "scan": 38,
+   "line": 1,
+   "lines": [
+    [
+     38,
+     1
+    ],
+    [
+     38,
+     2
+    ],
+    [
+     38,
+     3
+    ],
+    [
+     38,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Pinus"
+  },
+  {
+   "scan": 40,
+   "line": 1,
+   "lines": [
+    [
+     40,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Pinus sylvestris: Gallis, Pin sauvage"
+  },
+  {
+   "scan": 41,
+   "line": 0,
+   "lines": [
+    [
+     41,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Pinus sylvestris, Ananiensibus dicta, Mughi"
+  },
+  {
+   "scan": 42,
+   "line": 1,
+   "lines": [
+    [
+     42,
+     1
+    ],
+    [
+     42,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Pinus Syluestris Italis dicta Cembro, & Cirmolo"
+  },
+  {
+   "scan": 43,
+   "line": 1,
+   "lines": [
+    [
+     43,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Pinus maritima, primi generis"
+  },
+  {
+   "scan": 44,
+   "line": 1,
+   "lines": [
+    [
+     44,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Pinus maritima altera"
+  },
+  {
+   "scan": 45,
+   "line": 1,
+   "lines": [
+    [
+     45,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Larix"
+  },
+  {
+   "scan": 46,
+   "line": 1,
+   "lines": [
+    [
+     46,
+     1
+    ],
+    [
+     46,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Abies"
+  },
+  {
+   "scan": 47,
+   "line": 1,
+   "lines": [
+    [
+     47,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lentiscus"
+  },
+  {
+   "scan": 48,
+   "line": 1,
+   "lines": [
+    [
+     48,
+     1
+    ],
+    [
+     48,
+     2
+    ],
+    [
+     48,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Terebynthus"
+  },
+  {
+   "scan": 49,
+   "line": 1,
+   "lines": [
+    [
+     49,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cupressus"
+  },
+  {
+   "scan": 50,
+   "line": 1,
+   "lines": [
+    [
+     50,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Iuniperus"
+  },
+  {
+   "scan": 52,
+   "line": 1,
+   "lines": [
+    [
+     52,
+     1
+    ],
+    [
+     52,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Cedrus Phœnicia"
+  },
+  {
+   "scan": 53,
+   "line": 1,
+   "lines": [
+    [
+     53,
+     1
+    ],
+    [
+     53,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Cedrus Lycia"
+  },
+  {
+   "scan": 55,
+   "line": 1,
+   "lines": [
+    [
+     55,
+     1
+    ],
+    [
+     55,
+     2
+    ],
+    [
+     55,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Platanus"
+  },
+  {
+   "scan": 57,
+   "line": 1,
+   "lines": [
+    [
+     57,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Dictamus albus"
+  },
+  {
+   "scan": 57,
+   "line": 1,
+   "lines": [
+    [
+     57,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Populus alba"
+  },
+  {
+   "scan": 59,
+   "line": 1,
+   "lines": [
+    [
+     59,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Populus nigra"
+  },
+  {
+   "scan": 60,
+   "line": 1,
+   "lines": [
+    [
+     60,
+     1
+    ],
+    [
+     60,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Populus Alpina, siue Lybica"
+  },
+  {
+   "scan": 61,
+   "line": 1,
+   "lines": [
+    [
+     61,
+     1
+    ],
+    [
+     61,
+     2
+    ],
+    [
+     61,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Betula"
+  },
+  {
+   "scan": 63,
+   "line": 1,
+   "lines": [
+    [
+     63,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Arundo"
+  },
+  {
+   "scan": 65,
+   "line": 1,
+   "lines": [
+    [
+     65,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Erica"
+  },
+  {
+   "scan": 66,
+   "line": 1,
+   "lines": [
+    [
+     66,
+     1
+    ],
+    [
+     66,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Erica altera: Gallis, Seconde espece de Bruyere"
+  },
+  {
+   "scan": 68,
+   "line": 1,
+   "lines": [
+    [
+     68,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Rhamnus secundus"
+  },
+  {
+   "scan": 69,
+   "line": 1,
+   "lines": [
+    [
+     69,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Rhamnus tertius"
+  },
+  {
+   "scan": 70,
+   "line": 1,
+   "lines": [
+    [
+     70,
+     1
+    ],
+    [
+     70,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Spino Merlo, Spin Ceruino, siue Spin guerzo"
+  },
+  {
+   "scan": 71,
+   "line": 1,
+   "lines": [
+    [
+     71,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Halimus, siue Atriplex marinus"
+  },
+  {
+   "scan": 72,
+   "line": 1,
+   "lines": [
+    [
+     72,
+     1
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     72,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Paliurus"
+  },
+  {
+   "scan": 74,
+   "line": 1,
+   "lines": [
+    [
+     74,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Berberis vulgaris, siue Crespinus"
+  },
+  {
+   "scan": 75,
+   "line": 1,
+   "lines": [
+    [
+     75,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vua crispa"
+  },
+  {
+   "scan": 76,
+   "line": 1,
+   "lines": [
+    [
+     76,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ribes vulgaris"
+  },
+  {
+   "scan": 78,
+   "line": 1,
+   "lines": [
+    [
+     78,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Phyllirea"
+  },
+  {
+   "scan": 79,
+   "line": 1,
+   "lines": [
+    [
+     79,
+     1
+    ],
+    [
+     79,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Tilia"
+  },
+  {
+   "scan": 79,
+   "line": 6,
+   "lines": [
+    [
+     79,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Cistus"
+  },
+  {
+   "scan": 81,
+   "line": 1,
+   "lines": [
+    [
+     81,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cistus fœmina"
+  },
+  {
+   "scan": 82,
+   "line": 1,
+   "lines": [
+    [
+     82,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Hypocistis"
+  },
+  {
+   "scan": 85,
+   "line": 1,
+   "lines": [
+    [
+     85,
+     1
+    ],
+    [
+     85,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Lycium"
+  },
+  {
+   "scan": 88,
+   "line": 13,
+   "lines": [
+    [
+     88,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Oleaster"
+  },
+  {
+   "scan": 89,
+   "line": 1,
+   "lines": [
+    [
+     89,
+     1
+    ],
+    [
+     89,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Olcaster, siue Olea Syluestris"
+  },
+  {
+   "scan": 94,
+   "line": 1,
+   "lines": [
+    [
+     94,
+     1
+    ],
+    [
+     94,
+     2
+    ],
+    [
+     94,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Suber"
+  },
+  {
+   "scan": 98,
+   "line": 1,
+   "lines": [
+    [
+     98,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Viburnum"
+  },
+  {
+   "scan": 104,
+   "line": 1,
+   "lines": [
+    [
+     104,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cerasia"
+  },
+  {
+   "scan": 104,
+   "line": 8,
+   "lines": [
+    [
+     104,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "Siliquæ"
+  },
+  {
+   "scan": 105,
+   "line": 9,
+   "lines": [
+    [
+     105,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Malus"
+  },
+  {
+   "scan": 111,
+   "line": 1,
+   "lines": [
+    [
+     111,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Mala Armeniaca, siue Præcocia"
+  },
+  {
+   "scan": 111,
+   "line": 1,
+   "lines": [
+    [
+     111,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Mala Limonia"
+  },
+  {
+   "scan": 112,
+   "line": 1,
+   "lines": [
+    [
+     112,
+     1
+    ],
+    [
+     112,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Aurantia Mala"
+  },
+  {
+   "scan": 113,
+   "line": 1,
+   "lines": [
+    [
+     113,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Pyra"
+  },
+  {
+   "scan": 115,
+   "line": 1,
+   "lines": [
+    [
+     115,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Mespilus altera, siue Mespilus communis"
+  },
+  {
+   "scan": 116,
+   "line": 1,
+   "lines": [
+    [
+     116,
+     1
+    ],
+    [
+     116,
+     2
+    ],
+    [
+     116,
+     3
+    ],
+    [
+     116,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Lotus, siue Celtis"
+  },
+  {
+   "scan": 116,
+   "line": 15,
+   "lines": [
+    [
+     116,
+     15
+    ]
+   ],
+   "level": 1,
+   "title": "Cornus"
+  },
+  {
+   "scan": 119,
+   "line": 9,
+   "lines": [
+    [
+     119,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Arbutus"
+  },
+  {
+   "scan": 122,
+   "line": 19,
+   "lines": [
+    [
+     122,
+     19
+    ]
+   ],
+   "level": 1,
+   "title": "Pistacia"
+  },
+  {
+   "scan": 124,
+   "line": 1,
+   "lines": [
+    [
+     124,
+     1
+    ],
+    [
+     124,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Staphylodendron, siue Pistacia agrestia"
+  },
+  {
+   "scan": 125,
+   "line": 1,
+   "lines": [
+    [
+     125,
+     1
+    ],
+    [
+     125,
+     2
+    ],
+    [
+     125,
+     3
+    ],
+    [
+     125,
+     4
+    ],
+    [
+     125,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Nux Juglans"
+  },
+  {
+   "scan": 126,
+   "line": 1,
+   "lines": [
+    [
+     126,
+     1
+    ],
+    [
+     126,
+     2
+    ],
+    [
+     126,
+     3
+    ],
+    [
+     126,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Nux myristica"
+  },
+  {
+   "scan": 129,
+   "line": 1,
+   "lines": [
+    [
+     129,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Sycomorus, siue Ficus Aegiptia"
+  },
+  {
+   "scan": 130,
+   "line": 1,
+   "lines": [
+    [
+     130,
+     1
+    ],
+    [
+     130,
+     2
+    ],
+    [
+     130,
+     3
+    ],
+    [
+     130,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Ficus"
+  },
+  {
+   "scan": 131,
+   "line": 0,
+   "lines": [
+    [
+     131,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Triticum"
+  },
+  {
+   "scan": 134,
+   "line": 1,
+   "lines": [
+    [
+     134,
+     1
+    ],
+    [
+     134,
+     2
+    ],
+    [
+     134,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Hordeum"
+  },
+  {
+   "scan": 134,
+   "line": 12,
+   "lines": [
+    [
+     134,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Zea"
+  },
+  {
+   "scan": 137,
+   "line": 1,
+   "lines": [
+    [
+     137,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Oryza"
+  },
+  {
+   "scan": 140,
+   "line": 1,
+   "lines": [
+    [
+     140,
+     1
+    ],
+    [
+     140,
+     2
+    ],
+    [
+     140,
+     3
+    ],
+    [
+     140,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Sesamum, siue Pseudolinum"
+  },
+  {
+   "scan": 141,
+   "line": 1,
+   "lines": [
+    [
+     141,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Sesamum aliorum"
+  },
+  {
+   "scan": 142,
+   "line": 1,
+   "lines": [
+    [
+     142,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lolium"
+  },
+  {
+   "scan": 142,
+   "line": 7,
+   "lines": [
+    [
+     142,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Fœnum græcum"
+  },
+  {
+   "scan": 146,
+   "line": 1,
+   "lines": [
+    [
+     146,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Faba"
+  },
+  {
+   "scan": 147,
+   "line": 1,
+   "lines": [
+    [
+     147,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Faba Aegyptia, siue Colocasia"
+  },
+  {
+   "scan": 149,
+   "line": 1,
+   "lines": [
+    [
+     149,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Phasioli"
+  },
+  {
+   "scan": 151,
+   "line": 1,
+   "lines": [
+    [
+     151,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lupinus satiuus"
+  },
+  {
+   "scan": 154,
+   "line": 1,
+   "lines": [
+    [
+     154,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Raphanus, siue Radix"
+  },
+  {
+   "scan": 159,
+   "line": 1,
+   "lines": [
+    [
+     159,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lapathum, siue Rumex"
+  },
+  {
+   "scan": 159,
+   "line": 1,
+   "lines": [
+    [
+     159,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Hippolapathum, siue Reubarbarum Monachorum"
+  },
+  {
+   "scan": 161,
+   "line": 1,
+   "lines": [
+    [
+     161,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Oxalis altera"
+  },
+  {
+   "scan": 162,
+   "line": 1,
+   "lines": [
+    [
+     162,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lampsana, siue Brassica syluestris"
+  },
+  {
+   "scan": 163,
+   "line": 2,
+   "lines": [
+    [
+     163,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Blitum"
+  },
+  {
+   "scan": 165,
+   "line": 0,
+   "lines": [
+    [
+     165,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Malua arborea"
+  },
+  {
+   "scan": 167,
+   "line": 1,
+   "lines": [
+    [
+     167,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Atriplex sylvestris"
+  },
+  {
+   "scan": 169,
+   "line": 1,
+   "lines": [
+    [
+     169,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Atriplex marina"
+  },
+  {
+   "scan": 170,
+   "line": 1,
+   "lines": [
+    [
+     170,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Kali"
+  },
+  {
+   "scan": 172,
+   "line": 1,
+   "lines": [
+    [
+     172,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Brassica crispa"
+  },
+  {
+   "scan": 172,
+   "line": 1,
+   "lines": [
+    [
+     172,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Brassica capitata"
+  },
+  {
+   "scan": 173,
+   "line": 1,
+   "lines": [
+    [
+     173,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Brassica marina"
+  },
+  {
+   "scan": 175,
+   "line": 0,
+   "lines": [
+    [
+     175,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Beta candida"
+  },
+  {
+   "scan": 175,
+   "line": 0,
+   "lines": [
+    [
+     175,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Asparagus"
+  },
+  {
+   "scan": 178,
+   "line": 1,
+   "lines": [
+    [
+     178,
+     1
+    ],
+    [
+     178,
+     2
+    ],
+    [
+     178,
+     3
+    ],
+    [
+     178,
+     4
+    ],
+    [
+     178,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Plantago maior"
+  },
+  {
+   "scan": 179,
+   "line": 1,
+   "lines": [
+    [
+     179,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Plantago minor"
+  },
+  {
+   "scan": 180,
+   "line": 1,
+   "lines": [
+    [
+     180,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Sium, seu Lauer"
+  },
+  {
+   "scan": 183,
+   "line": 1,
+   "lines": [
+    [
+     183,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Sisymbrium aquaticum alterum"
+  },
+  {
+   "scan": 185,
+   "line": 1,
+   "lines": [
+    [
+     185,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Crithmum alterum, siue Crista marina"
+  },
+  {
+   "scan": 185,
+   "line": 1,
+   "lines": [
+    [
+     185,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Coronopus, Serpentina, siue Sanguinaria"
+  },
+  {
+   "scan": 189,
+   "line": 1,
+   "lines": [
+    [
+     189,
+     1
+    ],
+    [
+     189,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Sonchus planus"
+  },
+  {
+   "scan": 191,
+   "line": 1,
+   "lines": [
+    [
+     191,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Intubus hortensis alter"
+  },
+  {
+   "scan": 193,
+   "line": 1,
+   "lines": [
+    [
+     193,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cichorium satiuum"
+  },
+  {
+   "scan": 194,
+   "line": 1,
+   "lines": [
+    [
+     194,
+     1
+    ],
+    [
+     194,
+     2
+    ],
+    [
+     194,
+     3
+    ],
+    [
+     194,
+     4
+    ],
+    [
+     194,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Dens Leonis"
+  },
+  {
+   "scan": 196,
+   "line": 1,
+   "lines": [
+    [
+     196,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cyanus minor"
+  },
+  {
+   "scan": 198,
+   "line": 1,
+   "lines": [
+    [
+     198,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Chondrilla altera"
+  },
+  {
+   "scan": 199,
+   "line": 1,
+   "lines": [
+    [
+     199,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cucurbita"
+  },
+  {
+   "scan": 200,
+   "line": 1,
+   "lines": [
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Cucurbitæ Indianæ, & peregrinæ"
+  },
+  {
+   "scan": 201,
+   "line": 1,
+   "lines": [
+    [
+     201,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cucumer satiuus"
+  },
+  {
+   "scan": 202,
+   "line": 1,
+   "lines": [
+    [
+     202,
+     1
+    ],
+    [
+     202,
+     2
+    ],
+    [
+     202,
+     3
+    ],
+    [
+     202,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Anguriae"
+  },
+  {
+   "scan": 205,
+   "line": 1,
+   "lines": [
+    [
+     205,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lactuca florida"
+  },
+  {
+   "scan": 206,
+   "line": 1,
+   "lines": [
+    [
+     206,
+     1
+    ],
+    [
+     206,
+     2
+    ],
+    [
+     206,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Lactuca syluestris"
+  },
+  {
+   "scan": 207,
+   "line": 1,
+   "lines": [
+    [
+     207,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Chærefolium"
+  },
+  {
+   "scan": 208,
+   "line": 1,
+   "lines": [
+    [
+     208,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Pecten Veneris, siue Scandix"
+  },
+  {
+   "scan": 209,
+   "line": 1,
+   "lines": [
+    [
+     209,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Caucalis, siue Daucus syluestris"
+  },
+  {
+   "scan": 212,
+   "line": 1,
+   "lines": [
+    [
+     212,
+     1
+    ],
+    [
+     212,
+     2
+    ],
+    [
+     212,
+     3
+    ],
+    [
+     212,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Ocimum"
+  },
+  {
+   "scan": 213,
+   "line": 1,
+   "lines": [
+    [
+     213,
+     1
+    ],
+    [
+     213,
+     2
+    ],
+    [
+     213,
+     3
+    ],
+    [
+     213,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Ocimum gariophyllatum, siue Ocimum paruum"
+  },
+  {
+   "scan": 214,
+   "line": 1,
+   "lines": [
+    [
+     214,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Orobanche, siue Erui angina"
+  },
+  {
+   "scan": 216,
+   "line": 1,
+   "lines": [
+    [
+     216,
+     1
+    ],
+    [
+     216,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Ornithogalum"
+  },
+  {
+   "scan": 225,
+   "line": 1,
+   "lines": [
+    [
+     225,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Allium"
+  },
+  {
+   "scan": 226,
+   "line": 1,
+   "lines": [
+    [
+     226,
+     1
+    ],
+    [
+     226,
+     2
+    ],
+    [
+     226,
+     3
+    ],
+    [
+     226,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Scorodoprasum"
+  },
+  {
+   "scan": 227,
+   "line": 2,
+   "lines": [
+    [
+     227,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Sinapi primum"
+  },
+  {
+   "scan": 228,
+   "line": 1,
+   "lines": [
+    [
+     228,
+     1
+    ],
+    [
+     228,
+     2
+    ],
+    [
+     228,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Sinapi secundum, siue Sinapi erraticum"
+  },
+  {
+   "scan": 229,
+   "line": 1,
+   "lines": [
+    [
+     229,
+     1
+    ],
+    [
+     229,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Sinapi tertium"
+  },
+  {
+   "scan": 232,
+   "line": 1,
+   "lines": [
+    [
+     232,
+     1
+    ],
+    [
+     232,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Bursa Pastoris"
+  },
+  {
+   "scan": 233,
+   "line": 1,
+   "lines": [
+    [
+     233,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Arabis, Draba, siue Nasturtium Orientale"
+  },
+  {
+   "scan": 234,
+   "line": 1,
+   "lines": [
+    [
+     234,
+     1
+    ],
+    [
+     234,
+     2
+    ],
+    [
+     234,
+     3
+    ],
+    [
+     234,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Irio, Erysimum, Rapistrum, siue Sinapis sylvestris"
+  },
+  {
+   "scan": 238,
+   "line": 1,
+   "lines": [
+    [
+     238,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Persicaria"
+  },
+  {
+   "scan": 242,
+   "line": 1,
+   "lines": [
+    [
+     242,
+     1
+    ],
+    [
+     242,
+     2
+    ],
+    [
+     242,
+     3
+    ],
+    [
+     242,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Dracunculus minor, siue Serpentaria minor"
+  },
+  {
+   "scan": 243,
+   "line": 4,
+   "lines": [
+    [
+     243,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Dracunculus hortensis, siue Dracunculus Acetariarum"
+  },
+  {
+   "scan": 244,
+   "line": 9,
+   "lines": [
+    [
+     244,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Arum"
+  },
+  {
+   "scan": 246,
+   "line": 1,
+   "lines": [
+    [
+     246,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Arisarum primum"
+  },
+  {
+   "scan": 247,
+   "line": 1,
+   "lines": [
+    [
+     247,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Arisarum alterum"
+  },
+  {
+   "scan": 250,
+   "line": 1,
+   "lines": [
+    [
+     250,
+     1
+    ],
+    [
+     250,
+     2
+    ],
+    [
+     250,
+     3
+    ],
+    [
+     250,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Capparis"
+  },
+  {
+   "scan": 251,
+   "line": 1,
+   "lines": [
+    [
+     251,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lepidium Dioscoridis"
+  },
+  {
+   "scan": 252,
+   "line": 1,
+   "lines": [
+    [
+     252,
+     1
+    ],
+    [
+     252,
+     2
+    ],
+    [
+     252,
+     3
+    ],
+    [
+     252,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Lepidium Pauli Aeginetæ, & Plinij"
+  },
+  {
+   "scan": 253,
+   "line": 1,
+   "lines": [
+    [
+     253,
+     1
+    ],
+    [
+     253,
+     2
+    ],
+    [
+     253,
+     3
+    ],
+    [
+     253,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Ranunculus primus"
+  },
+  {
+   "scan": 254,
+   "line": 1,
+   "lines": [
+    [
+     254,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ranunculus secundus, Apium risus"
+  },
+  {
+   "scan": 255,
+   "line": 1,
+   "lines": [
+    [
+     255,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Tertius Ranunculus"
+  },
+  {
+   "scan": 256,
+   "line": 1,
+   "lines": [
+    [
+     256,
+     1
+    ],
+    [
+     256,
+     2
+    ],
+    [
+     256,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Ranunculus quartus"
+  },
+  {
+   "scan": 257,
+   "line": 1,
+   "lines": [
+    [
+     257,
+     1
+    ],
+    [
+     257,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Ranunculus quintus"
+  },
+  {
+   "scan": 259,
+   "line": 1,
+   "lines": [
+    [
+     259,
+     1
+    ],
+    [
+     259,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Anemone altera"
+  },
+  {
+   "scan": 260,
+   "line": 1,
+   "lines": [
+    [
+     260,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Pulsatilla"
+  },
+  {
+   "scan": 261,
+   "line": 1,
+   "lines": [
+    [
+     261,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Anagallis mas, siue Morsus Gallinæ"
+  },
+  {
+   "scan": 262,
+   "line": 1,
+   "lines": [
+    [
+     262,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Anagallis fœmina"
+  },
+  {
+   "scan": 263,
+   "line": 0,
+   "lines": [
+    [
+     263,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Morsus Diaboli, aut Succisa"
+  },
+  {
+   "scan": 265,
+   "line": 3,
+   "lines": [
+    [
+     265,
+     3
+    ],
+    [
+     265,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Hedera arborea"
+  },
+  {
+   "scan": 268,
+   "line": 1,
+   "lines": [
+    [
+     268,
+     1
+    ],
+    [
+     268,
+     2
+    ],
+    [
+     268,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Aquilegia, Aquilina, quibusdam, Chelidonium maius"
+  },
+  {
+   "scan": 273,
+   "line": 1,
+   "lines": [
+    [
+     273,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Agaricum"
+  },
+  {
+   "scan": 275,
+   "line": 1,
+   "lines": [
+    [
+     275,
+     1
+    ],
+    [
+     275,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Cruciata, siue Gentiana minor"
+  },
+  {
+   "scan": 277,
+   "line": 1,
+   "lines": [
+    [
+     277,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Aristolochia longa, seu Pistolochia Plinij"
+  },
+  {
+   "scan": 279,
+   "line": 1,
+   "lines": [
+    [
+     279,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Centaurium maius, siue Officinarum Reuponticum"
+  },
+  {
+   "scan": 280,
+   "line": 23,
+   "lines": [
+    [
+     280,
+     23
+    ]
+   ],
+   "level": 1,
+   "title": "Chamæleon albus, Ixia, Carduus Suarius"
+  },
+  {
+   "scan": 282,
+   "line": 16,
+   "lines": [
+    [
+     282,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "Dipsacus, Labrum Veneris"
+  },
+  {
+   "scan": 284,
+   "line": 1,
+   "lines": [
+    [
+     284,
+     1
+    ],
+    [
+     284,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Virga Pastoris minor"
+  },
+  {
+   "scan": 285,
+   "line": 1,
+   "lines": [
+    [
+     285,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Spina alba"
+  },
+  {
+   "scan": 288,
+   "line": 1,
+   "lines": [
+    [
+     288,
+     1
+    ],
+    [
+     288,
+     2
+    ],
+    [
+     288,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Alba spina, siue Lactaria"
+  },
+  {
+   "scan": 291,
+   "line": 1,
+   "lines": [
+    [
+     291,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Eryngium Marinum"
+  },
+  {
+   "scan": 293,
+   "line": 1,
+   "lines": [
+    [
+     293,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Opuntia Plinii, seu Ficus Indica"
+  },
+  {
+   "scan": 295,
+   "line": 1,
+   "lines": [
+    [
+     295,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Absinthium marinum, siue Seriphium"
+  },
+  {
+   "scan": 297,
+   "line": 1,
+   "lines": [
+    [
+     297,
+     1
+    ],
+    [
+     297,
+     2
+    ],
+    [
+     297,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Abrotonum fœmina"
+  },
+  {
+   "scan": 299,
+   "line": 1,
+   "lines": [
+    [
+     299,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Gratiola, siue Gratia Dei"
+  },
+  {
+   "scan": 301,
+   "line": 2,
+   "lines": [
+    [
+     301,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Origanum Heracleoticum, siue Cunila"
+  },
+  {
+   "scan": 302,
+   "line": 1,
+   "lines": [
+    [
+     302,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Origanum Onitis"
+  },
+  {
+   "scan": 304,
+   "line": 1,
+   "lines": [
+    [
+     304,
+     1
+    ],
+    [
+     304,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Tragoriganum"
+  },
+  {
+   "scan": 306,
+   "line": 1,
+   "lines": [
+    [
+     306,
+     1
+    ],
+    [
+     306,
+     2
+    ],
+    [
+     306,
+     3
+    ],
+    [
+     306,
+     4
+    ],
+    [
+     306,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Dictamnum"
+  },
+  {
+   "scan": 307,
+   "line": 2,
+   "lines": [
+    [
+     307,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Pseudo Dictamnum"
+  },
+  {
+   "scan": 309,
+   "line": 1,
+   "lines": [
+    [
+     309,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Salvia minor, siue Salvia Fœmina"
+  },
+  {
+   "scan": 311,
+   "line": 1,
+   "lines": [
+    [
+     311,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Mentha altera"
+  },
+  {
+   "scan": 312,
+   "line": 1,
+   "lines": [
+    [
+     312,
+     1
+    ],
+    [
+     312,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Menthastrum, siue Mentha syluestris"
+  },
+  {
+   "scan": 313,
+   "line": 1,
+   "lines": [
+    [
+     313,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Mentha Græca"
+  },
+  {
+   "scan": 314,
+   "line": 1,
+   "lines": [
+    [
+     314,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Calamintha montana"
+  },
+  {
+   "scan": 316,
+   "line": 1,
+   "lines": [
+    [
+     316,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Calamintha tertia, Menthastri species"
+  },
+  {
+   "scan": 317,
+   "line": 1,
+   "lines": [
+    [
+     317,
+     1
+    ],
+    [
+     317,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Herba Cattorum"
+  },
+  {
+   "scan": 320,
+   "line": 1,
+   "lines": [
+    [
+     320,
+     1
+    ],
+    [
+     320,
+     2
+    ],
+    [
+     320,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Serpyllum"
+  },
+  {
+   "scan": 322,
+   "line": 1,
+   "lines": [
+    [
+     322,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Baccharis"
+  },
+  {
+   "scan": 324,
+   "line": 1,
+   "lines": [
+    [
+     324,
+     1
+    ],
+    [
+     324,
+     2
+    ],
+    [
+     324,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Panaces Herculeum, siue Heracleum"
+  },
+  {
+   "scan": 325,
+   "line": 1,
+   "lines": [
+    [
+     325,
+     1
+    ],
+    [
+     325,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Panaces Asclepium"
+  },
+  {
+   "scan": 326,
+   "line": 1,
+   "lines": [
+    [
+     326,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ligusticum, seu Libysticum"
+  },
+  {
+   "scan": 328,
+   "line": 1,
+   "lines": [
+    [
+     328,
+     1
+    ],
+    [
+     328,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Pastinaca syluestris"
+  },
+  {
+   "scan": 329,
+   "line": 1,
+   "lines": [
+    [
+     329,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Carotæ"
+  },
+  {
+   "scan": 331,
+   "line": 1,
+   "lines": [
+    [
+     331,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Seseli Aethiopicum"
+  },
+  {
+   "scan": 332,
+   "line": 1,
+   "lines": [
+    [
+     332,
+     1
+    ],
+    [
+     332,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Seseli Peloponense"
+  },
+  {
+   "scan": 337,
+   "line": 1,
+   "lines": [
+    [
+     337,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cuminum syluestre alterum, siue Consolida regalis"
+  },
+  {
+   "scan": 340,
+   "line": 1,
+   "lines": [
+    [
+     340,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Hieracium maius, seu Sonchitis"
+  },
+  {
+   "scan": 341,
+   "line": 1,
+   "lines": [
+    [
+     341,
+     1
+    ],
+    [
+     341,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Hieracium paruum"
+  },
+  {
+   "scan": 342,
+   "line": 1,
+   "lines": [
+    [
+     342,
+     1
+    ],
+    [
+     342,
+     2
+    ],
+    [
+     342,
+     3
+    ],
+    [
+     342,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Apium hortense"
+  },
+  {
+   "scan": 343,
+   "line": 1,
+   "lines": [
+    [
+     343,
+     1
+    ],
+    [
+     343,
+     2
+    ],
+    [
+     343,
+     3
+    ],
+    [
+     343,
+     4
+    ],
+    [
+     343,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Apium palustre, Paludapium, siue Eleoselinum"
+  },
+  {
+   "scan": 344,
+   "line": 1,
+   "lines": [
+    [
+     344,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Hipposelinum, Levisticum, seu Olusatrum"
+  },
+  {
+   "scan": 347,
+   "line": 1,
+   "lines": [
+    [
+     347,
+     1
+    ],
+    [
+     347,
+     2
+    ],
+    [
+     347,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Elaphoboscum, Cerui ocellus, seu falsò Gratia Dei"
+  },
+  {
+   "scan": 348,
+   "line": 1,
+   "lines": [
+    [
+     348,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Fœniculum"
+  },
+  {
+   "scan": 351,
+   "line": 1,
+   "lines": [
+    [
+     351,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Colutea"
+  },
+  {
+   "scan": 352,
+   "line": 1,
+   "lines": [
+    [
+     352,
+     1
+    ],
+    [
+     352,
+     2
+    ],
+    [
+     352,
+     3
+    ],
+    [
+     352,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Pyrethrum, siue Salivaris herba"
+  },
+  {
+   "scan": 353,
+   "line": 1,
+   "lines": [
+    [
+     353,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Rosmarinum"
+  },
+  {
+   "scan": 355,
+   "line": 1,
+   "lines": [
+    [
+     355,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Spondylium, seu Sphondylium"
+  },
+  {
+   "scan": 356,
+   "line": 1,
+   "lines": [
+    [
+     356,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ferula"
+  },
+  {
+   "scan": 357,
+   "line": 1,
+   "lines": [
+    [
+     357,
+     1
+    ],
+    [
+     357,
+     2
+    ],
+    [
+     357,
+     3
+    ],
+    [
+     357,
+     4
+    ],
+    [
+     357,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Peucedanum, Fœniculum Porcinum, aut Pinastellum"
+  },
+  {
+   "scan": 359,
+   "line": 1,
+   "lines": [
+    [
+     359,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Melanchium Syluestre"
+  },
+  {
+   "scan": 360,
+   "line": 1,
+   "lines": [
+    [
+     360,
+     1
+    ],
+    [
+     360,
+     2
+    ],
+    [
+     360,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Pseudo-melanthium, siue Melanthium falsum"
+  },
+  {
+   "scan": 362,
+   "line": 1,
+   "lines": [
+    [
+     362,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Aparine, Asparagula, siue Asperula"
+  },
+  {
+   "scan": 363,
+   "line": 1,
+   "lines": [
+    [
+     363,
+     1
+    ],
+    [
+     363,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Carduus benedictus, siue Cnicum syluestre alterum"
+  },
+  {
+   "scan": 364,
+   "line": 1,
+   "lines": [
+    [
+     364,
+     1
+    ],
+    [
+     364,
+     2
+    ],
+    [
+     364,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Clinopodium"
+  },
+  {
+   "scan": 365,
+   "line": 1,
+   "lines": [
+    [
+     365,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Clinopodium alterum"
+  },
+  {
+   "scan": 366,
+   "line": 1,
+   "lines": [
+    [
+     366,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Leontopetalum"
+  },
+  {
+   "scan": 367,
+   "line": 1,
+   "lines": [
+    [
+     367,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Teucrium, siue Teucris"
+  },
+  {
+   "scan": 369,
+   "line": 1,
+   "lines": [
+    [
+     369,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lychnis coronaria"
+  },
+  {
+   "scan": 370,
+   "line": 1,
+   "lines": [
+    [
+     370,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lilium"
+  },
+  {
+   "scan": 371,
+   "line": 1,
+   "lines": [
+    [
+     371,
+     1
+    ],
+    [
+     371,
+     2
+    ],
+    [
+     371,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Martagon, Chymistis, siue Lilium Punicum"
+  },
+  {
+   "scan": 376,
+   "line": 1,
+   "lines": [
+    [
+     376,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lingua Ceruina"
+  },
+  {
+   "scan": 377,
+   "line": 1,
+   "lines": [
+    [
+     377,
+     1
+    ],
+    [
+     377,
+     2
+    ],
+    [
+     377,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Trifolium Bituminosum, siue Trifolium Asphaltites"
+  },
+  {
+   "scan": 378,
+   "line": 1,
+   "lines": [
+    [
+     378,
+     1
+    ],
+    [
+     378,
+     2
+    ],
+    [
+     378,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Trifolium pratense"
+  },
+  {
+   "scan": 381,
+   "line": 1,
+   "lines": [
+    [
+     381,
+     1
+    ],
+    [
+     381,
+     2
+    ],
+    [
+     381,
+     3
+    ],
+    [
+     381,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Trifolium odoratum, seu Trifolium Equinum"
+  },
+  {
+   "scan": 382,
+   "line": 1,
+   "lines": [
+    [
+     382,
+     1
+    ],
+    [
+     382,
+     2
+    ],
+    [
+     382,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Trinitas, siue Trifolium magnum"
+  },
+  {
+   "scan": 383,
+   "line": 1,
+   "lines": [
+    [
+     383,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Polium montanum, siue Iua Muschata"
+  },
+  {
+   "scan": 384,
+   "line": 1,
+   "lines": [
+    [
+     384,
+     1
+    ],
+    [
+     384,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Polium minus"
+  },
+  {
+   "scan": 386,
+   "line": 1,
+   "lines": [
+    [
+     386,
+     1
+    ],
+    [
+     386,
+     2
+    ],
+    [
+     386,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Alliaris, siue Alliaria"
+  },
+  {
+   "scan": 386,
+   "line": 1,
+   "lines": [
+    [
+     386,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Artemisia"
+  },
+  {
+   "scan": 390,
+   "line": 1,
+   "lines": [
+    [
+     390,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Botrys"
+  },
+  {
+   "scan": 391,
+   "line": 1,
+   "lines": [
+    [
+     391,
+     1
+    ],
+    [
+     391,
+     2
+    ],
+    [
+     391,
+     3
+    ],
+    [
+     391,
+     4
+    ],
+    [
+     391,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Geranium primum, Rostrum Gruis"
+  },
+  {
+   "scan": 392,
+   "line": 1,
+   "lines": [
+    [
+     392,
+     1
+    ],
+    [
+     392,
+     2
+    ],
+    [
+     392,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Geranium secundum, Geranium Latinorum"
+  },
+  {
+   "scan": 395,
+   "line": 1,
+   "lines": [
+    [
+     395,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Typha Latinis, & Græcis: Italis, Mazza Sorda: Germanis, Moszkolben, seu Narren kolben: Hispanis, Bohordo, seu Iunco Amacorocado: Gallis, Masse de Ionc."
+  },
+  {
+   "scan": 396,
+   "line": 5,
+   "lines": [
+    [
+     396,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Filipendula."
+  },
+  {
+   "scan": 397,
+   "line": 1,
+   "lines": [
+    [
+     397,
+     1
+    ],
+    [
+     397,
+     2
+    ],
+    [
+     397,
+     3
+    ],
+    [
+     397,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Conyza maior, seu Pulicaria, aut Conyza mascula, Latinis, & Italis: Graecis, κόνυζα: Germanis, Geelmuntz, seu, Dur vvurtz: Hispanis, Attadegua: Gallis, Herbe aux puces."
+  },
+  {
+   "scan": 398,
+   "line": 1,
+   "lines": [
+    [
+     398,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Conyza minor, seu Conyza fœmina."
+  },
+  {
+   "scan": 399,
+   "line": 1,
+   "lines": [
+    [
+     399,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Conyza media."
+  },
+  {
+   "scan": 401,
+   "line": 1,
+   "lines": [
+    [
+     401,
+     1
+    ],
+    [
+     401,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Hemerocallis altera: Germanis, Goldewvurtz, seu Iunckerlilien."
+  },
+  {
+   "scan": 402,
+   "line": 1,
+   "lines": [
+    [
+     402,
+     1
+    ],
+    [
+     402,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Lilium conuallium, Latinis, & Italis: Germanis, Meybluomlim: Gallis, Muguet."
+  },
+  {
+   "scan": 403,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Leucoium, siue Viola alba: Græcis, λευκόιον: Arabibus, Keiri, Cheiri, seu Alcheir, Germanis, Gelb violen, seu Vweyfz vweyle, Hispanis, Violetas amarillas, seu Violetas blaquas: Gallis, Violiers rouges, blancs, iaunes, & violetz."
+  },
+  {
+   "scan": 405,
+   "line": 0,
+   "lines": [
+    [
+     405,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Testiculus fœmina, minor."
+  },
+  {
+   "scan": 406,
+   "line": 1,
+   "lines": [
+    [
+     406,
+     1
+    ],
+    [
+     406,
+     2
+    ],
+    [
+     406,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Orchis Serapias minor, siue Testiculus […]nas, minor: Germanis, Vvolriechend Merentrehen: Gallis, Couillon de chien masle."
+  },
+  {
+   "scan": 407,
+   "line": 1,
+   "lines": [
+    [
+     407,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Orchis serapias maior."
+  },
+  {
+   "scan": 408,
+   "line": 1,
+   "lines": [
+    [
+     408,
+     1
+    ],
+    [
+     408,
+     2
+    ],
+    [
+     408,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Palma Christi, seu, verus Hermodactylus, Auicennæ, Digiti citrini: Germanis, […]tendel Vvurtz Vveyblin."
+  },
+  {
+   "scan": 409,
+   "line": 1,
+   "lines": [
+    [
+     409,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Horminum satiuum, Latinis, & Græcis."
+  },
+  {
+   "scan": 410,
+   "line": 1,
+   "lines": [
+    [
+     410,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Horminum falsum, Geminalis, Matrifaluia, seu Herba Sancti Ioannis: Italis, Sclarea: Germanis, Scharlach: Gallis, Orualseu, Toutebonne."
+  },
+  {
+   "scan": 411,
+   "line": 1,
+   "lines": [
+    [
+     411,
+     1
+    ],
+    [
+     411,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Hedysarum, aut Securidaca Græcis, ἡδύσαρον."
+  },
+  {
+   "scan": 412,
+   "line": 1,
+   "lines": [
+    [
+     412,
+     1
+    ],
+    [
+     412,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Onosma, Osmas, Phlonitis, vel Ononis, Latinis, & Græcis."
+  },
+  {
+   "scan": 414,
+   "line": 0,
+   "lines": [
+    [
+     414,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Androsaces, Latinis, & Græcis."
+  },
+  {
+   "scan": 416,
+   "line": 1,
+   "lines": [
+    [
+     416,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Hemionitis, siue, Splenium: Græcis, ἡμιονῖτις."
+  },
+  {
+   "scan": 417,
+   "line": 1,
+   "lines": [
+    [
+     417,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lunaria minor: Germanis, Monrauten."
+  },
+  {
+   "scan": 419,
+   "line": 1,
+   "lines": [
+    [
+     419,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Hypecoüm Latinis, & Græcis."
+  },
+  {
+   "scan": 420,
+   "line": 1,
+   "lines": [
+    [
+     420,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Tanacetum, siue Athanasia: Italis, Athanasia, seu Daneta: Germanis, Reynfarn: Gallis, Tannée, seu, Tanaisie."
+  },
+  {
+   "scan": 421,
+   "line": 5,
+   "lines": [
+    [
+     421,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Buphthalmum, siue, Oculus Bouis: Græcis, βούφθαλμον: Italis, Occhio di Bue: Germanis, Rinds aug: Gallis, Oeil de Beuf."
+  },
+  {
+   "scan": 425,
+   "line": 1,
+   "lines": [
+    [
+     425,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lithospermū minus: Gallis, petit Gremil."
+  },
+  {
+   "scan": 427,
+   "line": 1,
+   "lines": [
+    [
+     427,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Rubia sylvestris: Gallis, Garance sauvage."
+  },
+  {
+   "scan": 428,
+   "line": 1,
+   "lines": [
+    [
+     428,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lonchitis altera, Latinis & Græcis: Germanis, Spicant."
+  },
+  {
+   "scan": 432,
+   "line": 1,
+   "lines": [
+    [
+     432,
+     1
+    ],
+    [
+     432,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Anagyris Latinis, & Græcis: Gallis, Bois puant."
+  },
+  {
+   "scan": 433,
+   "line": 1,
+   "lines": [
+    [
+     433,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Anagyris minor: Plinio, Laburnum sed falso: Italis, Eghelo."
+  },
+  {
+   "scan": 434,
+   "line": 1,
+   "lines": [
+    [
+     434,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cepæa, Latinis, & Græcis."
+  },
+  {
+   "scan": 435,
+   "line": 1,
+   "lines": [
+    [
+     435,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Alisma seu Damasonium, Latinis, & Græcis."
+  },
+  {
+   "scan": 437,
+   "line": 1,
+   "lines": [
+    [
+     437,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ascyrum, siue Ascyroïdes, Hyperici species: Arabibus, Asbirach."
+  },
+  {
+   "scan": 439,
+   "line": 2,
+   "lines": [
+    [
+     439,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Coris."
+  },
+  {
+   "scan": 441,
+   "line": 3,
+   "lines": [
+    [
+     441,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Chamæpytis altera."
+  },
+  {
+   "scan": 443,
+   "line": 0,
+   "lines": [
+    [
+     443,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Bistorta, quibusdam, Britannica."
+  },
+  {
+   "scan": 444,
+   "line": 1,
+   "lines": [
+    [
+     444,
+     1
+    ],
+    [
+     444,
+     2
+    ],
+    [
+     444,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Tormentilla, aut, Septifolia: Græcis, ἑπτάφυλλον: Gallis, Tormentille: Germanis, Tormentill."
+  },
+  {
+   "scan": 445,
+   "line": 1,
+   "lines": [
+    [
+     445,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Lysimachia, siue Salicaria: Græcis, λυσιμάχιον: Germanis, Vveyderich rott: Gallis, Corneille, seu, Soucy d'eau."
+  },
+  {
+   "scan": 446,
+   "line": 1,
+   "lines": [
+    [
+     446,
+     1
+    ],
+    [
+     446,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Lysimachia secunda: Gallis, Chasse bosse: Germanis, Geel Vveyderich."
+  },
+  {
+   "scan": 448,
+   "line": 1,
+   "lines": [
+    [
+     448,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Polygonum fœmina."
+  },
+  {
+   "scan": 450,
+   "line": 1,
+   "lines": [
+    [
+     450,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Clematis, siue, Vinca pe[…]"
+  },
+  {
+   "scan": 451,
+   "line": 1,
+   "lines": [
+    [
+     451,
+     1
+    ],
+    [
+     451,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Clematis altera Dioscoridis: Germanis, Leinen: Gallis, Liseron: Italis, Vitalba."
+  },
+  {
+   "scan": 453,
+   "line": 0,
+   "lines": [
+    [
+     453,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Symphitum petræũ, Latinis, & Græcis."
+  },
+  {
+   "scan": 455,
+   "line": 1,
+   "lines": [
+    [
+     455,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Consolida, aut Solidago minor: Gallis, Herbe au Charpentier."
+  },
+  {
+   "scan": 456,
+   "line": 1,
+   "lines": [
+    [
+     456,
+     1
+    ],
+    [
+     456,
+     2
+    ],
+    [
+     456,
+     3
+    ],
+    [
+     456,
+     4
+    ],
+    [
+     456,
+     5
+    ],
+    [
+     456,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Consolida media: Italis, Laurentina, seu, Morandola: Germanis, Guldin gunsel: Gallis, Herbe au Charpentier, Moyenne consyre, seu, Bugle."
+  },
+  {
+   "scan": 457,
+   "line": 1,
+   "lines": [
+    [
+     457,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Sanicula, siue, Vrsi Auricula: Gallis, Oreil le d'Ours."
+  },
+  {
+   "scan": 458,
+   "line": 1,
+   "lines": [
+    [
+     458,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Pilosella maior: Italis, Auricula di Topo: Germanis, Meuszohr: Gallis, Piloselle, seu Dreille de Rat."
+  },
+  {
+   "scan": 459,
+   "line": 1,
+   "lines": [
+    [
+     459,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Scabiosa, quibusdam Aetij Psora: Italis, Scabiosa: Germanis, Apostemen kräut: Gallis, Scabieuse."
+  },
+  {
+   "scan": 463,
+   "line": 1,
+   "lines": [
+    [
+     463,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Saxifraga: Græcis, σαχξίφαγον, ηὲ σαχξίφρα[?]γου: Italis, Saxifragia: Germanis, Steyn brech, Gallis, Percepierre."
+  },
+  {
+   "scan": 465,
+   "line": 1,
+   "lines": [
+    [
+     465,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Limonium alterum."
+  },
+  {
+   "scan": 466,
+   "line": 1,
+   "lines": [
+    [
+     466,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cariophyllata, Herba benedicta, aut Sana munda: Italis, Gariofillata: Germanis, Benedicte vvurtz: Gallis, Benoiste, Gal[…]liot, aut Ressize."
+  },
+  {
+   "scan": 467,
+   "line": 1,
+   "lines": [
+    [
+     467,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Gladiolus segetalis, aut Macharonion: Græcis, ξιφιον: Arabibus, kasiflon: Italis, Gladiolo, seu Monacuccie: Germanis, Sc[…]hvvertel: Gallis, petit Glayeul de marais."
+  },
+  {
+   "scan": 468,
+   "line": 1,
+   "lines": [
+    [
+     468,
+     1
+    ],
+    [
+     468,
+     2
+    ],
+    [
+     468,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Sparganium, seu Carex: Graecis, σπαργάνιον: Arabibus, Safarhe ramon: Germanis, Riedtgrasz."
+  },
+  {
+   "scan": 469,
+   "line": 1,
+   "lines": [
+    [
+     469,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Spatula fœtida, aut, Sphatuda fœtida[…]: Græcis, […]: Gallis, Glayeul pua[…]nt."
+  },
+  {
+   "scan": 471,
+   "line": 1,
+   "lines": [
+    [
+     471,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Anchusa altera, Alcibiadion, seu Onochelos: Gallis, Seconde Orcanette."
+  },
+  {
+   "scan": 472,
+   "line": 1,
+   "lines": [
+    [
+     472,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Anchusa tertia, siue Anchusa parua."
+  },
+  {
+   "scan": 474,
+   "line": 1,
+   "lines": [
+    [
+     474,
+     1
+    ],
+    [
+     474,
+     2
+    ],
+    [
+     474,
+     3
+    ],
+    [
+     474,
+     4
+    ],
+    [
+     474,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Ocimastrum, seu, Ocimoïdes: Græcis, ὠκιμοειδὲς, ἢ φιλίσαιον: Italis, Basilico saluatico: Germanis, Vvild Basilien: Hispanis, Alahaqua montesina: Gallis, Basilic sauuage."
+  },
+  {
+   "scan": 475,
+   "line": 1,
+   "lines": [
+    [
+     475,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ocimum aquaticum, seu Echinos: Græcis, ἔχινος[?]: Italis, Basilico aquatico: Hispanis, Basilgo de agoa: Gallis, Basilic d'eau."
+  },
+  {
+   "scan": 477,
+   "line": 1,
+   "lines": [
+    [
+     477,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Sideritis prima, aut Sideritis Heraclea seu Herculea: Arabibus, Sidrichis."
+  },
+  {
+   "scan": 478,
+   "line": 1,
+   "lines": [
+    [
+     478,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Sideritis altera."
+  },
+  {
+   "scan": 479,
+   "line": 1,
+   "lines": [
+    [
+     479,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Sideritis tertia, quibusdam, Heraclea."
+  },
+  {
+   "scan": 480,
+   "line": 1,
+   "lines": [
+    [
+     480,
+     1
+    ],
+    [
+     480,
+     2
+    ],
+    [
+     480,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Achillea sideritis: Græcis, ἀχίλλειος[?]: Arabibus, Sichritis, & Egilos."
+  },
+  {
+   "scan": 481,
+   "line": 1,
+   "lines": [
+    [
+     481,
+     1
+    ],
+    [
+     481,
+     2
+    ],
+    [
+     481,
+     3
+    ],
+    [
+     481,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Rubus, aut Sentis: Græcis, βάτ[?]: Arabibus, Buleich, & Haleich: Italis, Rouo: Germanis, Bramen, aut, Katzen: Hispanis, Caza: Gallis, Ronce."
+  },
+  {
+   "scan": 482,
+   "line": 1,
+   "lines": [
+    [
+     482,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Helxine cissampelos, Conuoluulus minor, Volubilis media, siue Vitealis: Græcis, ξξιυη ηιωάμπελος: Arabibus, Acsin: Italis, Vilucchio minore, seu, Minutola: Germanis, Mittel Vvind: Hispanis, Campanella Yerua: Gallis, Campanette, Clochette, Vitreole, seu petit Liser."
+  },
+  {
+   "scan": 484,
+   "line": 1,
+   "lines": [
+    [
+     484,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Eupatorium Græcorum, Hepatorium, siue, Agrimonia: Græcis, ἀπατώρειον: Arabibus, Cafat, Cifit, seu, Gafet: Italis, Agrimonia: Germanis, Odermenig: Hispanis, Agramonia: Gallis, Agrimoine."
+  },
+  {
+   "scan": 485,
+   "line": 1,
+   "lines": [
+    [
+     485,
+     1
+    ],
+    [
+     485,
+     2
+    ],
+    [
+     485,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Eupatorium Auicennæ, siue, Eupatorium Officinarum, Ruellio autem falsò Hydropiperis secunda species."
+  },
+  {
+   "scan": 486,
+   "line": 1,
+   "lines": [
+    [
+     486,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Potentilla, Protentilla, seu Agrimonia syluestris, aut Tanacetum syluestre: Germanis, Gren sing: Italis, Potentilla: Gal[…]lis, Agrimoine sauvage."
+  },
+  {
+   "scan": 487,
+   "line": 1,
+   "lines": [
+    [
+     487,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Quinque folium: Græcis, πεντάφυλλον: Italis Cinquefoglio: Germanis, Vveisz funff, seu, Fingerkraut: Hispani, Cinco en ra[…]ma: Gallis, Quintefueille."
+  },
+  {
+   "scan": 488,
+   "line": 1,
+   "lines": [
+    [
+     488,
+     1
+    ],
+    [
+     488,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Diapensia, siue, Sanicula. Germanis, Sanickel: Gallis, Saniclet."
+  },
+  {
+   "scan": 489,
+   "line": 6,
+   "lines": [
+    [
+     489,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Fragaria: Græcis, νύμαρ[?]: Italis, Fraghe: Germanis, Erdt berkraut: Gallis, Fraisier."
+  },
+  {
+   "scan": 490,
+   "line": 1,
+   "lines": [
+    [
+     490,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Euphragia, Euphrasia, siue Ocularia: Græcis, εὐφρασίνη[?], ἡ ὀφθαλμικὴ[?]: Italis, Eufrasia: Germanis, Augentroft: Galli[…]s, Eufraise."
+  },
+  {
+   "scan": 491,
+   "line": 5,
+   "lines": [
+    [
+     491,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Lolium murinum, siue Hordeum murinum: Græcis, φοίνιξ: Italis, Gioglio saluatico: Germanis, Vvaldt trohr, seu Bintzenhelmer: Gallis, Yuraye sauuage."
+  },
+  {
+   "scan": 492,
+   "line": 1,
+   "lines": [
+    [
+     492,
+     1
+    ],
+    [
+     492,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Rhodia radix: Græcis, ῥοδία ῥίζα[?]: Italis, Radice Rhodia: Germanis, Rosen vvurtz."
+  },
+  {
+   "scan": 495,
+   "line": 1,
+   "lines": [
+    [
+     495,
+     1
+    ],
+    [
+     495,
+     2
+    ],
+    [
+     495,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Pimpinella saxifragia, Saxifragia hircina, siue Sanguisorba: Germanis, Hergots baertlin."
+  },
+  {
+   "scan": 496,
+   "line": 1,
+   "lines": [
+    [
+     496,
+     1
+    ],
+    [
+     496,
+     2
+    ],
+    [
+     496,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Pimpinella, Pampinula, seu Bipennula: Italis, Pimpinella, aut Solbastrella: Germanis, Bibenell: Gallis, Pimpenelle."
+  },
+  {
+   "scan": 497,
+   "line": 2,
+   "lines": [
+    [
+     497,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Tragum, siue Scorpio, aut Traganos: Græcis, τράγος ηοὶ σκορπίος[?]."
+  },
+  {
+   "scan": 498,
+   "line": 1,
+   "lines": [
+    [
+     498,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Iuncus: Græcis, […]: Arabibus, Dis: Italis, Giunco: Germanis, Bintzen schmelen: Hispanis, Ionc[…]o: Gallis, Ionc."
+  },
+  {
+   "scan": 500,
+   "line": 1,
+   "lines": [
+    [
+     500,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Pulmonaria: Gallis. Herbe aux Poulmons."
+  },
+  {
+   "scan": 501,
+   "line": 1,
+   "lines": [
+    [
+     501,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Saxifragia, Ruta parietum, seu Paronchia: Graecis, παρονυχία: Gallis, Percepierr[…]"
+  },
+  {
+   "scan": 502,
+   "line": 1,
+   "lines": [
+    [
+     502,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "[?]elichrysum Latinis, & [?]maranthum croceum."
+  },
+  {
+   "scan": 503,
+   "line": 1,
+   "lines": [
+    [
+     503,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Amarantum purpureum: Italis, Fiorvelluto: Germanis, Samat bluom, seu, Floramor: Gallis, Passe-velours."
+  },
+  {
+   "scan": 504,
+   "line": 1,
+   "lines": [
+    [
+     504,
+     1
+    ],
+    [
+     504,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Chrysanthemum, Caltha, seu Buphthal-[?]onos Latinis, & Græcis."
+  },
+  {
+   "scan": 505,
+   "line": 1,
+   "lines": [
+    [
+     505,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ageratum: Italis, Herba Giulia: Officinis, Eupatorium Mesue."
+  },
+  {
+   "scan": 507,
+   "line": 1,
+   "lines": [
+    [
+     507,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Astragalus Latinis, & Græcis: Gallis Chiches de Montaigne."
+  },
+  {
+   "scan": 508,
+   "line": 1,
+   "lines": [
+    [
+     508,
+     1
+    ],
+    [
+     508,
+     2
+    ],
+    [
+     508,
+     3
+    ],
+    [
+     508,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Hyacinthus Latinis, & Græcis: Italis, Cipolle Canine, seu, Hiacyntho: Germanis, Mertzen bluomen: Hispanis, Mayos flores: Gallis, Iacinthe, seu Vaciet."
+  },
+  {
+   "scan": 517,
+   "line": 1,
+   "lines": [
+    [
+     517,
+     1
+    ],
+    [
+     517,
+     2
+    ],
+    [
+     517,
+     3
+    ],
+    [
+     517,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Solanum somniferum, siue, Solatrum soporiferum: Graecis, στρύχνος: ὑπνωτικός: Gallis, Solatrū dormitif: Germanis, Dollkraut, aut, Schlaffkraut."
+  },
+  {
+   "scan": 518,
+   "line": 1,
+   "lines": [
+    [
+     518,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Solanum somniferum alterum."
+  },
+  {
+   "scan": 519,
+   "line": 1,
+   "lines": [
+    [
+     519,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Solanum quintum, siue Solatrum maius: Gallis, Solatrum dormitif commun, Italis, Herba bella Donna: Quibusdam censetur tertia Theophrasti Mandragora."
+  },
+  {
+   "scan": 520,
+   "line": 1,
+   "lines": [
+    [
+     520,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Stramonia: Germanis, Rauchoepffel, aut Stechoepffel: Gallis, Pōme espineuse: Italis, Pomo spinoso."
+  },
+  {
+   "scan": 521,
+   "line": 1,
+   "lines": [
+    [
+     521,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Mandragoras mas, siue candidus, Antimelus, aut Circea: Græcis, μανδραγόρας: Arabibus, Iabora, & yabroach: Italis, Madragora: Germanis, Alraun: Hispanis, Mandracola: Gallis, Mandragore, seu, Mandegloire."
+  },
+  {
+   "scan": 522,
+   "line": 1,
+   "lines": [
+    [
+     522,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Mandragoras niger, seu fœmina: Gallis, Mandegloire femelle."
+  },
+  {
+   "scan": 523,
+   "line": 1,
+   "lines": [
+    [
+     523,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Mala insana: Italis, Melanzana, seu Petranciani: Germanis, Melantzan: Gallis, Pommes d'Amours."
+  },
+  {
+   "scan": 526,
+   "line": 1,
+   "lines": [
+    [
+     526,
+     1
+    ],
+    [
+     526,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Aconitum tertium, siue Luparia: Gallis, La Tore à fleurs iaunes: Italis, Vulparia."
+  },
+  {
+   "scan": 527,
+   "line": 1,
+   "lines": [
+    [
+     527,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Aconitum quartum, seu Luparia aut Vulparia altera: Gallis, Aconit aux fleurs jaunes."
+  },
+  {
+   "scan": 528,
+   "line": 1,
+   "lines": [
+    [
+     528,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Herba Paris, Vua versa, siue Vua vlpina, aut Aconitum Pardalianches falsum: Gallis, Raisin de Renard."
+  },
+  {
+   "scan": 529,
+   "line": 1,
+   "lines": [
+    [
+     529,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Napellus."
+  },
+  {
+   "scan": 530,
+   "line": 1,
+   "lines": [
+    [
+     530,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Napellus secundus."
+  },
+  {
+   "scan": 534,
+   "line": 1,
+   "lines": [
+    [
+     534,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Taxus: Græcis, σμίλαξ: Italis, Tasso: Germanis, Eiden baum: Hispanis, Texo: Gallis, If."
+  },
+  {
+   "scan": 534,
+   "line": 1,
+   "lines": [
+    [
+     534,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Nerium, Rhododendrū, siue, Oleander: Græcis, […]: Italis, Oleandro: Germanis, […] Hispanis, Ade[…]lfa, seu Eloendro, [?]Irc, Rofage, seu Rofagine."
+  },
+  {
+   "scan": 534,
+   "line": 7,
+   "lines": [
+    [
+     534,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Fungi: Græcis, μυκῆτες[?]: Arabibus, Ha[?]thar, seu, Father: Italis, Fonghi; Germanis Pfifferling"
+  },
+  {
+   "scan": 537,
+   "line": 1,
+   "lines": [
+    [
+     537,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ephemerum, seu Iris sylvestris: Graecis ἐφήμερον: Gallis, Flambe blanche sauuage: Italis, Giglio matto."
+  },
+  {
+   "scan": 539,
+   "line": 1,
+   "lines": [
+    [
+     539,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Alsine: Græcis, ἀλσίνη: Italis, Centone, Panarina, seu Pizza gallina: Germanis, Huenerdorm, seu Vogel Kraut: Gallis, Mou[…]ron."
+  },
+  {
+   "scan": 540,
+   "line": 1,
+   "lines": [
+    [
+     540,
+     1
+    ],
+    [
+     540,
+     2
+    ],
+    [
+     540,
+     3
+    ],
+    [
+     540,
+     4
+    ],
+    [
+     540,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Lens Palustris, siue Lenticularia: Græcis, φακὸς ὁ ἐπὶ τῶν τελμάτων: Arabibus, Tahaleb, seu Thaleb: Italis, Lente de gli paludi: Germanis, Vvasser linsen: Hispanis, Lenteya dellagoa: Gallis, Lentille de marais, seu de Mer."
+  },
+  {
+   "scan": 543,
+   "line": 1,
+   "lines": [
+    [
+     543,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Sedum maius, aut Sempervivum maius: Græcis, ἀείζωον μέγα: Arabibus, Feia halalen, seu"
+  },
+  {
+   "scan": 543,
+   "line": 1,
+   "lines": [
+    [
+     543,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Semperuiuum tertium, seu Illecebra: Græcis, ἀεισὼν ἐιδ Φίτυρ: Arabibus, Alsebram, Handrachabara, seu, Tilafon: Ilalis, S[…]empreuiuo terzo."
+  },
+  {
+   "scan": 544,
+   "line": 1,
+   "lines": [
+    [
+     544,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Umbilicus Veneris, siue Acetabulum: Græcis, κοτυληδών: Italis, Cope, triuole: Hispanis, Scudetes: Gallis, Escuelles."
+  },
+  {
+   "scan": 545,
+   "line": 1,
+   "lines": [
+    [
+     545,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Umbilicus Veneris alter, quibusdā Cymbalium, seu, Cotyledum alterum."
+  },
+  {
+   "scan": 546,
+   "line": 1,
+   "lines": [
+    [
+     546,
+     1
+    ],
+    [
+     546,
+     2
+    ],
+    [
+     546,
+     3
+    ],
+    [
+     546,
+     4
+    ],
+    [
+     546,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vrtica prima: Græcis, ἀνάλυφη: Arabibus, Moniure, Vraithlatun, seu, Angiara: Italis, Ortica: Germanis, Nessel: Hispanis, Ortiga: Gallis, Ortiè."
+  },
+  {
+   "scan": 547,
+   "line": 1,
+   "lines": [
+    [
+     547,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vrtica secunda: Gallis, Seconde espece d'Ortie."
+  },
+  {
+   "scan": 548,
+   "line": 1,
+   "lines": [
+    [
+     548,
+     1
+    ],
+    [
+     548,
+     2
+    ],
+    [
+     548,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vrtica Græca, seu, Vrtica syluestris: Gallis, Ortie sauuage, seu, Ortie gringette."
+  },
+  {
+   "scan": 549,
+   "line": 1,
+   "lines": [
+    [
+     549,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cardiaca, sive Agria Palma: Italis, Cardica: Germanis, Hertz gespan: Gallis, Gripame, seu, Cheneveule."
+  },
+  {
+   "scan": 550,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Galiopsis, vrtica Labeo, vrtica fœtida siue Ortica mortua: Græcis γαληόψις. Italis Ortica fœtida: Germanis, Vvelschnessel: Hispanis, Vrtiga muerta: Gallis, Ortie puante."
+  },
+  {
+   "scan": 551,
+   "line": 1,
+   "lines": [
+    [
+     551,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Scrophularia maior, Millemorbia, Ficaria, Ferraria, siue, Castrangula: Germanis Braun Wvurtz: Gallis, Grande scrofula[…]ire."
+  },
+  {
+   "scan": 552,
+   "line": 1,
+   "lines": [
+    [
+     552,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Galion Latinis, & Græcis: Italis, Galio: Germanis, Megerkraut, Vnser frauwe, Vvegro: Hispanis, Coaia leche yerua: Gallis[…], Petit Muguet."
+  },
+  {
+   "scan": 555,
+   "line": 1,
+   "lines": [
+    [
+     555,
+     1
+    ],
+    [
+     555,
+     2
+    ],
+    [
+     555,
+     3
+    ],
+    [
+     555,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Potamogeton, Stachytes, siue Fontalis: Graecis, ποταμογείτων: Germanis, Sam kraut, aut Sechalden kraut: Italis, Potamogeto: Gallis, Herbe des Estangs."
+  },
+  {
+   "scan": 557,
+   "line": 1,
+   "lines": [
+    [
+     557,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Millefolium minus."
+  },
+  {
+   "scan": 558,
+   "line": 1,
+   "lines": [
+    [
+     558,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Verbascum album fœmina, Officinis, Tapsus barbatus: Græcis, φλόμῳ: Italis, Verbasco: Germanis, Vveysz vvullkraut: Gallis[…]"
+  },
+  {
+   "scan": 559,
+   "line": 1,
+   "lines": [
+    [
+     559,
+     1
+    ],
+    [
+     559,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Verbascum album mas: Gallis, Bouillon blanc masle."
+  },
+  {
+   "scan": 560,
+   "line": 1,
+   "lines": [
+    [
+     560,
+     1
+    ],
+    [
+     560,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Verbascum nigrum: Gallis, Bouillon noir."
+  },
+  {
+   "scan": 561,
+   "line": 1,
+   "lines": [
+    [
+     561,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Verbascum Lychnitis, Lanaria, Tryallis, Candelaria, Candela Regis, seu Tapsus barbatus: Græcis, φλόμος: Germanis, Kun[…]igskertz."
+  },
+  {
+   "scan": 562,
+   "line": 1,
+   "lines": [
+    [
+     562,
+     1
+    ],
+    [
+     562,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Verbascum sylvestre, Gallis Bouillon sau-nage, seu Bouillon à fleurs jaunes."
+  },
+  {
+   "scan": 564,
+   "line": 1,
+   "lines": [
+    [
+     564,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Primula veris altera."
+  },
+  {
+   "scan": 565,
+   "line": 1,
+   "lines": [
+    [
+     565,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Blattaria, Dioscoridi, Verbascum aureos flores emittens: Gallis, Herbe aux Mittes."
+  },
+  {
+   "scan": 566,
+   "line": 0,
+   "lines": [
+    [
+     566,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Aethiopis Latinis, & Græcis."
+  },
+  {
+   "scan": 568,
+   "line": 1,
+   "lines": [
+    [
+     568,
+     1
+    ],
+    [
+     568,
+     2
+    ],
+    [
+     568,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Persōnata altera, Plinio, Persolata, alsò dicta Petasites: Germanis, Pestilentz Vvurtz."
+  },
+  {
+   "scan": 569,
+   "line": 1,
+   "lines": [
+    [
+     569,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Epipactis, seu Elleborine: Graecis, ἐωιναντίς."
+  },
+  {
+   "scan": 571,
+   "line": 1,
+   "lines": [
+    [
+     571,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Fumaria altera Plinij, Fuchsio Pistolochia falsò dicta."
+  },
+  {
+   "scan": 572,
+   "line": 1,
+   "lines": [
+    [
+     572,
+     1
+    ],
+    [
+     572,
+     2
+    ],
+    [
+     572,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Lotus urbana, Officinis, Melilotus: Græcis, λωτὸς ἥμερ[?], Italis, Meliloto: Germanis, Edler Steyn klee: Gallis, Melilot."
+  },
+  {
+   "scan": 574,
+   "line": 1,
+   "lines": [
+    [
+     574,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Millefolium palustre: Græcis, μυριόφυλλον."
+  },
+  {
+   "scan": 575,
+   "line": 1,
+   "lines": [
+    [
+     575,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Millefolium palustre alterum."
+  },
+  {
+   "scan": 576,
+   "line": 1,
+   "lines": [
+    [
+     576,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Myrrhis Myrrha, aut, Cicutaria,"
+  },
+  {
+   "scan": 577,
+   "line": 1,
+   "lines": [
+    [
+     577,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Angelica: Germanis, Angelic: Gallis, Angelique."
+  },
+  {
+   "scan": 578,
+   "line": 1,
+   "lines": [
+    [
+     578,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cirsium, quibusdam falsò, Buglossum: Græcis […]."
+  },
+  {
+   "scan": 580,
+   "line": 1,
+   "lines": [
+    [
+     580,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Aster Atticus, Bubonium, siue Inguinalis:"
+  },
+  {
+   "scan": 580,
+   "line": 1,
+   "lines": [
+    [
+     580,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Alchimilla, Stellaria, sive Patta Leonis: Italis, Piè di Leone, seu Alchimilla: Germanis, Synnavv: Gallis, Piè de Lyon."
+  },
+  {
+   "scan": 582,
+   "line": 1,
+   "lines": [
+    [
+     582,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Iacea, seu, herba Trinitatis, Italis, Iacea: Germanis, Ireyssam kraut: Gallis, Pensées, aut, Menues pensées."
+  },
+  {
+   "scan": 584,
+   "line": 1,
+   "lines": [
+    [
+     584,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Buglossum vulgare: Gallis, Buglose."
+  },
+  {
+   "scan": 585,
+   "line": 0,
+   "lines": [
+    [
+     585,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Cynoglossum verum, Latinis & Græcis."
+  },
+  {
+   "scan": 586,
+   "line": 1,
+   "lines": [
+    [
+     586,
+     1
+    ],
+    [
+     586,
+     2
+    ],
+    [
+     586,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Cynoglossum vulgare, seu Lingua Canis officinarum: Plinio, alterum Cynoglossum."
+  },
+  {
+   "scan": 587,
+   "line": 1,
+   "lines": [
+    [
+     587,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Hippoglossum, lingua equina, lingua pagana, bislingua, seu bonifacia: Græcis, ἱππογλωσσον: Italis, bislingua, seu bonifacia: Germanis, Zæpfflin kraut: Hispanis, lengoa de cauallo: Gallis, bislingua."
+  },
+  {
+   "scan": 590,
+   "line": 1,
+   "lines": [
+    [
+     590,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Adiantum, Capillus Veneris, seu Polytrichon: Græcis, ἀδίαντον: Arabibus, Berscegua scen, Bersaufan,"
+  },
+  {
+   "scan": 590,
+   "line": 1,
+   "lines": [
+    [
+     590,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Trichomanes, Politrychon, seu Callitrychon: Græcis, τριχόμανες: Itali, Politrico: Germanis, Steinbrech: Hispanis, Po[…]litrico: Gallis, Politricum, seu Capilli veneris."
+  },
+  {
+   "scan": 592,
+   "line": 1,
+   "lines": [
+    [
+     592,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Aegilops, siue Festuca: Græcis, ἀιγίλωψ: Arabibus, Daufir, Dalifit, Dofana, Dauser, seu Dusser: Italis, Squala: Gallis, […]"
+  },
+  {
+   "scan": 593,
+   "line": 1,
+   "lines": [
+    [
+     593,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Galega, siue Ruta capraria, quibusdam falsò Glaux dicta: Italis, Lauanese, aut Lauamani."
+  },
+  {
+   "scan": 594,
+   "line": 1,
+   "lines": [
+    [
+     594,
+     1
+    ],
+    [
+     594,
+     2
+    ],
+    [
+     594,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Osyris, seu Linaria: Græcis, ὄσυρις: Italis, & Hispanis, Linaria: Germanis, Harn kraut: Gallis, Linaire."
+  },
+  {
+   "scan": 595,
+   "line": 1,
+   "lines": [
+    [
+     595,
+     1
+    ],
+    [
+     595,
+     2
+    ],
+    [
+     595,
+     3
+    ],
+    [
+     595,
+     4
+    ],
+    [
+     595,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Smilax aspera, Rubus Ceruinus, Hedera spinosa, siue Hedera cilissa: Graecis, σμίλαξ τραχεῖα: Italis, Rouo Ceruino: Germanis, Scharpffe vvinden: Gallis, Tan, siue Smilax aspre."
+  },
+  {
+   "scan": 596,
+   "line": 9,
+   "lines": [
+    [
+     596,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Lupus salictarius, Lupulus, Lupus reptitius, siue"
+  },
+  {
+   "scan": 600,
+   "line": 13,
+   "lines": [
+    [
+     600,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Laurus […]andrina"
+  },
+  {
+   "scan": 600,
+   "line": 13,
+   "lines": [
+    [
+     600,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Laurus Alexandrina altera."
+  },
+  {
+   "scan": 601,
+   "line": 1,
+   "lines": [
+    [
+     601,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Daphnoides, siue, Laureola: Græcis, Δαφνοειδὴς: Arabibus, Daphnides: Italis, Laureola: Gallis, Laureole."
+  },
+  {
+   "scan": 602,
+   "line": 1,
+   "lines": [
+    [
+     602,
+     1
+    ],
+    [
+     602,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Chamædaphne, siue Laureola mas: Græcis, χαμαιδάφνη: Arabibus, Chamedaphnes: Officinis, Laureola: Gallis, Laureole masle."
+  },
+  {
+   "scan": 609,
+   "line": 1,
+   "lines": [
+    [
+     609,
+     1
+    ],
+    [
+     609,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Thapsia Latinis & Græcis: Arabibus, Hiātum, & Drix: Gallis, Turbit blanc."
+  },
+  {
+   "scan": 611,
+   "line": 1,
+   "lines": [
+    [
+     611,
+     1
+    ],
+    [
+     611,
+     2
+    ],
+    [
+     611,
+     3
+    ],
+    [
+     611,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Genista, Genesta, Genistella, seu Genestra: Italis, Genestra: Germanis, Ginst: Hispanis, Genestra, Giesta, & Giesteira: Gallis, Geneste."
+  },
+  {
+   "scan": 615,
+   "line": 1,
+   "lines": [
+    [
+     615,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Tithymalus fœmina, siue Myrsinites, Myrtites, Cariytes, siue candida Lactaria."
+  },
+  {
+   "scan": 616,
+   "line": 1,
+   "lines": [
+    [
+     616,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Tithymalus paralius, Tithymalis, Lactuca marina, siue, Lactuca Caprina."
+  },
+  {
+   "scan": 617,
+   "line": 1,
+   "lines": [
+    [
+     617,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Tithymalus Heliofcopius."
+  },
+  {
+   "scan": 618,
+   "line": 1,
+   "lines": [
+    [
+     618,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Tithymalus Cyparissias, siue Esula minor: Arabibus, Scebram minus."
+  },
+  {
+   "scan": 619,
+   "line": 1,
+   "lines": [
+    [
+     619,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Tithymalus Dendroides."
+  },
+  {
+   "scan": 621,
+   "line": 0,
+   "lines": [
+    [
+     621,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Lathyris, siue Cataputia minor: Græcis, λάθυρις: Arabibus, Mendana: seu Mahendane: Italis, Cacapuzza,"
+  },
+  {
+   "scan": 622,
+   "line": 1,
+   "lines": [
+    [
+     622,
+     1
+    ],
+    [
+     622,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Peplus, siue Esula rotunda: Græcis […]: Gallis, Reueille matin des vignes."
+  },
+  {
+   "scan": 623,
+   "line": 1,
+   "lines": [
+    [
+     623,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Chamelæa, Oleastellum, Leo terræ, siue Herba viduifica: Græcis, χαμελαία: Arabibus, Mezerion, seu Alemezerion: Germanis, Zylandt: Gallis, Boys Gentil."
+  },
+  {
+   "scan": 624,
+   "line": 1,
+   "lines": [
+    [
+     624,
+     1
+    ],
+    [
+     624,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Thymelæa, Piper Montanum, seu Leoterræ: Arabibus, Mezereon."
+  },
+  {
+   "scan": 626,
+   "line": 1,
+   "lines": [
+    [
+     626,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ebulus: Græcis, χαμαιάκτη: Arabibus, Chamaeactis: Italis, Ebulo: Germanis, Attich, seu Niderel holdel: Hispanis, Hiezguf[…]o, aut Sambugo pequegno: Gallis, Yeble."
+  },
+  {
+   "scan": 627,
+   "line": 1,
+   "lines": [
+    [
+     627,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Apios, seu Ischas, Latinis & Græcis."
+  },
+  {
+   "scan": 630,
+   "line": 1,
+   "lines": [
+    [
+     630,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Cassutha, Cassytha, Cuscuta, siue Podagra Lini: Italis, Cuscuta: Germanis, Flachs[…]: Gallis:"
+  },
+  {
+   "scan": 631,
+   "line": 1,
+   "lines": [
+    [
+     631,
+     1
+    ],
+    [
+     631,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Alypum, siue Alypia, Latinis & Græcis, Gallis, Turbit blanc."
+  },
+  {
+   "scan": 632,
+   "line": 1,
+   "lines": [
+    [
+     632,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vitis syluestris, Atragena Theophrasto: Graecis, ἄμπελος ἀγρία: Italis, Vite saluati- Gallis, Vigne sauuage, aut Tam."
+  },
+  {
+   "scan": 634,
+   "line": 1,
+   "lines": [
+    [
+     634,
+     1
+    ],
+    [
+     634,
+     2
+    ],
+    [
+     634,
+     3
+    ],
+    [
+     634,
+     4
+    ],
+    [
+     634,
+     5
+    ],
+    [
+     634,
+     6
+    ],
+    [
+     634,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vitis nigra, siue Vua Taminia: Græcis, ἀμπελος μέλαινα: Arabibus, Fesire sentalim, Fesi resim, Alfesi resim, & Faserfim: Italis, Vite nera, seu Tamaro: Hispanis, Congorca: Gallis, Tam, aut Coleuurée[…]oire."
+  },
+  {
+   "scan": 637,
+   "line": 1,
+   "lines": [
+    [
+     637,
+     1
+    ],
+    [
+     637,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Filix fœmina: Græcis, θηλυπτερὶς: Italis, Felce femina: Gallis, Feugiere femelle."
+  },
+  {
+   "scan": 639,
+   "line": 1,
+   "lines": [
+    [
+     639,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Polipodium alterum."
+  },
+  {
+   "scan": 642,
+   "line": 1,
+   "lines": [
+    [
+     642,
+     1
+    ],
+    [
+     642,
+     2
+    ],
+    [
+     642,
+     3
+    ],
+    [
+     642,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Mercurialis mas: Græcis, λινόξωτις: Italis, Mercorella: Germanis, Bingelkraut: Hispanis, Mercuriale, & Ortiga muerta: Gallis, Vignoble, seu Mercuriale."
+  },
+  {
+   "scan": 643,
+   "line": 1,
+   "lines": [
+    [
+     643,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Mercurialis fœmina: Italis, Mercorella femina: Gallis, Mercuriale femelle."
+  },
+  {
+   "scan": 644,
+   "line": 1,
+   "lines": [
+    [
+     644,
+     1
+    ],
+    [
+     644,
+     2
+    ],
+    [
+     644,
+     3
+    ],
+    [
+     644,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Cynocrambe, Brassica Canina, siue Mercurialis syluestris: Græcis, κυνοκράμβη: Italis Mercorella bastarda: Germanis, Vvild bingel kraut: Gallis, Mercuriale sauuage."
+  },
+  {
+   "scan": 645,
+   "line": 1,
+   "lines": [
+    [
+     645,
+     1
+    ],
+    [
+     645,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Heliotropium maius, Officinis Verrucaria: Græcis, ἡλιοτρόπιον μέγα."
+  },
+  {
+   "scan": 646,
+   "line": 1,
+   "lines": [
+    [
+     646,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Heliotropium minus Latinis & Græcis, Gallis[?] allis, Soucy de Marais."
+  },
+  {
+   "scan": 648,
+   "line": 1,
+   "lines": [
+    [
+     648,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Scorpioides, Latinis, & Græcis."
+  }
+ ],
+ "book": "Du Pinet's 1561 Lyon edition of Dioscorides' herbal, Historia plantarum: earum imagines, nomenclatura, qualitates, & natale solum, with Simplicium medicamentorum facultates, in Latin with French synonyms. It opens with a title page and a dedication to Nicolas Henry, Prévôt des marchands of Vienne, then gives one entry per plant, each with a Locus and Qualitates subsection. Plants are unnumbered, so the series is counted from the plant headings on this sheet only; plants whose name starts inside running text, and the sections after the sheet, are not counted.",
+ "series": [
+  {
+   "label": "Planta",
+   "first": "Iris",
+   "last": "Geranium secundum",
+   "count": 204,
+   "level": 1,
+   "found": 395
+  }
+ ],
+ "taste": 12,
+ "doubt": "",
+ "input": 171714,
+ "output": 94234
+}
