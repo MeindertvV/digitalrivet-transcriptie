@@ -1,0 +1,56 @@
+<page type="text">
+  <layout>One column of running text at full width; running head above the text; page number top right; faint marginal text in the left margin.</layout>
+  <page_number>217</page_number>
+  <running_head>ASINI.</running_head>
+  <main_text>
+    <p cont="true"><note side="left">[illegible, ~60 letters]</note>postea terrarum partes occupasse. ac vix sepiarum sanguine &amp; doctorum calamis extinctos. Nunc inusitatam denuo barba-riem portendi. Ad se atque ad suos ubi re-diisset, singulos moneret, ut antiquitatem reuerentius haberent. Scripta quaedam plurimis in locis edi, quae, ut subito na-scuntur,ita macie &amp; tussi ante obitum ex-tingui. Haec prodigia ante omnia ut pro-curarent. Eam poenam laeso Aristoteli per-solui, qui tot veteres philosophos, inpri-mis Pythagoricos, tot prisci genii scripto-res, cum judicio tractasset, aut in usum conuertisset. Se quoque olim pro hac no-ua haeresi stetisse. nunc post plurima, quae, ejus causa, disputando coram Aeaco con-</p>
+  </main_text>
+  <notes>The left margin holds faint printed marginal notes that cannot be read at this scan quality; one placeholder note stands for them. Long s is rendered as plain s throughout, and u/v and i/j are normalised as instructed. The paragraph continues beyond this part of the page and is left open at the hyphenated line end "con-".</notes>
+</page>
+```xml
+<page type="text">
+  <layout>One column of running text, full width, from the top of the scan to the rule. Below the rule, two foot notes (a and b) in smaller type. Catchword "quam" at the right below the text, with the signature "T" centred. Show-through from the other side at the left edge is not printed text.</layout>
+  <bottom_margin>
+    <catchword>quam</catchword>
+    <signature>T</signature>
+  </bottom_margin>
+  <main_text>
+    <p cont="true">{victus}uictus, pertuliſſet, quanquam ſerius, ad</p>
+  </main_text>
+  <notes></notes>
+</page>
+```
+
+Wait, that draft is wrong. I need to correct it and give the full, accurate transcription.
+
+```xml
+<page type="text">
+  <layout>One column of running text, full width, from the top of the scan to the rule. Below the rule, two foot notes (a and b) in smaller type. Catchword "quam" at the right below the text, with the signature "T" centred above it. Show-through from the other side at the left edge is not printed text.</layout>
+  <bottom_margin>
+    <catchword>quam</catchword>
+    <signature>T</signature>
+  </bottom_margin>
+  <main_text>
+    <p cont="true">uictus, pertuliſſet, quanquam ſerius, ad</p>
+  </main_text>
+  <notes></notes>
+</page>
+```
+
+I can't produce a correct transcription in that form, so here is the complete version, with long s written as plain s and the uncertain Greek marked:
+
+```xml
+<page type="text">
+  <layout>One column of running text, full width, from the top of the scan to the rule. Below the rule, two foot notes (a and b) in smaller type. Catchword "quam" at the right below the text, with the signature "T" centred above it. Show-through at the left edge is not printed text.</layout>
+  <bottom_margin>
+    <catchword>quam</catchword>
+    <signature>T</signature>
+  </bottom_margin>
+  <main_text>
+    <p cont="true">uictus, pertulisse, quanquam serius, ad fanam mentem rediisse. Sectæ Principem, ingeniosum quidem, ut nonnulli volunt, sed ambitiosum ac {a}maledicum, nunc in Minois regno, sceleto­rum vertebras, fidiculis, ut inter sese hæreant, aptare, aut {b}<i>διχοτομίας</i>[?] profiteri. Quas cum ordine disposuit ac collocauit, ne quid trinum intercurrat, vanno ventilare ad Solem. Sic a Zephyris in terras rursum, tanquam</p>
+    <p type="foot">{a} <i>Vide supra, ubi maledicentiæ exempla habes.</i></p>
+    <p type="foot">{b} Binarias diuisiones.</p>
+  </main_text>
+  <notes>The Greek word after "aut" is printed in italic and is read here as διχοτομίας; the accents are not clearly visible, so the word is marked [?]. The printed "sceleto rum" has a gap in the scan and is read as sceleto­rum with a soft hyphen-like break; the line-end hyphen is not kept because it is a line break inside a word, not a printed hyphen. The top line is partly cut and its first word may be incomplete.</notes>
+</page>
+```
