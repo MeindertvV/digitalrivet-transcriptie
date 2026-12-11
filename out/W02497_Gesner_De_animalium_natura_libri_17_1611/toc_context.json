@@ -1,0 +1,11278 @@
+{
+ "work": "W02497_Gesner_De_animalium_natura_libri_17_1611",
+ "made": "2026-12-11T06:33:36",
+ "model": "claude-haiku-5-5",
+ "prompt": "655260ce46aa8978",
+ "candidates": 4183,
+ "cost_usd": 0.84161,
+ "dropped": [
+  "title 'CAP. L. Quomodo Muraena cocat cum vipera' moved from 'Περὶ μανίας καὶ ἐχέως.' to 'De divinationibus ex Corvo, & quomodo oculus eius denigrentur ca-piti. C. XLVIII.'",
+  "title 'CAP. LVIII. De Ceresti serpentibus' moved from 'rum animal, colore al-' to 'De Ceresti serpentibus,'",
+  "title 'CAP. LIX. De ratione alendi Apum, deq; universa republica & habitationum officiorumq; distributione' is not in 'Περὶ ἐχθρῶν τῶν μεγάλων. CAP. LV Hostilem in n Apibus insidia liuntur Pari Hirundines, Ser ce- in- onij- ndo, n au- item Cera- tare; atum itan- ttigit le Li- mum Quin tium, n ho- entur. i com- on me, allunt. æ i': to the scan",
+  "title 'CAP. I. Perdices mares perquam libidinosos esse' kept on the number of 'CAP. I. Περὶ τῆς τῶν ἀφροδισια-[?] κολασίας. Κεφ. α.'",
+  "title 'CAP. XI. Secundum vias cerua parere solet.' kept on the number of 'Περὶ ἐλάφων. Κεφ. ια. CAP. XI.'",
+  "title 'CAP. XII. Terrena Testudo quum Origanum monuerit' moved from 'ÆLIANI' to 'De Hyæna vi malefica insopiendis hominibus laeva manus attactu: & Ca[?]ibus suae umbra, quos deinde devorat.'",
+  "title 'CAP. XXXIX. Mira Naturæ cùm alibi, tum hîc etiam vis est.' kept on the number of 'CAP. XXXIX. Κεφ. λϑ.'",
+  "title 'CAP. LVII. Non modò texendi solertiam Aranei' kept on the number of 'De textoria arte & geometria Araneorum. CAP. LVII.'",
+  "title 'CAP. LXIII. Draconis catulus cum infante Arcade' kept on the number of 'Περὶ δράκοντος[?], καὶ τῶν συντρεφομένων. CAP LXIII.'",
+  "title 'CAP. VIII. Ægyptii dicunt Orygem caniculæ exortum cognoscere' is not in 'musu, item de Hippar- cho & Anaxagora. CAP. VIIII.': to the scan",
+  "title 'CAP. X. De canibus Phoenicum' kept on the number of 'CAP. X. [illegible Greek, ~12 letters] Περὶ τῆς κυνῶν [?]'",
+  "title 'CAP. XXI. Lupi naturâ immanes & crudeles' kept on the number of 'Περὶ λύκων. Κ.κ. Περὶ πτηνῶν. Κ.να. CAP. XXI.'",
+  "title 'CAP. XXII. De Hyæna & Lupis' kept on the number of 'Περὶ ὑαίνης καὶ λύκων. CAP. XXII.'",
+  "title 'CAP. XXXIIII. Purpura vehementer gulosa est' kept on the number of 'Περὶ τῶ ζῴων τῶ πτερύεως[?]. Κεφ. λδ. CAP. XXXIIII.'",
+  "title 'CAP. XXXV. Scolopendra marina, terrestri perquàm similis est' kept on the number of 'De Scolopendra sive Centipeda & Vrticamarina. CAP. XXXV.'",
+  "title 'CAP. XXXVII. Poro Indorum rege in prælio' kept on the number of 'De Elephanto Poriregu.[?] CAP XXXVII,'",
+  "title 'CAP. XL. Hoc sanè admirabilis Canum amoris exuperantiâ' kept on the number of 'Περὶ τῶν κυνῶν εὐνοίας. Κεφ. μ. CAP. XL.'",
+  "title 'CAP. XLV. Elephanti Orientem Solem venerantur' kept on the number of 'Κεφ. με. CAP. XLV.'",
+  "title 'CAP. XLVII. Teneri ferarum animantium fœtus nomina' kept on the number of 'Κεφ. μζ. CAP. XLVII.'",
+  "title 'CAP. III. Cerui vel Apri venatū praeclarè spernunt' kept on the number of 'Κεφ. γ. CAP. III.'",
+  "title 'CAP. VIII. Nicander Amphisbænæ pellem' kept on the number of 'Περὶ Ἀμφισβαίνης. De Amphibaena pelle ve- nenata, animalia fugante omnia. CAP. VIII.'",
+  "title 'CAP. IX. Quum redundantiâ Canis vexatur' kept on the number of 'Canes quibus remedÿs seipsos eurent. CAP. IX.'",
+  "title 'CAP. XVI. Illa bestia non specie quā Araneo similis.' kept on the number of 'Κεφ. 15. CAP XVI.'",
+  "title 'CAP. XXII. Gratiam accepti beneficii memoriam ipsæ etiam bestiæ retinent.' is not in 'Περὶ τῆς πελαργὸς τῷ χαί-ρ[?] ἀποσάντος τῇ Ταραντίνῃ γυναικί. De Ciconia, quæ beneficiȳ accepti Tarentina mu- lieri gratiam retulit. CAP. XXI.': to the scan",
+  "title 'CAP. V. Canis etsi permultos ex sese parit catulos' kept on the number of 'Κεφ. ε. CAP. V.'",
+  "title 'CAP. XVIII. Proxime Nilu herba nascitur, quæ lycoctonos appellatur.' kept on the number of 'Περὶ δυκνῶν[?] ὀδόντων. Καφ. ιζ CAP. XVIII.'",
+  "title 'CAP. XIX. Si quæ Gallinaceæ generis aues in vinum illapsa' kept on the number of 'Κεφ. ιθ. Κεφ. κ. CAP. XIX.'",
+  "title 'CAP. XXII. Stellæ marinæ molli crusta intectæ' kept on the number of 'Περὶ τῶν θαλαττίων ἀστέρων. Κεφ. κβ. Stella marina quomodo Ostrea exedant. CAP. XXII.'",
+  "title 'CAP. XXXI. Bonus & peritus pastor' kept on the number of 'Περὶ λεόντων. ΚΕΦ. Λ. Θεν αὐτῆς δ[?] ξεντα[?]. Κεφ. λα. CAP. XXXI.'",
+  "title 'CAP. XXXVII. Vnius plantæ ramus' kept on the number of 'Περὶ τῶν ἰχθύων τῶν καλλυ-μένων ἀ Σθνιδος. Κ. λε. CAP. XXXVII.'",
+  "title 'CAP. XXXIX. Tiktetai de ... in pyrorum radicibus' kept on the number of 'Κεφ. λϑ. CAP XXXIX.'",
+  "title 'CAP. XLI. Incolæ domorum Mures' kept on the number of 'Περὶ Θαλαττίων μυῶν. Κεφ. μα CAP. XLI.'",
+  "title 'CAP. LVII. Hyeme summa & terrima' kept on the number of 'ÆLIANI / LIB. IX. CAP. LVII.'",
+  "title 'CAP. LXII. De Circulatore mortuo ex Aspidis morsu' kept on the number of 'Περὶ ἀσπίδος τῆς παρα- ἀνθρώπων δακούσης. Κεφ. ξϛ. Περὶ μίξεως ζώων. Κεφ. ξγ. CAP. LXII.'",
+  "title 'CAP. LXIIII. Aristoteles, & ante hunc Democritus' kept on the number of 'Κεφ. ξδ. CAP. LXIIII.'",
+  "title 'CAP. XI. Quiomanes pisces silentij condemnant' moved from 'C XI.' to 'In Elephanto tametsi maxima corporis moles esse videtur, ex eo tamen nihil esculentum est, nisi promuscis, & labra, & co'",
+  "title 'CAP. XX. Ægyptij Syenitæ sacros piscesque Pagros ducunt' is not in 'Περὶ κόγχων ἑτέρου τῇ ἐρυθρᾷ θαλάσσῃ. Κ. κ.': to the scan",
+  "title 'CAP. XXIII. In Copto Ægyptia urbe' kept on the number of 'De Isidis cultu in Ægypto per mulieres lugen-tes, quæ mirificè à Scorpiis eius loci venenatissimi sunt. Dorcades quoque  CAP. XXIII.'",
+  "title 'CAP. XXIIII. Crocodilus natura timidus' kept on the number of 'Περὶ κροκοδείλων καὶ ἱερακων. Κεφ. κδ. [?] CAP. XXIIII.'",
+  "title 'CAP. XXVI. Lupi collum in eas breuitatis angustias compulsum' kept on the number of 'ÆLIANI CAP. XXVI.'",
+  "title 'CAP. XXIX. Illam Ibidis etiam vim Ægyptiorum' kept on the number of 'Περὶ τῆς ἰδέως αὐτῆς. CAP. XXIX.'",
+  "title 'CAP. XXX. De Cynocephalis' kept on the number of 'ÆLIAN[?] / nio, moribus & vitu. / I LIB. K. CAP. XXX.'",
+  "title 'CAP. XXXI. Aspidis genus vnum Thermuthin Ægyptij nominant.' kept on the number of 'De Thermuthi Aspide [?]in Ægypto sacra, quam Αὐτῆς περὶ κωνοκεφάλων Κεφ. λ. CAP. XXXI.'",
+  "title 'CAP. XXXIIII. Apparent aliquando albæ hirundines' kept on the number of 'Περὶ χελιδόνων. CAP. XXXIIII.'",
+  "title 'CAP. XXXVIII. Tam vehementer Polypum Locusta extimescit' kept on the number of 'Κεφ. λη. CAP. XXXVIII.'",
+  "title 'CAP. I. De solenni Apollinis apud Hyperboreos honore' kept on the number of 'ΚΛΑΥΔΙ ΑΙΑΝΟΥ Ι ἰδιότητος β CLAVDI NI, DE AN natura CAP. I.'",
+  "title 'CAP. VII. In Curidio magna Ceruorum copia est' kept on the number of 'De Cerus Curidÿ, in Apollinis luco tutus à Canibus[?]. CAP. VII.'",
+  "title 'CAP. XXXVIII. De animalibus caudas habentibus.' moved from 'De animalibus [illegible, ~10' to 'letters] caudas habentibus.'",
+  "title 'C. XXXIII.' moved from 'Κεφ. λγ.' to 'De Canibus Cynamolgo-rum Indiæ populorum.'",
+  "order: {'ids': [201.5], 'level': 3, 'title': 'CAP. L. Quomodo Muraena cocat cum vipera'}",
+  "order: {'ids': [1450], 'level': 3, 'title': 'CAP. XII. Terrena Testudo quum Origanum monuerit'}",
+  "order: {'ids': [2560], 'level': 3, 'title': 'CAP. XII. In Elephanto tametsi maxima corporis moles'}",
+  "order: {'ids': [3811.5], 'level': 3, 'title': 'C. XXXIII.'}",
+  "'CAP. LIX. De ratione alendi Apum, deq; universa republica & habitationum officiorumq; distributione' not on scans 78-78",
+  "'CAP. VIII. Ægyptii dicunt Orygem caniculæ exortum cognoscere' found on scan 463",
+  "'CAP. XXII. Gratiam accepti beneficii memoriam ipsæ etiam bestiæ retinent.' found on scan 556",
+  "'CAP. XX. Ægyptij Syenitæ sacros piscesque Pagros ducunt' not on scans 648-648",
+  "'Liber VII' not on scans 375-379",
+  "'Liber VIII' not on scans 375-379",
+  "'Liber IX' not on scans 375-379",
+  "'Liber X' not on scans 375-379",
+  "'Liber XI' not on scans 375-379",
+  "'Liber XII' not on scans 375-379",
+  "'Liber XIII' not on scans 375-379",
+  "'Liber XIV' not on scans 375-379"
+ ],
+ "toc": [
+  {
+   "scan": 10,
+   "line": 1,
+   "lines": [
+    [
+     10,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     10,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Gesnerus: De P. Gillii interpretatione, & ordine scriptorum Aeliani de animalibus"
+  },
+  {
+   "scan": 16,
+   "line": 1,
+   "lines": [
+    [
+     16,
+     1
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Claudii Aeliani Praenestini, De animalium natura libri XVII"
+  },
+  {
+   "scan": 16,
+   "line": 5,
+   "lines": [
+    [
+     16,
+     5
+    ],
+    [
+     16,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Προοίμιον. Praefatio."
+  },
+  {
+   "scan": 19,
+   "line": 1,
+   "lines": [
+    [
+     19,
+     1
+    ],
+    [
+     19,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Liber primus"
+  },
+  {
+   "scan": 19,
+   "line": 2,
+   "lines": [
+    [
+     19,
+     2
+    ],
+    [
+     19,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. De avibus Diomedeis"
+  },
+  {
+   "scan": 20,
+   "line": 2,
+   "lines": [
+    [
+     20,
+     2
+    ],
+    [
+     20,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De Scari libidine & captura"
+  },
+  {
+   "scan": 22,
+   "line": 31,
+   "lines": [
+    [
+     22,
+     31
+    ],
+    [
+     22,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De Capitonis piscis continentia"
+  },
+  {
+   "scan": 22,
+   "line": 33,
+   "lines": [
+    [
+     22,
+     33
+    ],
+    [
+     22,
+     34
+    ],
+    [
+     22,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. Quomodo Anthia & Scari suos gregales, captos liberent"
+  },
+  {
+   "scan": 24,
+   "line": 4,
+   "lines": [
+    [
+     24,
+     4
+    ],
+    [
+     24,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. De Trochapisce callide"
+  },
+  {
+   "scan": 26,
+   "line": 9,
+   "lines": [
+    [
+     26,
+     9
+    ],
+    [
+     26,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. De brutorum in homines amore"
+  },
+  {
+   "scan": 26,
+   "line": 23,
+   "lines": [
+    [
+     26,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. De Thôe"
+  },
+  {
+   "scan": 26,
+   "line": 36,
+   "lines": [
+    [
+     26,
+     36
+    ],
+    [
+     26,
+     37
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. De canibus Nicia venatoris"
+  },
+  {
+   "scan": 27,
+   "line": 19,
+   "lines": [
+    [
+     27,
+     19
+    ],
+    [
+     27,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. De Fuco"
+  },
+  {
+   "scan": 29,
+   "line": 2,
+   "lines": [
+    [
+     29,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. Ex apibus quaedam sunt inertes"
+  },
+  {
+   "scan": 30,
+   "line": 13,
+   "lines": [
+    [
+     30,
+     13
+    ],
+    [
+     30,
+     14
+    ],
+    [
+     30,
+     15
+    ],
+    [
+     30,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De ætate Apum dignoscenda: & de prudentia natu maiorum"
+  },
+  {
+   "scan": 31,
+   "line": 27,
+   "lines": [
+    [
+     31,
+     27
+    ],
+    [
+     31,
+     28
+    ],
+    [
+     31,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. De Capitonis oxyrynchi amore & propter eum captura"
+  },
+  {
+   "scan": 33,
+   "line": 28,
+   "lines": [
+    [
+     33,
+     28
+    ],
+    [
+     33,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De castitate Ætnæi piscis"
+  },
+  {
+   "scan": 34,
+   "line": 20,
+   "lines": [
+    [
+     34,
+     20
+    ],
+    [
+     34,
+     21
+    ],
+    [
+     34,
+     22
+    ],
+    [
+     34,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De Merula marina polygamia, Zelotypia, & in coniuges parientes cura"
+  },
+  {
+   "scan": 36,
+   "line": 11,
+   "lines": [
+    [
+     36,
+     11
+    ],
+    [
+     36,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV. De eiusdem piscis captura"
+  },
+  {
+   "scan": 37,
+   "line": 25,
+   "lines": [
+    [
+     37,
+     25
+    ],
+    [
+     37,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. De Glauci piscis amore in fœtum"
+  },
+  {
+   "scan": 38,
+   "line": 22,
+   "lines": [
+    [
+     38,
+     22
+    ],
+    [
+     38,
+     23
+    ],
+    [
+     38,
+     24
+    ],
+    [
+     38,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De Canicula marina fœtibus similiter in metu intra matrem se recipientibus"
+  },
+  {
+   "scan": 38,
+   "line": 38,
+   "lines": [
+    [
+     38,
+     38
+    ],
+    [
+     38,
+     39
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. De Delphini fœmina amore erga suos catulos"
+  },
+  {
+   "scan": 41,
+   "line": 10,
+   "lines": [
+    [
+     41,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIX. De Boue marino"
+  },
+  {
+   "scan": 42,
+   "line": 22,
+   "lines": [
+    [
+     42,
+     22
+    ],
+    [
+     42,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. De Cicadarum victu & cantu"
+  },
+  {
+   "scan": 43,
+   "line": 12,
+   "lines": [
+    [
+     43,
+     12
+    ],
+    [
+     43,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI. De Aranei textrina"
+  },
+  {
+   "scan": 44,
+   "line": 19,
+   "lines": [
+    [
+     44,
+     19
+    ],
+    [
+     44,
+     20
+    ],
+    [
+     44,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. De Formicis in nonnullis nusquam egredientibus"
+  },
+  {
+   "scan": 44,
+   "line": 39,
+   "lines": [
+    [
+     44,
+     39
+    ],
+    [
+     44,
+     40
+    ],
+    [
+     44,
+     41
+    ],
+    [
+     44,
+     42
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. De Sargu, ubi degant, & quomodo caprarum amore illecti capiantur"
+  },
+  {
+   "scan": 47,
+   "line": 11,
+   "lines": [
+    [
+     47,
+     11
+    ],
+    [
+     47,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. De vipera coitu & partu"
+  },
+  {
+   "scan": 48,
+   "line": 35,
+   "lines": [
+    [
+     48,
+     35
+    ],
+    [
+     48,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. De Hyæna sexum mutante"
+  },
+  {
+   "scan": 48,
+   "line": 55,
+   "lines": [
+    [
+     48,
+     55
+    ],
+    [
+     48,
+     56
+    ],
+    [
+     48,
+     57
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. De marinis Cătharis pugnantibus propter fœminas"
+  },
+  {
+   "scan": 49,
+   "line": 2,
+   "lines": [
+    [
+     49,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. De Polypi edacitate"
+  },
+  {
+   "scan": 50,
+   "line": 7,
+   "lines": [
+    [
+     50,
+     7
+    ],
+    [
+     50,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. De Vesparum generatione ex equi cadauere"
+  },
+  {
+   "scan": 50,
+   "line": 11,
+   "lines": [
+    [
+     50,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "De Noctua, ad cuius vocem noctu alliciuntur aues, & interdiu ad eius vultum ac gestus ridiculos"
+  },
+  {
+   "scan": 51,
+   "line": 10,
+   "lines": [
+    [
+     51,
+     10
+    ],
+    [
+     51,
+     11
+    ],
+    [
+     51,
+     12
+    ],
+    [
+     51,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXX. De lupo marino, quomodo denorata squilla aculeo vulneratis interaneis parit"
+  },
+  {
+   "scan": 52,
+   "line": 24,
+   "lines": [
+    [
+     52,
+     24
+    ],
+    [
+     52,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXI. De Hystrice aculeos suos emittente"
+  },
+  {
+   "scan": 53,
+   "line": 2,
+   "lines": [
+    [
+     53,
+     2
+    ],
+    [
+     53,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXII. De inimicitiis mutuis Polypi, Murænæ, & Locustæ"
+  },
+  {
+   "scan": 55,
+   "line": 3,
+   "lines": [
+    [
+     55,
+     3
+    ],
+    [
+     55,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIII. De Sphyrana è retibus elabente"
+  },
+  {
+   "scan": 56,
+   "line": 2,
+   "lines": [
+    [
+     56,
+     2
+    ],
+    [
+     56,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXV. De variis fascinationum remediis, quæ aues diuersa suis nidis imponunt"
+  },
+  {
+   "scan": 57,
+   "line": 2,
+   "lines": [
+    [
+     57,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI. De Torpedine & aliis animantibus quæ mirificè aliquid agunt aut patiuntur"
+  },
+  {
+   "scan": 60,
+   "line": 15,
+   "lines": [
+    [
+     60,
+     15
+    ],
+    [
+     60,
+     16
+    ],
+    [
+     60,
+     17
+    ],
+    [
+     60,
+     18
+    ],
+    [
+     60,
+     19
+    ],
+    [
+     60,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVIII. De Elephante & aliis animalibus quomodo ad res diversas naturali quodam vel amore vel dissensione moveantur"
+  },
+  {
+   "scan": 62,
+   "line": 6,
+   "lines": [
+    [
+     62,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XL. De Orcyno pisce ab hame se liberante"
+  },
+  {
+   "scan": 63,
+   "line": 9,
+   "lines": [
+    [
+     63,
+     9
+    ],
+    [
+     63,
+     10
+    ],
+    [
+     63,
+     11
+    ],
+    [
+     63,
+     12
+    ],
+    [
+     63,
+     13
+    ],
+    [
+     63,
+     14
+    ],
+    [
+     63,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLI. De Melanuri timiditate, & quòd mari tranquillo fundum petat, concitato litora & petras, contrà quàm alii pisces: & unde alatur"
+  },
+  {
+   "scan": 64,
+   "line": 3,
+   "lines": [
+    [
+     64,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLII. De Aquila visu & remedio ex felle eius ad visum homini acuendum"
+  },
+  {
+   "scan": 65,
+   "line": 2,
+   "lines": [
+    [
+     65,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIII. De Luscinia cantu, & carne in cibo vigiliam faciente"
+  },
+  {
+   "scan": 66,
+   "line": 15,
+   "lines": [
+    [
+     66,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIV. De Gruum clangore & cerebro"
+  },
+  {
+   "scan": 66,
+   "line": 17,
+   "lines": [
+    [
+     66,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLV. De vulturis pennis, déque Pico Martio nidi sui foramen obstructum reserante"
+  },
+  {
+   "scan": 67,
+   "line": 2,
+   "lines": [
+    [
+     67,
+     2
+    ],
+    [
+     67,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVI. De Denticibus, piscibus, quàm sint gregatiles, & quomodo obnimiam de se fiduciam tandem capiantur"
+  },
+  {
+   "scan": 69,
+   "line": 2,
+   "lines": [
+    [
+     69,
+     2
+    ],
+    [
+     69,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVII. Per ætatem Corvus exarescit siti confectus"
+  },
+  {
+   "scan": 69,
+   "line": 4,
+   "lines": [
+    [
+     69,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVIII. De divinationibus ex Corvo, & quomodo oculus eius denigrentur capiti"
+  },
+  {
+   "scan": 70,
+   "line": 5,
+   "lines": [
+    [
+     70,
+     5
+    ],
+    [
+     70,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIX. De Meropis volatu"
+  },
+  {
+   "scan": 71,
+   "line": 2,
+   "lines": [
+    [
+     71,
+     2
+    ],
+    [
+     71,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LI. De Serpentis ortu è spina hominis mortui medulla"
+  },
+  {
+   "scan": 72,
+   "line": 2,
+   "lines": [
+    [
+     72,
+     2
+    ],
+    [
+     72,
+     4
+    ],
+    [
+     72,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LII. De Hirundinis aduentu & discessu"
+  },
+  {
+   "scan": 72,
+   "line": 34,
+   "lines": [
+    [
+     72,
+     34
+    ],
+    [
+     72,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LIII. De Caprarum respiratione & sensu"
+  },
+  {
+   "scan": 73,
+   "line": 3,
+   "lines": [
+    [
+     73,
+     3
+    ],
+    [
+     73,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LIIII. De morsu Aspidis, incurabili: & quod deterior hæc fera sit mulierve nefica"
+  },
+  {
+   "scan": 74,
+   "line": 34,
+   "lines": [
+    [
+     74,
+     34
+    ],
+    [
+     74,
+     35
+    ],
+    [
+     74,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LV. De caniculis marinis, quod genus earum unum cetaceum sit"
+  },
+  {
+   "scan": 76,
+   "line": 10,
+   "lines": [
+    [
+     76,
+     10
+    ],
+    [
+     76,
+     11
+    ],
+    [
+     76,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LVI. De Pastinaca marina aculeo venenato & incurabili"
+  },
+  {
+   "scan": 76,
+   "line": 27,
+   "lines": [
+    [
+     76,
+     27
+    ],
+    [
+     76,
+     28
+    ],
+    [
+     76,
+     29
+    ],
+    [
+     76,
+     30
+    ],
+    [
+     76,
+     31
+    ],
+    [
+     76,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LVII. De Ceresti serpentibus, & quomodo Psylli naturali quadam vi eis aduersentur"
+  },
+  {
+   "scan": 76,
+   "line": 27,
+   "lines": [
+    [
+     76,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LVIII. De Ceresti serpentibus"
+  },
+  {
+   "scan": 81,
+   "line": 18,
+   "lines": [
+    [
+     81,
+     18
+    ],
+    [
+     81,
+     19
+    ],
+    [
+     81,
+     20
+    ],
+    [
+     81,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "De ratione alendi Apum, deq; universa republica & habitationum officiorumq; distributione"
+  },
+  {
+   "scan": 85,
+   "line": 1,
+   "lines": [
+    [
+     85,
+     1
+    ],
+    [
+     85,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Liber II. Claudii Aeliani, De animalium natura liber II"
+  },
+  {
+   "scan": 85,
+   "line": 3,
+   "lines": [
+    [
+     85,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. De gruibus, quomodo è Thracia in Ægyptum migrent"
+  },
+  {
+   "scan": 86,
+   "line": 9,
+   "lines": [
+    [
+     86,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De Pyrigonis volucribus bestiolis, quæ ex igne & generantur, & in eo viuunt"
+  },
+  {
+   "scan": 87,
+   "line": 2,
+   "lines": [
+    [
+     87,
+     2
+    ],
+    [
+     87,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De coitu & visus recuperatione Hirundinum"
+  },
+  {
+   "scan": 88,
+   "line": 4,
+   "lines": [
+    [
+     88,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. De animalibus unum diē viuentibus"
+  },
+  {
+   "scan": 89,
+   "line": 1,
+   "lines": [
+    [
+     89,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. De Aspidis morsu & Basilisci veneno"
+  },
+  {
+   "scan": 89,
+   "line": 3,
+   "lines": [
+    [
+     89,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. De Delphino Arionis historia delibata"
+  },
+  {
+   "scan": 93,
+   "line": 1,
+   "lines": [
+    [
+     93,
+     1
+    ],
+    [
+     93,
+     2
+    ],
+    [
+     93,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. De sibilo Basilisci omnes serpentes fugante"
+  },
+  {
+   "scan": 93,
+   "line": 26,
+   "lines": [
+    [
+     93,
+     26
+    ],
+    [
+     93,
+     27
+    ],
+    [
+     93,
+     28
+    ],
+    [
+     93,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. De Piscatorum Euboicorum communione prædarum cum Delphinis"
+  },
+  {
+   "scan": 96,
+   "line": 14,
+   "lines": [
+    [
+     96,
+     14
+    ],
+    [
+     96,
+     15
+    ],
+    [
+     96,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. Mirifico quodam munere naturæ ceruus serpentem vincit"
+  },
+  {
+   "scan": 96,
+   "line": 41,
+   "lines": [
+    [
+     96,
+     41
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. Inter cæteras animantes equus magno elatoq; animo est"
+  },
+  {
+   "scan": 98,
+   "line": 2,
+   "lines": [
+    [
+     98,
+     2
+    ],
+    [
+     98,
+     3
+    ],
+    [
+     98,
+     4
+    ],
+    [
+     98,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De Elephantorum solertia, item de venatione ipsorum"
+  },
+  {
+   "scan": 105,
+   "line": 2,
+   "lines": [
+    [
+     105,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. De Leporis somno, ætatis indicijs, & fœcunditate"
+  },
+  {
+   "scan": 106,
+   "line": 2,
+   "lines": [
+    [
+     106,
+     2
+    ],
+    [
+     106,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De pisce duce cetaceigenere"
+  },
+  {
+   "scan": 107,
+   "line": 2,
+   "lines": [
+    [
+     107,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De Chamæleonte colores suos mutante"
+  },
+  {
+   "scan": 108,
+   "line": 56,
+   "lines": [
+    [
+     108,
+     56
+    ],
+    [
+     108,
+     57
+    ],
+    [
+     108,
+     58
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV. De Pompylis piscibus, qui navibus comitantur"
+  },
+  {
+   "scan": 149,
+   "line": 31,
+   "lines": [
+    [
+     149,
+     31
+    ],
+    [
+     149,
+     32
+    ],
+    [
+     149,
+     33
+    ],
+    [
+     149,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. De Tarando colorem non in pelle tantum, sed etiam in pilis mutante"
+  },
+  {
+   "scan": 150,
+   "line": 22,
+   "lines": [
+    [
+     150,
+     22
+    ],
+    [
+     150,
+     23
+    ],
+    [
+     150,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De Echeneide, id est Remora pisce, qui naues moratur"
+  },
+  {
+   "scan": 151,
+   "line": 2,
+   "lines": [
+    [
+     151,
+     2
+    ],
+    [
+     151,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. Quo remedio telum confixi Elephanti utantur"
+  },
+  {
+   "scan": 152,
+   "line": 23,
+   "lines": [
+    [
+     152,
+     23
+    ],
+    [
+     152,
+     24
+    ],
+    [
+     152,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIX. Quemadmodum fingant & efformentsuos catulos ursæ"
+  },
+  {
+   "scan": 153,
+   "line": 12,
+   "lines": [
+    [
+     153,
+     12
+    ],
+    [
+     153,
+     13
+    ],
+    [
+     153,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. De Bubus Erythræis sua cornua mouentibus"
+  },
+  {
+   "scan": 155,
+   "line": 2,
+   "lines": [
+    [
+     155,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. De Apuarum procreatione è limo, perfugiu seu latibulu petrarum, cibo, ex mutuo lictu, & captura"
+  },
+  {
+   "scan": 157,
+   "line": 8,
+   "lines": [
+    [
+     157,
+     8
+    ],
+    [
+     157,
+     9
+    ],
+    [
+     157,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. Lacerti per medium dissecti partes denuo coalescere"
+  },
+  {
+   "scan": 158,
+   "line": 6,
+   "lines": [
+    [
+     158,
+     6
+    ],
+    [
+     158,
+     7
+    ],
+    [
+     158,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. Quemadmodum Vipera, saliua hominis perniciem infert"
+  },
+  {
+   "scan": 159,
+   "line": 1,
+   "lines": [
+    [
+     159,
+     1
+    ],
+    [
+     159,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. De formicarum studio circa granarum messibus colligendis"
+  },
+  {
+   "scan": 160,
+   "line": 20,
+   "lines": [
+    [
+     160,
+     20
+    ],
+    [
+     160,
+     21
+    ],
+    [
+     160,
+     22
+    ],
+    [
+     160,
+     23
+    ],
+    [
+     160,
+     24
+    ],
+    [
+     160,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. De Aquila temperantia, fortitudine, volatu, & oculorum acie"
+  },
+  {
+   "scan": 162,
+   "line": 34,
+   "lines": [
+    [
+     162,
+     34
+    ],
+    [
+     162,
+     35
+    ],
+    [
+     162,
+     36
+    ],
+    [
+     162,
+     37
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX. Muscam in aqua suffocari, solere vocari ad vitam"
+  },
+  {
+   "scan": 163,
+   "line": 3,
+   "lines": [
+    [
+     163,
+     3
+    ],
+    [
+     163,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXX. Gallum siue emptum siue dono acceptum"
+  },
+  {
+   "scan": 164,
+   "line": 7,
+   "lines": [
+    [
+     164,
+     7
+    ],
+    [
+     164,
+     8
+    ],
+    [
+     164,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXI. De Salamandra ignem restinguente"
+  },
+  {
+   "scan": 165,
+   "line": 2,
+   "lines": [
+    [
+     165,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXII. De Cygnorum cantu sub mortem"
+  },
+  {
+   "scan": 165,
+   "line": 4,
+   "lines": [
+    [
+     165,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIII. De Crocodili partu seu ovis, & quòd à scorpio ictus pereat"
+  },
+  {
+   "scan": 166,
+   "line": 26,
+   "lines": [
+    [
+     166,
+     26
+    ],
+    [
+     166,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIIII. De Cinamomo aue Indica"
+  },
+  {
+   "scan": 167,
+   "line": 2,
+   "lines": [
+    [
+     167,
+     2
+    ],
+    [
+     167,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXV. De Ibide, qua clysteres ostendit"
+  },
+  {
+   "scan": 167,
+   "line": 5,
+   "lines": [
+    [
+     167,
+     5
+    ],
+    [
+     167,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI. De aculeo Pastinaca piscis, plantas & animalia perimentis"
+  },
+  {
+   "scan": 168,
+   "line": 20,
+   "lines": [
+    [
+     168,
+     20
+    ],
+    [
+     168,
+     21
+    ],
+    [
+     168,
+     22
+    ],
+    [
+     168,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVII. De Mure araneo pereunte, si in orbitam inciderit, & terram ex orbita morsui eius mederi"
+  },
+  {
+   "scan": 170,
+   "line": 17,
+   "lines": [
+    [
+     170,
+     17
+    ],
+    [
+     170,
+     18
+    ],
+    [
+     170,
+     19
+    ],
+    [
+     170,
+     20
+    ],
+    [
+     170,
+     21
+    ],
+    [
+     170,
+     22
+    ],
+    [
+     170,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIX. De Aquila Chrysaëte vel Stellari, quæ animalia venetur"
+  },
+  {
+   "scan": 172,
+   "line": 14,
+   "lines": [
+    [
+     172,
+     14
+    ],
+    [
+     172,
+     15
+    ],
+    [
+     172,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XL. De Aquilæ amore erga suos nutritores ac suos pullos"
+  },
+  {
+   "scan": 173,
+   "line": 11,
+   "lines": [
+    [
+     173,
+     11
+    ],
+    [
+     173,
+     12
+    ],
+    [
+     173,
+     13
+    ],
+    [
+     173,
+     14
+    ],
+    [
+     173,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLI. De Mulli promiscua voracitate, & quòd cadaueribus, & pollutis putridisq. delectentur"
+  },
+  {
+   "scan": 174,
+   "line": 1,
+   "lines": [
+    [
+     174,
+     1
+    ],
+    [
+     174,
+     3
+    ],
+    [
+     174,
+     4
+    ],
+    [
+     174,
+     5
+    ],
+    [
+     174,
+     6
+    ],
+    [
+     174,
+     7
+    ],
+    [
+     174,
+     8
+    ],
+    [
+     174,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLII. De Accipitris ingenio, quomodo Thracum aucupia iuuet, quæ animalia inuadat"
+  },
+  {
+   "scan": 189,
+   "line": 10,
+   "lines": [
+    [
+     189,
+     10
+    ],
+    [
+     189,
+     11
+    ],
+    [
+     189,
+     12
+    ],
+    [
+     189,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Liber III. Claudii Aeliani, De animalium natura liber III"
+  },
+  {
+   "scan": 189,
+   "line": 21,
+   "lines": [
+    [
+     189,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. De Maurorum leonibus, quòd sermonem ipsorum intelligant"
+  },
+  {
+   "scan": 194,
+   "line": 43,
+   "lines": [
+    [
+     194,
+     43
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. Suem apud Indos neque ferum neque mansuetum nasci"
+  },
+  {
+   "scan": 194,
+   "line": 55,
+   "lines": [
+    [
+     194,
+     55
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. Formicæ Indicæ auri custodes"
+  },
+  {
+   "scan": 195,
+   "line": 1,
+   "lines": [
+    [
+     195,
+     1
+    ],
+    [
+     195,
+     3
+    ],
+    [
+     195,
+     4
+    ],
+    [
+     195,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. De Testudinio contra serpentem remedio, deq. columbarum castitate coniugalis divortij nescia"
+  },
+  {
+   "scan": 196,
+   "line": 20,
+   "lines": [
+    [
+     196,
+     20
+    ],
+    [
+     196,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. Diuersorum animalium occultæ quædam affectiones"
+  },
+  {
+   "scan": 197,
+   "line": 1,
+   "lines": [
+    [
+     197,
+     1
+    ],
+    [
+     197,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. De Equarum in pullos alienos benignitate"
+  },
+  {
+   "scan": 197,
+   "line": 4,
+   "lines": [
+    [
+     197,
+     4
+    ],
+    [
+     197,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. De Cornicum coniugio & monogamia, deq; auspicio ex eis & dissensione cum noctua"
+  },
+  {
+   "scan": 198,
+   "line": 18,
+   "lines": [
+    [
+     198,
+     18
+    ],
+    [
+     198,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. De Herinaceorum providentia & solertia in recondendo cibo"
+  },
+  {
+   "scan": 199,
+   "line": 13,
+   "lines": [
+    [
+     199,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. Cum his quæ sibi adiumentum importare queunt"
+  },
+  {
+   "scan": 200,
+   "line": 18,
+   "lines": [
+    [
+     200,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. De Monedulis Locustas perdentibus"
+  },
+  {
+   "scan": 200,
+   "line": 36,
+   "lines": [
+    [
+     200,
+     36
+    ],
+    [
+     200,
+     37
+    ],
+    [
+     200,
+     38
+    ],
+    [
+     200,
+     39
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De Grubus, quomodo æstate in Thracia degant"
+  },
+  {
+   "scan": 205,
+   "line": 2,
+   "lines": [
+    [
+     205,
+     2
+    ],
+    [
+     205,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. Quemadmodum nidificent Perdices: quomodo suos fœtus tueantur, quomodo aucupes eludant"
+  },
+  {
+   "scan": 215,
+   "line": 17,
+   "lines": [
+    [
+     215,
+     17
+    ],
+    [
+     215,
+     18
+    ],
+    [
+     215,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. De Ciconijs, Ardeas, & Pelecanis parentes alentibus"
+  },
+  {
+   "scan": 217,
+   "line": 2,
+   "lines": [
+    [
+     217,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. De industria hirundinum in nidificatione"
+  },
+  {
+   "scan": 219,
+   "line": 24,
+   "lines": [
+    [
+     219,
+     24
+    ],
+    [
+     219,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. De Upupa"
+  },
+  {
+   "scan": 221,
+   "line": 3,
+   "lines": [
+    [
+     221,
+     3
+    ],
+    [
+     221,
+     4
+    ],
+    [
+     221,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. Leones non nasci in Peloponneso"
+  },
+  {
+   "scan": 221,
+   "line": 15,
+   "lines": [
+    [
+     221,
+     15
+    ],
+    [
+     221,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. De Perseo pisce maris rubri"
+  },
+  {
+   "scan": 222,
+   "line": 21,
+   "lines": [
+    [
+     222,
+     21
+    ],
+    [
+     222,
+     22
+    ],
+    [
+     222,
+     23
+    ],
+    [
+     222,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX. De Pinna concha, & quo modo prædam cum cancro societate partiantur"
+  },
+  {
+   "scan": 223,
+   "line": 17,
+   "lines": [
+    [
+     223,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXX. Cuculus sapiens est"
+  },
+  {
+   "scan": 225,
+   "line": 4,
+   "lines": [
+    [
+     225,
+     4
+    ],
+    [
+     225,
+     5
+    ],
+    [
+     225,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXI. Quod Gallinaceum Leo & Basiliscus timeant"
+  },
+  {
+   "scan": 225,
+   "line": 24,
+   "lines": [
+    [
+     225,
+     24
+    ],
+    [
+     225,
+     25
+    ],
+    [
+     225,
+     26
+    ],
+    [
+     225,
+     27
+    ],
+    [
+     225,
+     28
+    ],
+    [
+     225,
+     29
+    ],
+    [
+     225,
+     30
+    ],
+    [
+     225,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXII. De Lupis in Creta & Olympo Macedoniæ: de Capru Sephallenia, & Ovibus Abydi"
+  },
+  {
+   "scan": 226,
+   "line": 3,
+   "lines": [
+    [
+     226,
+     3
+    ],
+    [
+     226,
+     4
+    ],
+    [
+     226,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIII. De Aspidum veneno: deque vaccis Epirotis, & Capris Scyriis, Ægyptisq."
+  },
+  {
+   "scan": 227,
+   "line": 2,
+   "lines": [
+    [
+     227,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIIII. De cornu Bovis Indici tres amphoras capere"
+  },
+  {
+   "scan": 227,
+   "line": 4,
+   "lines": [
+    [
+     227,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXV. De Perdicum varia voce"
+  },
+  {
+   "scan": 228,
+   "line": 6,
+   "lines": [
+    [
+     228,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI. De Phalangio Libyco, quod Rhax nominatur"
+  },
+  {
+   "scan": 241,
+   "line": 6,
+   "lines": [
+    [
+     241,
+     6
+    ],
+    [
+     241,
+     7
+    ],
+    [
+     241,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Liber IIII. Claudii Aeliani, De animalium natura liber IIII"
+  },
+  {
+   "scan": 241,
+   "line": 16,
+   "lines": [
+    [
+     241,
+     16
+    ],
+    [
+     241,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. Perdices mares perquam libidinosos esse"
+  },
+  {
+   "scan": 244,
+   "line": 4,
+   "lines": [
+    [
+     244,
+     4
+    ],
+    [
+     244,
+     24
+    ],
+    [
+     244,
+     25
+    ],
+    [
+     244,
+     26
+    ],
+    [
+     244,
+     27
+    ],
+    [
+     244,
+     28
+    ],
+    [
+     244,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De Columbis ex Erycino Siciliæ tractu certo tempore in Libyam trajicientibus"
+  },
+  {
+   "scan": 246,
+   "line": 43,
+   "lines": [
+    [
+     246,
+     43
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. De animalium natura"
+  },
+  {
+   "scan": 247,
+   "line": 25,
+   "lines": [
+    [
+     247,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. De equis pratis & paludibus delectatis"
+  },
+  {
+   "scan": 306,
+   "line": 5,
+   "lines": [
+    [
+     306,
+     5
+    ],
+    [
+     306,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Liber V. Claudii Aeliani, De animalium natura liber V. CAP. I. De avibus Memnonis quotannis in Troade circa Memnonis cenotaphium deterrantibus"
+  },
+  {
+   "scan": 375,
+   "line": 1,
+   "lines": [
+    [
+     375,
+     1
+    ],
+    [
+     375,
+     2
+    ],
+    [
+     375,
+     3
+    ],
+    [
+     375,
+     4
+    ],
+    [
+     375,
+     7
+    ],
+    [
+     375,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Liber VI. Claudii Aeliani, De animalium natura liber VI"
+  },
+  {
+   "scan": 379,
+   "line": 2,
+   "lines": [
+    [
+     379,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II."
+  },
+  {
+   "scan": 380,
+   "line": 5,
+   "lines": [
+    [
+     380,
+     5
+    ],
+    [
+     380,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De Ursa latitatione, & fœtibus, &c."
+  },
+  {
+   "scan": 382,
+   "line": 15,
+   "lines": [
+    [
+     382,
+     15
+    ],
+    [
+     382,
+     16
+    ],
+    [
+     382,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. Quum poma Dracones comesuri sunt."
+  },
+  {
+   "scan": 382,
+   "line": 36,
+   "lines": [
+    [
+     382,
+     36
+    ],
+    [
+     382,
+     37
+    ],
+    [
+     382,
+     38
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. In latebras & condensâ fruticum"
+  },
+  {
+   "scan": 383,
+   "line": 3,
+   "lines": [
+    [
+     383,
+     3
+    ],
+    [
+     383,
+     4
+    ],
+    [
+     383,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. Equi quum ad prælia itur ad fossas tergiuersantur"
+  },
+  {
+   "scan": 384,
+   "line": 7,
+   "lines": [
+    [
+     384,
+     7
+    ],
+    [
+     384,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. Ad nuncupatum lacum Myridis in Ægypto"
+  },
+  {
+   "scan": 385,
+   "line": 2,
+   "lines": [
+    [
+     385,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. Nutricationes & curas"
+  },
+  {
+   "scan": 385,
+   "line": 4,
+   "lines": [
+    [
+     385,
+     4
+    ],
+    [
+     385,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. Quomodo Vrsa cum suis catulis venatores fugiat & quomodo Taurum prosternat."
+  },
+  {
+   "scan": 386,
+   "line": 7,
+   "lines": [
+    [
+     386,
+     7
+    ],
+    [
+     386,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. De disciplina & memoria animalium quorundam, Cynocephalorum, Canum, Bouum & Equorum."
+  },
+  {
+   "scan": 388,
+   "line": 3,
+   "lines": [
+    [
+     388,
+     3
+    ],
+    [
+     388,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. Secundum vias cerua parere solet."
+  },
+  {
+   "scan": 389,
+   "line": 16,
+   "lines": [
+    [
+     389,
+     16
+    ],
+    [
+     389,
+     17
+    ],
+    [
+     389,
+     18
+    ],
+    [
+     389,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De Cervorum Hellespontî moderatione, collis cuiusdam fines non egredientibus."
+  },
+  {
+   "scan": 390,
+   "line": 11,
+   "lines": [
+    [
+     390,
+     11
+    ],
+    [
+     390,
+     30
+    ],
+    [
+     390,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De Hyæna vi malefica insopiendis hominibus"
+  },
+  {
+   "scan": 391,
+   "line": 2,
+   "lines": [
+    [
+     391,
+     2
+    ],
+    [
+     391,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV. De admirabili amore quo Delphini quidam formosos pueros prosecuti sunt"
+  },
+  {
+   "scan": 395,
+   "line": 2,
+   "lines": [
+    [
+     395,
+     2
+    ],
+    [
+     395,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. De præsensione canum & Boum, & aliorum animalium, pestis, famis, &c."
+  },
+  {
+   "scan": 396,
+   "line": 7,
+   "lines": [
+    [
+     396,
+     7
+    ],
+    [
+     396,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De Dracone puellæ amatore apud Idumæos."
+  },
+  {
+   "scan": 397,
+   "line": 31,
+   "lines": [
+    [
+     397,
+     31
+    ],
+    [
+     397,
+     32
+    ],
+    [
+     397,
+     39
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. De gula serpentum, & cur de laculo serpente."
+  },
+  {
+   "scan": 398,
+   "line": 2,
+   "lines": [
+    [
+     398,
+     2
+    ],
+    [
+     398,
+     13
+    ],
+    [
+     398,
+     14
+    ],
+    [
+     398,
+     15
+    ],
+    [
+     398,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIX. De sonis & vocibus quarundam auium"
+  },
+  {
+   "scan": 399,
+   "line": 2,
+   "lines": [
+    [
+     399,
+     2
+    ],
+    [
+     399,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. De Scorpionum ictu generibus nouem, & procreatione."
+  },
+  {
+   "scan": 400,
+   "line": 32,
+   "lines": [
+    [
+     400,
+     32
+    ],
+    [
+     400,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI. Quomodo Elephantus à Dracone strangulatur."
+  },
+  {
+   "scan": 401,
+   "line": 23,
+   "lines": [
+    [
+     401,
+     23
+    ],
+    [
+     401,
+     24
+    ],
+    [
+     401,
+     25
+    ],
+    [
+     401,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. De animalium quorundam inter se inimicitiis & metu."
+  },
+  {
+   "scan": 402,
+   "line": 14,
+   "lines": [
+    [
+     402,
+     14
+    ],
+    [
+     402,
+     15
+    ],
+    [
+     402,
+     16
+    ],
+    [
+     402,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. Quemadmodum Licyci Scorpij dormientibus insidiantur."
+  },
+  {
+   "scan": 404,
+   "line": 7,
+   "lines": [
+    [
+     404,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. Vulpes fraudulentum animal"
+  },
+  {
+   "scan": 406,
+   "line": 2,
+   "lines": [
+    [
+     406,
+     2
+    ],
+    [
+     406,
+     5
+    ],
+    [
+     406,
+     6
+    ],
+    [
+     406,
+     7
+    ],
+    [
+     406,
+     8
+    ],
+    [
+     406,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. De Canum benevolentia erga nutritios suos"
+  },
+  {
+   "scan": 407,
+   "line": 2,
+   "lines": [
+    [
+     407,
+     2
+    ],
+    [
+     407,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. De Pithece venenato animali"
+  },
+  {
+   "scan": 408,
+   "line": 58,
+   "lines": [
+    [
+     408,
+     58
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII."
+  },
+  {
+   "scan": 409,
+   "line": 17,
+   "lines": [
+    [
+     409,
+     17
+    ],
+    [
+     409,
+     18
+    ],
+    [
+     409,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. De Polyporum libidine, & vita breuitate."
+  },
+  {
+   "scan": 410,
+   "line": 25,
+   "lines": [
+    [
+     410,
+     25
+    ],
+    [
+     410,
+     26
+    ],
+    [
+     410,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX. De Aquila redamante puerum formosum."
+  },
+  {
+   "scan": 411,
+   "line": 13,
+   "lines": [
+    [
+     411,
+     13
+    ],
+    [
+     411,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXX. De Asclepisce."
+  },
+  {
+   "scan": 411,
+   "line": 31,
+   "lines": [
+    [
+     411,
+     31
+    ],
+    [
+     411,
+     32
+    ],
+    [
+     411,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXI. Quomodo Musicâ Paguri capiantur."
+  },
+  {
+   "scan": 412,
+   "line": 27,
+   "lines": [
+    [
+     412,
+     27
+    ],
+    [
+     412,
+     28
+    ],
+    [
+     412,
+     29
+    ],
+    [
+     412,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXII. De Thrissa Ægyptia, quæ ad cantum & testarum crepitum saltantes capiuntur."
+  },
+  {
+   "scan": 413,
+   "line": 7,
+   "lines": [
+    [
+     413,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIII. Ægyptios suâ propriâ magicâ ratione"
+  },
+  {
+   "scan": 413,
+   "line": 31,
+   "lines": [
+    [
+     413,
+     31
+    ],
+    [
+     413,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIIII. Περὶ ζῴων τῆς κάστεως."
+  },
+  {
+   "scan": 414,
+   "line": 36,
+   "lines": [
+    [
+     414,
+     36
+    ],
+    [
+     414,
+     37
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXV. De Buprestide Boum venēno."
+  },
+  {
+   "scan": 415,
+   "line": 2,
+   "lines": [
+    [
+     415,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI. De Erucis interimendis."
+  },
+  {
+   "scan": 415,
+   "line": 4,
+   "lines": [
+    [
+     415,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVII. De Oestro & Myope, siue Asilo & Tabano."
+  },
+  {
+   "scan": 415,
+   "line": 6,
+   "lines": [
+    [
+     415,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVIII. De Aspidum differentiis, symbolo, veneno, & hoste earum Ichneumone."
+  },
+  {
+   "scan": 416,
+   "line": 33,
+   "lines": [
+    [
+     416,
+     33
+    ],
+    [
+     416,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIX. Mira Naturæ cùm alibi, tum hîc etiam vis est."
+  },
+  {
+   "scan": 417,
+   "line": 23,
+   "lines": [
+    [
+     417,
+     23
+    ],
+    [
+     417,
+     24
+    ],
+    [
+     417,
+     25
+    ],
+    [
+     417,
+     26
+    ],
+    [
+     417,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XL. De moribus insulæ Heraclea, qui ab omnibus Hercule in ea sacris abstinent"
+  },
+  {
+   "scan": 419,
+   "line": 2,
+   "lines": [
+    [
+     419,
+     2
+    ],
+    [
+     419,
+     3
+    ],
+    [
+     419,
+     4
+    ],
+    [
+     419,
+     5
+    ],
+    [
+     419,
+     6
+    ],
+    [
+     419,
+     7
+    ],
+    [
+     419,
+     8
+    ],
+    [
+     419,
+     9
+    ],
+    [
+     419,
+     10
+    ],
+    [
+     419,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLI. De numerosa vi murium in Ægypto post aquam pluuiam nascente"
+  },
+  {
+   "scan": 421,
+   "line": 12,
+   "lines": [
+    [
+     421,
+     12
+    ],
+    [
+     421,
+     13
+    ],
+    [
+     421,
+     14
+    ],
+    [
+     421,
+     15
+    ],
+    [
+     421,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLII. De Capra adamata à caprario Crathide"
+  },
+  {
+   "scan": 423,
+   "line": 2,
+   "lines": [
+    [
+     423,
+     2
+    ],
+    [
+     423,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIII. De subterraneis Formicarum cauernis"
+  },
+  {
+   "scan": 426,
+   "line": 2,
+   "lines": [
+    [
+     426,
+     2
+    ],
+    [
+     426,
+     7
+    ],
+    [
+     426,
+     8
+    ],
+    [
+     426,
+     9
+    ],
+    [
+     426,
+     10
+    ],
+    [
+     426,
+     11
+    ],
+    [
+     426,
+     12
+    ],
+    [
+     426,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIIII. De benevolentia equorum erga nutricios"
+  },
+  {
+   "scan": 427,
+   "line": 33,
+   "lines": [
+    [
+     427,
+     33
+    ],
+    [
+     427,
+     34
+    ],
+    [
+     427,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLV. De quorundam animalium inimicitys."
+  },
+  {
+   "scan": 427,
+   "line": 37,
+   "lines": [
+    [
+     427,
+     37
+    ],
+    [
+     428,
+     6
+    ],
+    [
+     428,
+     8
+    ],
+    [
+     428,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVI. Quanam sint quibusdam animalia mortifera."
+  },
+  {
+   "scan": 429,
+   "line": 15,
+   "lines": [
+    [
+     429,
+     15
+    ],
+    [
+     429,
+     16
+    ],
+    [
+     429,
+     17
+    ],
+    [
+     429,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVII. De Lepore"
+  },
+  {
+   "scan": 429,
+   "line": 32,
+   "lines": [
+    [
+     429,
+     32
+    ],
+    [
+     429,
+     33
+    ],
+    [
+     429,
+     34
+    ],
+    [
+     429,
+     35
+    ],
+    [
+     429,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVIII. De amore Equæ in suos pullos"
+  },
+  {
+   "scan": 430,
+   "line": 1,
+   "lines": [
+    [
+     430,
+     1
+    ],
+    [
+     430,
+     32
+    ],
+    [
+     430,
+     33
+    ],
+    [
+     430,
+     34
+    ],
+    [
+     430,
+     35
+    ],
+    [
+     430,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIX. De Mulo Atheniense iam vetulo"
+  },
+  {
+   "scan": 432,
+   "line": 1,
+   "lines": [
+    [
+     432,
+     1
+    ],
+    [
+     432,
+     7
+    ],
+    [
+     432,
+     8
+    ],
+    [
+     432,
+     9
+    ],
+    [
+     432,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. L. Historia de formicarum diuersis cauernis"
+  },
+  {
+   "scan": 432,
+   "line": 11,
+   "lines": [
+    [
+     432,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LI. Cleanthem hæc de formica historia coëgit"
+  },
+  {
+   "scan": 436,
+   "line": 2,
+   "lines": [
+    [
+     436,
+     2
+    ],
+    [
+     436,
+     5
+    ],
+    [
+     436,
+     6
+    ],
+    [
+     436,
+     7
+    ],
+    [
+     436,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LII. De Elephanto à fure paululum callido"
+  },
+  {
+   "scan": 437,
+   "line": 1,
+   "lines": [
+    [
+     437,
+     1
+    ],
+    [
+     437,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LIII. Alii quidem Canes, feras tum inuestigare"
+  },
+  {
+   "scan": 438,
+   "line": 2,
+   "lines": [
+    [
+     438,
+     2
+    ],
+    [
+     438,
+     4
+    ],
+    [
+     438,
+     7
+    ],
+    [
+     438,
+     17
+    ],
+    [
+     438,
+     18
+    ],
+    [
+     438,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LV. De Patellis saxis adhærentibus"
+  },
+  {
+   "scan": 439,
+   "line": 3,
+   "lines": [
+    [
+     439,
+     3
+    ],
+    [
+     439,
+     4
+    ],
+    [
+     439,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LVI. Libyci homines bellum non modò finitimis"
+  },
+  {
+   "scan": 440,
+   "line": 7,
+   "lines": [
+    [
+     440,
+     7
+    ],
+    [
+     440,
+     8
+    ],
+    [
+     440,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LVII. Non modò texendi solertiam Aranei"
+  },
+  {
+   "scan": 441,
+   "line": 1,
+   "lines": [
+    [
+     441,
+     1
+    ],
+    [
+     441,
+     2
+    ],
+    [
+     441,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LVIII. Phœnices alites absque ulla calculandi arte"
+  },
+  {
+   "scan": 444,
+   "line": 3,
+   "lines": [
+    [
+     444,
+     3
+    ],
+    [
+     444,
+     4
+    ],
+    [
+     444,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LX. De propatulo coitu Massagetarum, & verecundo Camelorum."
+  },
+  {
+   "scan": 445,
+   "line": 15,
+   "lines": [
+    [
+     445,
+     15
+    ],
+    [
+     445,
+     16
+    ],
+    [
+     445,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXI. De reverentia Elephantorum adversus senes Elephantos."
+  },
+  {
+   "scan": 446,
+   "line": 32,
+   "lines": [
+    [
+     446,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXII. Amantes dominorum esse canes"
+  },
+  {
+   "scan": 447,
+   "line": 33,
+   "lines": [
+    [
+     447,
+     33
+    ],
+    [
+     448,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXIII. Draconis catulus cum infante Arcade"
+  },
+  {
+   "scan": 450,
+   "line": 2,
+   "lines": [
+    [
+     450,
+     2
+    ],
+    [
+     450,
+     4
+    ],
+    [
+     450,
+     11
+    ],
+    [
+     450,
+     12
+    ],
+    [
+     450,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXIIII. Vulpem Erinaceum conglobatum urina in eius immissa fugare"
+  },
+  {
+   "scan": 450,
+   "line": 36,
+   "lines": [
+    [
+     450,
+     36
+    ],
+    [
+     450,
+     37
+    ],
+    [
+     451,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXV. De Lupis Maeotidis"
+  },
+  {
+   "scan": 452,
+   "line": 1,
+   "lines": [
+    [
+     452,
+     1
+    ],
+    [
+     452,
+     3
+    ],
+    [
+     452,
+     4
+    ],
+    [
+     452,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Liber VII. Claudii Aeliani, De animalium natura liber VII"
+  },
+  {
+   "scan": 452,
+   "line": 9,
+   "lines": [
+    [
+     452,
+     9
+    ],
+    [
+     452,
+     10
+    ],
+    [
+     452,
+     11
+    ],
+    [
+     452,
+     12
+    ],
+    [
+     452,
+     13
+    ],
+    [
+     452,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. De Bobus Suserum, quarum singula centenos quotidie cados aquæ haurunt"
+  },
+  {
+   "scan": 453,
+   "line": 11,
+   "lines": [
+    [
+     453,
+     11
+    ],
+    [
+     453,
+     12
+    ],
+    [
+     453,
+     13
+    ],
+    [
+     453,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De Elephantis ætate proceribus in Africa sacris & liberis."
+  },
+  {
+   "scan": 455,
+   "line": 6,
+   "lines": [
+    [
+     455,
+     6
+    ],
+    [
+     455,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De Monope Paeonico."
+  },
+  {
+   "scan": 455,
+   "line": 19,
+   "lines": [
+    [
+     455,
+     19
+    ],
+    [
+     455,
+     20
+    ],
+    [
+     455,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. De obedientia & docilitate domiti Tauri."
+  },
+  {
+   "scan": 458,
+   "line": 2,
+   "lines": [
+    [
+     458,
+     2
+    ],
+    [
+     458,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. De venatione Elephantorum, & quòd ignem metuant"
+  },
+  {
+   "scan": 458,
+   "line": 7,
+   "lines": [
+    [
+     458,
+     7
+    ],
+    [
+     458,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. Qui venandi Elephantos scientiam tenent"
+  },
+  {
+   "scan": 460,
+   "line": 2,
+   "lines": [
+    [
+     460,
+     2
+    ],
+    [
+     460,
+     8
+    ],
+    [
+     460,
+     9
+    ],
+    [
+     460,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. Ex diuersis animantium serenitatis prognostica & tempestatum."
+  },
+  {
+   "scan": 463,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Cap. VIII. Ægyptii dicunt Orygem caniculæ exortum cognoscere"
+  },
+  {
+   "scan": 466,
+   "line": 3,
+   "lines": [
+    [
+     466,
+     3
+    ],
+    [
+     466,
+     9
+    ],
+    [
+     466,
+     10
+    ],
+    [
+     466,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. De Accipitribus hæc quoque audiui."
+  },
+  {
+   "scan": 467,
+   "line": 28,
+   "lines": [
+    [
+     467,
+     28
+    ],
+    [
+     467,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. De canibus Phoenicum"
+  },
+  {
+   "scan": 471,
+   "line": 2,
+   "lines": [
+    [
+     471,
+     2
+    ],
+    [
+     471,
+     3
+    ],
+    [
+     471,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De Polypo, qui Aquilam, à qua raptus erat, suis implicatam cirris in mare detraxit."
+  },
+  {
+   "scan": 473,
+   "line": 13,
+   "lines": [
+    [
+     473,
+     13
+    ],
+    [
+     473,
+     14
+    ],
+    [
+     473,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. Elatè ampliùsque nunc sentiant Pæoniæ mulieres"
+  },
+  {
+   "scan": 474,
+   "line": 37,
+   "lines": [
+    [
+     474,
+     37
+    ],
+    [
+     474,
+     38
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De Cane Colophonio"
+  },
+  {
+   "scan": 477,
+   "line": 10,
+   "lines": [
+    [
+     477,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV."
+  },
+  {
+   "scan": 481,
+   "line": 1,
+   "lines": [
+    [
+     481,
+     1
+    ],
+    [
+     481,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. Terrenas Testudines à se comprehensas ex alto deiicit Aquila"
+  },
+  {
+   "scan": 481,
+   "line": 3,
+   "lines": [
+    [
+     481,
+     3
+    ],
+    [
+     481,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De Alcedinum in tarulos meritis pietate"
+  },
+  {
+   "scan": 482,
+   "line": 1,
+   "lines": [
+    [
+     482,
+     1
+    ],
+    [
+     482,
+     2
+    ],
+    [
+     482,
+     16
+    ],
+    [
+     482,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. De Corvis circa Coptum"
+  },
+  {
+   "scan": 482,
+   "line": 30,
+   "lines": [
+    [
+     482,
+     30
+    ],
+    [
+     482,
+     31
+    ],
+    [
+     482,
+     32
+    ],
+    [
+     482,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIX. De diuersis animantium ingeniis ac moribus"
+  },
+  {
+   "scan": 485,
+   "line": 1,
+   "lines": [
+    [
+     485,
+     1
+    ],
+    [
+     485,
+     2
+    ],
+    [
+     485,
+     3
+    ],
+    [
+     485,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. Quomodo Lupi se invicem devorent, quum venationis facultas deficit."
+  },
+  {
+   "scan": 485,
+   "line": 34,
+   "lines": [
+    [
+     485,
+     34
+    ],
+    [
+     485,
+     36
+    ],
+    [
+     485,
+     38
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI. Lupi naturâ immanes & crudeles"
+  },
+  {
+   "scan": 486,
+   "line": 2,
+   "lines": [
+    [
+     486,
+     2
+    ],
+    [
+     486,
+     37
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. De Hyæna & Lupis"
+  },
+  {
+   "scan": 487,
+   "line": 25,
+   "lines": [
+    [
+     487,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. Eum à quo iniuriam acceperit Leo"
+  },
+  {
+   "scan": 489,
+   "line": 30,
+   "lines": [
+    [
+     489,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. Cancrorum genera"
+  },
+  {
+   "scan": 491,
+   "line": 19,
+   "lines": [
+    [
+     491,
+     19
+    ],
+    [
+     491,
+     20
+    ],
+    [
+     491,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. De Canicula quæ in Sicilia adulterum prodidit."
+  },
+  {
+   "scan": 493,
+   "line": 3,
+   "lines": [
+    [
+     493,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. Capræ saliuam humanam perniciosam"
+  },
+  {
+   "scan": 494,
+   "line": 25,
+   "lines": [
+    [
+     494,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. Oues præ omnibus animalibus obedientes"
+  },
+  {
+   "scan": 496,
+   "line": 15,
+   "lines": [
+    [
+     496,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. Quum Icariū popularēs eius in Attica occiderint"
+  },
+  {
+   "scan": 497,
+   "line": 2,
+   "lines": [
+    [
+     497,
+     2
+    ],
+    [
+     497,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX. De Cane viri Colophonij"
+  },
+  {
+   "scan": 499,
+   "line": 2,
+   "lines": [
+    [
+     499,
+     2
+    ],
+    [
+     499,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXX. De Cancru lutariis sine volantibus."
+  },
+  {
+   "scan": 499,
+   "line": 4,
+   "lines": [
+    [
+     499,
+     4
+    ],
+    [
+     499,
+     5
+    ],
+    [
+     499,
+     6
+    ],
+    [
+     499,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXI. De Cancellis conchis"
+  },
+  {
+   "scan": 501,
+   "line": 20,
+   "lines": [
+    [
+     501,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIII. Fluctus & tempestas ad terram Echinos devolvens"
+  },
+  {
+   "scan": 502,
+   "line": 2,
+   "lines": [
+    [
+     502,
+     2
+    ],
+    [
+     502,
+     3
+    ],
+    [
+     502,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIIII. Purpura vehementer gulosa est"
+  },
+  {
+   "scan": 503,
+   "line": 2,
+   "lines": [
+    [
+     503,
+     2
+    ],
+    [
+     503,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXV. Scolopendra marina, terrestri perquàm similis est"
+  },
+  {
+   "scan": 503,
+   "line": 5,
+   "lines": [
+    [
+     503,
+     5
+    ],
+    [
+     503,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI. De fuga Elephantorum"
+  },
+  {
+   "scan": 505,
+   "line": 1,
+   "lines": [
+    [
+     505,
+     1
+    ],
+    [
+     505,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVII. Poro Indorum rege in prælio"
+  },
+  {
+   "scan": 505,
+   "line": 24,
+   "lines": [
+    [
+     505,
+     24
+    ],
+    [
+     505,
+     25
+    ],
+    [
+     505,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVIII. De canibus in pugna socÿs dominorum."
+  },
+  {
+   "scan": 506,
+   "line": 39,
+   "lines": [
+    [
+     506,
+     39
+    ],
+    [
+     506,
+     40
+    ],
+    [
+     506,
+     41
+    ],
+    [
+     506,
+     42
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIX. Ceruas etiam feminas cornua habere"
+  },
+  {
+   "scan": 508,
+   "line": 2,
+   "lines": [
+    [
+     508,
+     2
+    ],
+    [
+     508,
+     3
+    ],
+    [
+     508,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XL. Hoc sanè admirabilis Canum amoris exuperantiâ"
+  },
+  {
+   "scan": 509,
+   "line": 19,
+   "lines": [
+    [
+     509,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLI. Lacyden peripateticum altorem suum Anesfer"
+  },
+  {
+   "scan": 510,
+   "line": 17,
+   "lines": [
+    [
+     510,
+     17
+    ],
+    [
+     510,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLII. De Muli assumptâ à Thale Milesio deprehensa."
+  },
+  {
+   "scan": 511,
+   "line": 28,
+   "lines": [
+    [
+     511,
+     28
+    ],
+    [
+     511,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIII. De Elephanto mulieris amatore."
+  },
+  {
+   "scan": 512,
+   "line": 3,
+   "lines": [
+    [
+     512,
+     3
+    ],
+    [
+     513,
+     1
+    ],
+    [
+     513,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIIII. De religione Elephantorum"
+  },
+  {
+   "scan": 514,
+   "line": 2,
+   "lines": [
+    [
+     514,
+     2
+    ],
+    [
+     514,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLV. Elephanti Orientem Solem venerantur"
+  },
+  {
+   "scan": 515,
+   "line": 2,
+   "lines": [
+    [
+     515,
+     2
+    ],
+    [
+     515,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVI. Quemadmodum Taurus, Equus, Cervus, Mithridatem amauerunt."
+  },
+  {
+   "scan": 516,
+   "line": 1,
+   "lines": [
+    [
+     516,
+     1
+    ],
+    [
+     516,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVII. Teneri ferarum animantium fœtus nomina"
+  },
+  {
+   "scan": 519,
+   "line": 2,
+   "lines": [
+    [
+     519,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVIII. Memoriæ vim animalibus quoque inesse"
+  },
+  {
+   "scan": 523,
+   "line": 1,
+   "lines": [
+    [
+     523,
+     1
+    ],
+    [
+     523,
+     2
+    ],
+    [
+     523,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Liber VIII. Claudii Aeliani, De animalium natura liber VIII."
+  },
+  {
+   "scan": 523,
+   "line": 15,
+   "lines": [
+    [
+     523,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. Ex Indicarum rerum scriptis"
+  },
+  {
+   "scan": 527,
+   "line": 27,
+   "lines": [
+    [
+     527,
+     27
+    ],
+    [
+     527,
+     28
+    ],
+    [
+     527,
+     29
+    ],
+    [
+     527,
+     30
+    ],
+    [
+     527,
+     31
+    ],
+    [
+     527,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De fide quàm Canes venatoribus in venando seruant"
+  },
+  {
+   "scan": 530,
+   "line": 2,
+   "lines": [
+    [
+     530,
+     2
+    ],
+    [
+     530,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. Cerui vel Apri venatū praeclarè spernunt"
+  },
+  {
+   "scan": 532,
+   "line": 3,
+   "lines": [
+    [
+     532,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. Pisces quoque Cicurescunt"
+  },
+  {
+   "scan": 533,
+   "line": 29,
+   "lines": [
+    [
+     533,
+     29
+    ],
+    [
+     533,
+     30
+    ],
+    [
+     533,
+     31
+    ],
+    [
+     533,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. De varÿs divinationum generibus, & quomodo Lycij per pisces diuinent."
+  },
+  {
+   "scan": 535,
+   "line": 3,
+   "lines": [
+    [
+     535,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. Nullo negotio Lupi Asinos comprehendunt"
+  },
+  {
+   "scan": 535,
+   "line": 6,
+   "lines": [
+    [
+     535,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. Megasthenem audio dicentem"
+  },
+  {
+   "scan": 536,
+   "line": 2,
+   "lines": [
+    [
+     536,
+     2
+    ],
+    [
+     536,
+     26
+    ],
+    [
+     536,
+     27
+    ],
+    [
+     536,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. Nicander Amphisbænæ pellem"
+  },
+  {
+   "scan": 537,
+   "line": 1,
+   "lines": [
+    [
+     537,
+     1
+    ],
+    [
+     537,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. Quum redundantiâ Canis vexatur"
+  },
+  {
+   "scan": 538,
+   "line": 21,
+   "lines": [
+    [
+     538,
+     21
+    ],
+    [
+     538,
+     22
+    ],
+    [
+     538,
+     23
+    ],
+    [
+     538,
+     24
+    ],
+    [
+     538,
+     25
+    ],
+    [
+     538,
+     26
+    ],
+    [
+     538,
+     27
+    ],
+    [
+     538,
+     28
+    ],
+    [
+     538,
+     29
+    ],
+    [
+     538,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. Insidiæ, quas Elephantis venatores instruxerint"
+  },
+  {
+   "scan": 542,
+   "line": 2,
+   "lines": [
+    [
+     542,
+     2
+    ],
+    [
+     542,
+     6
+    ],
+    [
+     542,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De Dracone Thessalo qui Aleuam pastorem Thessalum amauit."
+  },
+  {
+   "scan": 543,
+   "line": 2,
+   "lines": [
+    [
+     543,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. De Paria serpente."
+  },
+  {
+   "scan": 543,
+   "line": 4,
+   "lines": [
+    [
+     543,
+     4
+    ],
+    [
+     543,
+     6
+    ],
+    [
+     543,
+     7
+    ],
+    [
+     543,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De Scorpÿs Æthiopiæ, & Hydris Cercyra"
+  },
+  {
+   "scan": 545,
+   "line": 32,
+   "lines": [
+    [
+     545,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. Si Boui qui in paludem inciderit"
+  },
+  {
+   "scan": 547,
+   "line": 2,
+   "lines": [
+    [
+     547,
+     2
+    ],
+    [
+     547,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV. Quomodo Elephanti fossas insidiosas transeant"
+  },
+  {
+   "scan": 548,
+   "line": 3,
+   "lines": [
+    [
+     548,
+     3
+    ],
+    [
+     548,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. Illa bestia non specie quā Araneo similis."
+  },
+  {
+   "scan": 549,
+   "line": 5,
+   "lines": [
+    [
+     549,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. Περὶ τῶν ἐλεφάντων σωφρονιστής."
+  },
+  {
+   "scan": 552,
+   "line": 3,
+   "lines": [
+    [
+     552,
+     3
+    ],
+    [
+     552,
+     8
+    ],
+    [
+     552,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. De Engraulibus sive Encrasicholis."
+  },
+  {
+   "scan": 553,
+   "line": 23,
+   "lines": [
+    [
+     553,
+     23
+    ],
+    [
+     553,
+     24
+    ],
+    [
+     553,
+     25
+    ],
+    [
+     553,
+     26
+    ],
+    [
+     553,
+     27
+    ],
+    [
+     553,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIX. Sues agnoscere vocem subulci"
+  },
+  {
+   "scan": 554,
+   "line": 37,
+   "lines": [
+    [
+     554,
+     37
+    ],
+    [
+     554,
+     38
+    ],
+    [
+     554,
+     39
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. Historia Ciconiæ quæ adulteram excæcauit."
+  },
+  {
+   "scan": 555,
+   "line": 22,
+   "lines": [
+    [
+     555,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI. Ad diuersam potionem colorum mutationem Oues faciunt."
+  },
+  {
+   "scan": 556,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "CAP. XXII. Gratiam accepti beneficii memoriam ipsæ etiam bestiæ retinent."
+  },
+  {
+   "scan": 559,
+   "line": 2,
+   "lines": [
+    [
+     559,
+     2
+    ],
+    [
+     559,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. Astacus quantoperè consuetum sibi & familiarem locum amet."
+  },
+  {
+   "scan": 559,
+   "line": 5,
+   "lines": [
+    [
+     559,
+     5
+    ],
+    [
+     559,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. De Venatrice aue allectu suo cantu auiculas inuadente."
+  },
+  {
+   "scan": 560,
+   "line": 27,
+   "lines": [
+    [
+     560,
+     27
+    ],
+    [
+     560,
+     28
+    ],
+    [
+     560,
+     29
+    ],
+    [
+     560,
+     30
+    ],
+    [
+     560,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. De Trochilo & Crocodilo societate"
+  },
+  {
+   "scan": 561,
+   "line": 2,
+   "lines": [
+    [
+     561,
+     2
+    ],
+    [
+     561,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. De Pastinaca marina natatione, volatu, & aculeo"
+  },
+  {
+   "scan": 562,
+   "line": 31,
+   "lines": [
+    [
+     562,
+     31
+    ],
+    [
+     562,
+     32
+    ],
+    [
+     562,
+     33
+    ],
+    [
+     562,
+     34
+    ],
+    [
+     562,
+     35
+    ],
+    [
+     562,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. De lætu Elephantorum"
+  },
+  {
+   "scan": 563,
+   "line": 2,
+   "lines": [
+    [
+     563,
+     2
+    ],
+    [
+     563,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. De Ellope & Anthia piscibus sacris."
+  },
+  {
+   "scan": 565,
+   "line": 10,
+   "lines": [
+    [
+     565,
+     10
+    ],
+    [
+     565,
+     12
+    ],
+    [
+     565,
+     13
+    ],
+    [
+     565,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Liber IX. Claudii Aeliani, De animalium natura liber IX."
+  },
+  {
+   "scan": 565,
+   "line": 15,
+   "lines": [
+    [
+     565,
+     15
+    ],
+    [
+     565,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. De Leonibus senibus & catulorum in conspectu"
+  },
+  {
+   "scan": 567,
+   "line": 17,
+   "lines": [
+    [
+     567,
+     17
+    ],
+    [
+     567,
+     18
+    ],
+    [
+     567,
+     19
+    ],
+    [
+     567,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De Aquilæ pennis, quòd aliis admixta eas corrumpant."
+  },
+  {
+   "scan": 567,
+   "line": 35,
+   "lines": [
+    [
+     567,
+     35
+    ],
+    [
+     568,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De Murium secunditate"
+  },
+  {
+   "scan": 569,
+   "line": 2,
+   "lines": [
+    [
+     569,
+     2
+    ],
+    [
+     569,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. De dentibus Aspidis."
+  },
+  {
+   "scan": 570,
+   "line": 6,
+   "lines": [
+    [
+     570,
+     6
+    ],
+    [
+     570,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. Canis etsi permultos ex sese parit catulos"
+  },
+  {
+   "scan": 570,
+   "line": 15,
+   "lines": [
+    [
+     570,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. Testa crustáve intermedio tempore"
+  },
+  {
+   "scan": 571,
+   "line": 26,
+   "lines": [
+    [
+     571,
+     26
+    ],
+    [
+     571,
+     27
+    ],
+    [
+     571,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. Sensu audiendi acerrimo esse Lupi"
+  },
+  {
+   "scan": 573,
+   "line": 25,
+   "lines": [
+    [
+     573,
+     25
+    ],
+    [
+     573,
+     26
+    ],
+    [
+     573,
+     27
+    ],
+    [
+     573,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. De amore & pietate Elephanti in sobolem"
+  },
+  {
+   "scan": 575,
+   "line": 2,
+   "lines": [
+    [
+     575,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. Vituli marini primum in arido fœtus suos pariunt"
+  },
+  {
+   "scan": 575,
+   "line": 4,
+   "lines": [
+    [
+     575,
+     4
+    ],
+    [
+     575,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. Aquilas rapiu animalium vivere"
+  },
+  {
+   "scan": 576,
+   "line": 2,
+   "lines": [
+    [
+     576,
+     2
+    ],
+    [
+     576,
+     5
+    ],
+    [
+     576,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De Phalangÿ actu & Aspidis morsu sine dolore letiferus."
+  },
+  {
+   "scan": 577,
+   "line": 6,
+   "lines": [
+    [
+     577,
+     6
+    ],
+    [
+     577,
+     7
+    ],
+    [
+     577,
+     8
+    ],
+    [
+     577,
+     9
+    ],
+    [
+     577,
+     10
+    ],
+    [
+     577,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. De marina Vulpe callidate in deciendā esca"
+  },
+  {
+   "scan": 577,
+   "line": 27,
+   "lines": [
+    [
+     577,
+     27
+    ],
+    [
+     577,
+     28
+    ],
+    [
+     577,
+     29
+    ],
+    [
+     577,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De coitu ranarum, qui non sit in terra"
+  },
+  {
+   "scan": 578,
+   "line": 2,
+   "lines": [
+    [
+     578,
+     2
+    ],
+    [
+     578,
+     3
+    ],
+    [
+     578,
+     5
+    ],
+    [
+     578,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De Torpedinis vi"
+  },
+  {
+   "scan": 579,
+   "line": 12,
+   "lines": [
+    [
+     579,
+     12
+    ],
+    [
+     579,
+     13
+    ],
+    [
+     579,
+     14
+    ],
+    [
+     579,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV. Quædam bestiæ, postquam attigerunt venenatum quippiam, acerbiores sunt"
+  },
+  {
+   "scan": 580,
+   "line": 2,
+   "lines": [
+    [
+     580,
+     2
+    ],
+    [
+     580,
+     32
+    ],
+    [
+     580,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. Insunte vere quum senectutem serpens exuit."
+  },
+  {
+   "scan": 581,
+   "line": 2,
+   "lines": [
+    [
+     581,
+     2
+    ],
+    [
+     581,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De mirabili Alcyonis nidificatione."
+  },
+  {
+   "scan": 581,
+   "line": 6,
+   "lines": [
+    [
+     581,
+     6
+    ],
+    [
+     581,
+     7
+    ],
+    [
+     583,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. Proxime Nilu herba nascitur, quæ lycoctonos appellatur."
+  },
+  {
+   "scan": 584,
+   "line": 2,
+   "lines": [
+    [
+     584,
+     2
+    ],
+    [
+     584,
+     5
+    ],
+    [
+     584,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIX. Si quæ Gallinaceæ generis aues in vinum illapsa"
+  },
+  {
+   "scan": 584,
+   "line": 10,
+   "lines": [
+    [
+     584,
+     10
+    ],
+    [
+     584,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. Ceruini cornu suffimento Serpentes fugari"
+  },
+  {
+   "scan": 585,
+   "line": 9,
+   "lines": [
+    [
+     585,
+     9
+    ],
+    [
+     585,
+     10
+    ],
+    [
+     585,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI. De Serpentibus in Pharo insula"
+  },
+  {
+   "scan": 586,
+   "line": 2,
+   "lines": [
+    [
+     586,
+     2
+    ],
+    [
+     586,
+     3
+    ],
+    [
+     586,
+     24
+    ],
+    [
+     586,
+     25
+    ],
+    [
+     586,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. Stellæ marinæ molli crusta intectæ"
+  },
+  {
+   "scan": 587,
+   "line": 10,
+   "lines": [
+    [
+     587,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. Hydram Lernaeam, Herculis certamen"
+  },
+  {
+   "scan": 588,
+   "line": 2,
+   "lines": [
+    [
+     588,
+     2
+    ],
+    [
+     588,
+     12
+    ],
+    [
+     588,
+     13
+    ],
+    [
+     588,
+     14
+    ],
+    [
+     588,
+     15
+    ],
+    [
+     588,
+     16
+    ],
+    [
+     588,
+     17
+    ],
+    [
+     588,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. Rana piscatrix quomodo latitans"
+  },
+  {
+   "scan": 589,
+   "line": 2,
+   "lines": [
+    [
+     589,
+     2
+    ],
+    [
+     589,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. Locusta à Polypo hoste quomodo vincatur"
+  },
+  {
+   "scan": 590,
+   "line": 1,
+   "lines": [
+    [
+     590,
+     1
+    ],
+    [
+     590,
+     40
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. Nepeta"
+  },
+  {
+   "scan": 592,
+   "line": 10,
+   "lines": [
+    [
+     592,
+     10
+    ],
+    [
+     592,
+     15
+    ],
+    [
+     592,
+     24
+    ],
+    [
+     592,
+     25
+    ],
+    [
+     592,
+     26
+    ],
+    [
+     592,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. De Suiscarnibus, & quòd Salamandram sine periculo voret"
+  },
+  {
+   "scan": 592,
+   "line": 38,
+   "lines": [
+    [
+     592,
+     38
+    ],
+    [
+     592,
+     39
+    ],
+    [
+     592,
+     40
+    ],
+    [
+     592,
+     41
+    ],
+    [
+     592,
+     42
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX. De Serpentibus Euphratem accolentibus"
+  },
+  {
+   "scan": 593,
+   "line": 2,
+   "lines": [
+    [
+     593,
+     2
+    ],
+    [
+     593,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXX. De gressu Leonis & vestigiis iosusis"
+  },
+  {
+   "scan": 593,
+   "line": 6,
+   "lines": [
+    [
+     593,
+     6
+    ],
+    [
+     593,
+     7
+    ],
+    [
+     594,
+     1
+    ],
+    [
+     594,
+     3
+    ],
+    [
+     594,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXI. Bonus & peritus pastor"
+  },
+  {
+   "scan": 594,
+   "line": 10,
+   "lines": [
+    [
+     594,
+     10
+    ],
+    [
+     594,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXII. Hyoscyami & Opistirpium euulsione"
+  },
+  {
+   "scan": 595,
+   "line": 32,
+   "lines": [
+    [
+     595,
+     32
+    ],
+    [
+     595,
+     33
+    ],
+    [
+     595,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIII. De Abroteni herbæ facultatibus"
+  },
+  {
+   "scan": 597,
+   "line": 3,
+   "lines": [
+    [
+     597,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIIII. Nautilus è genere Polyporum"
+  },
+  {
+   "scan": 599,
+   "line": 3,
+   "lines": [
+    [
+     599,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXV. Ad passus trecentos hominibus aiunt"
+  },
+  {
+   "scan": 599,
+   "line": 5,
+   "lines": [
+    [
+     599,
+     5
+    ],
+    [
+     599,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI. De pisce Adonide & Exocœio"
+  },
+  {
+   "scan": 599,
+   "line": 12,
+   "lines": [
+    [
+     599,
+     12
+    ],
+    [
+     601,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVII. Vnius plantæ ramus"
+  },
+  {
+   "scan": 602,
+   "line": 4,
+   "lines": [
+    [
+     602,
+     4
+    ],
+    [
+     602,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIX. Tiktetai de ... in pyrorum radicibus"
+  },
+  {
+   "scan": 603,
+   "line": 24,
+   "lines": [
+    [
+     603,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XL. In qua parte insitam vim habeat"
+  },
+  {
+   "scan": 604,
+   "line": 3,
+   "lines": [
+    [
+     604,
+     3
+    ],
+    [
+     604,
+     4
+    ],
+    [
+     604,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLI. Incolæ domorum Mures"
+  },
+  {
+   "scan": 605,
+   "line": 2,
+   "lines": [
+    [
+     605,
+     2
+    ],
+    [
+     605,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIII. Pisces marini"
+  },
+  {
+   "scan": 607,
+   "line": 2,
+   "lines": [
+    [
+     607,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIIII. Troglodytæ natio hominum"
+  },
+  {
+   "scan": 607,
+   "line": 4,
+   "lines": [
+    [
+     607,
+     4
+    ],
+    [
+     607,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLV. Polypos & Osmylos in siccum egressos"
+  },
+  {
+   "scan": 608,
+   "line": 8,
+   "lines": [
+    [
+     608,
+     8
+    ],
+    [
+     608,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVI. De Aspergis piscibus."
+  },
+  {
+   "scan": 608,
+   "line": 11,
+   "lines": [
+    [
+     608,
+     11
+    ],
+    [
+     608,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVII. Partes marini viuentes"
+  },
+  {
+   "scan": 609,
+   "line": 3,
+   "lines": [
+    [
+     609,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVIII. Ex animalibus sibi quo plus prolis nascatur"
+  },
+  {
+   "scan": 610,
+   "line": 2,
+   "lines": [
+    [
+     610,
+     2
+    ],
+    [
+     610,
+     3
+    ],
+    [
+     610,
+     5
+    ],
+    [
+     610,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIX. De maximis Cetii."
+  },
+  {
+   "scan": 611,
+   "line": 1,
+   "lines": [
+    [
+     611,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. L. Castorides marinæ"
+  },
+  {
+   "scan": 612,
+   "line": 6,
+   "lines": [
+    [
+     612,
+     6
+    ],
+    [
+     612,
+     7
+    ],
+    [
+     612,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LI. De Mullo piscè sacro"
+  },
+  {
+   "scan": 612,
+   "line": 19,
+   "lines": [
+    [
+     612,
+     19
+    ],
+    [
+     612,
+     20
+    ],
+    [
+     612,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LII. De piscibus qui volare dicuntur."
+  },
+  {
+   "scan": 613,
+   "line": 3,
+   "lines": [
+    [
+     613,
+     3
+    ],
+    [
+     613,
+     4
+    ],
+    [
+     613,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LIII. De vario & multiplici piscium natantium ordine."
+  },
+  {
+   "scan": 613,
+   "line": 40,
+   "lines": [
+    [
+     613,
+     40
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LIIII."
+  },
+  {
+   "scan": 615,
+   "line": 18,
+   "lines": [
+    [
+     615,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LVI. Anni astiui tempore"
+  },
+  {
+   "scan": 617,
+   "line": 13,
+   "lines": [
+    [
+     617,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LVII. Hyeme summa & terrima"
+  },
+  {
+   "scan": 618,
+   "line": 7,
+   "lines": [
+    [
+     618,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LVIII."
+  },
+  {
+   "scan": 619,
+   "line": 2,
+   "lines": [
+    [
+     619,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LIX. Pisces qui propè fluuios aut lacus degunt"
+  },
+  {
+   "scan": 620,
+   "line": 10,
+   "lines": [
+    [
+     620,
+     10
+    ],
+    [
+     620,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LX. De Acu piscé, cui in parte venter disrumpitur."
+  },
+  {
+   "scan": 620,
+   "line": 13,
+   "lines": [
+    [
+     620,
+     13
+    ],
+    [
+     620,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXI. Qualia sunt Aspidis mortis vestigia"
+  },
+  {
+   "scan": 621,
+   "line": 4,
+   "lines": [
+    [
+     621,
+     4
+    ],
+    [
+     621,
+     5
+    ],
+    [
+     622,
+     2
+    ],
+    [
+     622,
+     3
+    ],
+    [
+     622,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXII. De Circulatore mortuo ex Aspidis morsu"
+  },
+  {
+   "scan": 623,
+   "line": 1,
+   "lines": [
+    [
+     623,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXIII. Vigente verno tempore"
+  },
+  {
+   "scan": 624,
+   "line": 2,
+   "lines": [
+    [
+     624,
+     2
+    ],
+    [
+     624,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXIIII. Aristoteles, & ante hunc Democritus"
+  },
+  {
+   "scan": 625,
+   "line": 3,
+   "lines": [
+    [
+     625,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXV. Mustelum piscem aiunt"
+  },
+  {
+   "scan": 625,
+   "line": 5,
+   "lines": [
+    [
+     625,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. LXVI. De Viperæ & Murænæ coitu."
+  },
+  {
+   "scan": 627,
+   "line": 3,
+   "lines": [
+    [
+     627,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. Historia pregnarium Elephantorum."
+  },
+  {
+   "scan": 627,
+   "line": 5,
+   "lines": [
+    [
+     627,
+     5
+    ],
+    [
+     627,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Liber X. Claudii Aeliani, De animalium natura liber X."
+  },
+  {
+   "scan": 629,
+   "line": 3,
+   "lines": [
+    [
+     629,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. Non uno eodemque tempore pisces habent libidinem"
+  },
+  {
+   "scan": 630,
+   "line": 21,
+   "lines": [
+    [
+     630,
+     21
+    ],
+    [
+     630,
+     22
+    ],
+    [
+     630,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De Camelorum femoribus, genibus, & vole."
+  },
+  {
+   "scan": 630,
+   "line": 30,
+   "lines": [
+    [
+     630,
+     30
+    ],
+    [
+     630,
+     31
+    ],
+    [
+     630,
+     32
+    ],
+    [
+     630,
+     33
+    ],
+    [
+     630,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. De Ouibus Arabicis, quibus par in longissima sunt caudæ"
+  },
+  {
+   "scan": 631,
+   "line": 2,
+   "lines": [
+    [
+     631,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. De Cochleis, & Ardeis, atque Perdicibus."
+  },
+  {
+   "scan": 632,
+   "line": 2,
+   "lines": [
+    [
+     632,
+     2
+    ],
+    [
+     632,
+     3
+    ],
+    [
+     632,
+     5
+    ],
+    [
+     632,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. De Cochleis Ponticis"
+  },
+  {
+   "scan": 632,
+   "line": 9,
+   "lines": [
+    [
+     632,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. Coquos peritiores audio"
+  },
+  {
+   "scan": 633,
+   "line": 9,
+   "lines": [
+    [
+     633,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. Delphinus fœmina similiter atque mulier"
+  },
+  {
+   "scan": 634,
+   "line": 13,
+   "lines": [
+    [
+     634,
+     13
+    ],
+    [
+     634,
+     14
+    ],
+    [
+     634,
+     15
+    ],
+    [
+     634,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. Echin & Echidnam"
+  },
+  {
+   "scan": 635,
+   "line": 2,
+   "lines": [
+    [
+     635,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. Quemadmodum mansuefiant Elephantis."
+  },
+  {
+   "scan": 637,
+   "line": 7,
+   "lines": [
+    [
+     637,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. Quiomanes pisces silentij condemnant"
+  },
+  {
+   "scan": 638,
+   "line": 3,
+   "lines": [
+    [
+     638,
+     3
+    ],
+    [
+     638,
+     5
+    ],
+    [
+     638,
+     6
+    ],
+    [
+     638,
+     7
+    ],
+    [
+     638,
+     8
+    ],
+    [
+     638,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De diuersis Arabiæ & maris rubri animalibus"
+  },
+  {
+   "scan": 641,
+   "line": 2,
+   "lines": [
+    [
+     641,
+     2
+    ],
+    [
+     641,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. Accipitrem Apollini consecrant Ægyptij"
+  },
+  {
+   "scan": 643,
+   "line": 8,
+   "lines": [
+    [
+     643,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV. Pilularium Scarabeum carcer fœmina."
+  },
+  {
+   "scan": 646,
+   "line": 3,
+   "lines": [
+    [
+     646,
+     3
+    ],
+    [
+     646,
+     8
+    ],
+    [
+     646,
+     9
+    ],
+    [
+     646,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. Elephanti quàm amens terram conjunctam."
+  },
+  {
+   "scan": 647,
+   "line": 2,
+   "lines": [
+    [
+     647,
+     2
+    ],
+    [
+     647,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. Quemadmodum vtrumque aequinoctium significat Arietis cubitus."
+  },
+  {
+   "scan": 647,
+   "line": 5,
+   "lines": [
+    [
+     647,
+     5
+    ],
+    [
+     647,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIX. De Pagru & Maetis piscibus Nili"
+  },
+  {
+   "scan": 649,
+   "line": 3,
+   "lines": [
+    [
+     649,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI. Crocodilorum colentes Ombitæ Ægyptij"
+  },
+  {
+   "scan": 652,
+   "line": 4,
+   "lines": [
+    [
+     652,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. Barcxi gens Hesperia"
+  },
+  {
+   "scan": 653,
+   "line": 1,
+   "lines": [
+    [
+     653,
+     1
+    ],
+    [
+     653,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. In Copto Ægyptia urbe"
+  },
+  {
+   "scan": 654,
+   "line": 2,
+   "lines": [
+    [
+     654,
+     2
+    ],
+    [
+     654,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. Crocodilus natura timidus"
+  },
+  {
+   "scan": 656,
+   "line": 2,
+   "lines": [
+    [
+     656,
+     2
+    ],
+    [
+     656,
+     3
+    ],
+    [
+     656,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. De Cynoprosopis hominibus."
+  },
+  {
+   "scan": 657,
+   "line": 3,
+   "lines": [
+    [
+     657,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. Lupi collum in eas breuitatis angustias compulsum"
+  },
+  {
+   "scan": 659,
+   "line": 2,
+   "lines": [
+    [
+     659,
+     2
+    ],
+    [
+     659,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. Cur Vaccas Venericonsecrarant Ægyptij."
+  },
+  {
+   "scan": 660,
+   "line": 32,
+   "lines": [
+    [
+     660,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. Busiritę, Abydus Ægyptia & Lycopolis"
+  },
+  {
+   "scan": 662,
+   "line": 7,
+   "lines": [
+    [
+     662,
+     7
+    ],
+    [
+     662,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX. Illam Ibidis etiam vim Ægyptiorum"
+  },
+  {
+   "scan": 665,
+   "line": 1,
+   "lines": [
+    [
+     665,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXX. De Cynocephalis"
+  },
+  {
+   "scan": 665,
+   "line": 4,
+   "lines": [
+    [
+     665,
+     4
+    ],
+    [
+     665,
+     5
+    ],
+    [
+     666,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXI. Aspidis genus vnum Thermuthin Ægyptij nominant."
+  },
+  {
+   "scan": 667,
+   "line": 9,
+   "lines": [
+    [
+     667,
+     9
+    ],
+    [
+     667,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXII. De Acanthi seu Spinarum natura."
+  },
+  {
+   "scan": 667,
+   "line": 28,
+   "lines": [
+    [
+     667,
+     28
+    ],
+    [
+     667,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIII. De Turturibus albis."
+  },
+  {
+   "scan": 668,
+   "line": 2,
+   "lines": [
+    [
+     668,
+     2
+    ],
+    [
+     668,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIIII. Apparent aliquando albæ hirundines"
+  },
+  {
+   "scan": 669,
+   "line": 2,
+   "lines": [
+    [
+     669,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXV. De Perdicum incubitu."
+  },
+  {
+   "scan": 670,
+   "line": 3,
+   "lines": [
+    [
+     670,
+     3
+    ],
+    [
+     670,
+     4
+    ],
+    [
+     670,
+     12
+    ],
+    [
+     670,
+     13
+    ],
+    [
+     670,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI. De Cygnorum cantu, & quibus in locis degant."
+  },
+  {
+   "scan": 671,
+   "line": 1,
+   "lines": [
+    [
+     671,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVII. Noctuam esse inauspicatam."
+  },
+  {
+   "scan": 672,
+   "line": 4,
+   "lines": [
+    [
+     672,
+     4
+    ],
+    [
+     672,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVIII. Tam vehementer Polypum Locusta extimescit"
+  },
+  {
+   "scan": 672,
+   "line": 32,
+   "lines": [
+    [
+     672,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIX. De Ampelo genere Panthera."
+  },
+  {
+   "scan": 673,
+   "line": 3,
+   "lines": [
+    [
+     673,
+     3
+    ],
+    [
+     673,
+     4
+    ],
+    [
+     673,
+     5
+    ],
+    [
+     673,
+     6
+    ],
+    [
+     673,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XL. De Asini Scythica cornu, quod solum Stygis aquam continet"
+  },
+  {
+   "scan": 674,
+   "line": 2,
+   "lines": [
+    [
+     674,
+     2
+    ],
+    [
+     674,
+     11
+    ],
+    [
+     674,
+     12
+    ],
+    [
+     674,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLI. De Cane Eupolidis Comici, domini sui amantissimo."
+  },
+  {
+   "scan": 675,
+   "line": 3,
+   "lines": [
+    [
+     675,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLII. Mortiferum genus quoddam formicarum"
+  },
+  {
+   "scan": 675,
+   "line": 6,
+   "lines": [
+    [
+     675,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIII. Maximis æstans calorib agros Nilus redundat"
+  },
+  {
+   "scan": 676,
+   "line": 20,
+   "lines": [
+    [
+     676,
+     20
+    ],
+    [
+     676,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIIII. Cicadarum nomina."
+  },
+  {
+   "scan": 677,
+   "line": 6,
+   "lines": [
+    [
+     677,
+     6
+    ],
+    [
+     677,
+     7
+    ],
+    [
+     677,
+     8
+    ],
+    [
+     677,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLV. Quòd Caniculi nascantur cæci"
+  },
+  {
+   "scan": 678,
+   "line": 2,
+   "lines": [
+    [
+     678,
+     2
+    ],
+    [
+     678,
+     3
+    ],
+    [
+     678,
+     6
+    ],
+    [
+     678,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVI. De Oxyryncho Nili pisce, sacro Oxyrynchitis."
+  },
+  {
+   "scan": 679,
+   "line": 15,
+   "lines": [
+    [
+     679,
+     15
+    ],
+    [
+     679,
+     16
+    ],
+    [
+     679,
+     17
+    ],
+    [
+     679,
+     18
+    ],
+    [
+     679,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVII. Quemadmodum Ichneumo utriusque sexus est particeps"
+  },
+  {
+   "scan": 680,
+   "line": 23,
+   "lines": [
+    [
+     680,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVIII. Lycaoni Emathiæ regi filius"
+  },
+  {
+   "scan": 686,
+   "line": 21,
+   "lines": [
+    [
+     686,
+     21
+    ],
+    [
+     686,
+     22
+    ],
+    [
+     686,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIX. Apollinis Clarij templum à venenatis animalibus non adiri."
+  },
+  {
+   "scan": 687,
+   "line": 2,
+   "lines": [
+    [
+     687,
+     2
+    ],
+    [
+     687,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. L. De templi Erycinæ Veneris thesauro"
+  },
+  {
+   "scan": 691,
+   "line": 1,
+   "lines": [
+    [
+     691,
+     1
+    ],
+    [
+     691,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XI. Claudii Aeliani, De animalium natura liber XI."
+  },
+  {
+   "scan": 691,
+   "line": 1,
+   "lines": [
+    [
+     691,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. De solenni Apollinis apud Hyperboreos honore"
+  },
+  {
+   "scan": 693,
+   "line": 2,
+   "lines": [
+    [
+     693,
+     2
+    ],
+    [
+     693,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De Draconibus in Epiro Apollini sacris"
+  },
+  {
+   "scan": 694,
+   "line": 3,
+   "lines": [
+    [
+     694,
+     3
+    ],
+    [
+     694,
+     27
+    ],
+    [
+     694,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De Canibus Ætnæis Vulcano sacris"
+  },
+  {
+   "scan": 695,
+   "line": 2,
+   "lines": [
+    [
+     695,
+     2
+    ],
+    [
+     695,
+     3
+    ],
+    [
+     695,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. De bobus quos Hermionenses in Chthonio festo Cereri sacrificant"
+  },
+  {
+   "scan": 696,
+   "line": 2,
+   "lines": [
+    [
+     696,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. Περὶ τῶν φιλελλήνων κυνῶν ἐν Δαυλίᾳ."
+  },
+  {
+   "scan": 697,
+   "line": 2,
+   "lines": [
+    [
+     697,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. In Arcadia locus est Aula nomine"
+  },
+  {
+   "scan": 697,
+   "line": 4,
+   "lines": [
+    [
+     697,
+     4
+    ],
+    [
+     697,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. In Curidio magna Ceruorum copia est"
+  },
+  {
+   "scan": 698,
+   "line": 14,
+   "lines": [
+    [
+     698,
+     14
+    ],
+    [
+     698,
+     15
+    ],
+    [
+     698,
+     16
+    ],
+    [
+     698,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. De Muscis quæ in Actiï Apollinis festo recedunt"
+  },
+  {
+   "scan": 699,
+   "line": 6,
+   "lines": [
+    [
+     699,
+     6
+    ],
+    [
+     699,
+     7
+    ],
+    [
+     699,
+     8
+    ],
+    [
+     699,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. De feris Icarii insulæ, quas nisi veniâ Dianæ nemo venari potest."
+  },
+  {
+   "scan": 699,
+   "line": 30,
+   "lines": [
+    [
+     699,
+     30
+    ],
+    [
+     699,
+     31
+    ],
+    [
+     699,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. De Apide Tauro Memphisacro."
+  },
+  {
+   "scan": 705,
+   "line": 2,
+   "lines": [
+    [
+     705,
+     2
+    ],
+    [
+     705,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De Mnevide altero Bone Ægyptijs sacro."
+  },
+  {
+   "scan": 707,
+   "line": 2,
+   "lines": [
+    [
+     707,
+     2
+    ],
+    [
+     707,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. De Delphini intellectu."
+  },
+  {
+   "scan": 709,
+   "line": 19,
+   "lines": [
+    [
+     709,
+     19
+    ],
+    [
+     709,
+     20
+    ],
+    [
+     709,
+     21
+    ],
+    [
+     709,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De Daphnide Syracusano, eúsque canibus, qui propter domini calamitatem mori voluerint."
+  },
+  {
+   "scan": 710,
+   "line": 27,
+   "lines": [
+    [
+     710,
+     27
+    ],
+    [
+     710,
+     28
+    ],
+    [
+     710,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De memoria & fide Elephantorum."
+  },
+  {
+   "scan": 711,
+   "line": 24,
+   "lines": [
+    [
+     711,
+     24
+    ],
+    [
+     711,
+     25
+    ],
+    [
+     711,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "C. XV. De odio Elephanti in adulteros, historia duae mirabiles."
+  },
+  {
+   "scan": 713,
+   "line": 4,
+   "lines": [
+    [
+     713,
+     4
+    ],
+    [
+     713,
+     5
+    ],
+    [
+     713,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "C. XVI. De diuinatione Draconum in luto Lauinij, mazam quam virgines non integra attulerint, resspuentium."
+  },
+  {
+   "scan": 715,
+   "line": 2,
+   "lines": [
+    [
+     715,
+     2
+    ],
+    [
+     715,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De sacro in Ægypti Melite Dracone, libum mensa impositum voraverit noctu: & de pœna curiosi cuiusdam qui illum vider"
+  },
+  {
+   "scan": 716,
+   "line": 28,
+   "lines": [
+    [
+     716,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII."
+  },
+  {
+   "scan": 720,
+   "line": 4,
+   "lines": [
+    [
+     720,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX."
+  },
+  {
+   "scan": 721,
+   "line": 2,
+   "lines": [
+    [
+     721,
+     2
+    ],
+    [
+     721,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI. De Cochlea maris rubri."
+  },
+  {
+   "scan": 721,
+   "line": 6,
+   "lines": [
+    [
+     721,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII."
+  },
+  {
+   "scan": 722,
+   "line": 5,
+   "lines": [
+    [
+     722,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. De Citharœdo pisce marirubri, duorum generum."
+  },
+  {
+   "scan": 724,
+   "line": 19,
+   "lines": [
+    [
+     724,
+     19
+    ],
+    [
+     724,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. De Pardali & Oxyryncho piscibus."
+  },
+  {
+   "scan": 725,
+   "line": 3,
+   "lines": [
+    [
+     725,
+     3
+    ],
+    [
+     725,
+     4
+    ],
+    [
+     725,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. De Hinnulo Græcum sermonem intelligente."
+  },
+  {
+   "scan": 725,
+   "line": 17,
+   "lines": [
+    [
+     725,
+     17
+    ],
+    [
+     725,
+     18
+    ],
+    [
+     725,
+     19
+    ],
+    [
+     725,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. Sexum masculum etiam inter bruta naturam præferre."
+  },
+  {
+   "scan": 725,
+   "line": 32,
+   "lines": [
+    [
+     725,
+     32
+    ],
+    [
+     725,
+     33
+    ],
+    [
+     726,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. Quòd parua occasiones sæpè magnorum bellorum"
+  },
+  {
+   "scan": 726,
+   "line": 32,
+   "lines": [
+    [
+     726,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII."
+  },
+  {
+   "scan": 727,
+   "line": 3,
+   "lines": [
+    [
+     727,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX."
+  },
+  {
+   "scan": 727,
+   "line": 6,
+   "lines": [
+    [
+     727,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXX."
+  },
+  {
+   "scan": 727,
+   "line": 9,
+   "lines": [
+    [
+     727,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXI."
+  },
+  {
+   "scan": 730,
+   "line": 35,
+   "lines": [
+    [
+     730,
+     35
+    ],
+    [
+     730,
+     36
+    ],
+    [
+     730,
+     37
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXII. Vinitor dum scrobē fodit"
+  },
+  {
+   "scan": 732,
+   "line": 21,
+   "lines": [
+    [
+     732,
+     21
+    ],
+    [
+     732,
+     22
+    ],
+    [
+     732,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIII. De Pauone Indico, quem Iovi consecratum à rege Ægypti, sacrilegi suffurari non potuerunt."
+  },
+  {
+   "scan": 735,
+   "line": 2,
+   "lines": [
+    [
+     735,
+     2
+    ],
+    [
+     735,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIIII. De curato à Serapide viro, qui Serpentis ova devorauerat."
+  },
+  {
+   "scan": 736,
+   "line": 16,
+   "lines": [
+    [
+     736,
+     16
+    ],
+    [
+     736,
+     17
+    ],
+    [
+     736,
+     18
+    ],
+    [
+     736,
+     19
+    ],
+    [
+     736,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "C. XXXV. Historia Chrysermi à Serapide curati, quum sanguinem Taurinum bibisset, & Bathylias phthisici."
+  },
+  {
+   "scan": 737,
+   "line": 3,
+   "lines": [
+    [
+     737,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI."
+  },
+  {
+   "scan": 737,
+   "line": 5,
+   "lines": [
+    [
+     737,
+     5
+    ],
+    [
+     737,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVII. Divisio animalium."
+  },
+  {
+   "scan": 740,
+   "line": 31,
+   "lines": [
+    [
+     740,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVIII. De animalibus caudas habentibus."
+  },
+  {
+   "scan": 740,
+   "line": 41,
+   "lines": [
+    [
+     740,
+     41
+    ],
+    [
+     740,
+     42
+    ],
+    [
+     740,
+     43
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIX. Ægyptij quid de Accipitre tradant."
+  },
+  {
+   "scan": 740,
+   "line": 64,
+   "lines": [
+    [
+     740,
+     64
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XL."
+  },
+  {
+   "scan": 743,
+   "line": 1,
+   "lines": [
+    [
+     743,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XII. Claudii Aeliani, De animalium natura liber XII."
+  },
+  {
+   "scan": 743,
+   "line": 2,
+   "lines": [
+    [
+     743,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "C. I. De Orphiū, sacrum piscibus Myrensium."
+  },
+  {
+   "scan": 744,
+   "line": 29,
+   "lines": [
+    [
+     744,
+     29
+    ],
+    [
+     744,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De piscibus Hierapolitanis sacris."
+  },
+  {
+   "scan": 745,
+   "line": 13,
+   "lines": [
+    [
+     745,
+     13
+    ],
+    [
+     745,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De Agno Ægyptio bicipite, & locusta."
+  },
+  {
+   "scan": 746,
+   "line": 7,
+   "lines": [
+    [
+     746,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII."
+  },
+  {
+   "scan": 747,
+   "line": 2,
+   "lines": [
+    [
+     747,
+     2
+    ],
+    [
+     747,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. De Mustela quam Thebani in Bœotia adorant. Item de Moribus in Troade & Apollinis Sminthij templo."
+  },
+  {
+   "scan": 750,
+   "line": 49,
+   "lines": [
+    [
+     750,
+     49
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI."
+  },
+  {
+   "scan": 752,
+   "line": 25,
+   "lines": [
+    [
+     752,
+     25
+    ],
+    [
+     752,
+     26
+    ],
+    [
+     752,
+     27
+    ],
+    [
+     752,
+     28
+    ],
+    [
+     752,
+     29
+    ],
+    [
+     752,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "C. VII. De Leonibus quos Ægyptij cæu sacros colunt, & de Sphinge obiter: & plura de Leonum natura."
+  },
+  {
+   "scan": 756,
+   "line": 29,
+   "lines": [
+    [
+     756,
+     29
+    ],
+    [
+     756,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. De Pyrausta."
+  },
+  {
+   "scan": 757,
+   "line": 2,
+   "lines": [
+    [
+     757,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "C. IX. De Cinclo auè, quàm aliqui Motacillam appellant."
+  },
+  {
+   "scan": 758,
+   "line": 9,
+   "lines": [
+    [
+     758,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X."
+  },
+  {
+   "scan": 760,
+   "line": 13,
+   "lines": [
+    [
+     760,
+     13
+    ],
+    [
+     760,
+     14
+    ],
+    [
+     760,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De Tauro Ægyptiô sacro, quem Onuphin nominant."
+  },
+  {
+   "scan": 760,
+   "line": 35,
+   "lines": [
+    [
+     760,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII."
+  },
+  {
+   "scan": 761,
+   "line": 21,
+   "lines": [
+    [
+     761,
+     21
+    ],
+    [
+     761,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De Physa pisce."
+  },
+  {
+   "scan": 762,
+   "line": 23,
+   "lines": [
+    [
+     762,
+     23
+    ],
+    [
+     762,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De Glani pisce."
+  },
+  {
+   "scan": 762,
+   "line": 26,
+   "lines": [
+    [
+     762,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "C. XV. De Ranæ, Hydru, & Crocodilo."
+  },
+  {
+   "scan": 764,
+   "line": 10,
+   "lines": [
+    [
+     764,
+     10
+    ],
+    [
+     764,
+     11
+    ],
+    [
+     764,
+     12
+    ],
+    [
+     764,
+     13
+    ],
+    [
+     764,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. Cur Sus & Canis animalia multipara, ex Democrito. Item de Mulo, & cur non pariant."
+  },
+  {
+   "scan": 765,
+   "line": 19,
+   "lines": [
+    [
+     765,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII."
+  },
+  {
+   "scan": 766,
+   "line": 33,
+   "lines": [
+    [
+     766,
+     33
+    ],
+    [
+     766,
+     34
+    ],
+    [
+     766,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. Cur & quomodo Cervorum cornua renascantur."
+  },
+  {
+   "scan": 768,
+   "line": 28,
+   "lines": [
+    [
+     768,
+     28
+    ],
+    [
+     768,
+     29
+    ],
+    [
+     768,
+     30
+    ],
+    [
+     768,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "C. XIX. De genere Bubulo castrato & non castrato, quomodo cornibus & fronte differat."
+  },
+  {
+   "scan": 769,
+   "line": 2,
+   "lines": [
+    [
+     769,
+     2
+    ],
+    [
+     769,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. De Bobus mutilis."
+  },
+  {
+   "scan": 770,
+   "line": 35,
+   "lines": [
+    [
+     770,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI."
+  },
+  {
+   "scan": 772,
+   "line": 25,
+   "lines": [
+    [
+     772,
+     25
+    ],
+    [
+     772,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. De Canum rabiem Creta."
+  },
+  {
+   "scan": 772,
+   "line": 35,
+   "lines": [
+    [
+     772,
+     35
+    ],
+    [
+     772,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. De Leonibus mansuetis in ade Adonidis."
+  },
+  {
+   "scan": 773,
+   "line": 2,
+   "lines": [
+    [
+     773,
+     2
+    ],
+    [
+     773,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. De Mari rubri Hygrophœnice pisce."
+  },
+  {
+   "scan": 773,
+   "line": 5,
+   "lines": [
+    [
+     773,
+     5
+    ],
+    [
+     773,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. De Laceria, Charace & Sagitta in eiusdem maris piscibus."
+  },
+  {
+   "scan": 774,
+   "line": 30,
+   "lines": [
+    [
+     774,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. De Hystrice Libyca."
+  },
+  {
+   "scan": 775,
+   "line": 2,
+   "lines": [
+    [
+     775,
+     2
+    ],
+    [
+     775,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. De Simia maris rubri."
+  },
+  {
+   "scan": 776,
+   "line": 13,
+   "lines": [
+    [
+     776,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII."
+  },
+  {
+   "scan": 777,
+   "line": 7,
+   "lines": [
+    [
+     777,
+     7
+    ],
+    [
+     777,
+     8
+    ],
+    [
+     777,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX. De Siluris vbi cicures sint: vbi maiores minoresve habeantur."
+  },
+  {
+   "scan": 778,
+   "line": 3,
+   "lines": [
+    [
+     778,
+     3
+    ],
+    [
+     778,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXX. De piscibus mansuetis in diuersis locis."
+  },
+  {
+   "scan": 780,
+   "line": 9,
+   "lines": [
+    [
+     780,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXI."
+  },
+  {
+   "scan": 781,
+   "line": 2,
+   "lines": [
+    [
+     781,
+     2
+    ],
+    [
+     781,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXII. De Serpentibus India."
+  },
+  {
+   "scan": 784,
+   "line": 5,
+   "lines": [
+    [
+     784,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "C. XXXIII. Quomodo Anseres circa Capitolii custodiam vigilantiores Canibus fuerint."
+  },
+  {
+   "scan": 786,
+   "line": 13,
+   "lines": [
+    [
+     786,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIIII."
+  },
+  {
+   "scan": 788,
+   "line": 4,
+   "lines": [
+    [
+     788,
+     4
+    ],
+    [
+     788,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXV. De amore Canum in dominum Xanthippum, qui ipsum per mare navigantem secuti sunt."
+  },
+  {
+   "scan": 789,
+   "line": 5,
+   "lines": [
+    [
+     789,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI."
+  },
+  {
+   "scan": 789,
+   "line": 21,
+   "lines": [
+    [
+     789,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVII."
+  },
+  {
+   "scan": 790,
+   "line": 8,
+   "lines": [
+    [
+     790,
+     8
+    ],
+    [
+     790,
+     9
+    ],
+    [
+     790,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVIII. De Sphinge & Sue Clazomenio, alatis."
+  },
+  {
+   "scan": 790,
+   "line": 31,
+   "lines": [
+    [
+     790,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIX."
+  },
+  {
+   "scan": 791,
+   "line": 7,
+   "lines": [
+    [
+     791,
+     7
+    ],
+    [
+     791,
+     8
+    ],
+    [
+     791,
+     9
+    ],
+    [
+     791,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XL. Quanam animalia à quibus cultu vel honore affecta sint."
+  },
+  {
+   "scan": 792,
+   "line": 6,
+   "lines": [
+    [
+     792,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLI."
+  },
+  {
+   "scan": 793,
+   "line": 2,
+   "lines": [
+    [
+     793,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLII. De marinorum piscium eis."
+  },
+  {
+   "scan": 794,
+   "line": 13,
+   "lines": [
+    [
+     794,
+     13
+    ],
+    [
+     794,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIII. De quatuor modis piscationum."
+  },
+  {
+   "scan": 797,
+   "line": 2,
+   "lines": [
+    [
+     797,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIIII."
+  },
+  {
+   "scan": 799,
+   "line": 2,
+   "lines": [
+    [
+     799,
+     2
+    ],
+    [
+     799,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLV. Arionis à Delphino seruati historia."
+  },
+  {
+   "scan": 801,
+   "line": 3,
+   "lines": [
+    [
+     801,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVI."
+  },
+  {
+   "scan": 802,
+   "line": 31,
+   "lines": [
+    [
+     802,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVII."
+  },
+  {
+   "scan": 804,
+   "line": 1,
+   "lines": [
+    [
+     804,
+     1
+    ],
+    [
+     804,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XIII. Claudii Aeliani, De animalium natura liber XIII."
+  },
+  {
+   "scan": 804,
+   "line": 11,
+   "lines": [
+    [
+     804,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I."
+  },
+  {
+   "scan": 806,
+   "line": 3,
+   "lines": [
+    [
+     806,
+     3
+    ],
+    [
+     806,
+     4
+    ],
+    [
+     806,
+     5
+    ],
+    [
+     806,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De piscatione Sargorum, qui inescati hamo capiuntur"
+  },
+  {
+   "scan": 807,
+   "line": 2,
+   "lines": [
+    [
+     807,
+     2
+    ],
+    [
+     807,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De herbis diuersis quæ in mari nascuntur, & quædam pisces alias depascantur."
+  },
+  {
+   "scan": 808,
+   "line": 4,
+   "lines": [
+    [
+     808,
+     4
+    ],
+    [
+     808,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. De Callienymo pisce."
+  },
+  {
+   "scan": 809,
+   "line": 2,
+   "lines": [
+    [
+     809,
+     2
+    ],
+    [
+     809,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. De Rana marina partu."
+  },
+  {
+   "scan": 810,
+   "line": 4,
+   "lines": [
+    [
+     810,
+     4
+    ],
+    [
+     810,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. Historia mira de Polypo ingenti Puteolis è mari per cuniculum in domum mercatoriam ingressò, vbi salsamentorum dolia su"
+  },
+  {
+   "scan": 813,
+   "line": 3,
+   "lines": [
+    [
+     813,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII."
+  },
+  {
+   "scan": 814,
+   "line": 10,
+   "lines": [
+    [
+     814,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII."
+  },
+  {
+   "scan": 816,
+   "line": 11,
+   "lines": [
+    [
+     816,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX."
+  },
+  {
+   "scan": 817,
+   "line": 3,
+   "lines": [
+    [
+     817,
+     3
+    ],
+    [
+     817,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. Quemadmodum Pardales venantur Mauri."
+  },
+  {
+   "scan": 819,
+   "line": 2,
+   "lines": [
+    [
+     819,
+     2
+    ],
+    [
+     819,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. Quemadmodum à Vulpibus Lepores capiantur. Cùmque plures in loco consobrinam suam distribuat Lepus"
+  },
+  {
+   "scan": 822,
+   "line": 4,
+   "lines": [
+    [
+     822,
+     4
+    ],
+    [
+     822,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. Quemadmodum mas Lepus parit."
+  },
+  {
+   "scan": 823,
+   "line": 2,
+   "lines": [
+    [
+     823,
+     2
+    ],
+    [
+     823,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. Tempora & ventos Lepus cognoscit. De somno eius & pastione, &c."
+  },
+  {
+   "scan": 824,
+   "line": 6,
+   "lines": [
+    [
+     824,
+     6
+    ],
+    [
+     824,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De Leporum velocitate montanorum & campestrium."
+  },
+  {
+   "scan": 830,
+   "line": 6,
+   "lines": [
+    [
+     830,
+     6
+    ],
+    [
+     830,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV. De Cuniculo."
+  },
+  {
+   "scan": 831,
+   "line": 2,
+   "lines": [
+    [
+     831,
+     2
+    ],
+    [
+     831,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. De Thynnis & eorum piscatione."
+  },
+  {
+   "scan": 832,
+   "line": 8,
+   "lines": [
+    [
+     832,
+     8
+    ],
+    [
+     832,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De pisce Aulopia, pugna eius contra Thynnum, species & captura."
+  },
+  {
+   "scan": 835,
+   "line": 3,
+   "lines": [
+    [
+     835,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII."
+  },
+  {
+   "scan": 838,
+   "line": 32,
+   "lines": [
+    [
+     838,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "C. XIX. Capitones & Mugiles Ionij maris quomodo capiantur."
+  },
+  {
+   "scan": 840,
+   "line": 5,
+   "lines": [
+    [
+     840,
+     5
+    ],
+    [
+     840,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. De Cetis maximis, & primùm iis quæ Rota appellantur."
+  },
+  {
+   "scan": 841,
+   "line": 16,
+   "lines": [
+    [
+     841,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI."
+  },
+  {
+   "scan": 844,
+   "line": 9,
+   "lines": [
+    [
+     844,
+     9
+    ],
+    [
+     844,
+     10
+    ],
+    [
+     844,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. De Elephantibus Elephantis Indorum regi."
+  },
+  {
+   "scan": 845,
+   "line": 2,
+   "lines": [
+    [
+     845,
+     2
+    ],
+    [
+     845,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. De scolopendra Cetacea."
+  },
+  {
+   "scan": 846,
+   "line": 10,
+   "lines": [
+    [
+     846,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII."
+  },
+  {
+   "scan": 847,
+   "line": 3,
+   "lines": [
+    [
+     847,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV."
+  },
+  {
+   "scan": 849,
+   "line": 2,
+   "lines": [
+    [
+     849,
+     2
+    ],
+    [
+     849,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. De marinis Cicadis."
+  },
+  {
+   "scan": 850,
+   "line": 4,
+   "lines": [
+    [
+     850,
+     4
+    ],
+    [
+     850,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. De Hyæna, Trachuro, Thunno, Torpedine & Pulmonibus."
+  },
+  {
+   "scan": 851,
+   "line": 2,
+   "lines": [
+    [
+     851,
+     2
+    ],
+    [
+     851,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. De Aurata pisce timidissimo, & eius captura."
+  },
+  {
+   "scan": 853,
+   "line": 1,
+   "lines": [
+    [
+     853,
+     1
+    ],
+    [
+     853,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XIV. Claudii Aeliani, De animalium natura liber XIV."
+  },
+  {
+   "scan": 853,
+   "line": 4,
+   "lines": [
+    [
+     853,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I."
+  },
+  {
+   "scan": 855,
+   "line": 2,
+   "lines": [
+    [
+     855,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II."
+  },
+  {
+   "scan": 856,
+   "line": 8,
+   "lines": [
+    [
+     856,
+     8
+    ],
+    [
+     856,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. Quomodo capiantur pisces in paludibus & vadosis locis."
+  },
+  {
+   "scan": 857,
+   "line": 4,
+   "lines": [
+    [
+     857,
+     4
+    ],
+    [
+     857,
+     5
+    ],
+    [
+     857,
+     6
+    ],
+    [
+     857,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. Quibus rebus commodus sit Echinus marinus & terrestris."
+  },
+  {
+   "scan": 858,
+   "line": 7,
+   "lines": [
+    [
+     858,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V."
+  },
+  {
+   "scan": 860,
+   "line": 4,
+   "lines": [
+    [
+     860,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI."
+  },
+  {
+   "scan": 861,
+   "line": 25,
+   "lines": [
+    [
+     861,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII."
+  },
+  {
+   "scan": 864,
+   "line": 5,
+   "lines": [
+    [
+     864,
+     5
+    ],
+    [
+     864,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. Anguilla quomodo capiantur in Pado."
+  },
+  {
+   "scan": 867,
+   "line": 2,
+   "lines": [
+    [
+     867,
+     2
+    ],
+    [
+     867,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. De marino Leone."
+  },
+  {
+   "scan": 868,
+   "line": 46,
+   "lines": [
+    [
+     868,
+     46
+    ],
+    [
+     868,
+     47
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. De Asinis Mauritania."
+  },
+  {
+   "scan": 869,
+   "line": 2,
+   "lines": [
+    [
+     869,
+     2
+    ],
+    [
+     869,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De Libyu Bobus."
+  },
+  {
+   "scan": 871,
+   "line": 2,
+   "lines": [
+    [
+     871,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. De marino Dracone."
+  },
+  {
+   "scan": 872,
+   "line": 6,
+   "lines": [
+    [
+     872,
+     6
+    ],
+    [
+     872,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De secundis mensis & deliciis Indorum regis."
+  },
+  {
+   "scan": 873,
+   "line": 3,
+   "lines": [
+    [
+     873,
+     3
+    ],
+    [
+     873,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De Dorcadibus & Cemadibus [vel Caprei & Damis] Libycis."
+  },
+  {
+   "scan": 875,
+   "line": 2,
+   "lines": [
+    [
+     875,
+     2
+    ],
+    [
+     875,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV. De Myro vel Myrone pisce."
+  },
+  {
+   "scan": 876,
+   "line": 5,
+   "lines": [
+    [
+     876,
+     5
+    ],
+    [
+     876,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. De feris Caprisque Libycis."
+  },
+  {
+   "scan": 878,
+   "line": 8,
+   "lines": [
+    [
+     878,
+     8
+    ],
+    [
+     878,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De Testudine montana Libyca."
+  },
+  {
+   "scan": 878,
+   "line": 11,
+   "lines": [
+    [
+     878,
+     11
+    ],
+    [
+     878,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. De Hippomane."
+  },
+  {
+   "scan": 881,
+   "line": 2,
+   "lines": [
+    [
+     881,
+     2
+    ],
+    [
+     881,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIX. De piscibus qui viuunt in feruenti aqua."
+  },
+  {
+   "scan": 882,
+   "line": 30,
+   "lines": [
+    [
+     882,
+     30
+    ],
+    [
+     882,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. De veneno ex Hippocampi ventre, quod plerosque interimit: superstes verò mirè gaudens aquis: & de remedio ex ipsis Hippo"
+  },
+  {
+   "scan": 885,
+   "line": 2,
+   "lines": [
+    [
+     885,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "C. XXI. De Canibus fluuiatilibus (quos Lutras interpretor.)"
+  },
+  {
+   "scan": 886,
+   "line": 7,
+   "lines": [
+    [
+     886,
+     7
+    ],
+    [
+     886,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. De Thymallo pisce."
+  },
+  {
+   "scan": 887,
+   "line": 2,
+   "lines": [
+    [
+     887,
+     2
+    ],
+    [
+     887,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. De Xiphia & aliis piscibus Danubij."
+  },
+  {
+   "scan": 890,
+   "line": 20,
+   "lines": [
+    [
+     890,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII."
+  },
+  {
+   "scan": 893,
+   "line": 2,
+   "lines": [
+    [
+     893,
+     2
+    ],
+    [
+     893,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. De Mysis circa Heracleam Ponti [vel potius Istri in Europa accolis] & quomodo ab eis capiantur Saluri."
+  },
+  {
+   "scan": 896,
+   "line": 9,
+   "lines": [
+    [
+     896,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI."
+  },
+  {
+   "scan": 902,
+   "line": 27,
+   "lines": [
+    [
+     902,
+     27
+    ],
+    [
+     902,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. De mirabili nostro lucente herba aglaophotide terrestri, quæ & cynospastus dicitur, quòd per Canem eretur."
+  },
+  {
+   "scan": 904,
+   "line": 7,
+   "lines": [
+    [
+     904,
+     7
+    ],
+    [
+     904,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. De Neritę."
+  },
+  {
+   "scan": 908,
+   "line": 5,
+   "lines": [
+    [
+     908,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX."
+  },
+  {
+   "scan": 912,
+   "line": 1,
+   "lines": [
+    [
+     912,
+     1
+    ],
+    [
+     912,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XV. Claudii Aeliani, De animalium natura liber XV."
+  },
+  {
+   "scan": 912,
+   "line": 7,
+   "lines": [
+    [
+     912,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I."
+  },
+  {
+   "scan": 915,
+   "line": 2,
+   "lines": [
+    [
+     915,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De marinis Arietibus."
+  },
+  {
+   "scan": 919,
+   "line": 2,
+   "lines": [
+    [
+     919,
+     2
+    ],
+    [
+     919,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De Thynnu Bubonicis."
+  },
+  {
+   "scan": 919,
+   "line": 5,
+   "lines": [
+    [
+     919,
+     5
+    ],
+    [
+     919,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. De Luna pisce."
+  },
+  {
+   "scan": 921,
+   "line": 2,
+   "lines": [
+    [
+     921,
+     2
+    ],
+    [
+     921,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. De piscatione Thynnorum in Ponto."
+  },
+  {
+   "scan": 925,
+   "line": 2,
+   "lines": [
+    [
+     925,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI."
+  },
+  {
+   "scan": 926,
+   "line": 12,
+   "lines": [
+    [
+     926,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII."
+  },
+  {
+   "scan": 926,
+   "line": 39,
+   "lines": [
+    [
+     926,
+     39
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII."
+  },
+  {
+   "scan": 928,
+   "line": 4,
+   "lines": [
+    [
+     928,
+     4
+    ],
+    [
+     928,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. De Gruemarino."
+  },
+  {
+   "scan": 932,
+   "line": 13,
+   "lines": [
+    [
+     932,
+     13
+    ],
+    [
+     932,
+     14
+    ],
+    [
+     932,
+     15
+    ],
+    [
+     932,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. De captura Pelamydū quae Purpurarum carne hamis infixa inescantur."
+  },
+  {
+   "scan": 934,
+   "line": 4,
+   "lines": [
+    [
+     934,
+     4
+    ],
+    [
+     934,
+     5
+    ],
+    [
+     934,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De Mustela terrestri & marina: & de urinatoribus."
+  },
+  {
+   "scan": 936,
+   "line": 5,
+   "lines": [
+    [
+     936,
+     5
+    ],
+    [
+     936,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. De hamis diuersis."
+  },
+  {
+   "scan": 939,
+   "line": 3,
+   "lines": [
+    [
+     939,
+     3
+    ],
+    [
+     939,
+     4
+    ],
+    [
+     939,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De Hamorrhoo genere Viperarum."
+  },
+  {
+   "scan": 941,
+   "line": 4,
+   "lines": [
+    [
+     941,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII."
+  },
+  {
+   "scan": 942,
+   "line": 30,
+   "lines": [
+    [
+     942,
+     30
+    ],
+    [
+     942,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV. De Cornigeris apud Indos certantibus bestiis."
+  },
+  {
+   "scan": 943,
+   "line": 28,
+   "lines": [
+    [
+     943,
+     28
+    ],
+    [
+     943,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. Viperæ catulos Theophrastus scribit parentem"
+  },
+  {
+   "scan": 944,
+   "line": 56,
+   "lines": [
+    [
+     944,
+     56
+    ],
+    [
+     944,
+     57
+    ],
+    [
+     944,
+     58
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De natura Leonis cum Delphino similitudine."
+  },
+  {
+   "scan": 945,
+   "line": 2,
+   "lines": [
+    [
+     945,
+     2
+    ],
+    [
+     945,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. De Sepedone e Serpente."
+  },
+  {
+   "scan": 946,
+   "line": 18,
+   "lines": [
+    [
+     946,
+     18
+    ],
+    [
+     946,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "C. XIX. De libidine Testudinum terrestrium."
+  },
+  {
+   "scan": 948,
+   "line": 26,
+   "lines": [
+    [
+     948,
+     26
+    ],
+    [
+     948,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. De Gallinaceis Niba."
+  },
+  {
+   "scan": 949,
+   "line": 3,
+   "lines": [
+    [
+     949,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI."
+  },
+  {
+   "scan": 950,
+   "line": 13,
+   "lines": [
+    [
+     950,
+     13
+    ],
+    [
+     950,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. Aquila quomodo Cornices contemnant."
+  },
+  {
+   "scan": 950,
+   "line": 31,
+   "lines": [
+    [
+     950,
+     31
+    ],
+    [
+     950,
+     32
+    ],
+    [
+     950,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. De Pompilus piscibus sacris in Samothracia."
+  },
+  {
+   "scan": 952,
+   "line": 30,
+   "lines": [
+    [
+     952,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII."
+  },
+  {
+   "scan": 954,
+   "line": 28,
+   "lines": [
+    [
+     954,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV."
+  },
+  {
+   "scan": 956,
+   "line": 21,
+   "lines": [
+    [
+     956,
+     21
+    ],
+    [
+     956,
+     22
+    ],
+    [
+     956,
+     23
+    ],
+    [
+     956,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI. De Scorpijs inter Mediam & Susidemèque Scolopendrus, quas Rhynenses expulerunt, & Muribus Cyrenaicis diversis, & Ægyptiis bipedibus."
+  },
+  {
+   "scan": 958,
+   "line": 12,
+   "lines": [
+    [
+     958,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII."
+  },
+  {
+   "scan": 959,
+   "line": 3,
+   "lines": [
+    [
+     959,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII."
+  },
+  {
+   "scan": 961,
+   "line": 2,
+   "lines": [
+    [
+     961,
+     2
+    ],
+    [
+     961,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX. De Pygmæis, & Gerana ipsorum regnum in Grnë mutata."
+  },
+  {
+   "scan": 962,
+   "line": 10,
+   "lines": [
+    [
+     962,
+     10
+    ],
+    [
+     962,
+     12
+    ],
+    [
+     962,
+     13
+    ],
+    [
+     962,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVI. Claudii Aeliani, De animalium natura liber XVI."
+  },
+  {
+   "scan": 962,
+   "line": 17,
+   "lines": [
+    [
+     962,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. De Purpurea."
+  },
+  {
+   "scan": 964,
+   "line": 3,
+   "lines": [
+    [
+     964,
+     3
+    ],
+    [
+     964,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. livido & Galinaceu."
+  },
+  {
+   "scan": 965,
+   "line": 2,
+   "lines": [
+    [
+     965,
+     2
+    ],
+    [
+     965,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De Cercione aue siue Motacilla Indica."
+  },
+  {
+   "scan": 966,
+   "line": 18,
+   "lines": [
+    [
+     966,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII."
+  },
+  {
+   "scan": 967,
+   "line": 1,
+   "lines": [
+    [
+     967,
+     1
+    ],
+    [
+     967,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V. De Upupa Indica."
+  },
+  {
+   "scan": 969,
+   "line": 23,
+   "lines": [
+    [
+     969,
+     23
+    ],
+    [
+     969,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. De Phattage Indica."
+  },
+  {
+   "scan": 970,
+   "line": 9,
+   "lines": [
+    [
+     970,
+     9
+    ],
+    [
+     970,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. De Syroperdice Phrygiæ."
+  },
+  {
+   "scan": 970,
+   "line": 12,
+   "lines": [
+    [
+     970,
+     12
+    ],
+    [
+     970,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. De marinis & lacustribus Hydris in India."
+  },
+  {
+   "scan": 971,
+   "line": 0,
+   "lines": [
+    [
+     971,
+     0
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. De rufis Mulis India feris."
+  },
+  {
+   "scan": 971,
+   "line": 3,
+   "lines": [
+    [
+     971,
+     3
+    ],
+    [
+     971,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. De Simÿs Prasiorum India."
+  },
+  {
+   "scan": 972,
+   "line": 7,
+   "lines": [
+    [
+     972,
+     7
+    ],
+    [
+     972,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De Poephagis animalibus Indiæ pulcherrimam caudam habentibus."
+  },
+  {
+   "scan": 974,
+   "line": 36,
+   "lines": [
+    [
+     974,
+     36
+    ],
+    [
+     974,
+     37
+    ],
+    [
+     974,
+     38
+    ],
+    [
+     974,
+     39
+    ],
+    [
+     974,
+     40
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. De Cetis & aliis maximis aquatilibus animalibus Indici maris, & Lupis piscibus, & Amys, Auratisque."
+  },
+  {
+   "scan": 976,
+   "line": 19,
+   "lines": [
+    [
+     976,
+     19
+    ],
+    [
+     976,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De Raia & Squilla Indicis."
+  },
+  {
+   "scan": 977,
+   "line": 0,
+   "lines": [
+    [
+     977,
+     0
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De Indica & fluviatili & terrena Testudine."
+  },
+  {
+   "scan": 977,
+   "line": 4,
+   "lines": [
+    [
+     977,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV."
+  },
+  {
+   "scan": 980,
+   "line": 8,
+   "lines": [
+    [
+     980,
+     8
+    ],
+    [
+     980,
+     9
+    ],
+    [
+     980,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI. De animalibus quæ in Plutonis hiatum deficiuntur."
+  },
+  {
+   "scan": 982,
+   "line": 5,
+   "lines": [
+    [
+     982,
+     5
+    ],
+    [
+     982,
+     6
+    ],
+    [
+     982,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De Testudinibus maris magni."
+  },
+  {
+   "scan": 983,
+   "line": 2,
+   "lines": [
+    [
+     983,
+     2
+    ],
+    [
+     983,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. De Elephantis Taprobanæ insulâ, & variis maris illius cetaceis piscibus."
+  },
+  {
+   "scan": 986,
+   "line": 22,
+   "lines": [
+    [
+     986,
+     22
+    ],
+    [
+     986,
+     23
+    ],
+    [
+     986,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIX. De Lepore magni maris, eiusque veneno."
+  },
+  {
+   "scan": 988,
+   "line": 9,
+   "lines": [
+    [
+     988,
+     9
+    ],
+    [
+     988,
+     10
+    ],
+    [
+     988,
+     11
+    ],
+    [
+     988,
+     12
+    ],
+    [
+     988,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. De feris montium Indiae interiorum: & priuatim de Monocerote quæ Cartazonum Indi nuncupant."
+  },
+  {
+   "scan": 990,
+   "line": 57,
+   "lines": [
+    [
+     990,
+     57
+    ],
+    [
+     990,
+     58
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI. De Indicis animalibus Satyrorum similitudine."
+  },
+  {
+   "scan": 992,
+   "line": 13,
+   "lines": [
+    [
+     992,
+     13
+    ],
+    [
+     992,
+     14
+    ],
+    [
+     992,
+     15
+    ],
+    [
+     992,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. De Sciratis gente vltra Indiam, & maximis apud eos serpentibus."
+  },
+  {
+   "scan": 992,
+   "line": 22,
+   "lines": [
+    [
+     992,
+     22
+    ],
+    [
+     992,
+     23
+    ],
+    [
+     992,
+     24
+    ],
+    [
+     992,
+     25
+    ],
+    [
+     992,
+     26
+    ],
+    [
+     992,
+     27
+    ],
+    [
+     992,
+     28
+    ],
+    [
+     992,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. De docilitate Equorum, qui apud Sybaritas ad tibiam saltabant: & historia cladis, quam Sybaritæ eam ob causam à Crotoniatis perpessi sunt."
+  },
+  {
+   "scan": 994,
+   "line": 30,
+   "lines": [
+    [
+     994,
+     30
+    ],
+    [
+     994,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. De Lycospadibus Equis."
+  },
+  {
+   "scan": 997,
+   "line": 3,
+   "lines": [
+    [
+     997,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. Ne armorum fremitum, & gladiorum ad clypeos resonantium in pugna crepitum Equi extimescant, eos ad strepitum &"
+  },
+  {
+   "scan": 998,
+   "line": 48,
+   "lines": [
+    [
+     998,
+     48
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI."
+  },
+  {
+   "scan": 999,
+   "line": 2,
+   "lines": [
+    [
+     999,
+     2
+    ],
+    [
+     999,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. De Phyllu gente Africa, & de Cerastis."
+  },
+  {
+   "scan": 1000,
+   "line": 44,
+   "lines": [
+    [
+     1000,
+     44
+    ],
+    [
+     1000,
+     45
+    ],
+    [
+     1000,
+     46
+    ],
+    [
+     1000,
+     47
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. Psylli quomodo opem ferat illis quos animal venenatum aliquod laeserit."
+  },
+  {
+   "scan": 1002,
+   "line": 8,
+   "lines": [
+    [
+     1002,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "C. XXIX. De bigeneribus & insitiis vel biformibus animalibus."
+  },
+  {
+   "scan": 1002,
+   "line": 11,
+   "lines": [
+    [
+     1002,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXX."
+  },
+  {
+   "scan": 1003,
+   "line": 2,
+   "lines": [
+    [
+     1003,
+     2
+    ],
+    [
+     1003,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXI. De Canibus Cynamolgorum Indiæ populorum."
+  },
+  {
+   "scan": 1004,
+   "line": 5,
+   "lines": [
+    [
+     1004,
+     5
+    ],
+    [
+     1004,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXII. De Onibus in Cio, & caseo è spinis"
+  },
+  {
+   "scan": 1007,
+   "line": 2,
+   "lines": [
+    [
+     1007,
+     2
+    ],
+    [
+     1007,
+     3
+    ],
+    [
+     1007,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIIII. De Capris Sardiniæ, & vestimentis ex earum pellibus."
+  },
+  {
+   "scan": 1007,
+   "line": 26,
+   "lines": [
+    [
+     1007,
+     26
+    ],
+    [
+     1007,
+     27
+    ],
+    [
+     1007,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXV. De Caprus in Coytha India vico piscium."
+  },
+  {
+   "scan": 1008,
+   "line": 9,
+   "lines": [
+    [
+     1008,
+     9
+    ],
+    [
+     1008,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI. De Elephantorum cum Suibus dissidio."
+  },
+  {
+   "scan": 1009,
+   "line": 3,
+   "lines": [
+    [
+     1009,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVII."
+  },
+  {
+   "scan": 1010,
+   "line": 5,
+   "lines": [
+    [
+     1010,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVIII."
+  },
+  {
+   "scan": 1011,
+   "line": 2,
+   "lines": [
+    [
+     1011,
+     2
+    ],
+    [
+     1011,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIX. De diuersorum locorum Draconibus & Aspidibus magnis."
+  },
+  {
+   "scan": 1014,
+   "line": 17,
+   "lines": [
+    [
+     1014,
+     17
+    ],
+    [
+     1014,
+     18
+    ],
+    [
+     1014,
+     19
+    ],
+    [
+     1014,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLI. De alatu Scorpionibus in India, item Serpentibus & Lacertis."
+  },
+  {
+   "scan": 1015,
+   "line": 2,
+   "lines": [
+    [
+     1015,
+     2
+    ],
+    [
+     1015,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLII. De Scorpiis alatis & duplicis aculei in Ægypto: & de Serpentibus bicipitibus, aliisque in Persida."
+  },
+  {
+   "scan": 1017,
+   "line": 1,
+   "lines": [
+    [
+     1017,
+     1
+    ],
+    [
+     1017,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVII. Claudii Aeliani, De animalium natura liber XVII."
+  },
+  {
+   "scan": 1017,
+   "line": 4,
+   "lines": [
+    [
+     1017,
+     4
+    ],
+    [
+     1017,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. I. De Serpentibus circa mare rubrum, & Cancris maximis."
+  },
+  {
+   "scan": 1018,
+   "line": 22,
+   "lines": [
+    [
+     1018,
+     22
+    ],
+    [
+     1018,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. II. De Serpentibus Indicis."
+  },
+  {
+   "scan": 1018,
+   "line": 25,
+   "lines": [
+    [
+     1018,
+     25
+    ],
+    [
+     1019,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. III. De Troglodyticis Viperis & Testudinibus."
+  },
+  {
+   "scan": 1019,
+   "line": 3,
+   "lines": [
+    [
+     1019,
+     3
+    ],
+    [
+     1019,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IIII. De Prestere Serpente."
+  },
+  {
+   "scan": 1020,
+   "line": 4,
+   "lines": [
+    [
+     1020,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. V."
+  },
+  {
+   "scan": 1021,
+   "line": 18,
+   "lines": [
+    [
+     1021,
+     18
+    ],
+    [
+     1021,
+     19
+    ],
+    [
+     1021,
+     20
+    ],
+    [
+     1021,
+     21
+    ],
+    [
+     1021,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VI. De Crocodilorum magnitudine, & de maximis Cetis: & Scorpiys Gobiisque maris rubri."
+  },
+  {
+   "scan": 1023,
+   "line": 2,
+   "lines": [
+    [
+     1023,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VII. De elephantorum cibo & potu."
+  },
+  {
+   "scan": 1024,
+   "line": 19,
+   "lines": [
+    [
+     1024,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. VIII. De animali Cepo nuncupato."
+  },
+  {
+   "scan": 1025,
+   "line": 2,
+   "lines": [
+    [
+     1025,
+     2
+    ],
+    [
+     1025,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. IX. De Ono entaura."
+  },
+  {
+   "scan": 1027,
+   "line": 2,
+   "lines": [
+    [
+     1027,
+     2
+    ],
+    [
+     1027,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. X. Quæ animalia quibus leges non sint."
+  },
+  {
+   "scan": 1028,
+   "line": 46,
+   "lines": [
+    [
+     1028,
+     46
+    ],
+    [
+     1028,
+     47
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XI. De Phalangiis Zacynthi."
+  },
+  {
+   "scan": 1029,
+   "line": 2,
+   "lines": [
+    [
+     1029,
+     2
+    ],
+    [
+     1029,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XII. De Rana rubeta veneno in potu & aspectu."
+  },
+  {
+   "scan": 1031,
+   "line": 1,
+   "lines": [
+    [
+     1031,
+     1
+    ],
+    [
+     1031,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIII. De remedio icteri ex aspectu charadry."
+  },
+  {
+   "scan": 1031,
+   "line": 4,
+   "lines": [
+    [
+     1031,
+     4
+    ],
+    [
+     1031,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIIII. De avium magnitudine supra Bovem."
+  },
+  {
+   "scan": 1031,
+   "line": 7,
+   "lines": [
+    [
+     1031,
+     7
+    ],
+    [
+     1031,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XV. De Perdicibus & Rubetis."
+  },
+  {
+   "scan": 1032,
+   "line": 22,
+   "lines": [
+    [
+     1032,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVI."
+  },
+  {
+   "scan": 1034,
+   "line": 10,
+   "lines": [
+    [
+     1034,
+     10
+    ],
+    [
+     1034,
+     11
+    ],
+    [
+     1034,
+     12
+    ],
+    [
+     1034,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVII. De Bobus, Equis, Muribus & Vulpibus terra & Caspiæ: & de fecunditate Murium."
+  },
+  {
+   "scan": 1036,
+   "line": 24,
+   "lines": [
+    [
+     1036,
+     24
+    ],
+    [
+     1036,
+     25
+    ],
+    [
+     1036,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XVIII. Quemadmodum Pastinaca marina saltatione & Musica caput."
+  },
+  {
+   "scan": 1037,
+   "line": 21,
+   "lines": [
+    [
+     1037,
+     21
+    ],
+    [
+     1037,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XIX. De Parnopibus Galatarum."
+  },
+  {
+   "scan": 1038,
+   "line": 4,
+   "lines": [
+    [
+     1038,
+     4
+    ],
+    [
+     1038,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XX. De hirundine alba in Samo."
+  },
+  {
+   "scan": 1039,
+   "line": 1,
+   "lines": [
+    [
+     1039,
+     1
+    ],
+    [
+     1039,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXI. De Cinnamomo aue."
+  },
+  {
+   "scan": 1039,
+   "line": 4,
+   "lines": [
+    [
+     1039,
+     4
+    ],
+    [
+     1039,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXII. De Horione aue Indica."
+  },
+  {
+   "scan": 1040,
+   "line": 21,
+   "lines": [
+    [
+     1040,
+     21
+    ],
+    [
+     1040,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIII. De Carreoane, & aliis animalibus Indicis innominatis."
+  },
+  {
+   "scan": 1042,
+   "line": 6,
+   "lines": [
+    [
+     1042,
+     6
+    ],
+    [
+     1042,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIIII. De Cygnis."
+  },
+  {
+   "scan": 1042,
+   "line": 24,
+   "lines": [
+    [
+     1042,
+     24
+    ],
+    [
+     1042,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXV. De Simiis Indicis & quibus modis capiantur."
+  },
+  {
+   "scan": 1044,
+   "line": 57,
+   "lines": [
+    [
+     1044,
+     57
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVI."
+  },
+  {
+   "scan": 1045,
+   "line": 2,
+   "lines": [
+    [
+     1045,
+     2
+    ],
+    [
+     1045,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVII. Degente in Africa à Leonibus perdita."
+  },
+  {
+   "scan": 1046,
+   "line": 8,
+   "lines": [
+    [
+     1046,
+     8
+    ],
+    [
+     1046,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXVIII. De feris animalibus Samiis."
+  },
+  {
+   "scan": 1046,
+   "line": 11,
+   "lines": [
+    [
+     1046,
+     11
+    ],
+    [
+     1046,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXIX. De vsu & vi Elephantorum apud Indos, cùm aliàs, tum in bello."
+  },
+  {
+   "scan": 1047,
+   "line": 2,
+   "lines": [
+    [
+     1047,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "C. XXX. De piscibus paludis Paeonidis."
+  },
+  {
+   "scan": 1048,
+   "line": 16,
+   "lines": [
+    [
+     1048,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "C. XXXI. Depsabus Armenia mortifera."
+  },
+  {
+   "scan": 1050,
+   "line": 11,
+   "lines": [
+    [
+     1050,
+     11
+    ],
+    [
+     1050,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXII. De Oxyrynchis Caspiis."
+  },
+  {
+   "scan": 1051,
+   "line": 2,
+   "lines": [
+    [
+     1051,
+     2
+    ],
+    [
+     1051,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIII. De ave quadam Cassia, & rursus alia Cassia vel potius Indica."
+  },
+  {
+   "scan": 1052,
+   "line": 7,
+   "lines": [
+    [
+     1052,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "C. XXXIIII. De Caspiis Caprís, & Camelis."
+  },
+  {
+   "scan": 1053,
+   "line": 2,
+   "lines": [
+    [
+     1053,
+     2
+    ],
+    [
+     1053,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXV. De Apibus quæ Chalcoides cognominantur."
+  },
+  {
+   "scan": 1054,
+   "line": 21,
+   "lines": [
+    [
+     1054,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVI."
+  },
+  {
+   "scan": 1055,
+   "line": 3,
+   "lines": [
+    [
+     1055,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVII."
+  },
+  {
+   "scan": 1058,
+   "line": 7,
+   "lines": [
+    [
+     1058,
+     7
+    ],
+    [
+     1058,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXVIII. De avibus insularum Caspij maris."
+  },
+  {
+   "scan": 1059,
+   "line": 2,
+   "lines": [
+    [
+     1059,
+     2
+    ],
+    [
+     1059,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XXXIX. De Prasiinis Simiis."
+  },
+  {
+   "scan": 1059,
+   "line": 5,
+   "lines": [
+    [
+     1059,
+     5
+    ],
+    [
+     1059,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XL. De Culicibus Indicis & Scorpiis: item de Phalangio Tetragnatho."
+  },
+  {
+   "scan": 1061,
+   "line": 10,
+   "lines": [
+    [
+     1061,
+     10
+    ],
+    [
+     1061,
+     11
+    ],
+    [
+     1061,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLI. Qua animalia sedibus homines expulerunt."
+  },
+  {
+   "scan": 1062,
+   "line": 8,
+   "lines": [
+    [
+     1062,
+     8
+    ],
+    [
+     1062,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLII. De Formicis Babylonicis."
+  },
+  {
+   "scan": 1062,
+   "line": 11,
+   "lines": [
+    [
+     1062,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "C. XLIII. De Pantheris Caria & Lycia."
+  },
+  {
+   "scan": 1063,
+   "line": 2,
+   "lines": [
+    [
+     1063,
+     2
+    ],
+    [
+     1063,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLIIII. De Rhinocerote, & quemadmodum pugnat contra Elephantum."
+  },
+  {
+   "scan": 1064,
+   "line": 20,
+   "lines": [
+    [
+     1064,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLV."
+  },
+  {
+   "scan": 1066,
+   "line": 8,
+   "lines": [
+    [
+     1066,
+     8
+    ],
+    [
+     1066,
+     9
+    ],
+    [
+     1066,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "CAP. XLVI. De Gallinaceo genere, cuius meminit Mnaseas."
+  },
+  {
+   "scan": 1067,
+   "line": 2,
+   "lines": [
+    [
+     1067,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Epilogus auctoris, quo rationem reddit sui in describenda animalium natura collocati studij."
+  },
+  {
+   "scan": 1074,
+   "line": 1,
+   "lines": [
+    [
+     1074,
+     1
+    ],
+    [
+     1074,
+     29
+    ]
+   ],
+   "level": 2,
+   "title": "Index in Aeliani libros de animalium"
+  },
+  {
+   "scan": 1165,
+   "line": 25,
+   "lines": [
+    [
+     1165,
+     25
+    ]
+   ],
+   "level": 2,
+   "title": "Gesnerus, de vi exemplorum ab animalibus."
+  }
+ ],
+ "book": "Claudii Aeliani De animalium natura libri XVII (Gesner's 1611 edition, with Gesner's preface and Aelian's preface): a 17-book work of short chapters on animals, with the book heading and chapter numbers printed in each book. Only Books I to VI are on this sheet.",
+ "series": [
+  {
+   "label": "Liber",
+   "first": "I",
+   "last": "XVII",
+   "count": 17,
+   "level": 2,
+   "found": 21
+  }
+ ],
+ "taste": 25,
+ "doubt": "",
+ "input": 348036,
+ "output": 194333
+}
