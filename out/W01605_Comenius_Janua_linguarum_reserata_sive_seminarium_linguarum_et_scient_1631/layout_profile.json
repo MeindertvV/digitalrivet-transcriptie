@@ -1,0 +1,43 @@
+{
+ "standard": "parallel",
+ "modules": [
+  "grieks_hebreeuws"
+ ],
+ "book_note": "Multilingual early modern book. Greek and Latin appear as parallel columns on the same opening (scans 46, 120, 296). German and Polish run side by side in the herbal pages (83, 101, 111). Scans 524, 736, 814 and 832 are three-column alphabetical indexes with page numbers. German is in Fraktur with long s; Polish uses Latin script with diacritics.",
+ "notes_after": false,
+ "languages": [
+  "grc",
+  "la",
+  "de",
+  "pl"
+ ],
+ "figures": false,
+ "pages": {
+  "46": "Greek left column, Latin right column, parallel text",
+  "83": "German herbal text with Polish column beside it, parallel",
+  "101": "German herbal text with Polish column beside it, parallel",
+  "111": "German text with Polish column beside it, parallel",
+  "120": "Greek left column, Latin right column, parallel text",
+  "296": "Greek left column, Latin right column, parallel text",
+  "524": "Latin alphabetical index in three columns with page numbers",
+  "736": "German alphabetical index in three columns with page numbers",
+  "814": "German alphabetical index in three columns with page numbers",
+  "832": "German alphabetical index in three columns with page numbers"
+ },
+ "reason": "Six of the ten pages set the same text in two languages side by side, and the other four are three-column indexes, so parallel fits most pages.",
+ "work": "W01605_Comenius_Janua_linguarum_reserata_sive_seminarium_linguarum_et_scient_1631",
+ "sample": [
+  46,
+  83,
+  101,
+  111,
+  120,
+  296,
+  524,
+  736,
+  814,
+  832
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
