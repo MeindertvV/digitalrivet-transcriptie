@@ -137,8 +137,11 @@ def main() -> None:
                                     *profile, "--workers", str(a.workers)], env)
         push(w, branch)
         failed = OUT / w / "failed.txt"
-        if failed.exists() and failed.read_text().strip():
-            pages = ",".join(l.split("\t")[0] for l in failed.read_text().splitlines() if l.strip())
+        # only the lines that begin with a page number: a refusal of the CLI can put a message of many lines in
+        # failed.txt, whose lines made --pages too long for the command line (owner, 10-12: "Ja, fix run.py")
+        pages = ",".join(dict.fromkeys(f for f in (l.split("\t")[0].strip() for l in failed.read_text().splitlines())
+                                       if f.isdigit())) if failed.exists() else ""
+        if pages:
             step(w, "repair", ["transcription/transcribe.py", str(pdf), "--via", "claude", "--pages", pages,
                                *profile, "--workers", str(a.workers)], env)
         if (OUT / w / "book.json").exists():
