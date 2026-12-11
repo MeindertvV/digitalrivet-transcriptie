@@ -1,0 +1,42 @@
+{
+ "standard": "drie_kolommen",
+ "modules": [
+  "grieks_hebreeuws",
+  "tabel"
+ ],
+ "book_note": "Greek-Latin New Testament concordance. Greek headwords are followed by Latin glosses and references: book abbreviations (Matth., Marc., Luc., Iohan., Act., Rom., Galat.) and chapter.verse numbers, often in a left-hand column. Running headers show the headword range (e.g. AI M, ΠΑΡ). Greek and Latin are mixed. Some pages have red hand-drawn underlining, and cross-references use ¶ and italic Latin.",
+ "notes_after": false,
+ "languages": [
+  "grc",
+  "la"
+ ],
+ "figures": false,
+ "pages": {
+  "26": "Three columns of Greek headwords with Latin glosses and references; red underlining on several entries.",
+  "165": "Three columns of Greek entries with references; headers ΕΙ/ΕΙΣ region, catchword at bottom of last column.",
+  "170": "Three columns of Greek entries with references and Latin glosses; section marker O.iii at foot.",
+  "390": "Three columns of Greek entries with references; running header with Greek word range and page number 390.",
+  "392": "Three columns of Greek entries with references and Latin glosses; header ΟΥ/ΟΥΡΑΝΟΣ.",
+  "399": "Three columns of Greek entries with references; running header ΠΑΙ ΠΑΛ, page number 390 printed at top left.",
+  "400": "Three columns of Greek entries with references; running header ΠΑΝ, page 391 and KK.iiii signature.",
+  "406": "Three columns of Greek entries with references and Latin glosses; running header ΠΑΡ, page 397.",
+  "523": "Three columns of Greek entries with references and Latin glosses; running header ΦΟ, page 514.",
+  "657": "Three columns of Greek entries with references and Latin glosses; running header ΟΤ/ΠΑ, page 112."
+ },
+ "reason": "Every sampled page sets running Greek concordance entries in three columns, so drie_kolommen fits all of them, and the Greek text and reference lists add the grieks_hebreeuws and tabel modules.",
+ "work": "W01040_Beze_Concordantiae_Testamenti_novi_graecolatinae_Nunc_primum_plen_1594",
+ "sample": [
+  26,
+  165,
+  170,
+  390,
+  392,
+  399,
+  400,
+  406,
+  523,
+  657
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
