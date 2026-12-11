@@ -1,0 +1,33 @@
+<page type="text" lines="none">
+  <warning type="incomplete">only 69% as many letters as the OCR layer: a block may be missing</warning>
+  <warning type="merged_lines">1 line(s) contain several printed lines merged together (longest 179 chars, median 7); line numbering is unreliable</warning>
+  <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+  <layout>Two blocks on one printed page. Top of the page: running head "HISTORIA" with page number 74 at the left. Below it, a full-width heading-like synonym paragraph of four lines. Then a narrow left margin with one note ("Gal. li.7. simp. medica."). The centre holds a woodcut plant illustration, with the column of running text to its right (right-hand column of short italic lines: Locus, Nascitur, Qualitates, etc.). Under the illustration, a full-width paragraph of prose runs across, and at the lower right a catchword-like word "Rosa".</layout>
+  <page_number>74</page_number>
+  <running_head>HISTORIA</running_head>
+  <bottom_margin>
+    <catchword>Rosa</catchword>
+  </bottom_margin>
+  <main_text>
+    <l n="1" para="true" merged="true">Ledum: Græcis ἀνδὸν: Arabibus, Chasus, Ledi Lentor, siue pinguitudo: Græcis, Λάδανον: Arabibus, Ieden, siue, Laden: Officiris, Ladanum: Italis, Laudano, siue Odano Hispanis, Xara.</l>
+    <l n="2" type="heading" level="3" para="true">Locus.</l>
+    <l type="figure" kind="diagram" place="middle" alt="woodcut illustration of a flowering plant with narrow leaves and clustered flowers at the top" src="figures/p0083_1.png" box="0.348 0.322 0.644 0.738" />
+    <l n="3" para="true">
+      <i>Nascitur in calidioribus regionibus.</i>
+    </l>
+    <l n="4" para="true">
+      <i>Qualitates.Eiusdem temperamenti est cum Cisto: calidius tamen censetur.</i>
+    </l>
+    <l n="5">Qualitates Ladani.</l>
+    <l n="6" para="true">
+      <i>Calidum est excessu primo quodammodo completo: Ut videlicet &amp; secundum attingat.</i>
+    </l>
+    <l n="7" para="true">
+      <i>Habet etiam adstrictionis paululum. Adhac, substantia tenui: ac proinde emolliens, moderatè digerens, &amp; concoquens.</i>
+    </l>
+  </main_text>
+  <notes>
+    &lt;note side="left" at="Nascitur in"&gt;Gal. li.7. simp. medica.&lt;/note&gt;
+    The printed text in the right column is set in italic and partly illegible in the scan at the join with the illustration; the word "censetur" and "Qualitates" are read with reasonable confidence. The heading "Locus." is set in roman capitals and treated as a level-3 heading. The Greek synonyms are copied from the scan; the Greek words in the first line ("ἀνδὸν", "Λάδανον") are approximate and should be checked against a higher-resolution image. The left-margin note at the top of the text block is reproduced in the note element above.
+  </notes>
+</page>
