@@ -64,7 +64,7 @@ same clone (they would switch each other's branch); for more speed, another sess
 Check first with `--limit 1` (a line with rc=0 links=True). Report how many works were done, how many failed, and
 the minutes per 100,000 words.
 
-## Black and white (a fourth, separate job)
+## Black and white (a fourth, separate job; now also a task of the work orders below)
 
 `cloud/zw.py` makes the PDFs of `zw_works.tsv` (works whose transcription is complete, the biggest first) 1-bit black
 and white, with `PRDL/scripts/pdf_zw.py`, the same code as on the server (owner, 11-12). No model, no credit. Do not
@@ -81,3 +81,26 @@ server's upload address (https://calvintomoor.com/api/zw/), which checks it agai
 place. Nothing goes to git. A stopped run just starts again: the server knows what it has. `--workers` defaults to the
 cores but one (a big PDF takes a GB or two of memory each). Check first with `--limit 1` (a line ending in
 "verstuurd"). Report what the last line ("done: ...") says, and the lines with "fout".
+
+## Work orders (a fifth, general job; owner, 11-12)
+
+`werker.py` does the work orders of the server's desk (https://calvintomoor.com/api/werk/, the server's
+ops/cloud/WERK.md): editions, black-and-white PDFs, probes of OCR-only works and pages read again. Per order it fetches
+the server's own code of that moment (do not change anything in it), does the order in it, and sends the result back;
+the server checks every result before it goes into the site. Nothing goes to git. It needs `WERK_SECRET` (or the
+`ZW_SECRET` of the fourth job) in the environment, and `git` for the first install.
+
+```bash
+python3 werker.py --taken edities,zwartwit,proef_ocr,herlezen --parallel 2 --max 1     # first: one order
+python3 werker.py --taken edities,zwartwit,proef_ocr,herlezen --parallel 2 --blijf     # then keep going
+```
+
+- On its first order it installs the server's requirements itself (pip, once per version of the list).
+- `proef_ocr` and `herlezen` ask a model: `claude -p` with Haiku over the subscription, as `cloud/run.py` does; the
+  script does it, you do not read pages yourself. Never the API (`ANTHROPIC_API_KEY` is removed). At the usage limit
+  those orders fail and go to another worker: leave them out of `--taken` until the limit resets.
+- `--parallel`: an edition or a big PDF takes one or two GB; 2 is safe, more only with the memory for it.
+- Run it in the background and keep it going. Each order is one line ("verstuurd", "gemeld: ...", "fout: ...");
+  report the last line ("klaar: ...") and the lines with "fout". With `--blijf` it asks again every five minutes when
+  the desk has nothing; without it, it stops.
+- The fourth job (`cloud/zw.py`) is the task `zwartwit` here: use this one.
