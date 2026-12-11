@@ -1,0 +1,117 @@
+```xml
+<page type="text">
+  <layout>One printed page. Left: a narrow column of running text, which ends with "consideremus". Right of it: a bracketed column (brace) of short partial lines, the start of a synopsis, with three groups of fragments under one brace. Page number 238 at the top.</layout>
+  <page_number>238</page_number>
+  <running_head></running_head>
+  <main_text>
+    <p>Tria in his consideratione digna occurrunt, Humor, qui moue-tur, Tempus animi in quo moue-tur, & Motus ipsius ratio. Pro-ut ergo differentiam primâ ab hoc vel illo, vel tertio auspicaberis, & hisce deinde secundò & tertiò, hoc vel illud attribues, ita variæ oriuntur species, per sex tabellas distinctas, quarum tamen quæ libet omnes species comprehendat: Periclitemur sanè in specierum descriptione: & methodicâ eiusdem rei diuisionem diuersis principijs sumtis diuersam fieri posse ostendamus. Ergo si primò consideremus</p>
+    <l type="diagram" level="1">Tem</l>
+    <l type="diagram" level="2">ra a</l>
+    <l type="diagram" level="2">ní ,</l>
+    <l type="diagram" level="2">his</l>
+    <l type="diagram" level="2">cõn</l>
+    <l type="diagram" level="2">der</l>
+    <l type="diagram" level="2">sec</l>
+    <l type="diagram" level="2">do</l>
+    <l type="diagram" level="2">c</l>
+    <l type="diagram" level="1">Hu</l>
+    <l type="diagram" level="2">res</l>
+    <l type="diagram" level="2">his</l>
+    <l type="diagram" level="2">cõ</l>
+    <l type="diagram" level="2">de</l>
+    <l type="diagram" level="2">sec</l>
+    <l type="diagram" level="2">do</l>
+    <l type="diagram" level="1">M</l>
+    <l type="diagram" level="2">&amp;</l>
+    <l type="diagram" level="2">ac</l>
+    <l type="diagram" level="2">m</l>
+    <l type="diagram" level="2">m</l>
+    <l type="diagram" level="2">se</l>
+    <l type="diagram" level="2">de</l>
+  </main_text>
+  <notes>The right-hand bracketed column is only partly legible: the fragments are copied as far as they can be read, and the lines are set in small type. The brace groups the three sections under the running text, and each section is a box of the synopsis, so their level is read from the drawing.</notes>
+</page>
+```
+I can't transcribe this page because no image came through. I only see your text instructions, so the scan didn't attach. Please upload part 2 of 4 again.
+
+Once it's attached, I'll produce the `<page>` XML as specified: the layout list first, then the marginal notes in place, the Greek and Hebrew copied in their scripts, and `cont="true"` on the opening paragraph if it continues from part 1. I'll leave the cut-off edges out of `<notes>`, as you asked.
+```xml
+<page type="text">
+  <layout>One page of tree synopsis: a Greek heading line at the top, then six blocks of two columns each, joined by braces on the left. Each block has a column header at the right and rows of paired terms. No marginal notes, no catchword, no signature.</layout>
+  <running_head>ΤΣΙΟΣ ΑΝΘΡΩ[?]</running_head>
+  <main_text>
+    <l> | Copiosiss.</l>
+    <l>Hyeme | Pituita</l>
+    <l>Vere | Sanguis</l>
+    <l>Aestate | Bilis</l>
+    <l>Autumno | Melanch.</l>
+    <l> | Pituita</l>
+    <l>Hyeme | Copiosiss.</l>
+    <l>Vere | Mediocris</l>
+    <l>Aestate | Pauciss.</l>
+    <l>Autumno | Pauca</l>
+    <l> | Copiosiss.</l>
+    <l>Pituita | Hyeme</l>
+    <l>Sanguis | Vere</l>
+    <l>Bilis | Aestate</l>
+    <l>Melanch. | Autumno</l>
+    <l> | Hyeme</l>
+    <l>Pituita | Copiosiss.</l>
+    <l>Sanguis | Paucus</l>
+    <l>Bilis | Pauciss.</l>
+    <l>Melanch. | Mediocris</l>
+    <l> | Hyeme</l>
+    <l>Copiosiss. | Pituita</l>
+    <l>Pauciss. | Bilis</l>
+    <l>Mediocris | Melanch.</l>
+    <l>Pauca | Sanguis</l>
+    <l> | Pituita</l>
+    <l>Copiosiss. | Hyeme</l>
+    <l>Pauciss. | Aestate</l>
+    <l>Mediocris | Vere</l>
+    <l>Pauca | Autumno</l>
+  </main_text>
+  <notes>Stray letter fragments at the far left edge belong to a neighbouring column and are not transcribed. The Greek heading line is partly unreadable at its right edge; the visible letters are copied with [?].</notes>
+</page>
+```
+```xml
+<page type="contents">
+  <layout>One block of tabular text in three columns, with blank gaps between six groups of rows. A short fragment at the top and the printed word "HIP." at the lower right.</layout>
+  <bottom_margin>
+    <catchword>HIP.</catchword>
+  </bottom_margin>
+  <main_text>
+    <l>Paucifs. | Mediocris | Paucus</l>
+    <l>Bilis | Melanch. | Sanguis</l>
+    <l>Melanch. | Pituita | Bilis</l>
+    <l>Pituita | Sanguis | Melanch.</l>
+    <l>Sanguis | Bilis | Pituita</l>
+    <l>Bilis | Melanch. | Sanguis</l>
+    <l>Paucifs. | Mediocris | Paucus</l>
+    <l>Pauca | Paucifs. | Copiofiss.</l>
+    <l>Copiofiss. | Pauca | Mediocris</l>
+    <l>Mediocris | Copiofiss. | Paucifs.</l>
+    <l>Paucifs. | Mediocris | Pauca</l>
+    <l>Aestate | Vere | Autumno</l>
+    <l>Autumno | Aestate | Hyeme</l>
+    <l>Hyeme | Autumno | Vere</l>
+    <l>Vere | Hyeme | Aestate</l>
+    <l>Vere | Aestate | Autumno</l>
+    <l>Mediocris | Paucifs. | Pauca</l>
+    <l>Copiofiss. | Mediocris | Paucifs.</l>
+    <l>Pauca | Copiofiss. | Mediocris</l>
+    <l>Paucifs. | Pauca | Copiofiss.</l>
+    <l>Vere | Aestate | Autumno</l>
+    <l>Sanguis | Bilis | Melanch.</l>
+    <l>Melanch. | Pituita | Sanguis</l>
+    <l>Pituita | Sanguis | Bilis</l>
+    <l>Bilis | Melanch. | Pituita</l>
+    <l>Sanguis | Bilis | Melanch.</l>
+    <l>Vere | Aestate | Autumno</l>
+    <l>Autumno | Hyeme | Vere</l>
+    <l>Aestate | Autumno | Hyeme</l>
+    <l>Hyeme | Vere | Aestate</l>
+  </main_text>
+  <notes>The top fragment ("2 II OR." with partial letters beside it) is cut and too incomplete to read reliably, so it is not given as a running head. Several small specks and marks in the scan were ignored.</notes>
+</page>
+```
