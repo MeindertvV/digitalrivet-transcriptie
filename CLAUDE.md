@@ -63,3 +63,21 @@ Run it in the background and keep it going; it pushes each finished work to the 
 same clone (they would switch each other's branch); for more speed, another session with another `--shard`.
 Check first with `--limit 1` (a line with rc=0 links=True). Report how many works were done, how many failed, and
 the minutes per 100,000 words.
+
+## Black and white (a fourth, separate job)
+
+`cloud/zw.py` makes the PDFs of `zw_works.tsv` (works whose transcription is complete, the biggest first) 1-bit black
+and white, with `PRDL/scripts/pdf_zw.py`, the same code as on the server (owner, 11-12). No model, no credit. Do not
+change `pdf_zw.py`, `zw.py` or the list. It needs `pip install pymupdf numpy pillow` and two variables of the
+environment: `PDF_BASE` and `ZW_SECRET` (the key of the server's upload address). Without `ZW_SECRET` it stops.
+
+```bash
+pip install pymupdf numpy pillow
+python cloud/zw.py --shard 0 --of 3 --base "$PDF_BASE"
+```
+
+Per PDF it asks the server whether it is still to do, downloads it, converts and checks it, and sends it to the
+server's upload address (https://calvintomoor.com/api/zw/), which checks it again before it takes the original's
+place. Nothing goes to git. A stopped run just starts again: the server knows what it has. `--workers` defaults to the
+cores but one (a big PDF takes a GB or two of memory each). Check first with `--limit 1` (a line ending in
+"verstuurd"). Report what the last line ("done: ...") says, and the lines with "fout".
