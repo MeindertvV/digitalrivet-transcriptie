@@ -1,0 +1,44 @@
+{
+ "standard": "twee_kolommen",
+ "modules": [
+  "kanttekeningen",
+  "grieks_hebreeuws"
+ ],
+ "book_note": "Early modern English with Latin citations, plus Greek and Hebrew words in text and margins. Margins carry scripture and authority references and long commentary notes in smaller type. Psalm verses have Hebrew glosses. Verse numbers appear in the text, with letter keys to margin notes. Running heads give book and chapter or psalm names. Section headings read 'Sect.' with Roman numerals.",
+ "notes_after": true,
+ "languages": [
+  "en",
+  "la",
+  "el",
+  "he"
+ ],
+ "figures": false,
+ "pages": {
+  "21": "Title page with ornamental border and large display title, then two columns of text with marginal references.",
+  "154": "Two columns of commentary text with heavy small-type marginal notes on both sides.",
+  "181": "Two columns of commentary with long marginal notes and an alphabetic Psalm verse block.",
+  "247": "Psalm verse lines and commentary in two columns, with marginal notes and a Psalm title header.",
+  "304": "Two columns: Psalm verses in short lines on the left with Hebrew glosses, commentary sections beside them.",
+  "317": "Two columns of Psalm text and commentary, with marginal notes and Hebrew glosses.",
+  "377": "Two columns of commentary with marginal notes and a short Psalm title block at the bottom.",
+  "501": "Two columns of Acts text with marginal notes, including Greek phrases in the text and margins.",
+  "530": "Two columns of dense summary text with chapter markers and marginal headings.",
+  "624": "Two columns of Revelation commentary with long marginal notes and Latin citations."
+ },
+ "reason": "Nearly every page is running text in two columns with substantial margin notes, and the Greek and Hebrew appear only in a few places, so twee_kolommen fits most pages best.",
+ "work": "W06325_Roberts_Clavis_Bibliorum_1675",
+ "sample": [
+  21,
+  154,
+  181,
+  247,
+  304,
+  317,
+  377,
+  501,
+  530,
+  624
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
