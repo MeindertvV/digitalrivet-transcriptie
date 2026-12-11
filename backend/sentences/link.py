@@ -551,6 +551,7 @@ class Pairer:
         n, m = len(la), len(en)
         best = {(0, 0): (0.0, None)}
         band = max(6, (max(n, m) + 4) // 5)          # a pair lies near the diagonal: not every sentence with every one
+        band = max(band, -(-m // n) + 2, -(-n // m) + 2)   # but wide enough for one row to reach the next (2 to 96)
         for i in range(n + 1):
             mid = i * m / n
             for j in range(max(0, int(mid) - band), min(m, int(mid) + band) + 1):
@@ -572,6 +573,8 @@ class Pairer:
                     value = score + ((hit_l + hit_e) / 2 - 0.6 * length - penalty) * size
                     if (i2, j2) not in best or value > best[(i2, j2)][0]:
                         best[(i2, j2)] = (value, (i, j))
+        if (n, m) not in best:                       # the end not reached: all sentences as one pair, not a KeyError
+            return [(list(range(n)), list(range(m)))]
         beads, at = [], (n, m)
         while at != (0, 0):
             prev = best[at][1]
