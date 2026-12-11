@@ -1,0 +1,8700 @@
+{
+ "work": "W01039_Beze_Concordantiae_gracolatinae_Testamenti_Novi_1624",
+ "made": "2026-12-11T06:49:45",
+ "model": "claude-haiku-5-5",
+ "prompt": "655260ce46aa8978",
+ "candidates": 8591,
+ "cost_usd": 0.89934,
+ "dropped": [
+  "title 'Ψυχεύς.adiect. Frigidus.' is not in 'Ψ Ω / Ω Δ': to the scan",
+  "title 'Πλησμονή. Satietas.' moved from 'Iac.' to '¶ Πλήρης. adiect.'",
+  "title 'Πλεονέκτης. Avarus.' moved from '2.Pet.' to '¶Πλεονάζω. Augeor.'",
+  "title 'Πλεονεκτέω, ῶ.' moved from 'Ephes. (κτης' to '¶Πλέκω. Contexo.'",
+  "title 'Πλεονεξία.' moved from '1.Thess.' to '¶Πλεονάζω. Augeor.'",
+  "title 'Πικραίνω. Amaritudinem.' is not in 'Hebr.': to the scan",
+  "title 'Περιπατῶ. Ambulo. Incedo.' is not in '(locus autem scriptura) | | 6.66': to the scan",
+  "title 'Περικείμαι.' is not in 'Hebr.': to the scan",
+  "title 'Περικοπῆς. adiect. Compos.' is not in '1.Thess. Compos.': to the scan",
+  "title 'Πενθερά.' moved from 'Ioan.' to '¶ΠΕΡΓΑΜΟΣ.'",
+  "title 'Παρῶμ.' moved from 'Apoc.' to '¶ΠΑΡΜΕΝΑΣ. | |'",
+  "title 'Παραχειμασία. Hyberna.' is not in 'Tit. Hyberna.': to the scan",
+  "title 'Παραχρῆμα. Illico.' is not in 'Act.': to the scan",
+  "title 'Παρανομέω,' is not in '2.Pet.': to the scan",
+  "title 'Παραπικασμός. Exacerbatio.' is not in 'Hebr.': to the scan",
+  "title 'Παραφρονῶ.' is not in 'Matth.': to the scan",
+  "title 'Παραθήκη.' is not in 'Act.': to the scan",
+  "title 'Παραινέω, ῶ.' is not in '2.Tim.': to the scan",
+  "title 'Παραζηλῶ. Ad aemulationem.' is not in 'Luc.': to the scan",
+  "title 'Παραθαλάσσιος. adiect.' is not in 'I.Cor.': to the scan",
+  "title 'Παραβουλεύομαι. Per peram.' moved from 'Act.' to '¶Παραβολή.Parabola. Collatio.'",
+  "title 'Παντοκράτωρ. Omnipotens.' is not in 'Hebr.': to the scan",
+  "title 'Παμπολλος.' moved from 'Tit.' to '¶Παλαιός. adiect.'",
+  "title 'Παμπληθεί. Vniuersa turba.' moved from 'Marc.' to '¶ Παλιγγενεσία. Regeneratio.'",
+  "title 'Πανήγυεις.' moved from 'Luc.' to '¶ Παλιγγενεσία. Regeneratio.'",
+  "title 'Πανοικί. Cum.' moved from 'Hebr.' to '¶ Παίω. Percutio.'",
+  "title 'Παλαιόω,' moved from 'Rom.' to '¶ Παλιγγενεσία. Regeneratio.'",
+  "title 'Παιδαγωγός. Paedagogus.' is not in 'Hebr.': to the scan",
+  "title 'Παγὶς. Laqueus.' moved from 'Π Α / Π Ā' to '¶ Πάλαι. Olim. Iamdudum.'",
+  "title 'Ὀσίως. Sancte.' moved from 'Apoc.' to '¶Ὁσάκις. Quo-ties.'",
+  "title 'Ὅσος. adiect. Qui.' moved from 'Philipp.' to '¶Ὅστις. Qui.'",
+  "title 'Οἴδα.' moved from '1. Pet.' to '¶Ὀπώρα. Fructus. Apoc.'",
+  "title 'Ὁμοίωσις. Similitudo.' moved from 'O M / ΟΝ' to '¶ Ὁμοίως. Similiter.'",
+  "title 'Ὁμολογούμενος.' is not in '2.Ioan.': to the scan",
+  "title 'Ὁμόφρων. Concors.' moved from 'Act.' to '¶ΟΝΗΣΙΦΟΡΟΣ. ONESIPHORVS.'",
+  "title 'Ὅμως. Verūtamen.' moved from '1.Pet.' to '¶ Ὁμοίως. Similiter.'",
+  "title 'Ὄναρ.' moved from 'Galat.' to 'ΟΝ / ON'",
+  "title 'Ὄνειδος. Probrum.' moved from 'Ioan.' to '¶ΟΝΗΣΙΦΟΡΟΣ. ONESIPHORVS.'",
+  "title 'Ὀνειδίζω.' is not in 'Luc.': to the scan",
+  "title 'Ὁ, ἡ, τό. De hoc articulo vide.' is not in 'O,': to the scan",
+  "title 'Νότος. Auster.' moved from 'Tit.' to '¶Νουνεχῶς. Cordatè.'",
+  "title 'Μονογενής. Vnigenitus.' is not in '1.Tim.': to the scan",
+  "title 'Μῶρος.' moved from '2.Tim.' to '¶Μωρία. Stultitia.'",
+  "title 'Μολιώ, ομαι. Inquino. Polluo, or.' is not in 'Μ Ο / M O': to the scan",
+  "title 'Μύριοι. Decē mille.' is not in 'Apoc.': to the scan",
+  "title 'Μονογενής. Vnigenitus.' is not in '1.Tim.': to the scan",
+  "title 'Μηδεὶς. adiect.' is not in '2. Cor.': to the scan",
+  "title 'Μετρέω,' is not in 'Apoc.': to the scan",
+  "title 'Μετά.' moved from 'Act.' to 'M E / ΜΕ'",
+  "title 'Μαραίνομαι. Marcesco.' moved from 'M A | M A | M A 63' to '¶ΜΑΡΚΟΣ | MARCUS.'",
+  "title 'Μακροχρόνιος. Longæuus.' moved from 'MA / M A' to '¶Μαχροθυμία.Lenitas'",
+  "title 'Μαάθ. Maath.' moved from \"ΜΑΑ'Θ. ΜΑ-\" to \"¶ΜΑΓΔΑΛΑ'. MAGDALA. Matth.\"",
+  "title 'Λυπέω, ἐομαι.' is not in '1.Pet.': to the scan",
+  "title 'Λείπω. neutr. De-sum.' moved from 'Λ E / Λ Ε' to '¶Λιθάζω. vide post Λίθος.'",
+  "title 'Κύπτω. Incuruo me.' is not in 'K Y / K Y': to the scan",
+  "title 'Καταρτίζω. Inuti-' moved from 'Iac.' to '¶ Καταπέτασμα. Aulæum. Matt.'",
+  "title 'Εὐγενής. Nobilis. Generosior.' is not in 'ΕΥ / ΕΥ': to the scan",
+  "title 'Ἕνεκα. Causa. Propter.' is not in '¶Ἐνεργ, ἐνεχεν, ἐνεχεν.': to the scan",
+  "title 'Εἰς. In.' moved from '¶Eis. In. Matt.' to 'ΕΙ / E I'",
+  "title '¶Δῶμα. Domus.' is not in 'Δ Ω / E A': to the scan",
+  "title '¶Δυναστής. Dynastes.' moved from '1.Thess.' to '¶ Δύναμις. Potentia. Facultas. Vis. Virtus. Δυνάμεις. Virtutes. Potestates.'",
+  "title '¶Διαυγάζω.' moved from '1.Tim.' to '¶ Διδάσκαλος. Magister.'",
+  "title '¶Διαφέρω.' is not in 'Apoc.': to the scan",
+  "title '¶Δευτέρως.' moved from 'Apoc.' to '¶ΔΕΡΒΑΙΟΣ. DERBÆVS.'",
+  "title '¶Δέρω, ομαι.' moved from '1.Thess.' to '¶ΔΕΡΒΑΙΟΣ. DERBÆVS.'",
+  "title '¶Δεκατέσσαρες.' is not in 'Galat.': to the scan",
+  "title '¶Δεκάτη. Decima.' moved from 'Gal. (ἐπὶ[?]' to '¶ΔΕΚΑΠΟΛΙΣ. DECAPOLIS.'",
+  "title '¶Δαλματία. Dalmatia.' moved from 'Δ A / Δ A / Δ Ë' to '¶ΔΑΛΜΑΝΟΥΘΑ. DALMANVTHA.'",
+  "title '¶Δάκνω. Mordeo.' is not in 'Iac.': to the scan",
+  "title '¶Γραμματεύς. Scriba.' is not in '2. Tim.': to the scan",
+  "title '¶Βυθός.' moved from 'Luc.' to 'Apoc. (Βύσσον'",
+  "title '¶Βύσσος.' moved from '1. Tim.' to 'Apoc. (Βύσσον'",
+  "title '¶Βεβηλόω, ῶ.' moved from 'Hebr.' to '¶Βίβλος. Liber.'",
+  "title '¶Αὐλητής. Tibicen.' moved from '1.Cor.' to '¶ αὔξησις. Incrementum. Augmentum.'",
+  "title '¶Ἀσχημοσύνη. Fœda actio. Pudenda.' is not in 'Luc.': to the scan",
+  "title '¶Ἀσχήμων.' is not in 'Act.': to the scan",
+  "title '¶Ἁρπεικίω, ῶ. Aro.' moved from 'Α Ρ Π / A P P / A P Σ' to '¶ ἈΡΜΑΓΕΔΔΏΝ. ARMAGEDDON.'",
+  "title '¶Ἄρκτος. Ursus.' moved from '1.Pet.' to '¶Ἀρνίον. Agnus. Ioann.'",
+  "title '¶Ἁρμόζω.' moved from 'Hebr.' to '¶ ἈΡΜΑΓΕΔΔΏΝ. ARMAGEDDON.'",
+  "title '¶Ἀργυρεῖς.' moved from '1.Pet.' to '¶ ἈΡΜΑΓΕΔΔΏΝ. ARMAGEDDON.'",
+  "title '¶Ἀποβαίνω. Descendo. Cedo.' is not in 'A Π / Α Π': to the scan",
+  "title '¶Ἀποδέχομαι. Excipio.' is not in 'Hebr.': to the scan",
+  "title '¶Ἀποδίδωμι.' is not in 'Marc.': to the scan",
+  "title '¶Ἀπιστία.' is not in 'I. Pet.': to the scan",
+  "title '¶Ἀξιόω.' moved from '3. Ioan.' to 'Α Ξ / Α Ο / Α Π'",
+  "title '¶Ἀνθρωποκτόνος. adiect. Homicida.' is not in 'Coloss.': to the scan",
+  "title '¶Ἄνθραξ. Carbo.' is not in 'Luc.': to the scan",
+  "title '¶Ἀνὴρ. Vir. Homo.' is not in '2.Tim.': to the scan",
+  "title '¶Ἀνάχυσις.' moved from 'Luc.' to '¶ ΑΝΔΡΟΝΙΚΟΣ.'",
+  "title '¶Ἀνασταυρόω, ῶ.' moved from 'Galat.' to '¶ Ἀναπαύομαι.'",
+  "title '¶Ἀναστρέφω.' moved from 'Marc.' to '¶ Ἀνατέλλω. Exorior.'",
+  "title '¶Ἀναστροφή.' moved from '2.Pet.' to '¶ Ἀνατολὴ. Oriens.'",
+  "title '¶Ἀνάμνησις.' moved from 'Hebr.' to '¶ Ἀναπαύομαι.'",
+  "title '¶Ἀναρρήπτως.' moved from 'Act.' to '¶ Ἀνατέλλω. Exorior.'",
+  "title '¶Ἀνακαλυπτόμενος. Reiectus.' is not in 'AN | AN | AN 67': to the scan",
+  "title '¶Ἀναίρεσις.' moved from 'Hebr.' to '¶ ΑΝΑΝΙΑΣ.'",
+  "title '¶Ἀμπελουργός.' moved from 'Apoc.' to '¶ Ἀμπελών. Vinea.'",
+  "title '¶Ἀλληλουϊά. Alleluia.' is not in 'Hebr.': to the scan",
+  "title '¶Ἀλλά.' moved from 'Act.' to 'ΑΛΛ'",
+  "title '¶Ἀκροθίνια. Spolia.' moved from '1.Pet.' to '¶ Ἀκροατήριον. Auditorium.'",
+  "title '¶Ἀκολουθέω, ῶ. Sequor.' is not in 'ΑΚ / ΑΚ / ΑΚ': to the scan",
+  "title 'Ἀκάθαρτος. adiect.' moved from 'I.Thess.' to 'Ἀκαθαρσία. Impuritas.'",
+  "title 'Αἱρετίζω. Eligo.' moved from 'A I' to 'Αἴτημα. Petitio.'",
+  "title 'Ἀθέτησις. Abrogatio.' moved from 'Iudæ. (σέω' to 'Ἀθέμιτος. adiect. Nefarius. & Ἀθέμιτον. subst. Nefas.'",
+  "title 'Ἀγραυλέω, ῶ.' moved from 'Marc.' to 'Ἀγρεάζω Emo.'",
+  "order: {'ids': [2184], 'level': 1, 'title': 'Πλήθω, ομαι. Impleo, or.'}",
+  "order: {'ids': [2227.5], 'level': 1, 'title': 'Πλεονεκτέω, ῶ.'}",
+  "order: {'ids': [2233.5], 'level': 1, 'title': 'Πλεονεξία.'}",
+  "order: {'ids': [2443.5], 'level': 1, 'title': 'Πενθερά.'}",
+  "order: {'ids': [2595.5], 'level': 1, 'title': 'Παρῶμ.'}",
+  "order: {'ids': [2771], 'level': 1, 'title': 'Παμπολλος.'}",
+  "order: {'ids': [2738.5], 'level': 1, 'title': 'Πανήγυεις.'}",
+  "order: {'ids': [2756], 'level': 1, 'title': 'Παίζω. Ludo.'}",
+  "order: {'ids': [2738.5], 'level': 1, 'title': 'Παλαιόω,'}",
+  "order: {'ids': [2764.5], 'level': 1, 'title': 'Παγὶς. Laqueus.'}",
+  "order: {'ids': [2985.5], 'level': 1, 'title': 'Ὀσίως. Sancte.'}",
+  "order: {'ids': [3030], 'level': 1, 'title': 'Ὅσος. adiect. Qui.'}",
+  "order: {'ids': [3065.5], 'level': 1, 'title': 'Οἴδα.'}",
+  "order: {'ids': [3099.5], 'level': 1, 'title': 'Ὁμόφρων. Concors.'}",
+  "order: {'ids': [3096], 'level': 1, 'title': 'Ὄναρ.'}",
+  "order: {'ids': [3099.5], 'level': 1, 'title': 'Ὄνειδος. Probrum.'}",
+  "order: {'ids': [3123.5], 'level': 1, 'title': 'Ὁμοίως. Similiter.'}",
+  "order: {'ids': [3333], 'level': 1, 'title': 'Νοῦς. Mens.'}",
+  "order: {'ids': [3542.5], 'level': 1, 'title': 'Μῶρος.'}",
+  "order: {'ids': [4113], 'level': 1, 'title': 'Μάρθα. Martha.'}",
+  "order: {'ids': [4166], 'level': 1, 'title': 'Μακροχρόνιος. Longæuus.'}",
+  "order: {'ids': [4283.5], 'level': 1, 'title': 'Λείπω. neutr. De-sum.'}",
+  "order: {'ids': [4763.5], 'level': 1, 'title': 'Καταρτίζω. Inuti-'}",
+  "order: {'ids': [6828], 'level': 1, 'title': '¶Δέρβη. Derbe.'}",
+  "order: {'ids': [6829.5], 'level': 1, 'title': '¶Δερβαῖος. Derbæus.'}",
+  "order: {'ids': [6878], 'level': 1, 'title': '¶Δαμασκηνός.'}",
+  "order: {'ids': [7165.5], 'level': 1, 'title': '¶Βεβηλόω, ῶ.'}",
+  "order: {'ids': [7481.5], 'level': 1, 'title': '¶Ἁρμαγεδδών. Armageddon.'}",
+  "order: {'ids': [7481.5], 'level': 1, 'title': '¶Ἁρμόζω.'}",
+  "order: {'ids': [7481.5], 'level': 1, 'title': '¶Ἀργυρεῖς.'}",
+  "order: {'ids': [7830.5], 'level': 1, 'title': '¶Ἀνάχυσις.'}",
+  "order: {'ids': [7872.5], 'level': 1, 'title': '¶Ἀναπαύομαι. Compono.'}",
+  "order: {'ids': [7874.5], 'level': 1, 'title': '¶Ἀνατέλλω. Exorior. Facio exoriri.'}",
+  "order: {'ids': [7872.5], 'level': 1, 'title': '¶Ἀνάμνησις.'}",
+  "order: {'ids': [7874.5], 'level': 1, 'title': '¶Ἀναρρήπτως.'}",
+  "order: {'ids': [8198.5], 'level': 1, 'title': '¶Ἀκροθίνια. Spolia.'}",
+  "order: {'ids': [8294.5], 'level': 1, 'title': 'Αἱρετίζω. Eligo.'}",
+  "order: {'ids': [8334.5], 'level': 1, 'title': 'Ἀθέτησις. Abrogatio.'}",
+  "'Ψυχεύς.adiect. Frigidus.' found on scan 12",
+  "'Πικραίνω. Amaritudinem.' found on scan 232",
+  "'Περιπατῶ. Ambulo. Incedo.' found on scan 240",
+  "'Περικείμαι.' found on scan 241",
+  "'Περικοπῆς. adiect. Compos.' found on scan 241",
+  "'Παραχειμασία. Hyberna.' found on scan 263",
+  "'Παραχρῆμα. Illico.' found on scan 263",
+  "'Παρανομέω,' found on scan 264",
+  "'Παραπικασμός. Exacerbatio.' found on scan 264",
+  "'Παραφρονῶ.' found on scan 268",
+  "'Παραθήκη.' found on scan 268",
+  "'Παραινέω, ῶ.' found on scan 268"
+ ],
+ "toc": [
+  {
+   "scan": 5,
+   "line": 40,
+   "lines": [
+    [
+     5,
+     40
+    ]
+   ],
+   "level": 1,
+   "title": "ΩΣΗΕ'. OSEAS."
+  },
+  {
+   "scan": 5,
+   "line": 87,
+   "lines": [
+    [
+     5,
+     87
+    ]
+   ],
+   "level": 1,
+   "title": "Ὠφέλιμος.adiect. Vtilis."
+  },
+  {
+   "scan": 12,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Ψυχεύς adiect. Frigidus."
+  },
+  {
+   "scan": 16,
+   "line": 1,
+   "lines": [
+    [
+     16,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Χωρίον. Locus."
+  },
+  {
+   "scan": 16,
+   "line": 17,
+   "lines": [
+    [
+     16,
+     17
+    ],
+    [
+     16,
+     18
+    ]
+   ],
+   "level": 1,
+   "title": "Χωρίζω. Seiungo."
+  },
+  {
+   "scan": 16,
+   "line": 120,
+   "lines": [
+    [
+     16,
+     120
+    ]
+   ],
+   "level": 1,
+   "title": "ΧΩΡΟΣ. Chorus."
+  },
+  {
+   "scan": 16,
+   "line": 138,
+   "lines": [
+    [
+     16,
+     138
+    ]
+   ],
+   "level": 1,
+   "title": "Ψάλμος. Psalmus."
+  },
+  {
+   "scan": 17,
+   "line": 50,
+   "lines": [
+    [
+     17,
+     50
+    ]
+   ],
+   "level": 1,
+   "title": "Χώρα. Regio. Ager."
+  },
+  {
+   "scan": 17,
+   "line": 89,
+   "lines": [
+    [
+     17,
+     89
+    ],
+    [
+     17,
+     90
+    ]
+   ],
+   "level": 1,
+   "title": "ΧΩΡΑΖΙΝ. Chorazin."
+  },
+  {
+   "scan": 17,
+   "line": 118,
+   "lines": [
+    [
+     17,
+     118
+    ]
+   ],
+   "level": 1,
+   "title": "Χωλίον."
+  },
+  {
+   "scan": 18,
+   "line": 80,
+   "lines": [
+    [
+     18,
+     80
+    ]
+   ],
+   "level": 1,
+   "title": "Χρυσίον. Aurum."
+  },
+  {
+   "scan": 18,
+   "line": 111,
+   "lines": [
+    [
+     18,
+     111
+    ]
+   ],
+   "level": 1,
+   "title": "Χρονοτριβέω."
+  },
+  {
+   "scan": 18,
+   "line": 116,
+   "lines": [
+    [
+     18,
+     116
+    ]
+   ],
+   "level": 1,
+   "title": "Χρυσεῖ, adiect. Aureus."
+  },
+  {
+   "scan": 43,
+   "line": 71,
+   "lines": [
+    [
+     43,
+     71
+    ],
+    [
+     43,
+     72
+    ]
+   ],
+   "level": 1,
+   "title": "ΦΙΛΙΠΠΗΣΙΟΙ. PHILIPPENSES."
+  },
+  {
+   "scan": 43,
+   "line": 75,
+   "lines": [
+    [
+     43,
+     75
+    ],
+    [
+     43,
+     76
+    ]
+   ],
+   "level": 1,
+   "title": "ΦΙΛΙΠΠΟΙ. PHILIPPI."
+  },
+  {
+   "scan": 43,
+   "line": 84,
+   "lines": [
+    [
+     43,
+     84
+    ],
+    [
+     43,
+     85
+    ]
+   ],
+   "level": 1,
+   "title": "ΦΙΛΙΠΠΟΣ. PHILIPPVS."
+  },
+  {
+   "scan": 217,
+   "line": 1,
+   "lines": [
+    [
+     217,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Πλήρωμα. Supplementum. Plenitudo. Completio."
+  },
+  {
+   "scan": 219,
+   "line": 110,
+   "lines": [
+    [
+     219,
+     110
+    ]
+   ],
+   "level": 1,
+   "title": "Πλησμονή. Satietas."
+  },
+  {
+   "scan": 219,
+   "line": 110,
+   "lines": [
+    [
+     219,
+     110
+    ]
+   ],
+   "level": 1,
+   "title": "Πλήρης. adiect. Plenus."
+  },
+  {
+   "scan": 221,
+   "line": 73,
+   "lines": [
+    [
+     221,
+     73
+    ]
+   ],
+   "level": 1,
+   "title": "Πλέκω. Contexo."
+  },
+  {
+   "scan": 221,
+   "line": 81,
+   "lines": [
+    [
+     221,
+     81
+    ]
+   ],
+   "level": 1,
+   "title": "Πλέγματα. Cincinni."
+  },
+  {
+   "scan": 221,
+   "line": 84,
+   "lines": [
+    [
+     221,
+     84
+    ]
+   ],
+   "level": 1,
+   "title": "Πλεονάζω. Augeor. Exubero."
+  },
+  {
+   "scan": 221,
+   "line": 84,
+   "lines": [
+    [
+     221,
+     84
+    ]
+   ],
+   "level": 1,
+   "title": "Πλεονέκτης. Avarus."
+  },
+  {
+   "scan": 230,
+   "line": 153,
+   "lines": [
+    [
+     230,
+     153
+    ]
+   ],
+   "level": 1,
+   "title": "Πισιδία. Pisidia."
+  },
+  {
+   "scan": 230,
+   "line": 157,
+   "lines": [
+    [
+     230,
+     157
+    ]
+   ],
+   "level": 1,
+   "title": "Πίστις. Fides."
+  },
+  {
+   "scan": 232,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Πικραίνω. Amaritudinem affero."
+  },
+  {
+   "scan": 232,
+   "line": 22,
+   "lines": [
+    [
+     232,
+     22
+    ]
+   ],
+   "level": 1,
+   "title": "Πιλάτος. Pilatus."
+  },
+  {
+   "scan": 233,
+   "line": 141,
+   "lines": [
+    [
+     233,
+     141
+    ],
+    [
+     233,
+     144
+    ]
+   ],
+   "level": 1,
+   "title": "Πικρός. Amarus."
+  },
+  {
+   "scan": 235,
+   "line": 32,
+   "lines": [
+    [
+     235,
+     32
+    ],
+    [
+     235,
+     33
+    ]
+   ],
+   "level": 1,
+   "title": "Πέτρος. Petrus."
+  },
+  {
+   "scan": 236,
+   "line": 92,
+   "lines": [
+    [
+     236,
+     92
+    ]
+   ],
+   "level": 1,
+   "title": "Περσίς. Persis. Rom."
+  },
+  {
+   "scan": 237,
+   "line": 60,
+   "lines": [
+    [
+     237,
+     60
+    ]
+   ],
+   "level": 1,
+   "title": "Περιτομή. Circumcisio."
+  },
+  {
+   "scan": 240,
+   "line": 22,
+   "lines": [
+    [
+     240,
+     22
+    ]
+   ],
+   "level": 1,
+   "title": "Περιπατῶ. Ambulo. Incedo."
+  },
+  {
+   "scan": 241,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Περικείμαι. Circumcingo."
+  },
+  {
+   "scan": 241,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Περικοπῆς. adiect. Compos."
+  },
+  {
+   "scan": 242,
+   "line": 111,
+   "lines": [
+    [
+     242,
+     111
+    ]
+   ],
+   "level": 1,
+   "title": "Circumspicio."
+  },
+  {
+   "scan": 243,
+   "line": 50,
+   "lines": [
+    [
+     243,
+     50
+    ],
+    [
+     243,
+     51
+    ]
+   ],
+   "level": 1,
+   "title": "Πέργαμος. Pergamus."
+  },
+  {
+   "scan": 243,
+   "line": 57,
+   "lines": [
+    [
+     243,
+     57
+    ]
+   ],
+   "level": 1,
+   "title": "Πέργη. Perge."
+  },
+  {
+   "scan": 243,
+   "line": 65,
+   "lines": [
+    [
+     243,
+     65
+    ]
+   ],
+   "level": 1,
+   "title": "Περί. De."
+  },
+  {
+   "scan": 247,
+   "line": 69,
+   "lines": [
+    [
+     247,
+     69
+    ]
+   ],
+   "level": 1,
+   "title": "Πεῖρα. Experimentum. Periculum."
+  },
+  {
+   "scan": 248,
+   "line": 23,
+   "lines": [
+    [
+     248,
+     23
+    ]
+   ],
+   "level": 1,
+   "title": "Πάφος. Paphus."
+  },
+  {
+   "scan": 255,
+   "line": 1,
+   "lines": [
+    [
+     255,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Πατήρ. Pater."
+  },
+  {
+   "scan": 256,
+   "line": 27,
+   "lines": [
+    [
+     256,
+     27
+    ]
+   ],
+   "level": 1,
+   "title": "Πάσχω. Patior."
+  },
+  {
+   "scan": 256,
+   "line": 152,
+   "lines": [
+    [
+     256,
+     152
+    ]
+   ],
+   "level": 1,
+   "title": "Πάταρα. Patara."
+  },
+  {
+   "scan": 256,
+   "line": 152,
+   "lines": [
+    [
+     256,
+     152
+    ]
+   ],
+   "level": 1,
+   "title": "Πατέω, ῶ."
+  },
+  {
+   "scan": 257,
+   "line": 106,
+   "lines": [
+    [
+     257,
+     106
+    ]
+   ],
+   "level": 1,
+   "title": "Πάσχα. Pascha."
+  },
+  {
+   "scan": 260,
+   "line": 0,
+   "lines": [
+    [
+     260,
+     0
+    ],
+    [
+     260,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Παρμενᾶς. Parmenas."
+  },
+  {
+   "scan": 261,
+   "line": 113,
+   "lines": [
+    [
+     261,
+     113
+    ]
+   ],
+   "level": 1,
+   "title": "Πάρθος. Parthus."
+  },
+  {
+   "scan": 263,
+   "line": 85,
+   "lines": [
+    [
+     263,
+     85
+    ]
+   ],
+   "level": 1,
+   "title": "Hyberno."
+  },
+  {
+   "scan": 263,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Παραχειμασία. Hyberna."
+  },
+  {
+   "scan": 263,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Παραχρῆμα. Illico."
+  },
+  {
+   "scan": 264,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Παρανομέω. Solatium. Philipp."
+  },
+  {
+   "scan": 264,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Παραπικασμός. Exacerbatio."
+  },
+  {
+   "scan": 268,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "¶Παραφρονῶ. Admoneo. Adhortor."
+  },
+  {
+   "scan": 268,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Παραθήκη. Depositum. 2.Tim."
+  },
+  {
+   "scan": 268,
+   "line": 9,
+   "lines": [
+    [
+     268,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Παραινέω, ῶ. Admoneo. Adhortor."
+  },
+  {
+   "scan": 272,
+   "line": 1,
+   "lines": [
+    [
+     272,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Παραβολή. Parabola. Collatio."
+  },
+  {
+   "scan": 272,
+   "line": 1,
+   "lines": [
+    [
+     272,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Παραβουλεύομαι. Per peram."
+  },
+  {
+   "scan": 275,
+   "line": 48,
+   "lines": [
+    [
+     275,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "Παλιγγενεσία. Regeneratio."
+  },
+  {
+   "scan": 275,
+   "line": 48,
+   "lines": [
+    [
+     275,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "Παμπληθεί. Vniuersa turba."
+  },
+  {
+   "scan": 275,
+   "line": 60,
+   "lines": [
+    [
+     275,
+     60
+    ]
+   ],
+   "level": 1,
+   "title": "Παμφυλία. Pamphylia."
+  },
+  {
+   "scan": 277,
+   "line": 18,
+   "lines": [
+    [
+     277,
+     18
+    ]
+   ],
+   "level": 1,
+   "title": "Πανοικί. Cum."
+  },
+  {
+   "scan": 277,
+   "line": 18,
+   "lines": [
+    [
+     277,
+     18
+    ]
+   ],
+   "level": 1,
+   "title": "Παίω. Percutio."
+  },
+  {
+   "scan": 277,
+   "line": 32,
+   "lines": [
+    [
+     277,
+     32
+    ]
+   ],
+   "level": 1,
+   "title": "Πάλαι. Olim. Iamdudum."
+  },
+  {
+   "scan": 277,
+   "line": 48,
+   "lines": [
+    [
+     277,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "Παλαιός. adiect. Vetus."
+  },
+  {
+   "scan": 277,
+   "line": 84,
+   "lines": [
+    [
+     277,
+     84
+    ]
+   ],
+   "level": 1,
+   "title": "Παλαιότης. Vetustas."
+  },
+  {
+   "scan": 278,
+   "line": 33,
+   "lines": [
+    [
+     278,
+     33
+    ]
+   ],
+   "level": 1,
+   "title": "Puer."
+  },
+  {
+   "scan": 284,
+   "line": 80,
+   "lines": [
+    [
+     284,
+     80
+    ]
+   ],
+   "level": 1,
+   "title": "Ὀφειλέτης. Debitor."
+  },
+  {
+   "scan": 284,
+   "line": 94,
+   "lines": [
+    [
+     284,
+     94
+    ]
+   ],
+   "level": 1,
+   "title": "Ὀφείλημα. Debitum."
+  },
+  {
+   "scan": 284,
+   "line": 99,
+   "lines": [
+    [
+     284,
+     99
+    ]
+   ],
+   "level": 1,
+   "title": "Ὄφελον. Vtinam."
+  },
+  {
+   "scan": 284,
+   "line": 108,
+   "lines": [
+    [
+     284,
+     108
+    ]
+   ],
+   "level": 1,
+   "title": "Ὄφελος. Vtilitas."
+  },
+  {
+   "scan": 285,
+   "line": 57,
+   "lines": [
+    [
+     285,
+     57
+    ]
+   ],
+   "level": 1,
+   "title": "Οὐχὶ. Nonne."
+  },
+  {
+   "scan": 297,
+   "line": 96,
+   "lines": [
+    [
+     297,
+     96
+    ]
+   ],
+   "level": 1,
+   "title": "Hic, hæc, hoc."
+  },
+  {
+   "scan": 298,
+   "line": 68,
+   "lines": [
+    [
+     298,
+     68
+    ]
+   ],
+   "level": 1,
+   "title": "Οὐρίας. Urias."
+  },
+  {
+   "scan": 298,
+   "line": 71,
+   "lines": [
+    [
+     298,
+     71
+    ]
+   ],
+   "level": 1,
+   "title": "Οὐρβανός. Vrbanus."
+  },
+  {
+   "scan": 298,
+   "line": 74,
+   "lines": [
+    [
+     298,
+     74
+    ]
+   ],
+   "level": 1,
+   "title": "Οὖς. Auris."
+  },
+  {
+   "scan": 301,
+   "line": 10,
+   "lines": [
+    [
+     301,
+     10
+    ]
+   ],
+   "level": 1,
+   "title": "Οὔπω. Nondum."
+  },
+  {
+   "scan": 301,
+   "line": 44,
+   "lines": [
+    [
+     301,
+     44
+    ]
+   ],
+   "level": 1,
+   "title": "Οὐρά. Cauda."
+  },
+  {
+   "scan": 301,
+   "line": 53,
+   "lines": [
+    [
+     301,
+     53
+    ]
+   ],
+   "level": 1,
+   "title": "Οὐρανός. Cælum."
+  },
+  {
+   "scan": 309,
+   "line": 28,
+   "lines": [
+    [
+     309,
+     28
+    ]
+   ],
+   "level": 1,
+   "title": "Ὅπ. Quod."
+  },
+  {
+   "scan": 309,
+   "line": 47,
+   "lines": [
+    [
+     309,
+     47
+    ]
+   ],
+   "level": 1,
+   "title": "Ὅτου. Quousque."
+  },
+  {
+   "scan": 309,
+   "line": 56,
+   "lines": [
+    [
+     309,
+     56
+    ]
+   ],
+   "level": 1,
+   "title": "Οὐ. Vbi."
+  },
+  {
+   "scan": 309,
+   "line": 95,
+   "lines": [
+    [
+     309,
+     95
+    ]
+   ],
+   "level": 1,
+   "title": "Οὐ. Non."
+  },
+  {
+   "scan": 310,
+   "line": 11,
+   "lines": [
+    [
+     310,
+     11
+    ]
+   ],
+   "level": 1,
+   "title": "Ὅτε. Quum."
+  },
+  {
+   "scan": 312,
+   "line": 41,
+   "lines": [
+    [
+     312,
+     41
+    ]
+   ],
+   "level": 1,
+   "title": "Ὁσάκις. Quoties."
+  },
+  {
+   "scan": 312,
+   "line": 91,
+   "lines": [
+    [
+     312,
+     91
+    ]
+   ],
+   "level": 1,
+   "title": "Ὅταν. Quum."
+  },
+  {
+   "scan": 315,
+   "line": 52,
+   "lines": [
+    [
+     315,
+     52
+    ]
+   ],
+   "level": 1,
+   "title": "Ὀρύσσω. Fodio."
+  },
+  {
+   "scan": 315,
+   "line": 59,
+   "lines": [
+    [
+     315,
+     59
+    ]
+   ],
+   "level": 1,
+   "title": "Ὀρφανός. Orbus."
+  },
+  {
+   "scan": 315,
+   "line": 64,
+   "lines": [
+    [
+     315,
+     64
+    ]
+   ],
+   "level": 1,
+   "title": "Ὀρχέομαι. Salto."
+  },
+  {
+   "scan": 315,
+   "line": 72,
+   "lines": [
+    [
+     315,
+     72
+    ]
+   ],
+   "level": 1,
+   "title": "Ὅστις. Qui."
+  },
+  {
+   "scan": 316,
+   "line": 90,
+   "lines": [
+    [
+     316,
+     90
+    ]
+   ],
+   "level": 1,
+   "title": "Ὀρεσία. Terminus positus."
+  },
+  {
+   "scan": 316,
+   "line": 94,
+   "lines": [
+    [
+     316,
+     94
+    ]
+   ],
+   "level": 1,
+   "title": "Ὄρος. Mons."
+  },
+  {
+   "scan": 317,
+   "line": 33,
+   "lines": [
+    [
+     317,
+     33
+    ]
+   ],
+   "level": 1,
+   "title": "Ὀργίζομαι. Irascor."
+  },
+  {
+   "scan": 318,
+   "line": 71,
+   "lines": [
+    [
+     318,
+     71
+    ]
+   ],
+   "level": 1,
+   "title": "Ὅραμα. Visio."
+  },
+  {
+   "scan": 323,
+   "line": 43,
+   "lines": [
+    [
+     323,
+     43
+    ]
+   ],
+   "level": 1,
+   "title": "Ὀπώρα. Fructus."
+  },
+  {
+   "scan": 323,
+   "line": 45,
+   "lines": [
+    [
+     323,
+     45
+    ]
+   ],
+   "level": 1,
+   "title": "Ὄπως. Vt."
+  },
+  {
+   "scan": 328,
+   "line": 24,
+   "lines": [
+    [
+     328,
+     24
+    ]
+   ],
+   "level": 1,
+   "title": "Ὀνησίφορος. Onesiphorus."
+  },
+  {
+   "scan": 330,
+   "line": 21,
+   "lines": [
+    [
+     330,
+     21
+    ]
+   ],
+   "level": 1,
+   "title": "Ὁμοίωσις. Similitudo."
+  },
+  {
+   "scan": 330,
+   "line": 21,
+   "lines": [
+    [
+     330,
+     21
+    ]
+   ],
+   "level": 1,
+   "title": "Ὅμως. Verūtamen."
+  },
+  {
+   "scan": 330,
+   "line": 100,
+   "lines": [
+    [
+     330,
+     100
+    ]
+   ],
+   "level": 1,
+   "title": "Ὁμοίωμα. Similitudo."
+  },
+  {
+   "scan": 336,
+   "line": 13,
+   "lines": [
+    [
+     336,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Οἰκοδεσπότεῖν. Domum administrare."
+  },
+  {
+   "scan": 336,
+   "line": 16,
+   "lines": [
+    [
+     336,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "Οἰκοδομή. Ædificium. Ædificatio."
+  },
+  {
+   "scan": 336,
+   "line": 138,
+   "lines": [
+    [
+     336,
+     138
+    ]
+   ],
+   "level": 1,
+   "title": "Οἰκονόμος. Dispensator."
+  },
+  {
+   "scan": 338,
+   "line": 59,
+   "lines": [
+    [
+     338,
+     59
+    ]
+   ],
+   "level": 1,
+   "title": "Οἰκία. Domus."
+  },
+  {
+   "scan": 340,
+   "line": 127,
+   "lines": [
+    [
+     340,
+     127
+    ]
+   ],
+   "level": 1,
+   "title": "Ὀζίας. Ozias."
+  },
+  {
+   "scan": 343,
+   "line": 92,
+   "lines": [
+    [
+     343,
+     92
+    ]
+   ],
+   "level": 1,
+   "title": "Ξένος, adiect. & subst. Hospes. Peregrinus."
+  },
+  {
+   "scan": 344,
+   "line": 95,
+   "lines": [
+    [
+     344,
+     95
+    ]
+   ],
+   "level": 1,
+   "title": "Νύξ. Nox."
+  },
+  {
+   "scan": 346,
+   "line": 105,
+   "lines": [
+    [
+     346,
+     105
+    ]
+   ],
+   "level": 1,
+   "title": "Νότος. Auster."
+  },
+  {
+   "scan": 346,
+   "line": 105,
+   "lines": [
+    [
+     346,
+     105
+    ]
+   ],
+   "level": 1,
+   "title": "Νουνεχῶς. Cordatè."
+  },
+  {
+   "scan": 346,
+   "line": 108,
+   "lines": [
+    [
+     346,
+     108
+    ]
+   ],
+   "level": 1,
+   "title": "Νυμφᾶς. Nymphas."
+  },
+  {
+   "scan": 346,
+   "line": 113,
+   "lines": [
+    [
+     346,
+     113
+    ]
+   ],
+   "level": 1,
+   "title": "Sponsa."
+  },
+  {
+   "scan": 346,
+   "line": 125,
+   "lines": [
+    [
+     346,
+     125
+    ]
+   ],
+   "level": 1,
+   "title": "Νυμφίος. Sponsus."
+  },
+  {
+   "scan": 350,
+   "line": 4,
+   "lines": [
+    [
+     350,
+     4
+    ],
+    [
+     350,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Νινευίτης. Ninevita."
+  },
+  {
+   "scan": 351,
+   "line": 52,
+   "lines": [
+    [
+     351,
+     52
+    ],
+    [
+     351,
+     53
+    ]
+   ],
+   "level": 1,
+   "title": "Νικάνωρ. Nicanor."
+  },
+  {
+   "scan": 351,
+   "line": 104,
+   "lines": [
+    [
+     351,
+     104
+    ]
+   ],
+   "level": 1,
+   "title": "Νίκος. Victoria."
+  },
+  {
+   "scan": 351,
+   "line": 113,
+   "lines": [
+    [
+     351,
+     113
+    ]
+   ],
+   "level": 1,
+   "title": "Νικόδημος. Nicodemus."
+  },
+  {
+   "scan": 351,
+   "line": 121,
+   "lines": [
+    [
+     351,
+     121
+    ]
+   ],
+   "level": 1,
+   "title": "Νικόλαος. Nicolaus."
+  },
+  {
+   "scan": 351,
+   "line": 125,
+   "lines": [
+    [
+     351,
+     125
+    ]
+   ],
+   "level": 1,
+   "title": "Νικολαΐται. Nicolaitæ."
+  },
+  {
+   "scan": 351,
+   "line": 130,
+   "lines": [
+    [
+     351,
+     130
+    ]
+   ],
+   "level": 1,
+   "title": "Νικόπολις. Nicopolis."
+  },
+  {
+   "scan": 351,
+   "line": 133,
+   "lines": [
+    [
+     351,
+     133
+    ]
+   ],
+   "level": 1,
+   "title": "Νινευί. Ninevé."
+  },
+  {
+   "scan": 352,
+   "line": 16,
+   "lines": [
+    [
+     352,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "Νεφθαλείμ. Nephthalim."
+  },
+  {
+   "scan": 352,
+   "line": 24,
+   "lines": [
+    [
+     352,
+     24
+    ]
+   ],
+   "level": 1,
+   "title": "Νέφος. Nubes."
+  },
+  {
+   "scan": 352,
+   "line": 28,
+   "lines": [
+    [
+     352,
+     28
+    ]
+   ],
+   "level": 1,
+   "title": "Νεωκόρος. Ædituus."
+  },
+  {
+   "scan": 352,
+   "line": 32,
+   "lines": [
+    [
+     352,
+     32
+    ],
+    [
+     352,
+     33
+    ]
+   ],
+   "level": 1,
+   "title": "Νεωτερικὸς. adiectl. Iuuenilis."
+  },
+  {
+   "scan": 352,
+   "line": 36,
+   "lines": [
+    [
+     352,
+     36
+    ]
+   ],
+   "level": 1,
+   "title": "Νή. Per."
+  },
+  {
+   "scan": 352,
+   "line": 39,
+   "lines": [
+    [
+     352,
+     39
+    ]
+   ],
+   "level": 1,
+   "title": "Νήφω. Neo."
+  },
+  {
+   "scan": 355,
+   "line": 42,
+   "lines": [
+    [
+     355,
+     42
+    ]
+   ],
+   "level": 1,
+   "title": "Ναχώρ. Nachor."
+  },
+  {
+   "scan": 355,
+   "line": 71,
+   "lines": [
+    [
+     355,
+     71
+    ]
+   ],
+   "level": 1,
+   "title": "Νεάπολις. Neapolis."
+  },
+  {
+   "scan": 355,
+   "line": 74,
+   "lines": [
+    [
+     355,
+     74
+    ]
+   ],
+   "level": 1,
+   "title": "Νεεμάν. Neeman."
+  },
+  {
+   "scan": 356,
+   "line": 16,
+   "lines": [
+    [
+     356,
+     16
+    ],
+    [
+     356,
+     17
+    ]
+   ],
+   "level": 1,
+   "title": "Ναθάν. Nathan."
+  },
+  {
+   "scan": 356,
+   "line": 20,
+   "lines": [
+    [
+     356,
+     20
+    ],
+    [
+     356,
+     21
+    ]
+   ],
+   "level": 1,
+   "title": "Ναθαναήλ. Nathanael."
+  },
+  {
+   "scan": 356,
+   "line": 29,
+   "lines": [
+    [
+     356,
+     29
+    ]
+   ],
+   "level": 1,
+   "title": "Ναί. Etiam."
+  },
+  {
+   "scan": 356,
+   "line": 63,
+   "lines": [
+    [
+     356,
+     63
+    ]
+   ],
+   "level": 1,
+   "title": "Ναΐν. Naïn."
+  },
+  {
+   "scan": 356,
+   "line": 66,
+   "lines": [
+    [
+     356,
+     66
+    ]
+   ],
+   "level": 1,
+   "title": "Ναὸς. Templum."
+  },
+  {
+   "scan": 357,
+   "line": 70,
+   "lines": [
+    [
+     357,
+     70
+    ]
+   ],
+   "level": 1,
+   "title": "Ναασσών. Naasson."
+  },
+  {
+   "scan": 357,
+   "line": 75,
+   "lines": [
+    [
+     357,
+     75
+    ]
+   ],
+   "level": 1,
+   "title": "Ναγγαί. Naggæ."
+  },
+  {
+   "scan": 357,
+   "line": 78,
+   "lines": [
+    [
+     357,
+     78
+    ]
+   ],
+   "level": 1,
+   "title": "Ναζαρέθ. Nazareth."
+  },
+  {
+   "scan": 358,
+   "line": 51,
+   "lines": [
+    [
+     358,
+     51
+    ]
+   ],
+   "level": 1,
+   "title": "Μωρία. Stultitia."
+  },
+  {
+   "scan": 358,
+   "line": 58,
+   "lines": [
+    [
+     358,
+     58
+    ]
+   ],
+   "level": 1,
+   "title": "Μωραίνω, ομω. Infatuo, or. Stultus fio."
+  },
+  {
+   "scan": 358,
+   "line": 68,
+   "lines": [
+    [
+     358,
+     68
+    ]
+   ],
+   "level": 1,
+   "title": "Μωρολογία. Stultiloquium."
+  },
+  {
+   "scan": 358,
+   "line": 71,
+   "lines": [
+    [
+     358,
+     71
+    ],
+    [
+     358,
+     72
+    ]
+   ],
+   "level": 1,
+   "title": "Μωσῆς, siue Μωυσῆς. Moses."
+  },
+  {
+   "scan": 359,
+   "line": 36,
+   "lines": [
+    [
+     359,
+     36
+    ]
+   ],
+   "level": 1,
+   "title": "Μύρα. Myra."
+  },
+  {
+   "scan": 359,
+   "line": 43,
+   "lines": [
+    [
+     359,
+     43
+    ]
+   ],
+   "level": 1,
+   "title": "Μυσία. Mysia."
+  },
+  {
+   "scan": 361,
+   "line": 95,
+   "lines": [
+    [
+     361,
+     95
+    ]
+   ],
+   "level": 1,
+   "title": "Μόνον. Solùm."
+  },
+  {
+   "scan": 363,
+   "line": 19,
+   "lines": [
+    [
+     363,
+     19
+    ],
+    [
+     363,
+     20
+    ]
+   ],
+   "level": 1,
+   "title": "Μνάσων. Mnaso."
+  },
+  {
+   "scan": 363,
+   "line": 23,
+   "lines": [
+    [
+     363,
+     23
+    ]
+   ],
+   "level": 1,
+   "title": "Μνῆμα. Monumentum."
+  },
+  {
+   "scan": 363,
+   "line": 36,
+   "lines": [
+    [
+     363,
+     36
+    ]
+   ],
+   "level": 1,
+   "title": "Μνημῖον. Monumentum."
+  },
+  {
+   "scan": 363,
+   "line": 66,
+   "lines": [
+    [
+     363,
+     66
+    ]
+   ],
+   "level": 1,
+   "title": "Μνήμη. Mentio."
+  },
+  {
+   "scan": 363,
+   "line": 99,
+   "lines": [
+    [
+     363,
+     99
+    ]
+   ],
+   "level": 1,
+   "title": "Μνημονεύω. Memini. Recordor."
+  },
+  {
+   "scan": 364,
+   "line": 42,
+   "lines": [
+    [
+     364,
+     42
+    ]
+   ],
+   "level": 1,
+   "title": "Conduco."
+  },
+  {
+   "scan": 364,
+   "line": 48,
+   "lines": [
+    [
+     364,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "Μίσθωμα. Conductum."
+  },
+  {
+   "scan": 364,
+   "line": 51,
+   "lines": [
+    [
+     364,
+     51
+    ]
+   ],
+   "level": 1,
+   "title": "Μισθωτὸς. Mercenarius."
+  },
+  {
+   "scan": 364,
+   "line": 58,
+   "lines": [
+    [
+     364,
+     58
+    ]
+   ],
+   "level": 1,
+   "title": "Μίσθιος. adiect. Mercenarius."
+  },
+  {
+   "scan": 364,
+   "line": 62,
+   "lines": [
+    [
+     364,
+     62
+    ]
+   ],
+   "level": 1,
+   "title": "Μισθαποδοσία. Retributio. Præmij largitio."
+  },
+  {
+   "scan": 364,
+   "line": 69,
+   "lines": [
+    [
+     364,
+     69
+    ]
+   ],
+   "level": 1,
+   "title": "Μισθαποδότης. Præmia largiens."
+  },
+  {
+   "scan": 364,
+   "line": 72,
+   "lines": [
+    [
+     364,
+     72
+    ]
+   ],
+   "level": 1,
+   "title": "Μιτυλήνη. Mitylene."
+  },
+  {
+   "scan": 364,
+   "line": 75,
+   "lines": [
+    [
+     364,
+     75
+    ]
+   ],
+   "level": 1,
+   "title": "Μιχαήλ. Michael."
+  },
+  {
+   "scan": 364,
+   "line": 80,
+   "lines": [
+    [
+     364,
+     80
+    ]
+   ],
+   "level": 1,
+   "title": "Μνᾶ. Mina."
+  },
+  {
+   "scan": 365,
+   "line": 9,
+   "lines": [
+    [
+     365,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Μίλητος. Miletus."
+  },
+  {
+   "scan": 365,
+   "line": 16,
+   "lines": [
+    [
+     365,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "Μίλιον. Miliare."
+  },
+  {
+   "scan": 365,
+   "line": 20,
+   "lines": [
+    [
+     365,
+     20
+    ]
+   ],
+   "level": 1,
+   "title": "Μιμέομαι, ὦμαι. Imitor."
+  },
+  {
+   "scan": 365,
+   "line": 28,
+   "lines": [
+    [
+     365,
+     28
+    ]
+   ],
+   "level": 1,
+   "title": "Μιμητής. Imitator."
+  },
+  {
+   "scan": 365,
+   "line": 39,
+   "lines": [
+    [
+     365,
+     39
+    ]
+   ],
+   "level": 1,
+   "title": "Μιμνήσκομαι. Memor sum."
+  },
+  {
+   "scan": 369,
+   "line": 37,
+   "lines": [
+    [
+     369,
+     37
+    ]
+   ],
+   "level": 1,
+   "title": "Μύρα. Myra."
+  },
+  {
+   "scan": 369,
+   "line": 109,
+   "lines": [
+    [
+     369,
+     109
+    ]
+   ],
+   "level": 1,
+   "title": "Μυσία. Mysia."
+  },
+  {
+   "scan": 373,
+   "line": 20,
+   "lines": [
+    [
+     373,
+     20
+    ]
+   ],
+   "level": 1,
+   "title": "Μνάσων."
+  },
+  {
+   "scan": 375,
+   "line": 9,
+   "lines": [
+    [
+     375,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Μίλητος. Miletus."
+  },
+  {
+   "scan": 379,
+   "line": 101,
+   "lines": [
+    [
+     379,
+     101
+    ]
+   ],
+   "level": 1,
+   "title": "Μῆδος. Medus."
+  },
+  {
+   "scan": 379,
+   "line": 104,
+   "lines": [
+    [
+     379,
+     104
+    ]
+   ],
+   "level": 1,
+   "title": "Μῆκος. Longitudo."
+  },
+  {
+   "scan": 379,
+   "line": 110,
+   "lines": [
+    [
+     379,
+     110
+    ]
+   ],
+   "level": 1,
+   "title": "Μηχανῶμαι. Af-lurgo."
+  },
+  {
+   "scan": 379,
+   "line": 113,
+   "lines": [
+    [
+     379,
+     113
+    ]
+   ],
+   "level": 1,
+   "title": "Μηλωτή. Ouilla pellis."
+  },
+  {
+   "scan": 379,
+   "line": 116,
+   "lines": [
+    [
+     379,
+     116
+    ]
+   ],
+   "level": 1,
+   "title": "Μηλῶ. Mensis."
+  },
+  {
+   "scan": 380,
+   "line": 32,
+   "lines": [
+    [
+     380,
+     32
+    ]
+   ],
+   "level": 1,
+   "title": "Μήτε. Neque."
+  },
+  {
+   "scan": 380,
+   "line": 74,
+   "lines": [
+    [
+     380,
+     74
+    ]
+   ],
+   "level": 1,
+   "title": "Μὴ. Num."
+  },
+  {
+   "scan": 389,
+   "line": 0,
+   "lines": [
+    [
+     389,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Μετά."
+  },
+  {
+   "scan": 392,
+   "line": 19,
+   "lines": [
+    [
+     392,
+     19
+    ]
+   ],
+   "level": 1,
+   "title": "Μεσημβεία. Meridies."
+  },
+  {
+   "scan": 392,
+   "line": 23,
+   "lines": [
+    [
+     392,
+     23
+    ]
+   ],
+   "level": 1,
+   "title": "Μέσιτης. Μεσιτεύω."
+  },
+  {
+   "scan": 392,
+   "line": 24,
+   "lines": [
+    [
+     392,
+     24
+    ],
+    [
+     392,
+     25
+    ]
+   ],
+   "level": 1,
+   "title": "Μεσονύκτιος. vide post Μέσος."
+  },
+  {
+   "scan": 392,
+   "line": 26,
+   "lines": [
+    [
+     392,
+     26
+    ],
+    [
+     392,
+     27
+    ]
+   ],
+   "level": 1,
+   "title": "Μεσοποταμία. Mesopotamia."
+  },
+  {
+   "scan": 392,
+   "line": 32,
+   "lines": [
+    [
+     392,
+     32
+    ]
+   ],
+   "level": 1,
+   "title": "Μέσος. adjec. Medius."
+  },
+  {
+   "scan": 392,
+   "line": 162,
+   "lines": [
+    [
+     392,
+     162
+    ]
+   ],
+   "level": 1,
+   "title": "Μεσίτης. Internuntius. Intercessor. Mediator."
+  },
+  {
+   "scan": 394,
+   "line": 111,
+   "lines": [
+    [
+     394,
+     111
+    ]
+   ],
+   "level": 1,
+   "title": "Μέριμνα. Solicitudo."
+  },
+  {
+   "scan": 394,
+   "line": 127,
+   "lines": [
+    [
+     394,
+     127
+    ]
+   ],
+   "level": 1,
+   "title": "Μεριμνάω, ῶ. Solicitus sum."
+  },
+  {
+   "scan": 397,
+   "line": 57,
+   "lines": [
+    [
+     397,
+     57
+    ]
+   ],
+   "level": 1,
+   "title": "Μελχί. Melchi."
+  },
+  {
+   "scan": 397,
+   "line": 59,
+   "lines": [
+    [
+     397,
+     59
+    ]
+   ],
+   "level": 1,
+   "title": "Μελχισεδέκ. Melchisedec."
+  },
+  {
+   "scan": 397,
+   "line": 70,
+   "lines": [
+    [
+     397,
+     70
+    ]
+   ],
+   "level": 1,
+   "title": "Μεμβράνα. Membrana."
+  },
+  {
+   "scan": 398,
+   "line": 1,
+   "lines": [
+    [
+     398,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Μέλι. Mel."
+  },
+  {
+   "scan": 398,
+   "line": 10,
+   "lines": [
+    [
+     398,
+     10
+    ]
+   ],
+   "level": 1,
+   "title": "Μελίαος. adiect. Apiarius."
+  },
+  {
+   "scan": 398,
+   "line": 13,
+   "lines": [
+    [
+     398,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Μελίτη. Melita."
+  },
+  {
+   "scan": 398,
+   "line": 15,
+   "lines": [
+    [
+     398,
+     15
+    ],
+    [
+     398,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "Μέλλω. Futurus sum. Cunctor. Τὸ μέλλον. Τὰ μέλλοντα. Futurum. Futura."
+  },
+  {
+   "scan": 399,
+   "line": 69,
+   "lines": [
+    [
+     399,
+     69
+    ]
+   ],
+   "level": 1,
+   "title": "Μέλαν. Atramentum."
+  },
+  {
+   "scan": 399,
+   "line": 76,
+   "lines": [
+    [
+     399,
+     76
+    ]
+   ],
+   "level": 1,
+   "title": "Μελεά. Melea."
+  },
+  {
+   "scan": 399,
+   "line": 79,
+   "lines": [
+    [
+     399,
+     79
+    ]
+   ],
+   "level": 1,
+   "title": "Μέλ. Imperf. Curae est."
+  },
+  {
+   "scan": 399,
+   "line": 97,
+   "lines": [
+    [
+     399,
+     97
+    ]
+   ],
+   "level": 1,
+   "title": "Μελετάω, ῶ. Meditor."
+  },
+  {
+   "scan": 403,
+   "line": 12,
+   "lines": [
+    [
+     403,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Ματθάν. Matthan."
+  },
+  {
+   "scan": 403,
+   "line": 16,
+   "lines": [
+    [
+     403,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "Ματθάτ. Matthat."
+  },
+  {
+   "scan": 403,
+   "line": 21,
+   "lines": [
+    [
+     403,
+     21
+    ]
+   ],
+   "level": 1,
+   "title": "Ματθίας. Matthias."
+  },
+  {
+   "scan": 403,
+   "line": 31,
+   "lines": [
+    [
+     403,
+     31
+    ]
+   ],
+   "level": 1,
+   "title": "Ματταθίας. Mattathias."
+  },
+  {
+   "scan": 403,
+   "line": 36,
+   "lines": [
+    [
+     403,
+     36
+    ]
+   ],
+   "level": 1,
+   "title": "Ματταθά. Mattatha."
+  },
+  {
+   "scan": 407,
+   "line": 104,
+   "lines": [
+    [
+     407,
+     104
+    ]
+   ],
+   "level": 1,
+   "title": "Μαραίνομαι. Marcesco."
+  },
+  {
+   "scan": 407,
+   "line": 104,
+   "lines": [
+    [
+     407,
+     104
+    ]
+   ],
+   "level": 1,
+   "title": "Μάρκος. Marcus."
+  },
+  {
+   "scan": 408,
+   "line": 34,
+   "lines": [
+    [
+     408,
+     34
+    ]
+   ],
+   "level": 1,
+   "title": "Μάλχος. Malchus."
+  },
+  {
+   "scan": 408,
+   "line": 37,
+   "lines": [
+    [
+     408,
+     37
+    ]
+   ],
+   "level": 1,
+   "title": "Μάμμη. Auia."
+  },
+  {
+   "scan": 408,
+   "line": 39,
+   "lines": [
+    [
+     408,
+     39
+    ]
+   ],
+   "level": 1,
+   "title": "Μαμωνᾶ. Mammona."
+  },
+  {
+   "scan": 408,
+   "line": 48,
+   "lines": [
+    [
+     408,
+     48
+    ],
+    [
+     408,
+     49
+    ]
+   ],
+   "level": 1,
+   "title": "Μαναήν. Manahen."
+  },
+  {
+   "scan": 408,
+   "line": 53,
+   "lines": [
+    [
+     408,
+     53
+    ],
+    [
+     408,
+     54
+    ]
+   ],
+   "level": 1,
+   "title": "Μανασσῆς. Manasses."
+  },
+  {
+   "scan": 409,
+   "line": 19,
+   "lines": [
+    [
+     409,
+     19
+    ]
+   ],
+   "level": 1,
+   "title": "Μαλαλεήλ. Malaleel."
+  },
+  {
+   "scan": 410,
+   "line": 3,
+   "lines": [
+    [
+     410,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Μακεδών. Macedo."
+  },
+  {
+   "scan": 410,
+   "line": 46,
+   "lines": [
+    [
+     410,
+     46
+    ]
+   ],
+   "level": 1,
+   "title": "Μακρόθεν. Procul."
+  },
+  {
+   "scan": 410,
+   "line": 70,
+   "lines": [
+    [
+     410,
+     70
+    ]
+   ],
+   "level": 1,
+   "title": "Μακροθυμία. Lenitas."
+  },
+  {
+   "scan": 411,
+   "line": 92,
+   "lines": [
+    [
+     411,
+     92
+    ]
+   ],
+   "level": 1,
+   "title": "Μακεδονία. Macedonia."
+  },
+  {
+   "scan": 412,
+   "line": 116,
+   "lines": [
+    [
+     412,
+     116
+    ]
+   ],
+   "level": 1,
+   "title": "Μαθουσάλα. Mathusala."
+  },
+  {
+   "scan": 412,
+   "line": 118,
+   "lines": [
+    [
+     412,
+     118
+    ]
+   ],
+   "level": 1,
+   "title": "Μαινάν. Mainan."
+  },
+  {
+   "scan": 415,
+   "line": 41,
+   "lines": [
+    [
+     415,
+     41
+    ]
+   ],
+   "level": 1,
+   "title": "Λωίς. Lois."
+  },
+  {
+   "scan": 415,
+   "line": 44,
+   "lines": [
+    [
+     415,
+     44
+    ]
+   ],
+   "level": 1,
+   "title": "Λώτ. Lot."
+  },
+  {
+   "scan": 415,
+   "line": 59,
+   "lines": [
+    [
+     415,
+     59
+    ]
+   ],
+   "level": 1,
+   "title": "Μαάθ. Maath."
+  },
+  {
+   "scan": 415,
+   "line": 59,
+   "lines": [
+    [
+     415,
+     59
+    ]
+   ],
+   "level": 1,
+   "title": "Μαγδαλά. Magdala."
+  },
+  {
+   "scan": 415,
+   "line": 62,
+   "lines": [
+    [
+     415,
+     62
+    ]
+   ],
+   "level": 1,
+   "title": "Μαγδαληνή. Magdalene."
+  },
+  {
+   "scan": 415,
+   "line": 86,
+   "lines": [
+    [
+     415,
+     86
+    ]
+   ],
+   "level": 1,
+   "title": "Μάγος. Magus."
+  },
+  {
+   "scan": 415,
+   "line": 100,
+   "lines": [
+    [
+     415,
+     100
+    ]
+   ],
+   "level": 1,
+   "title": "Μαδιάν. Madian."
+  },
+  {
+   "scan": 416,
+   "line": 1,
+   "lines": [
+    [
+     416,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Λυσανίας. Lysanias."
+  },
+  {
+   "scan": 416,
+   "line": 6,
+   "lines": [
+    [
+     416,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Λυσίας. Lysias."
+  },
+  {
+   "scan": 416,
+   "line": 22,
+   "lines": [
+    [
+     416,
+     22
+    ]
+   ],
+   "level": 1,
+   "title": "Λύστρα. Lystra."
+  },
+  {
+   "scan": 416,
+   "line": 30,
+   "lines": [
+    [
+     416,
+     30
+    ]
+   ],
+   "level": 1,
+   "title": "Λύστρα, ζ. Lystra."
+  },
+  {
+   "scan": 418,
+   "line": 168,
+   "lines": [
+    [
+     418,
+     168
+    ]
+   ],
+   "level": 1,
+   "title": "Λουκᾶς. Lucas."
+  },
+  {
+   "scan": 423,
+   "line": 0,
+   "lines": [
+    [
+     423,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Λίνος. Linus."
+  },
+  {
+   "scan": 424,
+   "line": 1,
+   "lines": [
+    [
+     424,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Λιθάζω. vide post Λίθος."
+  },
+  {
+   "scan": 424,
+   "line": 2,
+   "lines": [
+    [
+     424,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Λίθος. Lapis."
+  },
+  {
+   "scan": 426,
+   "line": 73,
+   "lines": [
+    [
+     426,
+     73
+    ]
+   ],
+   "level": 1,
+   "title": "Levi."
+  },
+  {
+   "scan": 427,
+   "line": 47,
+   "lines": [
+    [
+     427,
+     47
+    ]
+   ],
+   "level": 1,
+   "title": "Λήθη. Obliuio."
+  },
+  {
+   "scan": 427,
+   "line": 130,
+   "lines": [
+    [
+     427,
+     130
+    ]
+   ],
+   "level": 1,
+   "title": "Λιβύη. Libya."
+  },
+  {
+   "scan": 428,
+   "line": 93,
+   "lines": [
+    [
+     428,
+     93
+    ]
+   ],
+   "level": 1,
+   "title": "Levi."
+  },
+  {
+   "scan": 428,
+   "line": 120,
+   "lines": [
+    [
+     428,
+     120
+    ]
+   ],
+   "level": 1,
+   "title": "Albus."
+  },
+  {
+   "scan": 429,
+   "line": 42,
+   "lines": [
+    [
+     429,
+     42
+    ]
+   ],
+   "level": 1,
+   "title": "Λαρυγξ. Guttur."
+  },
+  {
+   "scan": 429,
+   "line": 46,
+   "lines": [
+    [
+     429,
+     46
+    ]
+   ],
+   "level": 1,
+   "title": "Λασαία. Lasaea."
+  },
+  {
+   "scan": 429,
+   "line": 111,
+   "lines": [
+    [
+     429,
+     111
+    ],
+    [
+     429,
+     112
+    ]
+   ],
+   "level": 1,
+   "title": "Λεββαῖος. Lebbaeus."
+  },
+  {
+   "scan": 431,
+   "line": 9,
+   "lines": [
+    [
+     431,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Λάμεχ. Lamech."
+  },
+  {
+   "scan": 431,
+   "line": 49,
+   "lines": [
+    [
+     431,
+     49
+    ],
+    [
+     431,
+     50
+    ]
+   ],
+   "level": 1,
+   "title": "Λαοδικεία. Laodicea."
+  },
+  {
+   "scan": 431,
+   "line": 58,
+   "lines": [
+    [
+     431,
+     58
+    ],
+    [
+     431,
+     59
+    ]
+   ],
+   "level": 1,
+   "title": "Λαοδικεύς. Laodicensis."
+  },
+  {
+   "scan": 434,
+   "line": 33,
+   "lines": [
+    [
+     434,
+     33
+    ]
+   ],
+   "level": 1,
+   "title": "Λαλιά. Locutio."
+  },
+  {
+   "scan": 434,
+   "line": 41,
+   "lines": [
+    [
+     434,
+     41
+    ]
+   ],
+   "level": 1,
+   "title": "Λαμβάνω, ὁμοι. Accipio. Capio. Aufero. Arripio."
+  },
+  {
+   "scan": 438,
+   "line": 40,
+   "lines": [
+    [
+     438,
+     40
+    ]
+   ],
+   "level": 1,
+   "title": "Κωφός. Mutus."
+  },
+  {
+   "scan": 438,
+   "line": 80,
+   "lines": [
+    [
+     438,
+     80
+    ]
+   ],
+   "level": 1,
+   "title": "Λάζαρος. Lazarus."
+  },
+  {
+   "scan": 447,
+   "line": 8,
+   "lines": [
+    [
+     447,
+     8
+    ],
+    [
+     447,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Κυρήνη. Cyrene."
+  },
+  {
+   "scan": 447,
+   "line": 12,
+   "lines": [
+    [
+     447,
+     12
+    ],
+    [
+     447,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Κυρηναῖος. Cyrenaeus."
+  },
+  {
+   "scan": 447,
+   "line": 23,
+   "lines": [
+    [
+     447,
+     23
+    ],
+    [
+     447,
+     24
+    ]
+   ],
+   "level": 1,
+   "title": "Κυρήνιος. Cyrenius."
+  },
+  {
+   "scan": 448,
+   "line": 0,
+   "lines": [
+    [
+     448,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Κύπρος. Cyprus."
+  },
+  {
+   "scan": 448,
+   "line": 0,
+   "lines": [
+    [
+     448,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Κύπριος. Cyprius."
+  },
+  {
+   "scan": 449,
+   "line": 104,
+   "lines": [
+    [
+     449,
+     104
+    ]
+   ],
+   "level": 1,
+   "title": "Κτίσις. Creatio. Creatura."
+  },
+  {
+   "scan": 450,
+   "line": 39,
+   "lines": [
+    [
+     450,
+     39
+    ]
+   ],
+   "level": 1,
+   "title": "Κρίσπος. Crispus."
+  },
+  {
+   "scan": 450,
+   "line": 41,
+   "lines": [
+    [
+     450,
+     41
+    ]
+   ],
+   "level": 1,
+   "title": "Κειτεῖς. Iudicium."
+  },
+  {
+   "scan": 451,
+   "line": 102,
+   "lines": [
+    [
+     451,
+     102
+    ]
+   ],
+   "level": 1,
+   "title": "Κείσις. Iudicium."
+  },
+  {
+   "scan": 453,
+   "line": 0,
+   "lines": [
+    [
+     453,
+     0
+    ],
+    [
+     453,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Κρῆτες. Cretes."
+  },
+  {
+   "scan": 453,
+   "line": 0,
+   "lines": [
+    [
+     453,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Κρήτη. Creta."
+  },
+  {
+   "scan": 456,
+   "line": 52,
+   "lines": [
+    [
+     456,
+     52
+    ]
+   ],
+   "level": 1,
+   "title": "Κούαρτος. Quartus."
+  },
+  {
+   "scan": 456,
+   "line": 58,
+   "lines": [
+    [
+     456,
+     58
+    ]
+   ],
+   "level": 1,
+   "title": "Κυστωδία. Custodia."
+  },
+  {
+   "scan": 456,
+   "line": 64,
+   "lines": [
+    [
+     456,
+     64
+    ]
+   ],
+   "level": 1,
+   "title": "Κυφίζω. Alleuo."
+  },
+  {
+   "scan": 456,
+   "line": 67,
+   "lines": [
+    [
+     456,
+     67
+    ]
+   ],
+   "level": 1,
+   "title": "Κόφινος. Cophinus."
+  },
+  {
+   "scan": 456,
+   "line": 81,
+   "lines": [
+    [
+     456,
+     81
+    ]
+   ],
+   "level": 1,
+   "title": "Κραββατος. Grabatū"
+  },
+  {
+   "scan": 458,
+   "line": 36,
+   "lines": [
+    [
+     458,
+     36
+    ]
+   ],
+   "level": 1,
+   "title": "Κόρινθος. Corinthus."
+  },
+  {
+   "scan": 458,
+   "line": 48,
+   "lines": [
+    [
+     458,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "Κορίνθιος. Corinthius."
+  },
+  {
+   "scan": 458,
+   "line": 55,
+   "lines": [
+    [
+     458,
+     55
+    ]
+   ],
+   "level": 1,
+   "title": "Κορνήλιος. Cornelius."
+  },
+  {
+   "scan": 459,
+   "line": 58,
+   "lines": [
+    [
+     459,
+     58
+    ]
+   ],
+   "level": 1,
+   "title": "Κοπιάω, ἀομαι. Laboro. Fatigor."
+  },
+  {
+   "scan": 460,
+   "line": 0,
+   "lines": [
+    [
+     460,
+     0
+    ],
+    [
+     460,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Κολοσσαί. Colossae."
+  },
+  {
+   "scan": 463,
+   "line": 80,
+   "lines": [
+    [
+     463,
+     80
+    ]
+   ],
+   "level": 1,
+   "title": "Κλωπᾶς. Clopas."
+  },
+  {
+   "scan": 463,
+   "line": 86,
+   "lines": [
+    [
+     463,
+     86
+    ]
+   ],
+   "level": 1,
+   "title": "Κνίδος. Cnidus."
+  },
+  {
+   "scan": 464,
+   "line": 93,
+   "lines": [
+    [
+     464,
+     93
+    ]
+   ],
+   "level": 1,
+   "title": "Κλῆσις. Vocatio."
+  },
+  {
+   "scan": 465,
+   "line": 0,
+   "lines": [
+    [
+     465,
+     0
+    ],
+    [
+     465,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Κλεόπας. Cleopas."
+  },
+  {
+   "scan": 466,
+   "line": 23,
+   "lines": [
+    [
+     466,
+     23
+    ]
+   ],
+   "level": 1,
+   "title": "Κλάσις. vide post."
+  },
+  {
+   "scan": 466,
+   "line": 24,
+   "lines": [
+    [
+     466,
+     24
+    ]
+   ],
+   "level": 1,
+   "title": "Κλάω. Fleo."
+  },
+  {
+   "scan": 466,
+   "line": 81,
+   "lines": [
+    [
+     466,
+     81
+    ]
+   ],
+   "level": 1,
+   "title": "Κλάσις. Fractio."
+  },
+  {
+   "scan": 466,
+   "line": 86,
+   "lines": [
+    [
+     466,
+     86
+    ]
+   ],
+   "level": 1,
+   "title": "Κλάσμα. Fragmentum."
+  },
+  {
+   "scan": 466,
+   "line": 104,
+   "lines": [
+    [
+     466,
+     104
+    ]
+   ],
+   "level": 1,
+   "title": "Κλαύδη. Clauda. Insulae nomen."
+  },
+  {
+   "scan": 466,
+   "line": 108,
+   "lines": [
+    [
+     466,
+     108
+    ]
+   ],
+   "level": 1,
+   "title": "Κλαύδιος. Claudius."
+  },
+  {
+   "scan": 466,
+   "line": 114,
+   "lines": [
+    [
+     466,
+     114
+    ]
+   ],
+   "level": 1,
+   "title": "Κλαυδία. Claudia."
+  },
+  {
+   "scan": 466,
+   "line": 117,
+   "lines": [
+    [
+     466,
+     117
+    ]
+   ],
+   "level": 1,
+   "title": "Κλαυθμός. Fletus."
+  },
+  {
+   "scan": 467,
+   "line": 6,
+   "lines": [
+    [
+     467,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Κηφᾶς. Cephas."
+  },
+  {
+   "scan": 467,
+   "line": 56,
+   "lines": [
+    [
+     467,
+     56
+    ],
+    [
+     467,
+     57
+    ]
+   ],
+   "level": 1,
+   "title": "Κιλικία. Cilicia."
+  },
+  {
+   "scan": 470,
+   "line": 36,
+   "lines": [
+    [
+     470,
+     36
+    ]
+   ],
+   "level": 1,
+   "title": "Κερατίς. Siliqua."
+  },
+  {
+   "scan": 470,
+   "line": 40,
+   "lines": [
+    [
+     470,
+     40
+    ]
+   ],
+   "level": 1,
+   "title": "Κέρδος. Lucrum."
+  },
+  {
+   "scan": 470,
+   "line": 46,
+   "lines": [
+    [
+     470,
+     46
+    ]
+   ],
+   "level": 1,
+   "title": "Κερδαίνω. Lucror."
+  },
+  {
+   "scan": 472,
+   "line": 42,
+   "lines": [
+    [
+     472,
+     42
+    ]
+   ],
+   "level": 1,
+   "title": "Καύχησις. Gloriatio."
+  },
+  {
+   "scan": 472,
+   "line": 66,
+   "lines": [
+    [
+     472,
+     66
+    ]
+   ],
+   "level": 1,
+   "title": "Κεγχρεαί. Cenchreae."
+  },
+  {
+   "scan": 472,
+   "line": 72,
+   "lines": [
+    [
+     472,
+     72
+    ]
+   ],
+   "level": 1,
+   "title": "Κέδρος. Cedrus."
+  },
+  {
+   "scan": 472,
+   "line": 75,
+   "lines": [
+    [
+     472,
+     75
+    ]
+   ],
+   "level": 1,
+   "title": "Κέφας. Iaceo. Positus sum."
+  },
+  {
+   "scan": 479,
+   "line": 10,
+   "lines": [
+    [
+     479,
+     10
+    ]
+   ],
+   "level": 1,
+   "title": "Καταπέτασμα. Aulæum."
+  },
+  {
+   "scan": 479,
+   "line": 18,
+   "lines": [
+    [
+     479,
+     18
+    ]
+   ],
+   "level": 1,
+   "title": "Καταπίνω. Deglutio."
+  },
+  {
+   "scan": 479,
+   "line": 23,
+   "lines": [
+    [
+     479,
+     23
+    ]
+   ],
+   "level": 1,
+   "title": "Καταπλέω. Nauigo."
+  },
+  {
+   "scan": 486,
+   "line": 0,
+   "lines": [
+    [
+     486,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Κάρπος. Carpus."
+  },
+  {
+   "scan": 486,
+   "line": 0,
+   "lines": [
+    [
+     486,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Καρπαν. Carran."
+  },
+  {
+   "scan": 489,
+   "line": 5,
+   "lines": [
+    [
+     489,
+     5
+    ],
+    [
+     489,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Καπερναούμ. Capernaum."
+  },
+  {
+   "scan": 489,
+   "line": 57,
+   "lines": [
+    [
+     489,
+     57
+    ]
+   ],
+   "level": 1,
+   "title": "Καππαδοκία. Cappadocia."
+  },
+  {
+   "scan": 489,
+   "line": 63,
+   "lines": [
+    [
+     489,
+     63
+    ]
+   ],
+   "level": 1,
+   "title": "Καρδία. Cor."
+  },
+  {
+   "scan": 493,
+   "line": 60,
+   "lines": [
+    [
+     493,
+     60
+    ]
+   ],
+   "level": 1,
+   "title": "Καταλλαγή. Reconciliatio."
+  },
+  {
+   "scan": 493,
+   "line": 70,
+   "lines": [
+    [
+     493,
+     70
+    ]
+   ],
+   "level": 1,
+   "title": "Κατάλοιπος. Reliquus."
+  },
+  {
+   "scan": 493,
+   "line": 74,
+   "lines": [
+    [
+     493,
+     74
+    ]
+   ],
+   "level": 1,
+   "title": "Καταλύω. Dissoluo. Destruo. Diuersor."
+  },
+  {
+   "scan": 496,
+   "line": 7,
+   "lines": [
+    [
+     496,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Grauo."
+  },
+  {
+   "scan": 496,
+   "line": 13,
+   "lines": [
+    [
+     496,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Deprimor."
+  },
+  {
+   "scan": 496,
+   "line": 26,
+   "lines": [
+    [
+     496,
+     26
+    ]
+   ],
+   "level": 1,
+   "title": "Annuntio, or."
+  },
+  {
+   "scan": 497,
+   "line": 98,
+   "lines": [
+    [
+     497,
+     98
+    ]
+   ],
+   "level": 1,
+   "title": "Καταβασις. Descensus."
+  },
+  {
+   "scan": 497,
+   "line": 101,
+   "lines": [
+    [
+     497,
+     101
+    ]
+   ],
+   "level": 1,
+   "title": "Καταβάλλω, ὁμ. Iacio. Deiicio, or."
+  },
+  {
+   "scan": 497,
+   "line": 110,
+   "lines": [
+    [
+     497,
+     110
+    ]
+   ],
+   "level": 1,
+   "title": "Καταβολή. Iactum fundamentum."
+  },
+  {
+   "scan": 498,
+   "line": 58,
+   "lines": [
+    [
+     498,
+     58
+    ]
+   ],
+   "level": 1,
+   "title": "Καρτερέω. Forti animo sum."
+  },
+  {
+   "scan": 498,
+   "line": 62,
+   "lines": [
+    [
+     498,
+     62
+    ]
+   ],
+   "level": 1,
+   "title": "Καρπός. Festuca."
+  },
+  {
+   "scan": 498,
+   "line": 73,
+   "lines": [
+    [
+     498,
+     73
+    ]
+   ],
+   "level": 1,
+   "title": "Καρ. Per."
+  },
+  {
+   "scan": 498,
+   "line": 89,
+   "lines": [
+    [
+     498,
+     89
+    ]
+   ],
+   "level": 1,
+   "title": "Καταβαίνω. Descendo."
+  },
+  {
+   "scan": 499,
+   "line": 31,
+   "lines": [
+    [
+     499,
+     31
+    ]
+   ],
+   "level": 1,
+   "title": "Καπηλεύω. Cauponor."
+  },
+  {
+   "scan": 499,
+   "line": 35,
+   "lines": [
+    [
+     499,
+     35
+    ]
+   ],
+   "level": 1,
+   "title": "Καπνός. Fumus."
+  },
+  {
+   "scan": 500,
+   "line": 78,
+   "lines": [
+    [
+     500,
+     78
+    ]
+   ],
+   "level": 1,
+   "title": "Κανά. Cana."
+  },
+  {
+   "scan": 500,
+   "line": 84,
+   "lines": [
+    [
+     500,
+     84
+    ]
+   ],
+   "level": 1,
+   "title": "Κανανίτης. Cananites."
+  },
+  {
+   "scan": 500,
+   "line": 89,
+   "lines": [
+    [
+     500,
+     89
+    ]
+   ],
+   "level": 1,
+   "title": "Κανδάκη. Candace."
+  },
+  {
+   "scan": 501,
+   "line": 51,
+   "lines": [
+    [
+     501,
+     51
+    ]
+   ],
+   "level": 1,
+   "title": "Καλοὶ λιμένες. Pulchri portus."
+  },
+  {
+   "scan": 501,
+   "line": 54,
+   "lines": [
+    [
+     501,
+     54
+    ]
+   ],
+   "level": 1,
+   "title": "Καλῶς. Bene. Recte."
+  },
+  {
+   "scan": 507,
+   "line": 69,
+   "lines": [
+    [
+     507,
+     69
+    ]
+   ],
+   "level": 1,
+   "title": "Καῖσαρ. Caesar."
+  },
+  {
+   "scan": 507,
+   "line": 111,
+   "lines": [
+    [
+     507,
+     111
+    ],
+    [
+     507,
+     112
+    ]
+   ],
+   "level": 1,
+   "title": "Καισάρεια. Caesarea."
+  },
+  {
+   "scan": 508,
+   "line": 5,
+   "lines": [
+    [
+     508,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Recens. Nouus."
+  },
+  {
+   "scan": 509,
+   "line": 49,
+   "lines": [
+    [
+     509,
+     49
+    ],
+    [
+     509,
+     50
+    ]
+   ],
+   "level": 1,
+   "title": "Καϊάφας. Caiaphas."
+  },
+  {
+   "scan": 509,
+   "line": 63,
+   "lines": [
+    [
+     509,
+     63
+    ]
+   ],
+   "level": 1,
+   "title": "Καΐν. Cain."
+  },
+  {
+   "scan": 509,
+   "line": 70,
+   "lines": [
+    [
+     509,
+     70
+    ]
+   ],
+   "level": 1,
+   "title": "Καϊνάν. Cainan."
+  },
+  {
+   "scan": 517,
+   "line": 0,
+   "lines": [
+    [
+     517,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰωράμ. Ioram."
+  },
+  {
+   "scan": 517,
+   "line": 0,
+   "lines": [
+    [
+     517,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰωρείμ. Iorim."
+  },
+  {
+   "scan": 517,
+   "line": 0,
+   "lines": [
+    [
+     517,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰωσαφάτ. Iosaphat."
+  },
+  {
+   "scan": 517,
+   "line": 0,
+   "lines": [
+    [
+     517,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰωσήφ. Ioseph."
+  },
+  {
+   "scan": 518,
+   "line": 1,
+   "lines": [
+    [
+     518,
+     1
+    ],
+    [
+     518,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰωαθάμ. Ioatham."
+  },
+  {
+   "scan": 518,
+   "line": 5,
+   "lines": [
+    [
+     518,
+     5
+    ],
+    [
+     518,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰωάννα. Ioanna."
+  },
+  {
+   "scan": 518,
+   "line": 11,
+   "lines": [
+    [
+     518,
+     11
+    ],
+    [
+     518,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰωάννης. Ioannes."
+  },
+  {
+   "scan": 520,
+   "line": 106,
+   "lines": [
+    [
+     520,
+     106
+    ],
+    [
+     520,
+     107
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰταλία. Italia."
+  },
+  {
+   "scan": 520,
+   "line": 118,
+   "lines": [
+    [
+     520,
+     118
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰτουραία. Ituraea."
+  },
+  {
+   "scan": 522,
+   "line": 1,
+   "lines": [
+    [
+     522,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰσραήλ. Israel."
+  },
+  {
+   "scan": 523,
+   "line": 0,
+   "lines": [
+    [
+     523,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰσκαριώτης. Iscariotes."
+  },
+  {
+   "scan": 524,
+   "line": 89,
+   "lines": [
+    [
+     524,
+     89
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰουλία. Iulia."
+  },
+  {
+   "scan": 524,
+   "line": 93,
+   "lines": [
+    [
+     524,
+     93
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰούλιος. Iulius."
+  },
+  {
+   "scan": 524,
+   "line": 100,
+   "lines": [
+    [
+     524,
+     100
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰοῦστος. Iustus."
+  },
+  {
+   "scan": 526,
+   "line": 0,
+   "lines": [
+    [
+     526,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Iudaeus."
+  },
+  {
+   "scan": 527,
+   "line": 2,
+   "lines": [
+    [
+     527,
+     2
+    ],
+    [
+     527,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰόππη. Ioppe."
+  },
+  {
+   "scan": 527,
+   "line": 15,
+   "lines": [
+    [
+     527,
+     15
+    ],
+    [
+     527,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰορδάνης. Iordanes."
+  },
+  {
+   "scan": 527,
+   "line": 106,
+   "lines": [
+    [
+     527,
+     106
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰουδαία. Iudaea."
+  },
+  {
+   "scan": 540,
+   "line": 36,
+   "lines": [
+    [
+     540,
+     36
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰησοῦς. Iesus."
+  },
+  {
+   "scan": 540,
+   "line": 44,
+   "lines": [
+    [
+     540,
+     44
+    ],
+    [
+     540,
+     45
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰεζάβελ. Iesabel."
+  },
+  {
+   "scan": 540,
+   "line": 48,
+   "lines": [
+    [
+     540,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰεσσαί. Iesse."
+  },
+  {
+   "scan": 540,
+   "line": 58,
+   "lines": [
+    [
+     540,
+     58
+    ]
+   ],
+   "level": 1,
+   "title": "Ιεφθαε. Ie-"
+  },
+  {
+   "scan": 541,
+   "line": 66,
+   "lines": [
+    [
+     541,
+     66
+    ],
+    [
+     541,
+     67
+    ]
+   ],
+   "level": 1,
+   "title": "Ἱεροσολυμῖται. Hierosolymitae."
+  },
+  {
+   "scan": 541,
+   "line": 73,
+   "lines": [
+    [
+     541,
+     73
+    ]
+   ],
+   "level": 1,
+   "title": "Ἱερουσαλήμ. Hierusalem."
+  },
+  {
+   "scan": 542,
+   "line": 61,
+   "lines": [
+    [
+     542,
+     61
+    ]
+   ],
+   "level": 1,
+   "title": "Ἱερατία. Functio sacerdotalis."
+  },
+  {
+   "scan": 542,
+   "line": 66,
+   "lines": [
+    [
+     542,
+     66
+    ]
+   ],
+   "level": 1,
+   "title": "Ἱερατεύω. Sacerdotio fungor."
+  },
+  {
+   "scan": 542,
+   "line": 81,
+   "lines": [
+    [
+     542,
+     81
+    ]
+   ],
+   "level": 1,
+   "title": "Ἱεροσόλυμα. Hierosolyma."
+  },
+  {
+   "scan": 543,
+   "line": 22,
+   "lines": [
+    [
+     543,
+     22
+    ],
+    [
+     543,
+     23
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰδουμαία. Idumaea."
+  },
+  {
+   "scan": 543,
+   "line": 31,
+   "lines": [
+    [
+     543,
+     31
+    ],
+    [
+     543,
+     33
+    ]
+   ],
+   "level": 1,
+   "title": "Ἱεράπολις. Hierapolis."
+  },
+  {
+   "scan": 543,
+   "line": 38,
+   "lines": [
+    [
+     543,
+     38
+    ],
+    [
+     543,
+     39
+    ]
+   ],
+   "level": 1,
+   "title": "Ἱερεμίας. Hieremias."
+  },
+  {
+   "scan": 543,
+   "line": 45,
+   "lines": [
+    [
+     543,
+     45
+    ],
+    [
+     543,
+     46
+    ]
+   ],
+   "level": 1,
+   "title": "Ἱεριχώ. Iericho."
+  },
+  {
+   "scan": 547,
+   "line": 35,
+   "lines": [
+    [
+     547,
+     35
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰάρεδ. Iared."
+  },
+  {
+   "scan": 547,
+   "line": 45,
+   "lines": [
+    [
+     547,
+     45
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰάσων. Iason."
+  },
+  {
+   "scan": 549,
+   "line": 0,
+   "lines": [
+    [
+     549,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Ἰάϊρος. Iairus."
+  },
+  {
+   "scan": 551,
+   "line": 21,
+   "lines": [
+    [
+     551,
+     21
+    ]
+   ],
+   "level": 1,
+   "title": "Θυάτειρα. Thyatira."
+  },
+  {
+   "scan": 551,
+   "line": 29,
+   "lines": [
+    [
+     551,
+     29
+    ]
+   ],
+   "level": 1,
+   "title": "Θυγάτηρ. Filia."
+  },
+  {
+   "scan": 552,
+   "line": 57,
+   "lines": [
+    [
+     552,
+     57
+    ]
+   ],
+   "level": 1,
+   "title": "Turbor."
+  },
+  {
+   "scan": 554,
+   "line": 45,
+   "lines": [
+    [
+     554,
+     45
+    ]
+   ],
+   "level": 1,
+   "title": "Θησαυρός. Thesaurus."
+  },
+  {
+   "scan": 554,
+   "line": 72,
+   "lines": [
+    [
+     554,
+     72
+    ]
+   ],
+   "level": 1,
+   "title": "Θησαυρίζω. Thesaurum congero."
+  },
+  {
+   "scan": 556,
+   "line": 79,
+   "lines": [
+    [
+     556,
+     79
+    ]
+   ],
+   "level": 1,
+   "title": "Θερμαίνομαι. Calefio."
+  },
+  {
+   "scan": 556,
+   "line": 88,
+   "lines": [
+    [
+     556,
+     88
+    ]
+   ],
+   "level": 1,
+   "title": "Θέεος. Æltas."
+  },
+  {
+   "scan": 556,
+   "line": 96,
+   "lines": [
+    [
+     556,
+     96
+    ]
+   ],
+   "level": 1,
+   "title": "Θεσσαλονίκη. Thessalonica."
+  },
+  {
+   "scan": 556,
+   "line": 105,
+   "lines": [
+    [
+     556,
+     105
+    ],
+    [
+     556,
+     106
+    ]
+   ],
+   "level": 1,
+   "title": "Θεσσαλονικεύς. Thessalonicensis."
+  },
+  {
+   "scan": 556,
+   "line": 114,
+   "lines": [
+    [
+     556,
+     114
+    ]
+   ],
+   "level": 1,
+   "title": "Θευδᾶς. Theudas."
+  },
+  {
+   "scan": 557,
+   "line": 66,
+   "lines": [
+    [
+     557,
+     66
+    ]
+   ],
+   "level": 1,
+   "title": "Θεόφιλος. Theophilus."
+  },
+  {
+   "scan": 578,
+   "line": 11,
+   "lines": [
+    [
+     578,
+     11
+    ]
+   ],
+   "level": 1,
+   "title": "Ἡρῳδιάς. Herodias."
+  },
+  {
+   "scan": 578,
+   "line": 21,
+   "lines": [
+    [
+     578,
+     21
+    ]
+   ],
+   "level": 1,
+   "title": "Ἡρῳδιανοί. Herodiani."
+  },
+  {
+   "scan": 578,
+   "line": 27,
+   "lines": [
+    [
+     578,
+     27
+    ]
+   ],
+   "level": 1,
+   "title": "Ἡρωδίων. Herodion."
+  },
+  {
+   "scan": 578,
+   "line": 30,
+   "lines": [
+    [
+     578,
+     30
+    ]
+   ],
+   "level": 1,
+   "title": "Ἡσαΐας. Saia."
+  },
+  {
+   "scan": 583,
+   "line": 30,
+   "lines": [
+    [
+     583,
+     30
+    ]
+   ],
+   "level": 1,
+   "title": "Ἥλιος. Clauus."
+  },
+  {
+   "scan": 583,
+   "line": 34,
+   "lines": [
+    [
+     583,
+     34
+    ]
+   ],
+   "level": 1,
+   "title": "Ἡμέρα. Dies. Καθ᾽ ἡμέραν. Quotidie."
+  },
+  {
+   "scan": 584,
+   "line": 1,
+   "lines": [
+    [
+     584,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Ἥκω. Venio."
+  },
+  {
+   "scan": 584,
+   "line": 47,
+   "lines": [
+    [
+     584,
+     47
+    ],
+    [
+     584,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "Ἠλί. Eli, Eli. Deus meus, Deus meus."
+  },
+  {
+   "scan": 590,
+   "line": 3,
+   "lines": [
+    [
+     590,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Ζωή. Vita."
+  },
+  {
+   "scan": 593,
+   "line": 50,
+   "lines": [
+    [
+     593,
+     50
+    ]
+   ],
+   "level": 1,
+   "title": "Ζηλωτής. Zelotes."
+  },
+  {
+   "scan": 593,
+   "line": 55,
+   "lines": [
+    [
+     593,
+     55
+    ]
+   ],
+   "level": 1,
+   "title": "Ζημία. Damnum."
+  },
+  {
+   "scan": 593,
+   "line": 62,
+   "lines": [
+    [
+     593,
+     62
+    ]
+   ],
+   "level": 1,
+   "title": "Ζημιῶ, ὁμοίως. Multo, or."
+  },
+  {
+   "scan": 593,
+   "line": 76,
+   "lines": [
+    [
+     593,
+     76
+    ]
+   ],
+   "level": 1,
+   "title": "Ζηνᾶς. Zenas."
+  },
+  {
+   "scan": 593,
+   "line": 79,
+   "lines": [
+    [
+     593,
+     79
+    ]
+   ],
+   "level": 1,
+   "title": "Ζητέω, ῶ. Quaero. Studeo."
+  },
+  {
+   "scan": 594,
+   "line": 96,
+   "lines": [
+    [
+     594,
+     96
+    ],
+    [
+     594,
+     97
+    ]
+   ],
+   "level": 1,
+   "title": "Ζεβεδαῖος. Zebedaeus."
+  },
+  {
+   "scan": 595,
+   "line": 7,
+   "lines": [
+    [
+     595,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Ζαβουλών. Zabulon."
+  },
+  {
+   "scan": 595,
+   "line": 19,
+   "lines": [
+    [
+     595,
+     19
+    ]
+   ],
+   "level": 1,
+   "title": "Ζακχαῖος. Zacchaeus."
+  },
+  {
+   "scan": 595,
+   "line": 26,
+   "lines": [
+    [
+     595,
+     26
+    ]
+   ],
+   "level": 1,
+   "title": "Ζαχαρίας. Zacharias."
+  },
+  {
+   "scan": 604,
+   "line": 18,
+   "lines": [
+    [
+     604,
+     18
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐφοράω, ῶ. Respicio. Intueor."
+  },
+  {
+   "scan": 604,
+   "line": 21,
+   "lines": [
+    [
+     604,
+     21
+    ],
+    [
+     604,
+     22
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐφραίμ. Ephraim."
+  },
+  {
+   "scan": 604,
+   "line": 24,
+   "lines": [
+    [
+     604,
+     24
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐφφαθά. Ephphata."
+  },
+  {
+   "scan": 604,
+   "line": 26,
+   "lines": [
+    [
+     604,
+     26
+    ]
+   ],
+   "level": 1,
+   "title": "Ἔχιδνα. Vipera."
+  },
+  {
+   "scan": 604,
+   "line": 32,
+   "lines": [
+    [
+     604,
+     32
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐχθρά. Inimicitia."
+  },
+  {
+   "scan": 604,
+   "line": 74,
+   "lines": [
+    [
+     604,
+     74
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐχθρός. Inimicus."
+  },
+  {
+   "scan": 605,
+   "line": 79,
+   "lines": [
+    [
+     605,
+     79
+    ]
+   ],
+   "level": 1,
+   "title": "Ephesinus."
+  },
+  {
+   "scan": 605,
+   "line": 83,
+   "lines": [
+    [
+     605,
+     83
+    ]
+   ],
+   "level": 1,
+   "title": "Ephesius."
+  },
+  {
+   "scan": 605,
+   "line": 91,
+   "lines": [
+    [
+     605,
+     91
+    ]
+   ],
+   "level": 1,
+   "title": "Ἔφεσος. Ephesus."
+  },
+  {
+   "scan": 606,
+   "line": 9,
+   "lines": [
+    [
+     606,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Εὐφράτης. Euphrates."
+  },
+  {
+   "scan": 607,
+   "line": 5,
+   "lines": [
+    [
+     607,
+     5
+    ],
+    [
+     607,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Εὐροκλύδων. Euroclydon."
+  },
+  {
+   "scan": 613,
+   "line": 30,
+   "lines": [
+    [
+     613,
+     30
+    ]
+   ],
+   "level": 1,
+   "title": "Εὐθύς. Rectus. Εὐθεῖα. adiect. Recta."
+  },
+  {
+   "scan": 613,
+   "line": 45,
+   "lines": [
+    [
+     613,
+     45
+    ]
+   ],
+   "level": 1,
+   "title": "Εὐθέως. Statim."
+  },
+  {
+   "scan": 615,
+   "line": 56,
+   "lines": [
+    [
+     615,
+     56
+    ]
+   ],
+   "level": 1,
+   "title": "Εὐαγγέλιον. Euangelium."
+  },
+  {
+   "scan": 621,
+   "line": 52,
+   "lines": [
+    [
+     621,
+     52
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐσλί. Esli."
+  },
+  {
+   "scan": 621,
+   "line": 66,
+   "lines": [
+    [
+     621,
+     66
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐσρώμ. Esrom."
+  },
+  {
+   "scan": 631,
+   "line": 59,
+   "lines": [
+    [
+     631,
+     59
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐργάτης. Operarius."
+  },
+  {
+   "scan": 632,
+   "line": 104,
+   "lines": [
+    [
+     632,
+     104
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐργάζομαι. Operor. Facio. Negotior."
+  },
+  {
+   "scan": 634,
+   "line": 112,
+   "lines": [
+    [
+     634,
+     112
+    ]
+   ],
+   "level": 1,
+   "title": "Ἔραστος. Erastus."
+  },
+  {
+   "scan": 634,
+   "line": 120,
+   "lines": [
+    [
+     634,
+     120
+    ]
+   ],
+   "level": 1,
+   "title": "Ἔργον. Opus."
+  },
+  {
+   "scan": 650,
+   "line": 51,
+   "lines": [
+    [
+     650,
+     51
+    ],
+    [
+     650,
+     52
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπικούρειος. Epicureus."
+  },
+  {
+   "scan": 653,
+   "line": 78,
+   "lines": [
+    [
+     653,
+     78
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπίγνωσις. Notitia. Agnitio."
+  },
+  {
+   "scan": 654,
+   "line": 41,
+   "lines": [
+    [
+     654,
+     41
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπιβαρέω, ῶ. Aggravo."
+  },
+  {
+   "scan": 654,
+   "line": 51,
+   "lines": [
+    [
+     654,
+     51
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπιβιβάζω. Impono."
+  },
+  {
+   "scan": 654,
+   "line": 57,
+   "lines": [
+    [
+     654,
+     57
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπιβλέπω. Respicio."
+  },
+  {
+   "scan": 654,
+   "line": 63,
+   "lines": [
+    [
+     654,
+     63
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπίβλημα. Panniculus."
+  },
+  {
+   "scan": 654,
+   "line": 71,
+   "lines": [
+    [
+     654,
+     71
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπιβοάω, ῶ. Vociferor."
+  },
+  {
+   "scan": 654,
+   "line": 74,
+   "lines": [
+    [
+     654,
+     74
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπιβουλή. Insidiae."
+  },
+  {
+   "scan": 654,
+   "line": 81,
+   "lines": [
+    [
+     654,
+     81
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπιγαμβρεύω. Affinitatis iure duco."
+  },
+  {
+   "scan": 654,
+   "line": 84,
+   "lines": [
+    [
+     654,
+     84
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπίγος. adiect. Terrestris."
+  },
+  {
+   "scan": 658,
+   "line": 12,
+   "lines": [
+    [
+     658,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπαινέω, ῶ. Laudo."
+  },
+  {
+   "scan": 658,
+   "line": 24,
+   "lines": [
+    [
+     658,
+     24
+    ],
+    [
+     658,
+     25
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐπαινετός. Epaenetus."
+  },
+  {
+   "scan": 662,
+   "line": 12,
+   "lines": [
+    [
+     662,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐξουσία. Authoritas. Potestas."
+  },
+  {
+   "scan": 673,
+   "line": 37,
+   "lines": [
+    [
+     673,
+     37
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐνεργέω, ἐνεργῶ. Ago."
+  },
+  {
+   "scan": 673,
+   "line": 73,
+   "lines": [
+    [
+     673,
+     73
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐνέργεια. Efficacitas."
+  },
+  {
+   "scan": 681,
+   "line": 1,
+   "lines": [
+    [
+     681,
+     1
+    ],
+    [
+     681,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλισάβετ. Elisabeth."
+  },
+  {
+   "scan": 681,
+   "line": 13,
+   "lines": [
+    [
+     681,
+     13
+    ],
+    [
+     681,
+     14
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλισσαῖος. Elisaeus."
+  },
+  {
+   "scan": 681,
+   "line": 20,
+   "lines": [
+    [
+     681,
+     20
+    ]
+   ],
+   "level": 1,
+   "title": "Ἕλκος. Vlcus."
+  },
+  {
+   "scan": 681,
+   "line": 26,
+   "lines": [
+    [
+     681,
+     26
+    ]
+   ],
+   "level": 1,
+   "title": "Ἑλκόομαι. Vlcerosus."
+  },
+  {
+   "scan": 681,
+   "line": 29,
+   "lines": [
+    [
+     681,
+     29
+    ]
+   ],
+   "level": 1,
+   "title": "Ἑλκύω. Traho."
+  },
+  {
+   "scan": 681,
+   "line": 43,
+   "lines": [
+    [
+     681,
+     43
+    ]
+   ],
+   "level": 1,
+   "title": "Ἑλλάς. Graecia."
+  },
+  {
+   "scan": 681,
+   "line": 46,
+   "lines": [
+    [
+     681,
+     46
+    ]
+   ],
+   "level": 1,
+   "title": "Ἕλλην. Graecus."
+  },
+  {
+   "scan": 681,
+   "line": 81,
+   "lines": [
+    [
+     681,
+     81
+    ]
+   ],
+   "level": 1,
+   "title": "Ἑλληνικός. Graecus."
+  },
+  {
+   "scan": 681,
+   "line": 88,
+   "lines": [
+    [
+     681,
+     88
+    ],
+    [
+     681,
+     89
+    ]
+   ],
+   "level": 1,
+   "title": "Ἑλληνίς. Graeca."
+  },
+  {
+   "scan": 681,
+   "line": 94,
+   "lines": [
+    [
+     681,
+     94
+    ],
+    [
+     681,
+     95
+    ]
+   ],
+   "level": 1,
+   "title": "Ἑλληνιστής. Graecus."
+  },
+  {
+   "scan": 681,
+   "line": 114,
+   "lines": [
+    [
+     681,
+     114
+    ],
+    [
+     681,
+     115
+    ]
+   ],
+   "level": 1,
+   "title": "Ἑλμωδάμ. Elmodam."
+  },
+  {
+   "scan": 682,
+   "line": 30,
+   "lines": [
+    [
+     682,
+     30
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλευθερία. Libertas."
+  },
+  {
+   "scan": 682,
+   "line": 58,
+   "lines": [
+    [
+     682,
+     58
+    ]
+   ],
+   "level": 1,
+   "title": "Liber."
+  },
+  {
+   "scan": 682,
+   "line": 100,
+   "lines": [
+    [
+     682,
+     100
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλευθερόω, ῶ. Libero."
+  },
+  {
+   "scan": 682,
+   "line": 115,
+   "lines": [
+    [
+     682,
+     115
+    ]
+   ],
+   "level": 1,
+   "title": "Ἔλευσις. Aduentus."
+  },
+  {
+   "scan": 682,
+   "line": 118,
+   "lines": [
+    [
+     682,
+     118
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλεφαντῖνος. Eburneus."
+  },
+  {
+   "scan": 682,
+   "line": 121,
+   "lines": [
+    [
+     682,
+     121
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλιακείμ. Eliacim."
+  },
+  {
+   "scan": 682,
+   "line": 126,
+   "lines": [
+    [
+     682,
+     126
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλιέζερ. Eliezer."
+  },
+  {
+   "scan": 682,
+   "line": 130,
+   "lines": [
+    [
+     682,
+     130
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλιούδ. Eliud."
+  },
+  {
+   "scan": 683,
+   "line": 77,
+   "lines": [
+    [
+     683,
+     77
+    ]
+   ],
+   "level": 1,
+   "title": "Miserabilis."
+  },
+  {
+   "scan": 683,
+   "line": 88,
+   "lines": [
+    [
+     683,
+     88
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλεημοσύνη. Eleemosyna."
+  },
+  {
+   "scan": 683,
+   "line": 110,
+   "lines": [
+    [
+     683,
+     110
+    ]
+   ],
+   "level": 1,
+   "title": "Ἔλεος. Misericordia."
+  },
+  {
+   "scan": 684,
+   "line": 13,
+   "lines": [
+    [
+     684,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Ἔλαιον. Oleum."
+  },
+  {
+   "scan": 684,
+   "line": 37,
+   "lines": [
+    [
+     684,
+     37
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλαιῶν. Oliuetum."
+  },
+  {
+   "scan": 684,
+   "line": 41,
+   "lines": [
+    [
+     684,
+     41
+    ],
+    [
+     684,
+     42
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλαμῖται. Elamitae."
+  },
+  {
+   "scan": 684,
+   "line": 114,
+   "lines": [
+    [
+     684,
+     114
+    ],
+    [
+     684,
+     115
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλεάζαρ. Eleazar."
+  },
+  {
+   "scan": 684,
+   "line": 118,
+   "lines": [
+    [
+     684,
+     118
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλέγχω, ὀμέγ. Arguo, or."
+  },
+  {
+   "scan": 685,
+   "line": 94,
+   "lines": [
+    [
+     685,
+     94
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐκχέω, ῶ. Excedo."
+  },
+  {
+   "scan": 685,
+   "line": 97,
+   "lines": [
+    [
+     685,
+     97
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐκψύχω. Animam effl.o."
+  },
+  {
+   "scan": 685,
+   "line": 102,
+   "lines": [
+    [
+     685,
+     102
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐκών, ὅσα. Volens."
+  },
+  {
+   "scan": 685,
+   "line": 107,
+   "lines": [
+    [
+     685,
+     107
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐλαία. Olea."
+  },
+  {
+   "scan": 686,
+   "line": 109,
+   "lines": [
+    [
+     686,
+     109
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐκπεπτω. Extrà."
+  },
+  {
+   "scan": 686,
+   "line": 128,
+   "lines": [
+    [
+     686,
+     128
+    ],
+    [
+     686,
+     129
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐκπεπόμφ. Deflecto."
+  },
+  {
+   "scan": 687,
+   "line": 26,
+   "lines": [
+    [
+     687,
+     26
+    ],
+    [
+     687,
+     29
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐκπλήττω, ομαι. Percello, or."
+  },
+  {
+   "scan": 688,
+   "line": 26,
+   "lines": [
+    [
+     688,
+     26
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐκλογή. Electio."
+  },
+  {
+   "scan": 688,
+   "line": 39,
+   "lines": [
+    [
+     688,
+     39
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐκλείπω. Deficio."
+  },
+  {
+   "scan": 688,
+   "line": 45,
+   "lines": [
+    [
+     688,
+     45
+    ],
+    [
+     688,
+     46
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐκλύω, ομαι. Dissipo. Deficio."
+  },
+  {
+   "scan": 689,
+   "line": 107,
+   "lines": [
+    [
+     689,
+     107
+    ],
+    [
+     689,
+     108
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐκλεκτός, adiectiv. Electus."
+  },
+  {
+   "scan": 704,
+   "line": 72,
+   "lines": [
+    [
+     704,
+     72
+    ]
+   ],
+   "level": 1,
+   "title": "Εἰσέρχω. Intro. Curro."
+  },
+  {
+   "scan": 704,
+   "line": 74,
+   "lines": [
+    [
+     704,
+     74
+    ]
+   ],
+   "level": 1,
+   "title": "Εἰσφέρω. Induco. Ingero."
+  },
+  {
+   "scan": 708,
+   "line": 0,
+   "lines": [
+    [
+     708,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Εἰς. In."
+  },
+  {
+   "scan": 712,
+   "line": 113,
+   "lines": [
+    [
+     712,
+     113
+    ]
+   ],
+   "level": 1,
+   "title": "Εἰρήνη. Pax."
+  },
+  {
+   "scan": 734,
+   "line": 92,
+   "lines": [
+    [
+     734,
+     92
+    ]
+   ],
+   "level": 1,
+   "title": "Εἶδος. Species."
+  },
+  {
+   "scan": 746,
+   "line": 0,
+   "lines": [
+    [
+     746,
+     0
+    ],
+    [
+     746,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐζεκίας. Zechias."
+  },
+  {
+   "scan": 761,
+   "line": 52,
+   "lines": [
+    [
+     761,
+     52
+    ]
+   ],
+   "level": 1,
+   "title": "Ἔγκλημα. Crimen. Criminatio."
+  },
+  {
+   "scan": 761,
+   "line": 57,
+   "lines": [
+    [
+     761,
+     57
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐγκωμιάζομαι, ὁμολογῶ. Ornor."
+  },
+  {
+   "scan": 761,
+   "line": 60,
+   "lines": [
+    [
+     761,
+     60
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐγκόπτω. Interpello. Inhibeo."
+  },
+  {
+   "scan": 761,
+   "line": 70,
+   "lines": [
+    [
+     761,
+     70
+    ]
+   ],
+   "level": 1,
+   "title": "Ἐγκοπή. Offendiculum."
+  },
+  {
+   "scan": 764,
+   "line": 46,
+   "lines": [
+    [
+     764,
+     46
+    ],
+    [
+     764,
+     49
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἑβραϊκὸς. Hebraicus."
+  },
+  {
+   "scan": 775,
+   "line": 75,
+   "lines": [
+    [
+     775,
+     75
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δυναστής. Dynastes."
+  },
+  {
+   "scan": 775,
+   "line": 75,
+   "lines": [
+    [
+     775,
+     75
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δύναμις. Potentia. Facultas. Vis. Virtus. Δυνάμεις. Virtutes. Potestates."
+  },
+  {
+   "scan": 777,
+   "line": 10,
+   "lines": [
+    [
+     777,
+     10
+    ],
+    [
+     777,
+     11
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δρούσιλλα. Drusilla."
+  },
+  {
+   "scan": 777,
+   "line": 14,
+   "lines": [
+    [
+     777,
+     14
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δρόμος. Cursus."
+  },
+  {
+   "scan": 777,
+   "line": 21,
+   "lines": [
+    [
+     777,
+     21
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δωμαῖοι. Pollum."
+  },
+  {
+   "scan": 780,
+   "line": 56,
+   "lines": [
+    [
+     780,
+     56
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δορκάς. Dorcas."
+  },
+  {
+   "scan": 780,
+   "line": 122,
+   "lines": [
+    [
+     780,
+     122
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δουλεία. Seruitus."
+  },
+  {
+   "scan": 786,
+   "line": 0,
+   "lines": [
+    [
+     786,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Διονύσιος. Dionysius."
+  },
+  {
+   "scan": 786,
+   "line": 0,
+   "lines": [
+    [
+     786,
+     0
+    ],
+    [
+     786,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Διόσκουροι. Castor & Pollux."
+  },
+  {
+   "scan": 786,
+   "line": 0,
+   "lines": [
+    [
+     786,
+     0
+    ],
+    [
+     786,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Διοτρεφής. Diotrephes."
+  },
+  {
+   "scan": 787,
+   "line": 7,
+   "lines": [
+    [
+     787,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δίκτυον. Rete."
+  },
+  {
+   "scan": 787,
+   "line": 32,
+   "lines": [
+    [
+     787,
+     32
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δίλογος. Bilinguis."
+  },
+  {
+   "scan": 787,
+   "line": 36,
+   "lines": [
+    [
+     787,
+     36
+    ]
+   ],
+   "level": 1,
+   "title": "¶Διό. Quamobrem."
+  },
+  {
+   "scan": 792,
+   "line": 59,
+   "lines": [
+    [
+     792,
+     59
+    ]
+   ],
+   "level": 1,
+   "title": "¶Διεγείρω. Expergefacio. Insurgo."
+  },
+  {
+   "scan": 796,
+   "line": 7,
+   "lines": [
+    [
+     796,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δίδυμος. Didymus."
+  },
+  {
+   "scan": 796,
+   "line": 12,
+   "lines": [
+    [
+     796,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δίδραχμα. Didrachma."
+  },
+  {
+   "scan": 796,
+   "line": 16,
+   "lines": [
+    [
+     796,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δίδωμι. Do. Tribuo."
+  },
+  {
+   "scan": 798,
+   "line": 69,
+   "lines": [
+    [
+     798,
+     69
+    ]
+   ],
+   "level": 1,
+   "title": "¶Διδάσκαλος. Magister."
+  },
+  {
+   "scan": 798,
+   "line": 69,
+   "lines": [
+    [
+     798,
+     69
+    ]
+   ],
+   "level": 1,
+   "title": "¶Διαυγάζω."
+  },
+  {
+   "scan": 813,
+   "line": 57,
+   "lines": [
+    [
+     813,
+     57
+    ]
+   ],
+   "level": 1,
+   "title": "¶Διά. Per."
+  },
+  {
+   "scan": 814,
+   "line": 120,
+   "lines": [
+    [
+     814,
+     120
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δημᾶς. Demas."
+  },
+  {
+   "scan": 817,
+   "line": 66,
+   "lines": [
+    [
+     817,
+     66
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δευτέρως."
+  },
+  {
+   "scan": 817,
+   "line": 66,
+   "lines": [
+    [
+     817,
+     66
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δέρω, ομαι."
+  },
+  {
+   "scan": 820,
+   "line": 72,
+   "lines": [
+    [
+     820,
+     72
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δεκάτη. Decima."
+  },
+  {
+   "scan": 820,
+   "line": 72,
+   "lines": [
+    [
+     820,
+     72
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δεκάπολις. Decapolis."
+  },
+  {
+   "scan": 820,
+   "line": 91,
+   "lines": [
+    [
+     820,
+     91
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δελεάζω, ὁμοίως. Ine. Ico, or."
+  },
+  {
+   "scan": 820,
+   "line": 97,
+   "lines": [
+    [
+     820,
+     97
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δένδρον. Arbor."
+  },
+  {
+   "scan": 831,
+   "line": 111,
+   "lines": [
+    [
+     831,
+     111
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δαλματία. Dalmatia."
+  },
+  {
+   "scan": 831,
+   "line": 111,
+   "lines": [
+    [
+     831,
+     111
+    ]
+   ],
+   "level": 1,
+   "title": "¶Δαλμανουθά. Dalmanutha."
+  },
+  {
+   "scan": 832,
+   "line": 2,
+   "lines": [
+    [
+     832,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Δαβίδ. David."
+  },
+  {
+   "scan": 852,
+   "line": 13,
+   "lines": [
+    [
+     852,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "¶Γῆρας. Senectus."
+  },
+  {
+   "scan": 852,
+   "line": 15,
+   "lines": [
+    [
+     852,
+     15
+    ]
+   ],
+   "level": 1,
+   "title": "¶Γηράσκω. Senesco."
+  },
+  {
+   "scan": 852,
+   "line": 19,
+   "lines": [
+    [
+     852,
+     19
+    ]
+   ],
+   "level": 1,
+   "title": "¶Γίνομαι. Fio. Sum. Existo. Orior. Oborior. Aduenio. Adsum. Venio. Peruenio. Aduenio. Nascor. Accido."
+  },
+  {
+   "scan": 856,
+   "line": 60,
+   "lines": [
+    [
+     856,
+     60
+    ]
+   ],
+   "level": 1,
+   "title": "¶Γεννησαρέτ. Gennesaret."
+  },
+  {
+   "scan": 856,
+   "line": 118,
+   "lines": [
+    [
+     856,
+     118
+    ],
+    [
+     856,
+     119
+    ]
+   ],
+   "level": 1,
+   "title": "¶Γεργεσηνός. Gergesenus."
+  },
+  {
+   "scan": 858,
+   "line": 0,
+   "lines": [
+    [
+     858,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Γεδεών. Gedeon."
+  },
+  {
+   "scan": 858,
+   "line": 0,
+   "lines": [
+    [
+     858,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Γεθσημανί. Geth-semani."
+  },
+  {
+   "scan": 867,
+   "line": 66,
+   "lines": [
+    [
+     867,
+     66
+    ]
+   ],
+   "level": 1,
+   "title": "¶Γῆ. Terra. Regio. Territorium."
+  },
+  {
+   "scan": 875,
+   "line": 122,
+   "lines": [
+    [
+     875,
+     122
+    ]
+   ],
+   "level": 1,
+   "title": "¶Γάρ. Nam."
+  },
+  {
+   "scan": 876,
+   "line": 8,
+   "lines": [
+    [
+     876,
+     8
+    ],
+    [
+     876,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Γαλάται. Galatæ."
+  },
+  {
+   "scan": 876,
+   "line": 12,
+   "lines": [
+    [
+     876,
+     12
+    ],
+    [
+     876,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Γαλατία. Galatia."
+  },
+  {
+   "scan": 876,
+   "line": 25,
+   "lines": [
+    [
+     876,
+     25
+    ],
+    [
+     876,
+     26
+    ]
+   ],
+   "level": 1,
+   "title": "Γαλατικός. Galaticus."
+  },
+  {
+   "scan": 876,
+   "line": 30,
+   "lines": [
+    [
+     876,
+     30
+    ]
+   ],
+   "level": 1,
+   "title": "Γαλήνη. Tranquillitas."
+  },
+  {
+   "scan": 876,
+   "line": 38,
+   "lines": [
+    [
+     876,
+     38
+    ],
+    [
+     876,
+     39
+    ]
+   ],
+   "level": 1,
+   "title": "Γαλιλαία. Galilæa."
+  },
+  {
+   "scan": 877,
+   "line": 48,
+   "lines": [
+    [
+     877,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βυθός."
+  },
+  {
+   "scan": 877,
+   "line": 48,
+   "lines": [
+    [
+     877,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βύσσος."
+  },
+  {
+   "scan": 879,
+   "line": 52,
+   "lines": [
+    [
+     879,
+     52
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βούλομαι. Volo."
+  },
+  {
+   "scan": 880,
+   "line": 0,
+   "lines": [
+    [
+     880,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βλέμμα. Aspectus."
+  },
+  {
+   "scan": 880,
+   "line": 0,
+   "lines": [
+    [
+     880,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βοανηργές. Boanerges."
+  },
+  {
+   "scan": 880,
+   "line": 0,
+   "lines": [
+    [
+     880,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βοή. Clamor."
+  },
+  {
+   "scan": 880,
+   "line": 0,
+   "lines": [
+    [
+     880,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βοάω, ῶ. Clamo."
+  },
+  {
+   "scan": 880,
+   "line": 0,
+   "lines": [
+    [
+     880,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βοήθια. Adiumētū."
+  },
+  {
+   "scan": 880,
+   "line": 0,
+   "lines": [
+    [
+     880,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βοηθέω, ῶ. Succurro."
+  },
+  {
+   "scan": 880,
+   "line": 0,
+   "lines": [
+    [
+     880,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βουνός. Collis."
+  },
+  {
+   "scan": 880,
+   "line": 0,
+   "lines": [
+    [
+     880,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βοόζ. Booz."
+  },
+  {
+   "scan": 882,
+   "line": 30,
+   "lines": [
+    [
+     882,
+     30
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βλασφημία. Blasphemia."
+  },
+  {
+   "scan": 883,
+   "line": 4,
+   "lines": [
+    [
+     883,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βίβλος. Liber."
+  },
+  {
+   "scan": 883,
+   "line": 27,
+   "lines": [
+    [
+     883,
+     27
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βιθυνία. Bythinia."
+  },
+  {
+   "scan": 884,
+   "line": 12,
+   "lines": [
+    [
+     884,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βηθσαϊδά. Bethsaida."
+  },
+  {
+   "scan": 884,
+   "line": 27,
+   "lines": [
+    [
+     884,
+     27
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βηθφαγή. Bethphage."
+  },
+  {
+   "scan": 884,
+   "line": 132,
+   "lines": [
+    [
+     884,
+     132
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βιβλαρίδιον. Libellus."
+  },
+  {
+   "scan": 885,
+   "line": 47,
+   "lines": [
+    [
+     885,
+     47
+    ]
+   ],
+   "level": 1,
+   "title": "Βεελζεβούλ. Beelzebul."
+  },
+  {
+   "scan": 885,
+   "line": 59,
+   "lines": [
+    [
+     885,
+     59
+    ]
+   ],
+   "level": 1,
+   "title": "Βελιάλ. Belial."
+  },
+  {
+   "scan": 885,
+   "line": 70,
+   "lines": [
+    [
+     885,
+     70
+    ]
+   ],
+   "level": 1,
+   "title": "Βενιαμίν. Beniamin."
+  },
+  {
+   "scan": 885,
+   "line": 80,
+   "lines": [
+    [
+     885,
+     80
+    ]
+   ],
+   "level": 1,
+   "title": "Βερνίκη. Bernice."
+  },
+  {
+   "scan": 885,
+   "line": 90,
+   "lines": [
+    [
+     885,
+     90
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βέροια. Beroea."
+  },
+  {
+   "scan": 885,
+   "line": 95,
+   "lines": [
+    [
+     885,
+     95
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βεροιαῖος. Beroensis."
+  },
+  {
+   "scan": 885,
+   "line": 98,
+   "lines": [
+    [
+     885,
+     98
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βηθαβαρά. Bethabara."
+  },
+  {
+   "scan": 885,
+   "line": 101,
+   "lines": [
+    [
+     885,
+     101
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βηθανία. Bethania."
+  },
+  {
+   "scan": 885,
+   "line": 121,
+   "lines": [
+    [
+     885,
+     121
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βηθεσδά. Bethesda."
+  },
+  {
+   "scan": 885,
+   "line": 124,
+   "lines": [
+    [
+     885,
+     124
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βηθλεέμ. Bethlehem."
+  },
+  {
+   "scan": 890,
+   "line": 1,
+   "lines": [
+    [
+     890,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαρτιμαῖος. Bartimæus."
+  },
+  {
+   "scan": 890,
+   "line": 12,
+   "lines": [
+    [
+     890,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βασανίζω, ομαι. Torqueo, or."
+  },
+  {
+   "scan": 890,
+   "line": 34,
+   "lines": [
+    [
+     890,
+     34
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βασανισμός. Cruciatus."
+  },
+  {
+   "scan": 891,
+   "line": 0,
+   "lines": [
+    [
+     891,
+     0
+    ],
+    [
+     891,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαριησοῦς. Bariesus."
+  },
+  {
+   "scan": 891,
+   "line": 0,
+   "lines": [
+    [
+     891,
+     0
+    ],
+    [
+     891,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαρ-ιωνᾶ. Bar-ione."
+  },
+  {
+   "scan": 891,
+   "line": 0,
+   "lines": [
+    [
+     891,
+     0
+    ],
+    [
+     891,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαρναβᾶς. Barnabas."
+  },
+  {
+   "scan": 891,
+   "line": 0,
+   "lines": [
+    [
+     891,
+     0
+    ],
+    [
+     891,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαρσαβᾶς. Barsabas."
+  },
+  {
+   "scan": 892,
+   "line": 1,
+   "lines": [
+    [
+     892,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βάπτισμα. Baptisma."
+  },
+  {
+   "scan": 892,
+   "line": 86,
+   "lines": [
+    [
+     892,
+     86
+    ],
+    [
+     892,
+     87
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαραββᾶς. Barabbas."
+  },
+  {
+   "scan": 892,
+   "line": 123,
+   "lines": [
+    [
+     892,
+     123
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαράκ. Barac."
+  },
+  {
+   "scan": 892,
+   "line": 126,
+   "lines": [
+    [
+     892,
+     126
+    ],
+    [
+     892,
+     127
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαραχίας. Barachias."
+  },
+  {
+   "scan": 892,
+   "line": 131,
+   "lines": [
+    [
+     892,
+     131
+    ],
+    [
+     892,
+     132
+    ],
+    [
+     892,
+     133
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαρθολομαῖος. Bartholomæus."
+  },
+  {
+   "scan": 895,
+   "line": 8,
+   "lines": [
+    [
+     895,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "Βααλ. Baal."
+  },
+  {
+   "scan": 895,
+   "line": 12,
+   "lines": [
+    [
+     895,
+     12
+    ],
+    [
+     895,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαβυλών. Babylon."
+  },
+  {
+   "scan": 895,
+   "line": 79,
+   "lines": [
+    [
+     895,
+     79
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαλαάμ. Balaam."
+  },
+  {
+   "scan": 895,
+   "line": 86,
+   "lines": [
+    [
+     895,
+     86
+    ]
+   ],
+   "level": 1,
+   "title": "¶Βαλάκ. Balac."
+  },
+  {
+   "scan": 896,
+   "line": 131,
+   "lines": [
+    [
+     896,
+     131
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄψινθος. Absynthium."
+  },
+  {
+   "scan": 937,
+   "line": 110,
+   "lines": [
+    [
+     937,
+     110
+    ]
+   ],
+   "level": 1,
+   "title": "¶Αὐλητής. Tibicen."
+  },
+  {
+   "scan": 937,
+   "line": 110,
+   "lines": [
+    [
+     937,
+     110
+    ]
+   ],
+   "level": 1,
+   "title": "¶Αὔξησις. Incrementum. Augmentum."
+  },
+  {
+   "scan": 937,
+   "line": 115,
+   "lines": [
+    [
+     937,
+     115
+    ]
+   ],
+   "level": 1,
+   "title": "¶Αὔριον. Cras."
+  },
+  {
+   "scan": 937,
+   "line": 132,
+   "lines": [
+    [
+     937,
+     132
+    ]
+   ],
+   "level": 1,
+   "title": "¶Αὔριος. adiect."
+  },
+  {
+   "scan": 938,
+   "line": 137,
+   "lines": [
+    [
+     938,
+     137
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀτταλία. Attalia."
+  },
+  {
+   "scan": 938,
+   "line": 146,
+   "lines": [
+    [
+     938,
+     146
+    ]
+   ],
+   "level": 1,
+   "title": "¶Αὔγουστος. Augustus."
+  },
+  {
+   "scan": 939,
+   "line": 44,
+   "lines": [
+    [
+     939,
+     44
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀσύγκριτος. Asyncritus."
+  },
+  {
+   "scan": 940,
+   "line": 71,
+   "lines": [
+    [
+     940,
+     71
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄσσος. Asso."
+  },
+  {
+   "scan": 940,
+   "line": 76,
+   "lines": [
+    [
+     940,
+     76
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀσαπέω, ὦ. Incer."
+  },
+  {
+   "scan": 940,
+   "line": 82,
+   "lines": [
+    [
+     940,
+     82
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀστεῖος. adiect. Venustus."
+  },
+  {
+   "scan": 940,
+   "line": 88,
+   "lines": [
+    [
+     940,
+     88
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀστέγκτος. adiect. Inflabilis."
+  },
+  {
+   "scan": 940,
+   "line": 95,
+   "lines": [
+    [
+     940,
+     95
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀστήρ. Stella."
+  },
+  {
+   "scan": 942,
+   "line": 133,
+   "lines": [
+    [
+     942,
+     133
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀσία. Asia."
+  },
+  {
+   "scan": 943,
+   "line": 3,
+   "lines": [
+    [
+     943,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀσά. Asa."
+  },
+  {
+   "scan": 943,
+   "line": 81,
+   "lines": [
+    [
+     943,
+     81
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀσήρ. Aser."
+  },
+  {
+   "scan": 945,
+   "line": 8,
+   "lines": [
+    [
+     945,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄρχιππος. Archippus."
+  },
+  {
+   "scan": 945,
+   "line": 13,
+   "lines": [
+    [
+     945,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀρχιποίμην. Pastorum princeps."
+  },
+  {
+   "scan": 945,
+   "line": 16,
+   "lines": [
+    [
+     945,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀρχισυναγωγός. Praefectus synagogæ."
+  },
+  {
+   "scan": 945,
+   "line": 28,
+   "lines": [
+    [
+     945,
+     28
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀρχιτέκτων. Architectus."
+  },
+  {
+   "scan": 945,
+   "line": 32,
+   "lines": [
+    [
+     945,
+     32
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄρχομαι. Incipio."
+  },
+  {
+   "scan": 947,
+   "line": 76,
+   "lines": [
+    [
+     947,
+     76
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀρχιερεύς. Princeps sacerdotum. Pontifex max."
+  },
+  {
+   "scan": 947,
+   "line": 103,
+   "lines": [
+    [
+     947,
+     103
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀρχηγός. Princeps."
+  },
+  {
+   "scan": 948,
+   "line": 0,
+   "lines": [
+    [
+     948,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀρφαξάδ. Arphaxad."
+  },
+  {
+   "scan": 948,
+   "line": 0,
+   "lines": [
+    [
+     948,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀρχέλαος. Archelaus."
+  },
+  {
+   "scan": 951,
+   "line": 29,
+   "lines": [
+    [
+     951,
+     29
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἁρπεικίω, ῶ. Aro."
+  },
+  {
+   "scan": 951,
+   "line": 85,
+   "lines": [
+    [
+     951,
+     85
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄρκτος. Ursus."
+  },
+  {
+   "scan": 951,
+   "line": 85,
+   "lines": [
+    [
+     951,
+     85
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀρνίον. Agnus. Ioann."
+  },
+  {
+   "scan": 952,
+   "line": 11,
+   "lines": [
+    [
+     952,
+     11
+    ],
+    [
+     952,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀρέτας. Aretas."
+  },
+  {
+   "scan": 952,
+   "line": 24,
+   "lines": [
+    [
+     952,
+     24
+    ],
+    [
+     952,
+     25
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄρειος Πάγος. Areopagus."
+  },
+  {
+   "scan": 952,
+   "line": 69,
+   "lines": [
+    [
+     952,
+     69
+    ],
+    [
+     952,
+     70
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀριμαθαία. Arimathæa."
+  },
+  {
+   "scan": 952,
+   "line": 81,
+   "lines": [
+    [
+     952,
+     81
+    ],
+    [
+     952,
+     82
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀρίσταρχος. Aristarchus."
+  },
+  {
+   "scan": 952,
+   "line": 102,
+   "lines": [
+    [
+     952,
+     102
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀριστόβουλος. Aristobulus."
+  },
+  {
+   "scan": 953,
+   "line": 1,
+   "lines": [
+    [
+     953,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀραβία. Arabia."
+  },
+  {
+   "scan": 954,
+   "line": 48,
+   "lines": [
+    [
+     954,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀέγ. Dicæ."
+  },
+  {
+   "scan": 954,
+   "line": 54,
+   "lines": [
+    [
+     954,
+     54
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀέγε. Nempe. Ergo."
+  },
+  {
+   "scan": 954,
+   "line": 128,
+   "lines": [
+    [
+     954,
+     128
+    ]
+   ],
+   "level": 1,
+   "title": "Ἄραβες. Arabs."
+  },
+  {
+   "scan": 955,
+   "line": 134,
+   "lines": [
+    [
+     955,
+     134
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἅπτω. Accendo."
+  },
+  {
+   "scan": 955,
+   "line": 141,
+   "lines": [
+    [
+     955,
+     141
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀπφία. Affia."
+  },
+  {
+   "scan": 955,
+   "line": 144,
+   "lines": [
+    [
+     955,
+     144
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀπωθέομαι. Repello."
+  },
+  {
+   "scan": 961,
+   "line": 41,
+   "lines": [
+    [
+     961,
+     41
+    ],
+    [
+     961,
+     42
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀπολλωνία. Apollonia."
+  },
+  {
+   "scan": 961,
+   "line": 46,
+   "lines": [
+    [
+     961,
+     46
+    ],
+    [
+     961,
+     47
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀπολλῶς. Apollos."
+  },
+  {
+   "scan": 967,
+   "line": 12,
+   "lines": [
+    [
+     967,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀποκατάστασις. Restitutio."
+  },
+  {
+   "scan": 967,
+   "line": 17,
+   "lines": [
+    [
+     967,
+     17
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀποκάλυψις. Detego. Ἀποκαλύπτομαι, pass."
+  },
+  {
+   "scan": 985,
+   "line": 0,
+   "lines": [
+    [
+     985,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀξιόω."
+  },
+  {
+   "scan": 986,
+   "line": 46,
+   "lines": [
+    [
+     986,
+     46
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄνω. Surfum."
+  },
+  {
+   "scan": 986,
+   "line": 67,
+   "lines": [
+    [
+     986,
+     67
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄνωθεν. Supernè. A summo. Altè. Denuò. Antea."
+  },
+  {
+   "scan": 990,
+   "line": 5,
+   "lines": [
+    [
+     990,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄννα. Anna."
+  },
+  {
+   "scan": 990,
+   "line": 8,
+   "lines": [
+    [
+     990,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄννας. Annas."
+  },
+  {
+   "scan": 994,
+   "line": 88,
+   "lines": [
+    [
+     994,
+     88
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀνίστημι. Surgo. Resurgo. Suscito. Insurgo. Excito. Exorior. Exsuscito."
+  },
+  {
+   "scan": 1005,
+   "line": 3,
+   "lines": [
+    [
+     1005,
+     3
+    ],
+    [
+     1005,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀνδρόνικος. Andronicus."
+  },
+  {
+   "scan": 1005,
+   "line": 60,
+   "lines": [
+    [
+     1005,
+     60
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄνεμος. Ventus."
+  },
+  {
+   "scan": 1006,
+   "line": 106,
+   "lines": [
+    [
+     1006,
+     106
+    ],
+    [
+     1006,
+     107
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀνδρέας. Andreas."
+  },
+  {
+   "scan": 1007,
+   "line": 94,
+   "lines": [
+    [
+     1007,
+     94
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀνασταυρόω, ῶ."
+  },
+  {
+   "scan": 1007,
+   "line": 98,
+   "lines": [
+    [
+     1007,
+     98
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀναστρέφω."
+  },
+  {
+   "scan": 1007,
+   "line": 118,
+   "lines": [
+    [
+     1007,
+     118
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀναστροφή."
+  },
+  {
+   "scan": 1007,
+   "line": 118,
+   "lines": [
+    [
+     1007,
+     118
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀνατολή. Oriens."
+  },
+  {
+   "scan": 1009,
+   "line": 61,
+   "lines": [
+    [
+     1009,
+     61
+    ],
+    [
+     1009,
+     62
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀνανίας. Ananias."
+  },
+  {
+   "scan": 1009,
+   "line": 61,
+   "lines": [
+    [
+     1009,
+     61
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀναίρεσις."
+  },
+  {
+   "scan": 1016,
+   "line": 1,
+   "lines": [
+    [
+     1016,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄν. Particula potentialis."
+  },
+  {
+   "scan": 1017,
+   "line": 1,
+   "lines": [
+    [
+     1017,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀμπελών. Vinea."
+  },
+  {
+   "scan": 1017,
+   "line": 1,
+   "lines": [
+    [
+     1017,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀμπελουργός."
+  },
+  {
+   "scan": 1023,
+   "line": 63,
+   "lines": [
+    [
+     1023,
+     63
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἁμάρτημα. Peccatum."
+  },
+  {
+   "scan": 1023,
+   "line": 76,
+   "lines": [
+    [
+     1023,
+     76
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἁμαρτία. Peccatum."
+  },
+  {
+   "scan": 1024,
+   "line": 0,
+   "lines": [
+    [
+     1024,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἅμα."
+  },
+  {
+   "scan": 1031,
+   "line": 0,
+   "lines": [
+    [
+     1031,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀλλά."
+  },
+  {
+   "scan": 1035,
+   "line": 85,
+   "lines": [
+    [
+     1035,
+     85
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀλέξανδρος. Alexander."
+  },
+  {
+   "scan": 1036,
+   "line": 90,
+   "lines": [
+    [
+     1036,
+     90
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἄλλος. Alius. Alter."
+  },
+  {
+   "scan": 1042,
+   "line": 18,
+   "lines": [
+    [
+     1042,
+     18
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀληθινός. Verus, a, um."
+  },
+  {
+   "scan": 1042,
+   "line": 49,
+   "lines": [
+    [
+     1042,
+     49
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀληθεύω. Vera loquor."
+  },
+  {
+   "scan": 1042,
+   "line": 54,
+   "lines": [
+    [
+     1042,
+     54
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀλήθω. Molo."
+  },
+  {
+   "scan": 1042,
+   "line": 59,
+   "lines": [
+    [
+     1042,
+     59
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἁλιεύς. Piscator."
+  },
+  {
+   "scan": 1042,
+   "line": 68,
+   "lines": [
+    [
+     1042,
+     68
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἁλιευτής. Piscari."
+  },
+  {
+   "scan": 1042,
+   "line": 71,
+   "lines": [
+    [
+     1042,
+     71
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἁλίζομαι. Salior."
+  },
+  {
+   "scan": 1042,
+   "line": 76,
+   "lines": [
+    [
+     1042,
+     76
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἁλίσγημα. Pollutio."
+  },
+  {
+   "scan": 1042,
+   "line": 79,
+   "lines": [
+    [
+     1042,
+     79
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἁλλά. Sed."
+  },
+  {
+   "scan": 1044,
+   "line": 14,
+   "lines": [
+    [
+     1044,
+     14
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀλεξανδρῖνος. Alexandrinus."
+  },
+  {
+   "scan": 1045,
+   "line": 8,
+   "lines": [
+    [
+     1045,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀκύλας. Aquila."
+  },
+  {
+   "scan": 1045,
+   "line": 132,
+   "lines": [
+    [
+     1045,
+     132
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀλέξανδρος. Alexander."
+  },
+  {
+   "scan": 1046,
+   "line": 11,
+   "lines": [
+    [
+     1046,
+     11
+    ],
+    [
+     1046,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀλεξανδρεύς. Alexandrinus."
+  },
+  {
+   "scan": 1046,
+   "line": 18,
+   "lines": [
+    [
+     1046,
+     18
+    ],
+    [
+     1046,
+     19
+    ],
+    [
+     1046,
+     20
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀλεξανδρῖνος. Alexandrinus."
+  },
+  {
+   "scan": 1047,
+   "line": 9,
+   "lines": [
+    [
+     1047,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀκύλας. Aquila."
+  },
+  {
+   "scan": 1047,
+   "line": 123,
+   "lines": [
+    [
+     1047,
+     123
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀλέξανδρος. Alexander."
+  },
+  {
+   "scan": 1048,
+   "line": 32,
+   "lines": [
+    [
+     1048,
+     32
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀκρίς. Locusta."
+  },
+  {
+   "scan": 1048,
+   "line": 41,
+   "lines": [
+    [
+     1048,
+     41
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀκροατήριον. Auditorium."
+  },
+  {
+   "scan": 1048,
+   "line": 44,
+   "lines": [
+    [
+     1048,
+     44
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀκροατής. Auditor."
+  },
+  {
+   "scan": 1048,
+   "line": 51,
+   "lines": [
+    [
+     1048,
+     51
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀκροβυστία. Præputium."
+  },
+  {
+   "scan": 1049,
+   "line": 106,
+   "lines": [
+    [
+     1049,
+     106
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀχρεῖα. Intemperantia."
+  },
+  {
+   "scan": 1054,
+   "line": 2,
+   "lines": [
+    [
+     1054,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀκελδαμά. Keldama."
+  },
+  {
+   "scan": 1056,
+   "line": 65,
+   "lines": [
+    [
+     1056,
+     65
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀκαθαρσία. Impuritas."
+  },
+  {
+   "scan": 1056,
+   "line": 65,
+   "lines": [
+    [
+     1056,
+     65
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀκάθαρτος. adiect."
+  },
+  {
+   "scan": 1058,
+   "line": 48,
+   "lines": [
+    [
+     1058,
+     48
+    ]
+   ],
+   "level": 1,
+   "title": "Αἰών. Seculum."
+  },
+  {
+   "scan": 1059,
+   "line": 103,
+   "lines": [
+    [
+     1059,
+     103
+    ]
+   ],
+   "level": 1,
+   "title": "Αἴτημα. Petitio."
+  },
+  {
+   "scan": 1059,
+   "line": 109,
+   "lines": [
+    [
+     1059,
+     109
+    ]
+   ],
+   "level": 1,
+   "title": "Αἰτία. Causa. Crimen."
+  },
+  {
+   "scan": 1063,
+   "line": 70,
+   "lines": [
+    [
+     1063,
+     70
+    ]
+   ],
+   "level": 1,
+   "title": "Αἰγύπτιος. Ægyptius."
+  },
+  {
+   "scan": 1063,
+   "line": 78,
+   "lines": [
+    [
+     1063,
+     78
+    ]
+   ],
+   "level": 1,
+   "title": "Αἴδιος. adiect. Æternus, a, um."
+  },
+  {
+   "scan": 1063,
+   "line": 85,
+   "lines": [
+    [
+     1063,
+     85
+    ]
+   ],
+   "level": 1,
+   "title": "Αἰδώς. Verecundia."
+  },
+  {
+   "scan": 1063,
+   "line": 90,
+   "lines": [
+    [
+     1063,
+     90
+    ]
+   ],
+   "level": 1,
+   "title": "Αἰθίοψ. Æthiops."
+  },
+  {
+   "scan": 1063,
+   "line": 96,
+   "lines": [
+    [
+     1063,
+     96
+    ]
+   ],
+   "level": 1,
+   "title": "Αἷμα. Sanguis."
+  },
+  {
+   "scan": 1064,
+   "line": 61,
+   "lines": [
+    [
+     1064,
+     61
+    ]
+   ],
+   "level": 1,
+   "title": "¶Ἀθανασία. Immortalitas."
+  },
+  {
+   "scan": 1064,
+   "line": 68,
+   "lines": [
+    [
+     1064,
+     68
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀθέμιτος. adiect. Nefarius. & Ἀθέμιτον. subst. Nefas."
+  },
+  {
+   "scan": 1064,
+   "line": 74,
+   "lines": [
+    [
+     1064,
+     74
+    ]
+   ],
+   "level": 1,
+   "title": "Ἄθεος. Dei expers."
+  },
+  {
+   "scan": 1064,
+   "line": 77,
+   "lines": [
+    [
+     1064,
+     77
+    ]
+   ],
+   "level": 1,
+   "title": "Ἄθεσμα. Nefaria."
+  },
+  {
+   "scan": 1064,
+   "line": 81,
+   "lines": [
+    [
+     1064,
+     81
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀθετέω, ῶ, & Ἀθετέομαι, οῦμαι. Reiicio, Abrogo, Reiicior."
+  },
+  {
+   "scan": 1064,
+   "line": 110,
+   "lines": [
+    [
+     1064,
+     110
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀθῆναι. Athenæ."
+  },
+  {
+   "scan": 1064,
+   "line": 116,
+   "lines": [
+    [
+     1064,
+     116
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀθηναῖος. Atheniensis."
+  },
+  {
+   "scan": 1065,
+   "line": 74,
+   "lines": [
+    [
+     1065,
+     74
+    ],
+    [
+     1065,
+     75
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀδραμυττηνός. Adramyttenus."
+  },
+  {
+   "scan": 1065,
+   "line": 78,
+   "lines": [
+    [
+     1065,
+     78
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀδρία. Adria."
+  },
+  {
+   "scan": 1067,
+   "line": 115,
+   "lines": [
+    [
+     1067,
+     115
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀδελφή. Soror."
+  },
+  {
+   "scan": 1070,
+   "line": 12,
+   "lines": [
+    [
+     1070,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀγρός. Ager."
+  },
+  {
+   "scan": 1071,
+   "line": 52,
+   "lines": [
+    [
+     1071,
+     52
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀγρεάζω. Emo."
+  },
+  {
+   "scan": 1071,
+   "line": 52,
+   "lines": [
+    [
+     1071,
+     52
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀγραυλέω, ῶ."
+  },
+  {
+   "scan": 1071,
+   "line": 130,
+   "lines": [
+    [
+     1071,
+     130
+    ],
+    [
+     1071,
+     131
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀγρίππας. Agrippa."
+  },
+  {
+   "scan": 1078,
+   "line": 136,
+   "lines": [
+    [
+     1078,
+     136
+    ]
+   ],
+   "level": 1,
+   "title": "Ἄγαρ. Agar."
+  },
+  {
+   "scan": 1078,
+   "line": 140,
+   "lines": [
+    [
+     1078,
+     140
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀγαρηνῶν. Angario."
+  },
+  {
+   "scan": 1078,
+   "line": 148,
+   "lines": [
+    [
+     1078,
+     148
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀγγεῖον. Vas."
+  },
+  {
+   "scan": 1078,
+   "line": 152,
+   "lines": [
+    [
+     1078,
+     152
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀγγελία. Denuntiatio."
+  },
+  {
+   "scan": 1078,
+   "line": 155,
+   "lines": [
+    [
+     1078,
+     155
+    ]
+   ],
+   "level": 1,
+   "title": "Ἄγγελος. Angelus."
+  },
+  {
+   "scan": 1084,
+   "line": 21,
+   "lines": [
+    [
+     1084,
+     21
+    ],
+    [
+     1084,
+     22
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀβαδδών. Abaddon."
+  },
+  {
+   "scan": 1084,
+   "line": 43,
+   "lines": [
+    [
+     1084,
+     43
+    ]
+   ],
+   "level": 1,
+   "title": "Ἄβελ. Abel."
+  },
+  {
+   "scan": 1084,
+   "line": 54,
+   "lines": [
+    [
+     1084,
+     54
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀβιά. Abia."
+  },
+  {
+   "scan": 1084,
+   "line": 59,
+   "lines": [
+    [
+     1084,
+     59
+    ],
+    [
+     1084,
+     60
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀβιαθάρ. Abiathar."
+  },
+  {
+   "scan": 1084,
+   "line": 63,
+   "lines": [
+    [
+     1084,
+     63
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀβιούδ. Abiud."
+  },
+  {
+   "scan": 1084,
+   "line": 67,
+   "lines": [
+    [
+     1084,
+     67
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀβιληνή. Abilene."
+  },
+  {
+   "scan": 1084,
+   "line": 72,
+   "lines": [
+    [
+     1084,
+     72
+    ]
+   ],
+   "level": 1,
+   "title": "Ἀβραάμ. Abraham."
+  },
+  {
+   "scan": 1085,
+   "line": 1,
+   "lines": [
+    [
+     1085,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Typographus lectori."
+  },
+  {
+   "scan": 1085,
+   "line": 3,
+   "lines": [
+    [
+     1085,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Recensio."
+  },
+  {
+   "scan": 1088,
+   "line": 1,
+   "lines": [
+    [
+     1088,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Henricus Stephanus lectori."
+  },
+  {
+   "scan": 1090,
+   "line": 1,
+   "lines": [
+    [
+     1090,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Illustrissimo principi ac D. domino Mauritio, Hassiæ landgravio, comiti in Catzenelnbogen, Dietz, Ziegenhain, & Nidda, &"
+  }
+ ],
+ "book": "Beza, Concordantiae graecolatinae Testamenti Novi (1624): an alphabetical Greek-Latin concordance of the New Testament, arranged by Greek headword (marked ¶, in reverse alphabetical order across the scans), each headword followed by its Latin gloss and citation lists. The sheet holds no printed table of contents, and only part of the 1094 scans is covered here, so the entries below are partial and the headword series is not fully counted.",
+ "series": [
+  {
+   "label": "Headword (¶)",
+   "first": "Ω",
+   "last": "unknown",
+   "count": 0,
+   "level": 1,
+   "found": 680
+  }
+ ],
+ "taste": 6,
+ "doubt": "",
+ "input": 487208,
+ "output": 163797
+}
