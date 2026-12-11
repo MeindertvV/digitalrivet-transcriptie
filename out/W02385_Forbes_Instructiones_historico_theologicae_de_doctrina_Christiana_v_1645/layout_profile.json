@@ -1,0 +1,41 @@
+{
+ "standard": "kanttekeningen",
+ "modules": [
+  "grieks_hebreeuws"
+ ],
+ "book_note": "Latin text of Forbes's Instructiones Historico-Theologicae (Amsterdam, Elzevir, 1645). Scans 5 and 7 are title and dedication pages. Running text is Latin, with Greek passages set in Greek script in several pages. Margins hold dense marginal references (Bible verses, patristic citations) and short summaries/keywords, sometimes underlined in ink. Section headings like CAPUT and numbered paragraphs recur. Some pages have manuscript annotations and a handwritten inscription on the title.",
+ "notes_after": true,
+ "languages": [
+  "la",
+  "grc"
+ ],
+ "figures": true,
+ "pages": {
+  "5": "Title page: central woodcut of Minerva-like figure with tree and banner, title and imprint in large type",
+  "7": "Dedication to Charles: one column of running Latin with small Greek fragments and a narrow margin of short marginal references",
+  "207": "Two-column page, folio with running head; dense Latin with Greek interspersed, marginal references in the outer margin",
+  "275": "Two columns of dense Latin with a new chapter heading; numbered paragraphs and sparse margin notes",
+  "296": "Two columns with heavy Greek passages and marginal notes",
+  "305": "Two columns with chapter heading and marginal references",
+  "367": "Two columns with substantial marginal notes beside the text, some underlined",
+  "393": "Two columns with marginal summaries and references beside the text",
+  "529": "Two columns with marginal notes and a chapter heading",
+  "709": "Two columns with marginal notes and a numbered paragraph sequence"
+ },
+ "reason": "Most pages are two-column running Latin with substantial marginal notes beside the text, so kanttekeningen fits best, with Greek passages handled by the grieks_hebreeuws module.",
+ "work": "W02385_Forbes_Instructiones_historico_theologicae_de_doctrina_Christiana_v_1645",
+ "sample": [
+  5,
+  7,
+  207,
+  275,
+  296,
+  305,
+  367,
+  393,
+  529,
+  709
+ ],
+ "model": "subscription/claude-haiku-5-5",
+ "cost_usd": 0
+}
