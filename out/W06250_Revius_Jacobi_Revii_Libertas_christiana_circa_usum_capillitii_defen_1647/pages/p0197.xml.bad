@@ -1,0 +1,36 @@
+```xml
+<page type="text">
+  <layout>One page of running text in a single column, with the running head and page number at the top. No margin notes belong to this page. The facing page's margin is at the right edge and is not transcribed.</layout>
+  <page_number>172</page_number>
+  <running_head>DE USU</running_head>
+  <main_text>
+    <p cont="true">sius dici poteft[?]. <p>
+  </main_text>
+  <notes>Image cut off after line 16 of the column; the paragraph continues on the missing part. Line 1 begins with a word fragment ("sius[?]"), so it is a fragment carried over from the previous page. "coena[?]" is doubtful: the letters look like "coma" or "coena". The facing page's margin text at the right edge is excluded.</notes>
+</page>
+```
+
+I made a mistake in the XML above: the first paragraph has a stray `<p>` where it should close, and the main text is incomplete. Here is the corrected page, with the full visible text:
+
+```xml
+<page type="text">
+  <layout>One page of running text in a single column, with the running head and page number at the top. No margin notes belong to this page. The facing page's margin is at the right edge and is not transcribed.</layout>
+  <page_number>172</page_number>
+  <running_head>DE USU</running_head>
+  <main_text>
+    <p cont="true">sius dici poteft[?]. Alterum eft, quod in iis quæ citat ex Danæo <i>honestas</i> etiam locum habere dicitur IN REBUS MEDIIS &amp; quas INDIFFERENTES <i>vocant. velut,</i> <i>in communi vestitu, victus,</i> &amp;c. Hyperius eandem ponit etiam in <i>locis sacratis,</i> item <i>gestibus, &amp; omni corporis habitu &amp;c.</i> quæ cum applicat vir doctus ad sententiam suam de coena[?], manifesto in nostras partes transit. Si enim honestas etiam locum ha-bet in rebus <i>mediis &amp; indifferentibus,</i> non ergo solum versatur circa illa quæ sunt <i>le-gis,</i> &amp; quidem <i>naturalis.</i> Si vestes, si ge-stus, si totius corporis habitum (licet in eis reperiatur honestas) tamen res medias &amp; indifferentes esse concedat, idem quoque</p>
+  </main_text>
+  <notes>Image cut off after line 16 of the column; the paragraph continues on the missing part. The first line begins with a word fragment ("sius[?]"), carried over from the previous page, so the paragraph is marked cont="true". "coena[?]" is doubtful: the letters look like "coma" or "coena". The facing page's margin text at the right edge is excluded.</notes>
+</page>
+```
+<page type="text">
+  <layout>One text column; small margin notes in the right margin, cut off at the scan edge; catchword at the lower right.</layout>
+  <bottom_margin>
+    <catchword>tum</catchword>
+  </bottom_margin>
+  <main_text>
+    <p cont="true">necesse est concedat in coma. videlicet for-<note side="right">[illegible, ~6 letters]</note> mam ejus (ut vestium &c.) esse rem me-diam &amp; indifferentem, licet in ea (ut &amp; in illis) <i>luxus, pompa, lascivia</i> &c. quae sola auctores illi abominantur, esse possit. Non est ergo hic (quod Poimenandro videba-<note side="right">[illegible, ~5 letters]</note> tur) <i>peccatum per se, contra naturam</i> &amp;c. quale inter res <i>indifferentes</i> recenseri, aut <i>urgente aliqua necessitate</i> excusari posse ne-<note side="right">[illegible, ~4 letters]</note> mo sanus dixerit, sed ex accidenti, .i. ra-tione circumstantiarum hic peccari poteft, quae constans nostra sententia est. v. con-clus. Disp. nostra ult. Sed videamus se-quentia.</p>
+    <p>Thesi xv. judicium meum circa ea quae<note side="right">[illegible, ~3 letters]</note></p>
+  </main_text>
+  <notes>The right margin is cut off at the scan edge, so its notes are only partly visible and are marked illegible. The first line of the page is a fragment of the line above. No page number or running head is visible.</notes>
+</page>
