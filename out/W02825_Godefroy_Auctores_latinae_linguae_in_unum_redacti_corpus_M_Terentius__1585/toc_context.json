@@ -1,0 +1,2783 @@
+{
+ "work": "W02825_Godefroy_Auctores_latinae_linguae_in_unum_redacti_corpus_M_Terentius__1585",
+ "made": "2026-12-11T09:13:06",
+ "model": "claude-haiku-5-5",
+ "prompt": "655260ce46aa8978",
+ "candidates": 3359,
+ "cost_usd": 0.06841,
+ "dropped": [
+  "title 'Liber XVII. Sex. Pompei Festi De verborum significatione.' kept on the number of 'INCIPIT LIBER XVII. FELICI-TER-'",
+  "title 'Liber XIIII. Sex. Pompei Festi De verborum significatione.' kept on the number of 'SEX. POMPEI FESTI LIBER XIIII. INCIPIT.'",
+  "title 'Liber I. Isidori Originum liber primus. De disciplina et arte.' is not in 'I H I S P A- SCOPI, ORI- TYMOLOGIA- BER I. NA ET ARTE. RIMVM.': to the scan",
+  "title 'Liber XVIII. Isidori Originum sive etymologiarum liber XVIII.' moved from 'L E N S I S CAPIT SIVE ET[?] TA LIBRI[?] DECIMIOCTAVI.' to 'I HISPA- / SCOPI, ORIGI- / YMOLOGIARVM / XVIII'",
+  "order: {'ids': [229, 230, 231], 'level': 1, 'title': 'Schedae quae Festi fragmento detractae apud Pomponium Laetum extabant.'}",
+  "order: {'ids': [240, 241], 'level': 1, 'title': 'Sex. Pompei Festi De verborum significatione libri XX, una cum Pauli diaconi ab Antonio Augustino epitome, coniuncti.'}",
+  "'Liber I. Isidori Originum liber primus. De disciplina et arte.' found on scan 459",
+  "'Liber XIII. M. Terentii Varronis De lingua Latina.' found on scan 64",
+  "'Liber XXV. M. Terentii Varronis De lingua Latina.' not on scans 65-66",
+  "'Liber XVIII. Isidori Originum sive etymologiarum liber XVIII.' not on scans 677-682",
+  "'Liber XIX. Isidori Originum sive etymologiarum liber XIX.' not on scans 677-682",
+  "'Liber XX. Isidori Originum sive etymologiarum liber XX.' not on scans 677-682",
+  "'Liber XX. Sex. Pompei Festi De verborum significatione.' not on scans 110-115"
+ ],
+ "toc": [
+  {
+   "scan": 4,
+   "line": 0,
+   "lines": [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Auctores Latinae linguae in unum redacti corpus"
+  },
+  {
+   "scan": 6,
+   "line": 1,
+   "lines": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Generosis et magnificis DD. Wolfgango Christophoro et Wilhelmo Christophoro, Marefchalis hereditarijs S.R. Imperij, Dominis in Bappenheym, Dionysius Gothofredus IC. S.P.D."
+  },
+  {
+   "scan": 12,
+   "line": 1,
+   "lines": [
+    [
+     12,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "M. Terentius Varro. De lingua Latina."
+  },
+  {
+   "scan": 12,
+   "line": 2,
+   "lines": [
+    [
+     12,
+     2
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     12,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Summa eorum quae libris de lingua Latina M. Terentii Varronis continentur, distributio."
+  },
+  {
+   "scan": 12,
+   "line": 31,
+   "lines": [
+    [
+     12,
+     31
+    ],
+    [
+     12,
+     32
+    ],
+    [
+     12,
+     33
+    ],
+    [
+     12,
+     34
+    ]
+   ],
+   "level": 2,
+   "title": "Liber I. M. Terentii Varronis De lingua Latina ad P. Septimium libri primi fragmenta."
+  },
+  {
+   "scan": 12,
+   "line": 59,
+   "lines": [
+    [
+     12,
+     59
+    ],
+    [
+     12,
+     60
+    ],
+    [
+     12,
+     61
+    ],
+    [
+     12,
+     62
+    ]
+   ],
+   "level": 2,
+   "title": "Liber II. M. Terentii Varronis De lingua Latina ad P. Septimium libro II."
+  },
+  {
+   "scan": 12,
+   "line": 68,
+   "lines": [
+    [
+     12,
+     68
+    ],
+    [
+     12,
+     69
+    ],
+    [
+     12,
+     70
+    ]
+   ],
+   "level": 2,
+   "title": "Liber III. M. Terentii Varronis De lingua Latina ad P. Septimium lib. III."
+  },
+  {
+   "scan": 13,
+   "line": 1,
+   "lines": [
+    [
+     13,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Epitome libri quarti."
+  },
+  {
+   "scan": 13,
+   "line": 12,
+   "lines": [
+    [
+     13,
+     12
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     13,
+     66
+    ],
+    [
+     13,
+     67
+    ]
+   ],
+   "level": 2,
+   "title": "Liber IV. M. Terentii Varronis De lingua Latina ad M. Tullium Ciceronem liber quartus."
+  },
+  {
+   "scan": 26,
+   "line": 38,
+   "lines": [
+    [
+     26,
+     38
+    ]
+   ],
+   "level": 2,
+   "title": "Epitome libri quinti."
+  },
+  {
+   "scan": 26,
+   "line": 44,
+   "lines": [
+    [
+     26,
+     44
+    ],
+    [
+     26,
+     45
+    ],
+    [
+     26,
+     46
+    ],
+    [
+     26,
+     93
+    ],
+    [
+     26,
+     103
+    ],
+    [
+     26,
+     104
+    ]
+   ],
+   "level": 2,
+   "title": "Liber V. M. Terentii Varronis De lingua Latina ad M. Tullium Ciceronem liber quintus."
+  },
+  {
+   "scan": 34,
+   "line": 28,
+   "lines": [
+    [
+     34,
+     28
+    ]
+   ],
+   "level": 2,
+   "title": "Epitome libri sexti."
+  },
+  {
+   "scan": 34,
+   "line": 32,
+   "lines": [
+    [
+     34,
+     32
+    ],
+    [
+     34,
+     33
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     34,
+     81
+    ],
+    [
+     34,
+     84
+    ],
+    [
+     34,
+     85
+    ],
+    [
+     34,
+     86
+    ]
+   ],
+   "level": 2,
+   "title": "Liber VI. M. Terentii Varronis De lingua Latina ad Ciceronem liber sextus."
+  },
+  {
+   "scan": 41,
+   "line": 24,
+   "lines": [
+    [
+     41,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "Epitome libri septimi."
+  },
+  {
+   "scan": 41,
+   "line": 39,
+   "lines": [
+    [
+     41,
+     39
+    ],
+    [
+     41,
+     40
+    ],
+    [
+     41,
+     80
+    ],
+    [
+     41,
+     81
+    ],
+    [
+     41,
+     93
+    ],
+    [
+     41,
+     94
+    ]
+   ],
+   "level": 2,
+   "title": "Liber VII. M. Terentii Varronis De lingua Latina ad Ciceronem liber septimus."
+  },
+  {
+   "scan": 48,
+   "line": 5,
+   "lines": [
+    [
+     48,
+     5
+    ],
+    [
+     48,
+     6
+    ],
+    [
+     48,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Epitome libri octavi. Pro analogia, similitudine ac ratione loquendi, adversus anomaliam, dissimilitudinem, et nudam ac solam consuetudinem loquendi."
+  },
+  {
+   "scan": 49,
+   "line": 1,
+   "lines": [
+    [
+     49,
+     1
+    ],
+    [
+     49,
+     2
+    ],
+    [
+     49,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Liber VIII. M. Terentii Varronis De lingua Latina liber octavus."
+  },
+  {
+   "scan": 58,
+   "line": 23,
+   "lines": [
+    [
+     58,
+     23
+    ]
+   ],
+   "level": 2,
+   "title": "Epitome libri noni. De quatuor rebus quae continentur declinationibus."
+  },
+  {
+   "scan": 58,
+   "line": 27,
+   "lines": [
+    [
+     58,
+     27
+    ],
+    [
+     58,
+     28
+    ],
+    [
+     58,
+     74
+    ],
+    [
+     58,
+     79
+    ],
+    [
+     58,
+     80
+    ]
+   ],
+   "level": 2,
+   "title": "Liber IX. M. Terentii Varronis De lingua Latina ad M. Tullium liber nonus."
+  },
+  {
+   "scan": 64,
+   "line": 110,
+   "lines": [
+    [
+     64,
+     110
+    ]
+   ],
+   "level": 2,
+   "title": "Liber X."
+  },
+  {
+   "scan": 64,
+   "line": 111,
+   "lines": [
+    [
+     64,
+     111
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XI."
+  },
+  {
+   "scan": 64,
+   "line": 118,
+   "lines": [
+    [
+     64,
+     118
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XII."
+  },
+  {
+   "scan": 64,
+   "line": 0,
+   "lines": [],
+   "level": 2,
+   "title": "Liber XIII."
+  },
+  {
+   "scan": 65,
+   "line": 1,
+   "lines": [
+    [
+     65,
+     1
+    ],
+    [
+     65,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XIIII."
+  },
+  {
+   "scan": 65,
+   "line": 4,
+   "lines": [
+    [
+     65,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XV."
+  },
+  {
+   "scan": 65,
+   "line": 6,
+   "lines": [
+    [
+     65,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVI."
+  },
+  {
+   "scan": 65,
+   "line": 8,
+   "lines": [
+    [
+     65,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVII."
+  },
+  {
+   "scan": 65,
+   "line": 10,
+   "lines": [
+    [
+     65,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVIII."
+  },
+  {
+   "scan": 65,
+   "line": 14,
+   "lines": [
+    [
+     65,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XIX."
+  },
+  {
+   "scan": 65,
+   "line": 16,
+   "lines": [
+    [
+     65,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XX."
+  },
+  {
+   "scan": 65,
+   "line": 18,
+   "lines": [
+    [
+     65,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XXI."
+  },
+  {
+   "scan": 65,
+   "line": 20,
+   "lines": [
+    [
+     65,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XXII."
+  },
+  {
+   "scan": 65,
+   "line": 22,
+   "lines": [
+    [
+     65,
+     22
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XXIII."
+  },
+  {
+   "scan": 65,
+   "line": 24,
+   "lines": [
+    [
+     65,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XXIIII."
+  },
+  {
+   "scan": 65,
+   "line": 28,
+   "lines": [
+    [
+     65,
+     28
+    ]
+   ],
+   "level": 2,
+   "title": "Incerti libri."
+  },
+  {
+   "scan": 66,
+   "line": 1,
+   "lines": [
+    [
+     66,
+     1
+    ],
+    [
+     66,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "M. Verrii Flacci quae extant."
+  },
+  {
+   "scan": 66,
+   "line": 3,
+   "lines": [
+    [
+     66,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "De M. Verrio Flacco."
+  },
+  {
+   "scan": 79,
+   "line": 50,
+   "lines": [
+    [
+     79,
+     50
+    ],
+    [
+     79,
+     51
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVI. Sex. Pompei Festi De verborum significatione."
+  },
+  {
+   "scan": 89,
+   "line": 29,
+   "lines": [
+    [
+     89,
+     29
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVII. Sex. Pompei Festi De verborum significatione."
+  },
+  {
+   "scan": 97,
+   "line": 10,
+   "lines": [
+    [
+     97,
+     10
+    ],
+    [
+     97,
+     11
+    ],
+    [
+     97,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVIII. Sex. Pompei Festi De verborum significatione."
+  },
+  {
+   "scan": 110,
+   "line": 70,
+   "lines": [
+    [
+     110,
+     70
+    ],
+    [
+     110,
+     71
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XIX. Sex. Pompei Festi De verborum significatione."
+  },
+  {
+   "scan": 120,
+   "line": 88,
+   "lines": [
+    [
+     120,
+     88
+    ],
+    [
+     120,
+     89
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XIIII. Sex. Pompei Festi De verborum significatione."
+  },
+  {
+   "scan": 129,
+   "line": 3,
+   "lines": [
+    [
+     129,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola Pauli ad Carolum regem."
+  },
+  {
+   "scan": 267,
+   "line": 1,
+   "lines": [
+    [
+     267,
+     1
+    ],
+    [
+     267,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Nonius Marcellus. De proprietate sermonum."
+  },
+  {
+   "scan": 267,
+   "line": 16,
+   "lines": [
+    [
+     267,
+     16
+    ],
+    [
+     267,
+     17
+    ],
+    [
+     267,
+     18
+    ],
+    [
+     267,
+     19
+    ]
+   ],
+   "level": 1,
+   "title": "Nonii Marci Tetici Tiburtini compendiosa doctrina per litteras."
+  },
+  {
+   "scan": 267,
+   "line": 47,
+   "lines": [
+    [
+     267,
+     47
+    ],
+    [
+     267,
+     48
+    ],
+    [
+     267,
+     49
+    ],
+    [
+     267,
+     50
+    ]
+   ],
+   "level": 1,
+   "title": "Aelii Peripatetici De doctrina ad filium."
+  },
+  {
+   "scan": 452,
+   "line": 1,
+   "lines": [
+    [
+     452,
+     1
+    ],
+    [
+     452,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Fulgentii de prisco sermone ad Chalcidicum."
+  },
+  {
+   "scan": 459,
+   "line": 40,
+   "lines": [
+    [
+     459,
+     40
+    ],
+    [
+     459,
+     41
+    ],
+    [
+     459,
+     42
+    ],
+    [
+     459,
+     43
+    ],
+    [
+     459,
+     44
+    ],
+    [
+     459,
+     45
+    ]
+   ],
+   "level": 1,
+   "title": "Isidori Hispalensis episcopi Originum sive etymologiarum libri XX."
+  },
+  {
+   "scan": 459,
+   "line": 94,
+   "lines": [
+    [
+     459,
+     94
+    ]
+   ],
+   "level": 2,
+   "title": "Liber I. Isidori Hispalensis episcopi, Originum sive etymologiarum liber I. De disciplina et arte."
+  },
+  {
+   "scan": 479,
+   "line": 1,
+   "lines": [
+    [
+     479,
+     1
+    ],
+    [
+     479,
+     2
+    ],
+    [
+     479,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Liber II. Isidori Originum sive etymologiarum liber II."
+  },
+  {
+   "scan": 493,
+   "line": 33,
+   "lines": [
+    [
+     493,
+     33
+    ],
+    [
+     493,
+     34
+    ],
+    [
+     493,
+     35
+    ],
+    [
+     493,
+     36
+    ],
+    [
+     493,
+     82
+    ],
+    [
+     493,
+     83
+    ],
+    [
+     493,
+     84
+    ],
+    [
+     493,
+     85
+    ]
+   ],
+   "level": 2,
+   "title": "Liber III. Isidori Originum sive etymologiarum liber III."
+  },
+  {
+   "scan": 507,
+   "line": 12,
+   "lines": [
+    [
+     507,
+     12
+    ],
+    [
+     507,
+     13
+    ],
+    [
+     507,
+     14
+    ],
+    [
+     507,
+     15
+    ],
+    [
+     507,
+     59
+    ],
+    [
+     507,
+     60
+    ],
+    [
+     507,
+     61
+    ],
+    [
+     507,
+     62
+    ],
+    [
+     507,
+     63
+    ]
+   ],
+   "level": 2,
+   "title": "Liber IV. Isidori Originum sive etymologiarum liber IV."
+  },
+  {
+   "scan": 512,
+   "line": 25,
+   "lines": [
+    [
+     512,
+     25
+    ],
+    [
+     512,
+     26
+    ],
+    [
+     512,
+     27
+    ],
+    [
+     512,
+     28
+    ],
+    [
+     512,
+     77
+    ],
+    [
+     512,
+     78
+    ],
+    [
+     512,
+     79
+    ],
+    [
+     512,
+     80
+    ]
+   ],
+   "level": 2,
+   "title": "Liber V. Isidori Originum sive etymologiarum liber V."
+  },
+  {
+   "scan": 525,
+   "line": 23,
+   "lines": [
+    [
+     525,
+     23
+    ],
+    [
+     525,
+     24
+    ],
+    [
+     525,
+     25
+    ],
+    [
+     525,
+     26
+    ],
+    [
+     525,
+     37
+    ],
+    [
+     525,
+     38
+    ],
+    [
+     525,
+     69
+    ],
+    [
+     525,
+     70
+    ],
+    [
+     525,
+     71
+    ],
+    [
+     525,
+     72
+    ]
+   ],
+   "level": 2,
+   "title": "Liber VI. Isidori Originum sive etymologiarum liber VI."
+  },
+  {
+   "scan": 538,
+   "line": 1,
+   "lines": [
+    [
+     538,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Liber VII. Isidori Originum sive etymologiarum liber VII."
+  },
+  {
+   "scan": 552,
+   "line": 12,
+   "lines": [
+    [
+     552,
+     12
+    ],
+    [
+     552,
+     13
+    ],
+    [
+     552,
+     14
+    ],
+    [
+     552,
+     60
+    ],
+    [
+     552,
+     61
+    ],
+    [
+     552,
+     62
+    ]
+   ],
+   "level": 2,
+   "title": "Liber VIII. Isidori Originum sive etymologiarum liber VIII."
+  },
+  {
+   "scan": 565,
+   "line": 1,
+   "lines": [
+    [
+     565,
+     1
+    ],
+    [
+     565,
+     2
+    ],
+    [
+     565,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Liber IX. Isidori Originum sive etymologiarum liber IX."
+  },
+  {
+   "scan": 593,
+   "line": 9,
+   "lines": [
+    [
+     593,
+     9
+    ],
+    [
+     593,
+     10
+    ],
+    [
+     593,
+     11
+    ],
+    [
+     593,
+     12
+    ],
+    [
+     593,
+     55
+    ],
+    [
+     593,
+     56
+    ],
+    [
+     593,
+     57
+    ],
+    [
+     593,
+     58
+    ]
+   ],
+   "level": 2,
+   "title": "Liber X. Isidori Originum sive etymologiarum liber X."
+  },
+  {
+   "scan": 604,
+   "line": 1,
+   "lines": [
+    [
+     604,
+     1
+    ],
+    [
+     604,
+     2
+    ],
+    [
+     604,
+     3
+    ],
+    [
+     604,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XI. Isidori Originum sive etymologiarum liber XI."
+  },
+  {
+   "scan": 614,
+   "line": 24,
+   "lines": [
+    [
+     614,
+     24
+    ],
+    [
+     614,
+     25
+    ],
+    [
+     614,
+     26
+    ],
+    [
+     614,
+     69
+    ],
+    [
+     614,
+     70
+    ],
+    [
+     614,
+     71
+    ],
+    [
+     614,
+     72
+    ],
+    [
+     614,
+     73
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XII. Isidori Originum sive etymologiarum liber XII."
+  },
+  {
+   "scan": 630,
+   "line": 17,
+   "lines": [
+    [
+     630,
+     17
+    ],
+    [
+     630,
+     18
+    ],
+    [
+     630,
+     19
+    ],
+    [
+     630,
+     20
+    ],
+    [
+     630,
+     63
+    ],
+    [
+     630,
+     64
+    ],
+    [
+     630,
+     65
+    ],
+    [
+     630,
+     66
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XIII. Isidori Originum sive etymologiarum liber XIII."
+  },
+  {
+   "scan": 639,
+   "line": 18,
+   "lines": [
+    [
+     639,
+     18
+    ],
+    [
+     639,
+     19
+    ],
+    [
+     639,
+     20
+    ],
+    [
+     639,
+     21
+    ],
+    [
+     639,
+     66
+    ],
+    [
+     639,
+     67
+    ],
+    [
+     639,
+     68
+    ],
+    [
+     639,
+     69
+    ],
+    [
+     639,
+     70
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XIIII. Isidori Originum sive etymologiarum liber XIIII."
+  },
+  {
+   "scan": 651,
+   "line": 13,
+   "lines": [
+    [
+     651,
+     13
+    ],
+    [
+     651,
+     14
+    ],
+    [
+     651,
+     15
+    ],
+    [
+     651,
+     16
+    ],
+    [
+     651,
+     63
+    ],
+    [
+     651,
+     64
+    ],
+    [
+     651,
+     65
+    ],
+    [
+     651,
+     66
+    ],
+    [
+     651,
+     67
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XV. Isidori Originum sive etymologiarum liber XV."
+  },
+  {
+   "scan": 662,
+   "line": 33,
+   "lines": [
+    [
+     662,
+     33
+    ],
+    [
+     662,
+     34
+    ],
+    [
+     662,
+     35
+    ],
+    [
+     662,
+     36
+    ],
+    [
+     662,
+     84
+    ],
+    [
+     662,
+     85
+    ],
+    [
+     662,
+     86
+    ],
+    [
+     662,
+     87
+    ],
+    [
+     662,
+     88
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVI. Isidori Originum sive etymologiarum liber XVI."
+  },
+  {
+   "scan": 677,
+   "line": 1,
+   "lines": [
+    [
+     677,
+     1
+    ],
+    [
+     677,
+     2
+    ],
+    [
+     677,
+     3
+    ],
+    [
+     677,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVII. Isidori Originum sive etymologiarum liber XVII."
+  },
+  {
+   "scan": 691,
+   "line": 0,
+   "lines": [
+    [
+     691,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XVIII. Isidori Originum sive etymologiarum liber XVIII."
+  },
+  {
+   "scan": 701,
+   "line": 19,
+   "lines": [
+    [
+     701,
+     19
+    ],
+    [
+     701,
+     20
+    ],
+    [
+     701,
+     21
+    ],
+    [
+     701,
+     22
+    ],
+    [
+     701,
+     23
+    ],
+    [
+     701,
+     62
+    ],
+    [
+     701,
+     63
+    ],
+    [
+     701,
+     64
+    ],
+    [
+     701,
+     65
+    ],
+    [
+     701,
+     66
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XIX. Isidori Originum sive etymologiarum liber XIX."
+  },
+  {
+   "scan": 715,
+   "line": 8,
+   "lines": [
+    [
+     715,
+     8
+    ],
+    [
+     715,
+     9
+    ],
+    [
+     715,
+     10
+    ],
+    [
+     715,
+     11
+    ],
+    [
+     715,
+     56
+    ],
+    [
+     715,
+     57
+    ],
+    [
+     715,
+     58
+    ],
+    [
+     715,
+     59
+    ]
+   ],
+   "level": 2,
+   "title": "Liber XX. Isidori Originum sive etymologiarum liber XX."
+  },
+  {
+   "scan": 723,
+   "line": 1,
+   "lines": [
+    [
+     723,
+     1
+    ],
+    [
+     723,
+     2
+    ],
+    [
+     723,
+     3
+    ],
+    [
+     723,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Veterum grammaticorum de proprietate et differentiis Latini sermonis libelli."
+  },
+  {
+   "scan": 723,
+   "line": 17,
+   "lines": [
+    [
+     723,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Cornelii Frontonis."
+  },
+  {
+   "scan": 727,
+   "line": 31,
+   "lines": [
+    [
+     727,
+     31
+    ]
+   ],
+   "level": 2,
+   "title": "Nonii Marcelli."
+  },
+  {
+   "scan": 732,
+   "line": 64,
+   "lines": [
+    [
+     732,
+     64
+    ]
+   ],
+   "level": 2,
+   "title": "Agrætij."
+  },
+  {
+   "scan": 736,
+   "line": 1,
+   "lines": [
+    [
+     736,
+     1
+    ],
+    [
+     736,
+     2
+    ],
+    [
+     736,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Ælii Donati, Arruntii Celsi, & aliorum Terentii interpretum."
+  },
+  {
+   "scan": 739,
+   "line": 88,
+   "lines": [
+    [
+     739,
+     88
+    ],
+    [
+     739,
+     89
+    ]
+   ],
+   "level": 2,
+   "title": "Fl. Solipatri Charisij ex artis grammaticæ institutionibus."
+  },
+  {
+   "scan": 740,
+   "line": 71,
+   "lines": [
+    [
+     740,
+     71
+    ],
+    [
+     740,
+     72
+    ]
+   ],
+   "level": 2,
+   "title": "Q. Asconii Pædiani interpretis Ciceronis."
+  },
+  {
+   "scan": 741,
+   "line": 87,
+   "lines": [
+    [
+     741,
+     87
+    ],
+    [
+     741,
+     88
+    ]
+   ],
+   "level": 2,
+   "title": "Marij Seruij Honorati interpretis Virgilij."
+  },
+  {
+   "scan": 758,
+   "line": 28,
+   "lines": [
+    [
+     758,
+     28
+    ],
+    [
+     758,
+     29
+    ],
+    [
+     758,
+     30
+    ]
+   ],
+   "level": 1,
+   "title": "Sexti Pompeii Festi de verbis veteribus."
+  },
+  {
+   "scan": 760,
+   "line": 39,
+   "lines": [
+    [
+     760,
+     39
+    ],
+    [
+     760,
+     40
+    ],
+    [
+     760,
+     41
+    ]
+   ],
+   "level": 1,
+   "title": "Martij Terentij Varronis de lingua Latina."
+  },
+  {
+   "scan": 761,
+   "line": 1,
+   "lines": [
+    [
+     761,
+     1
+    ],
+    [
+     761,
+     2
+    ],
+    [
+     761,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Q. Terentii Scauri de orthographia."
+  },
+  {
+   "scan": 761,
+   "line": 52,
+   "lines": [
+    [
+     761,
+     52
+    ]
+   ],
+   "level": 2,
+   "title": "Agellij."
+  },
+  {
+   "scan": 761,
+   "line": 90,
+   "lines": [
+    [
+     761,
+     90
+    ],
+    [
+     761,
+     91
+    ],
+    [
+     761,
+     92
+    ],
+    [
+     761,
+     93
+    ]
+   ],
+   "level": 2,
+   "title": "Vocum aliquot apud Terentium explicatio."
+  },
+  {
+   "scan": 763,
+   "line": 1,
+   "lines": [
+    [
+     763,
+     1
+    ],
+    [
+     763,
+     2
+    ],
+    [
+     763,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Pauli Manutii patris de veterum dierum ratione."
+  },
+  {
+   "scan": 769,
+   "line": 1,
+   "lines": [
+    [
+     769,
+     1
+    ],
+    [
+     769,
+     2
+    ],
+    [
+     769,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Kalendarium Romanum."
+  },
+  {
+   "scan": 771,
+   "line": 1,
+   "lines": [
+    [
+     771,
+     1
+    ],
+    [
+     771,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "De nominibus impositivis ex Constantini censura."
+  },
+  {
+   "scan": 771,
+   "line": 4,
+   "lines": [
+    [
+     771,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "De praenomine."
+  },
+  {
+   "scan": 773,
+   "line": 1,
+   "lines": [
+    [
+     773,
+     1
+    ],
+    [
+     773,
+     2
+    ],
+    [
+     773,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caroli Sigonii de nominibus Romanorum liber."
+  },
+  {
+   "scan": 773,
+   "line": 4,
+   "lines": [
+    [
+     773,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Cur Romani multis nominibus usi sint."
+  },
+  {
+   "scan": 774,
+   "line": 15,
+   "lines": [
+    [
+     774,
+     15
+    ],
+    [
+     774,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Quid sit nomen, praenomen & cognomen."
+  },
+  {
+   "scan": 774,
+   "line": 101,
+   "lines": [
+    [
+     774,
+     101
+    ],
+    [
+     774,
+     102
+    ]
+   ],
+   "level": 2,
+   "title": "Quod & quae praenomina fuerint, & unde singula ducta sint."
+  },
+  {
+   "scan": 777,
+   "line": 26,
+   "lines": [
+    [
+     777,
+     26
+    ],
+    [
+     777,
+     27
+    ],
+    [
+     777,
+     28
+    ]
+   ],
+   "level": 2,
+   "title": "Quemadmodum Romanorum praenomina scriberentur, & errores quidam in iis scribendis sublati."
+  },
+  {
+   "scan": 778,
+   "line": 93,
+   "lines": [
+    [
+     778,
+     93
+    ]
+   ],
+   "level": 2,
+   "title": "De duorum praenominum pronunciatione, Caij & Cnaei."
+  },
+  {
+   "scan": 778,
+   "line": 116,
+   "lines": [
+    [
+     778,
+     116
+    ],
+    [
+     778,
+     117
+    ]
+   ],
+   "level": 2,
+   "title": "Quae praenomina pro cognominibus usurpata sint."
+  },
+  {
+   "scan": 779,
+   "line": 15,
+   "lines": [
+    [
+     779,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "De praenominibus foeminarum."
+  },
+  {
+   "scan": 780,
+   "line": 35,
+   "lines": [
+    [
+     780,
+     35
+    ]
+   ],
+   "level": 2,
+   "title": "De praenominibus imponendis."
+  },
+  {
+   "scan": 782,
+   "line": 7,
+   "lines": [
+    [
+     782,
+     7
+    ],
+    [
+     782,
+     8
+    ],
+    [
+     782,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Cur gentilicia nomina in ius desinant, & quid genus, & a familia differant."
+  },
+  {
+   "scan": 783,
+   "line": 82,
+   "lines": [
+    [
+     783,
+     82
+    ]
+   ],
+   "level": 2,
+   "title": "De Romanarum gentium origine."
+  },
+  {
+   "scan": 784,
+   "line": 17,
+   "lines": [
+    [
+     784,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Gentes ab Aboriginibus & Troianis ortae."
+  },
+  {
+   "scan": 784,
+   "line": 80,
+   "lines": [
+    [
+     784,
+     80
+    ]
+   ],
+   "level": 3,
+   "title": "Ab Italis."
+  },
+  {
+   "scan": 784,
+   "line": 96,
+   "lines": [
+    [
+     784,
+     96
+    ]
+   ],
+   "level": 2,
+   "title": "A praenominibus, nominibus & cognominibus."
+  },
+  {
+   "scan": 785,
+   "line": 90,
+   "lines": [
+    [
+     785,
+     90
+    ]
+   ],
+   "level": 2,
+   "title": "Ab urbibus & populis."
+  },
+  {
+   "scan": 785,
+   "line": 99,
+   "lines": [
+    [
+     785,
+     99
+    ]
+   ],
+   "level": 2,
+   "title": "A quadrupedibus."
+  },
+  {
+   "scan": 785,
+   "line": 110,
+   "lines": [
+    [
+     785,
+     110
+    ]
+   ],
+   "level": 2,
+   "title": "A ministerio aliquo."
+  },
+  {
+   "scan": 786,
+   "line": 1,
+   "lines": [
+    [
+     786,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "A voce aliqua."
+  },
+  {
+   "scan": 786,
+   "line": 24,
+   "lines": [
+    [
+     786,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "Quemadmodum usus cognominum & agnominum sit inventus."
+  },
+  {
+   "scan": 787,
+   "line": 22,
+   "lines": [
+    [
+     787,
+     22
+    ]
+   ],
+   "level": 2,
+   "title": "Unde cognomina tracta sint."
+  },
+  {
+   "scan": 788,
+   "line": 12,
+   "lines": [
+    [
+     788,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Cognomina a sapientia ducta, aut contra."
+  },
+  {
+   "scan": 788,
+   "line": 48,
+   "lines": [
+    [
+     788,
+     48
+    ]
+   ],
+   "level": 3,
+   "title": "A virtute & moribus."
+  },
+  {
+   "scan": 788,
+   "line": 99,
+   "lines": [
+    [
+     788,
+     99
+    ]
+   ],
+   "level": 3,
+   "title": "Ab oratione & dicto aliquo."
+  },
+  {
+   "scan": 789,
+   "line": 9,
+   "lines": [
+    [
+     789,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Ab arte & studio aliquo."
+  },
+  {
+   "scan": 789,
+   "line": 65,
+   "lines": [
+    [
+     789,
+     65
+    ]
+   ],
+   "level": 2,
+   "title": "Ab urbe vel regione devicta."
+  },
+  {
+   "scan": 790,
+   "line": 19,
+   "lines": [
+    [
+     790,
+     19
+    ],
+    [
+     790,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "A loco ubi bene male pugnatum est."
+  },
+  {
+   "scan": 790,
+   "line": 41,
+   "lines": [
+    [
+     790,
+     41
+    ]
+   ],
+   "level": 2,
+   "title": "Ab aliis euentibus."
+  },
+  {
+   "scan": 792,
+   "line": 42,
+   "lines": [
+    [
+     792,
+     42
+    ]
+   ],
+   "level": 2,
+   "title": "A corporis partibus."
+  },
+  {
+   "scan": 793,
+   "line": 13,
+   "lines": [
+    [
+     793,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "A corporis habitu."
+  },
+  {
+   "scan": 793,
+   "line": 34,
+   "lines": [
+    [
+     793,
+     34
+    ]
+   ],
+   "level": 2,
+   "title": "Ab ortu."
+  },
+  {
+   "scan": 793,
+   "line": 51,
+   "lines": [
+    [
+     793,
+     51
+    ],
+    [
+     793,
+     52
+    ]
+   ],
+   "level": 2,
+   "title": "A loco unde commigrauerint, aut ubi nati sint, aut ubi habitauerint."
+  },
+  {
+   "scan": 793,
+   "line": 79,
+   "lines": [
+    [
+     793,
+     79
+    ]
+   ],
+   "level": 2,
+   "title": "A principe generis."
+  },
+  {
+   "scan": 793,
+   "line": 94,
+   "lines": [
+    [
+     793,
+     94
+    ]
+   ],
+   "level": 2,
+   "title": "A similitudine alterius."
+  },
+  {
+   "scan": 793,
+   "line": 106,
+   "lines": [
+    [
+     793,
+     106
+    ],
+    [
+     793,
+     107
+    ]
+   ],
+   "level": 2,
+   "title": "A fortuna."
+  },
+  {
+   "scan": 793,
+   "line": 111,
+   "lines": [
+    [
+     793,
+     111
+    ]
+   ],
+   "level": 2,
+   "title": "Cognomina ex cognominibus orta."
+  },
+  {
+   "scan": 794,
+   "line": 9,
+   "lines": [
+    [
+     794,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Cognomina an hereditaria fuerint."
+  },
+  {
+   "scan": 794,
+   "line": 54,
+   "lines": [
+    [
+     794,
+     54
+    ]
+   ],
+   "level": 2,
+   "title": "An aequè omnium cognomina fuerint."
+  },
+  {
+   "scan": 795,
+   "line": 16,
+   "lines": [
+    [
+     795,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "De patriciis familiis, plebeiis, nobilibus, & novis."
+  },
+  {
+   "scan": 797,
+   "line": 35,
+   "lines": [
+    [
+     797,
+     35
+    ]
+   ],
+   "level": 2,
+   "title": "De alia nominandi ratione."
+  },
+  {
+   "scan": 797,
+   "line": 94,
+   "lines": [
+    [
+     797,
+     94
+    ]
+   ],
+   "level": 2,
+   "title": "Quae de nominibus Romanorum tradita sunt, ea stante rep. observata esse intelligi."
+  },
+  {
+   "scan": 798,
+   "line": 1,
+   "lines": [
+    [
+     798,
+     1
+    ],
+    [
+     798,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Valerii Probi grammatici, de notis Romanorum interpretandis libellus."
+  },
+  {
+   "scan": 798,
+   "line": 3,
+   "lines": [
+    [
+     798,
+     3
+    ],
+    [
+     798,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "De Marco Valerio Probo."
+  },
+  {
+   "scan": 811,
+   "line": 22,
+   "lines": [
+    [
+     811,
+     22
+    ],
+    [
+     811,
+     23
+    ],
+    [
+     811,
+     72
+    ],
+    [
+     811,
+     73
+    ]
+   ],
+   "level": 2,
+   "title": "Literæ singulares in iure, in legibus et plebiscitis habitæ."
+  },
+  {
+   "scan": 811,
+   "line": 82,
+   "lines": [
+    [
+     811,
+     82
+    ]
+   ],
+   "level": 3,
+   "title": "In actionibus habitæ."
+  },
+  {
+   "scan": 812,
+   "line": 30,
+   "lines": [
+    [
+     812,
+     30
+    ]
+   ],
+   "level": 2,
+   "title": "Pondera notæ."
+  },
+  {
+   "scan": 812,
+   "line": 84,
+   "lines": [
+    [
+     812,
+     84
+    ]
+   ],
+   "level": 2,
+   "title": "De notis numerorum."
+  },
+  {
+   "scan": 813,
+   "line": 1,
+   "lines": [
+    [
+     813,
+     1
+    ],
+    [
+     813,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "De numero literarum ex antiquissimo codice."
+  },
+  {
+   "scan": 813,
+   "line": 41,
+   "lines": [
+    [
+     813,
+     41
+    ],
+    [
+     813,
+     42
+    ],
+    [
+     813,
+     43
+    ]
+   ],
+   "level": 3,
+   "title": "Item, si his iacens recta linea superaddatur, quid significent."
+  },
+  {
+   "scan": 813,
+   "line": 52,
+   "lines": [
+    [
+     813,
+     52
+    ]
+   ],
+   "level": 2,
+   "title": "Aliae notae numerorum."
+  },
+  {
+   "scan": 826,
+   "line": 1,
+   "lines": [
+    [
+     826,
+     1
+    ],
+    [
+     826,
+     2
+    ],
+    [
+     826,
+     46
+    ],
+    [
+     826,
+     47
+    ],
+    [
+     826,
+     90
+    ],
+    [
+     826,
+     91
+    ]
+   ],
+   "level": 2,
+   "title": "Notæ iuris."
+  },
+  {
+   "scan": 834,
+   "line": 1,
+   "lines": [
+    [
+     834,
+     1
+    ],
+    [
+     834,
+     2
+    ],
+    [
+     834,
+     3
+    ],
+    [
+     834,
+     4
+    ],
+    [
+     834,
+     49
+    ],
+    [
+     834,
+     50
+    ],
+    [
+     834,
+     51
+    ]
+   ],
+   "level": 1,
+   "title": "Petri Diaconi de notis more Romano, ad Conradum imperatorem liber primus."
+  },
+  {
+   "scan": 860,
+   "line": 1,
+   "lines": [
+    [
+     860,
+     1
+    ],
+    [
+     860,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Notæ in M. Terentium Varronem de lingua Latina."
+  },
+  {
+   "scan": 899,
+   "line": 32,
+   "lines": [
+    [
+     899,
+     32
+    ],
+    [
+     899,
+     33
+    ]
+   ],
+   "level": 2,
+   "title": "Nota in quintum librum Varronis de lingua Latina."
+  },
+  {
+   "scan": 906,
+   "line": 1,
+   "lines": [
+    [
+     906,
+     1
+    ],
+    [
+     906,
+     2
+    ],
+    [
+     906,
+     59
+    ]
+   ],
+   "level": 2,
+   "title": "Notæ in Varronem librum sextum."
+  },
+  {
+   "scan": 916,
+   "line": 99,
+   "lines": [
+    [
+     916,
+     99
+    ],
+    [
+     916,
+     100
+    ]
+   ],
+   "level": 2,
+   "title": "Notæ in librum septimum Varronis de lingua Latina."
+  },
+  {
+   "scan": 918,
+   "line": 22,
+   "lines": [
+    [
+     918,
+     22
+    ],
+    [
+     918,
+     23
+    ],
+    [
+     918,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "Notæ in librum octavium Varronis de lingua Latina."
+  },
+  {
+   "scan": 919,
+   "line": 73,
+   "lines": [
+    [
+     919,
+     73
+    ],
+    [
+     919,
+     74
+    ]
+   ],
+   "level": 2,
+   "title": "Notæ in librum nonum Varronis de lingua Latina."
+  },
+  {
+   "scan": 920,
+   "line": 4,
+   "lines": [
+    [
+     920,
+     4
+    ],
+    [
+     920,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Notæ in fragmentum Festi."
+  },
+  {
+   "scan": 926,
+   "line": 7,
+   "lines": [
+    [
+     926,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Notæ in schedas."
+  },
+  {
+   "scan": 926,
+   "line": 80,
+   "lines": [
+    [
+     926,
+     80
+    ]
+   ],
+   "level": 1,
+   "title": "Notæ in Festum & Paulum."
+  },
+  {
+   "scan": 1008,
+   "line": 26,
+   "lines": [
+    [
+     1008,
+     26
+    ],
+    [
+     1008,
+     27
+    ],
+    [
+     1008,
+     28
+    ]
+   ],
+   "level": 1,
+   "title": "Notæ in Nonium."
+  },
+  {
+   "scan": 1059,
+   "line": 6,
+   "lines": [
+    [
+     1059,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Notæ in Isidorum."
+  },
+  {
+   "scan": 1059,
+   "line": 7,
+   "lines": [
+    [
+     1059,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "De disciplina & arte."
+  },
+  {
+   "scan": 1070,
+   "line": 1,
+   "lines": [
+    [
+     1070,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index generalis in Varronem, Verrium, Festum, Nonium, Fulgentium, Isidorum & alios authores."
+  },
+  {
+   "scan": 1071,
+   "line": 59,
+   "lines": [
+    [
+     1071,
+     59
+    ]
+   ],
+   "level": 2,
+   "title": "Index."
+  }
+ ],
+ "book": "Auctores Latinae linguae in unum redacti corpus (Godefroy, 1585): a volume of several grammatical and lexicographical works, each in its own series, including Varro's De lingua Latina, Festus with Paulus, Verrius, Nonius, Fulgentius and Isidore's Etymologiae. Only the divisions on this sheet are listed; Nonius and Isidore chapters are left out as too fine.",
+ "series": [
+  {
+   "label": "Liber",
+   "first": "I",
+   "last": "XXV",
+   "count": 65,
+   "level": 2,
+   "found": 119
+  }
+ ],
+ "taste": 12,
+ "doubt": "",
+ "input": 174441,
+ "output": 52828
+}
