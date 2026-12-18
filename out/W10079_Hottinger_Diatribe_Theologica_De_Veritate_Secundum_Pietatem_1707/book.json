@@ -424,6 +424,10 @@
    "number": "9",
    "warnings": [
     {
+     "type": "catchword_in_word",
+     "text": "catchword taken out of the broken word: Equidem -> Equi-"
+    },
+    {
      "type": "line_split",
      "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
@@ -442,7 +446,7 @@
     },
     {
      "n": 3,
-     "text": "XII. Sed ut in rem præsentem eamus, sanctissimæ illæ literæ absolutissimum <i>Sanctitatis exemplum</i> nobis præferunt, <i>Deum.</i> Equidem",
+     "text": "XII. Sed ut in rem præsentem eamus, sanctissimæ illæ literæ absolutissimum <i>Sanctitatis exemplum</i> nobis præferunt, <i>Deum.</i> Equi-",
      "heading": 0,
      "para": true
     }
@@ -469,13 +473,32 @@
   },
   {
    "n": 10,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "10",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 10 was not transcribed: hit max_tokens (raise --max-tokens)"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "dem haud Semel imitatio hominum, in hac palæstra pro virili à malo (ab omni quod mens sapiens non potest approbare: & quo voluntas recta non potest delectari) abstinentium, & virtuti operantium, commendatur. 1. Cor. 11: 1. 2. Thess. 3: 9. Hebr. 13: 7. 18. &c. Fiteti-am ut incolæ cœli, typus conversationis nostræ constituantur, Matth. 6: 10. Cùm tamen illi nondum perfecti sint, sed eò demum enitantur ut fiant, Phil. 3: 12. Isti autem non sint nisi ectypum aliquod, quorum rectitudo commendatur propter conformitatem cum Archetypo ad quod formati sunt; inde toties totiesque ad primam ultimámque sanctitatis tum regulam tum causam respicere jubemur. <i>Exisite imitatores Dei, ut filii dilecti, Ephes. 5: 1. Estote perfecti, sicut pater vester in cœlis perfectus est, Matth. 5: 48. Secundum eum qui vos vocavit, sanctum; etiam ipsi sancti in omni conversatione estote. Quia scriptum est: Sancti estote quia ego sanctus sum. 1. Petr. 1: 15. 16.</i> Adde Matth. 11: 29. Joh. 13: 13. seqq. Coloss. 3: 13. 1. Joh. 2: 6. 3: 7. &c. Filius Patris naturam, indolem, genium, mores amat, imitatur, affectat: Ut quotusquisque vel hoc charactere natales originémque suam demonstret, Joh. 8: 38. Par ratio eorum quos Deus in filios adoptat. Redduntur θείας κοινωνοὶ φύσεως, <i>divinæ participes naturæ.</i> Quâ ratione? Cùm <i>effugiunt à corruptione quæ in mundo est, in concupiscentia,</i> 2. Petr. 1: 4. Corruptio mundi immundi, sita in <i>concupiscentia</i>: quòd appetunt & diligunt id, quod diligi non debet. Ea quidem corruptio omnibus hæreditaria est. Sed quotquot Deus naturæ suæ participes reddit, i. e. regenerat, eam <i>effugiunt</i>: Dei similes redduntur, & imagini ad quam homo primitus effictus est, restituuntur. Enimverò filius viva patris imago est. Imago autem Dei in homine nitens consistit in justitia illa de qua 1. Joh. 3: 7. <i>Qui facit justitiam, justus est, quemadmodum ille justus est.</i> Hinc gloria Dei dicitur, Rom. 3: 23. quia imagine eâ ornatus, ad Dei gloriam, & talis est, quem Deus paterno amore complecti, & ad sui communionem admittere possit. Eâ quicunque caret, fœdus, impurus, Deo abominabilis, & talis est, quem Deus per gloriam suam nec diligere, neque bonis suis, vel in hac vel in altera vita mactare queat. Porrò ut Deus sanctus & sanctissimus est, Ps. 5: 5. Habac. 1: 13. 1. Tim. 6: 16. ita illi demùm sancti sunt, quorum cogitationes, dicta, facta Legi Dei, quâ sanctitas & natura Dei exprimitur, respondent. Hocque est ἀξίως dignè ambulare Deo, 1. Thess 2: 12.",
+     "heading": 0
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "dem haud Semel",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "Sanctitatis Archetypum"
+    }
+   ],
+   "notes": "Line 5 reads \"Fiteti-am\" as printed (likely a printing error for \"Fiteti-am\" / \"Fiteti-am\" of \"Fiteti-am\"); line 12 reads \"Exisite\" as printed; line 34 reads \"diligi\" as printed; line 39 reads \"fœdus\" as printed (possibly \"fœdus\" for \"fœdus\"/\"fœdus\")."
   },
   {
    "n": 11,
