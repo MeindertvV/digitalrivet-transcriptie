@@ -1,14 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <book source="W10087_Hottinger_Meditatio_Theologica_De_Religione_In_Genere_Inspec_1714.pdf">
-  <page type="missing" n="1">
-    <warning type="missing_page">page 1 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="empty" n="1" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one leather book cover, no printed text</layout>
+    <notes>Photograph of a worn brown leather binding; no printed page is visible.</notes>
   </page>
   <page type="empty" n="2" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <layout>one blank page; handwriting at the top; a modern printed label pasted in the middle</layout>
     <notes>Blank endpaper or cover leaf with no early modern printed text. At the top is handwriting ("Insunt 22 dissertationes Tigurinses praeside Joh. Jac. Hottinger." and "J 7045."), which is not transcribed. A modern printed conservation label is pasted in the middle of the page: "Wegen Schimmelpilzbefall wurde dieser Band im Jahr 2001 durch Gamma-Bestrahlung sterilisiert. Verfärbungen sind ohne Bedeutung".</notes>
   </page>
-  <page type="missing" n="3">
-    <warning type="missing_page">page 3 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="empty" n="3" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one blank page; faint pencil annotation near the top right (not printed)</layout>
+    <notes>Blank leaf with light staining and a faint handwritten pencil mark near the upper right; no printed text.</notes>
   </page>
   <page type="empty" n="4" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <layout>one blank page; no printed text</layout>
@@ -64,8 +66,22 @@
     </marginalia>
     <notes>Ornamental woodcut headpiece above the heading; large decorated initial R at the start of the text. Show-through from the reverse side is visible but not transcribed.</notes>
   </page>
-  <page type="missing" n="9">
-    <warning type="missing_page">page 9 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="none" n="9" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>one page of text; margin note right; signature at the foot</layout>
+    <page_number>3</page_number>
+    <main_text>
+      <l n="1">Horum tamen numerus, si eos cum illis contendam, quorum animi eâ verè imbuti sunt, hos non minus quàm lapilli gemmas superant. Quid Religione verâ nobilius? Prædicari de ea possunt, quæ Cicero magnificè de optimis legibus disputaturus: <i>Nullo in genere disputandi magis, honesta patesieri, quid sit homini naturâ</i> (adde, revelatione Dei nos cœlitus erudientis) <i>tributum: quantam vim rerum optimarum mens humana contineat</i> (dic, gratiâ Dei obtineat), <i>cujus muneris colendi efficiendique causâ nati &amp; in lucem editi simus: quæ sit conjunctio hominum, quæ naturalis societas inter ipsos</i> (Ecquanto major est societas, quam homo Religione acquirit cum Deo?) <i>De Legib. Libr. I. c. 16. Quod omnium maximum est, à Religione pendet beata æternitas.</i> Cui tot falsis neglectis, veram eligere divinâ forte contigit, omne veræ sapientiæ punctum tulit, imò solidæ felicitatis vestibulum ingressus est. Eadem tamen multis, qui emunctorium narium sibi videntur, algâ vilior est. Qui vel ad ipsum Religionis nomen tussiunt, vel indignam censent, cui considerandæ quærendæve otium aut mentem impendant: vel gesticulationi, aut ingenii sui spectro sanctum istoc nomen frivolè imponunt. Certamina de Religione, loquuntur tot voluminum plausus sub quibus orbis gemit. Tantus tamen irreligiosorum numerus satis evincit, nullius rei tùm desiderium tùm studium rarius esse. Sunt qui suæ religioni mari &amp; aridâ proselytos quærunt, dum veris Religionis cultoribus rogos, rotas, laqueos parant. Plerique alia omnia facere quàm Religionis lege vivere amant.</l>
+      <l n="2" para="true">II. Verùm quæcunque Religionis fors, qualiacunque ab hominibus de ea ferantur judicia, Religionis tamen cura, omnium quæ mortalium pectus exercere possunt &amp; debent, ut nobilissima &amp; utilissima est, ita prima esse debet. Solum Religionis nomen tantam sibi ferè conciliavit venerationem, ut omnia possit apud illos, qui ad omnia alia surdi sunt. Rei ipsi tantum inest pretium, robur &amp; decus, ut sola satis locupletet, in tuto collocet &amp; ordinet homines, etiam alio præsidio &amp; oculiferio destitutos. Eâdem qui caret, nullus, nudus, abjectus est, si omnibus vitæ ornamentis, condimentis, præsidiis se efferat. Certè una est quæ conscientiæ tranquillitatem pariat, spem salutis inspiret, hominem Deo proximum reddat. <i>Nullus suavior animo cibus est, quàm cognitio veritatis,</i> Lactantius ait, <i>Instit.</i>
+      </l>
+    </main_text>
+    <marginalia>
+      <note side="right" at="de ea ferantur" line_from="2" line_to="2">Religio vera, res solida indagine digna.</note>
+    </marginalia>
+    <bottom_margin>
+      <signature>A 2</signature>
+    </bottom_margin>
+    <notes>At the head, a decorative ornament flanked by punctuation: "❧ ) ; ( ❧". The final word "Instit." is set at the right end of the last line, below the text block.</notes>
   </page>
   <page type="text" lines="none" n="10" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
@@ -285,14 +301,43 @@
       <signature>C 3</signature>
     </bottom_margin>
   </page>
-  <page type="missing" n="28">
-    <warning type="missing_page">page 28 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="none" n="28" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>one page of text; notes in the left margin; catchword at the foot right</layout>
+    <page_number>22</page_number>
+    <bottom_margin>
+      <catchword>nullum</catchword>
+    </bottom_margin>
+    <main_text>
+      <l n="1">tiæ Patris verba sunt Tuscul. Quæst. Libr. I. c. 52. Idem gnomæ hu- jus profunditatem, de Leg. Libr. I. c. 59. seqq. pluribus scrutatur. Quæ ergò Religio, in hac sapientiæ parte explicanda vel otiosa est: vel quod perinde est, obscurè, jejunè, frigidè hic versatur, vas tantùm &amp; corticem lambens, Religionis nomine indigna. Quæ hoc sapien- tiæ cubile fideliter referat, &amp; cùm hominis originem primam: tum veram ejusdem hominis præstantiam: tum defectus humanos, ea- rundem scaturiginem: infelicitatem quæ inde emergit &amp;c. pandit, quidni palmam mereatur?</l>
+      <l n="2" para="true">XXV. Ex hac Dei &amp; sui ipsius notitia tanquam radice, pullu- lant alia, quibus ( quia vera hominis sapientia sine eis manca est ) à religione vera, sufficientis lumen affundi fas &amp; æquum est. Pri- mum est, ostendere quodnam verum &amp; Summum hominis Bonum sit. Nimirum Deus, qui ut cuivis alteri creaturæ, rerum naturæ suæ op- portunarum amorem &amp; studium implantavit: ita homini non tantùm corporis, sed etiam animæ suæ bona retinendi, &amp; meliora quibus pro tempore destituitur consequendi desiderium instillavit. Cui autem bono, sapientissimus &amp; optimus conditor stimulum hunc nobilissimæ creaturæ indidit? Ut homo eo igne ardens, in sublime se efferat, torqueatur, torreatur, tandem æstu consumatur, &amp; ut ille magno hiatu corvus, jejunus deludatur? An potiùs ut eo officii sui admo- neatur, &amp; convincatur, quòd ea in quibus vera hominis felicitas vertitur, in terra hac, ut aqua in arido loco, quærenda sint, &amp; quòd desideriorum nostrorum culmen sint invisibilia, futura, cœlestia?</l>
+      <l n="3" para="true">XXVI. Certè ( ut Lactant. Inst. 3:8. notat: ) <i>Oportet summi animalis Bonum in eo constitui, quod commune cum cæteris animalibus esse non possit.</i> Nimirum ut corporis bona illa sunt, quæ ei maxi- mè idonea sunt, naturæque ejus respondent: pariter, animæ bona quadrare debent ( quod nemo prudens in dubium revocare potest) indoli &amp; naturæ ejus: quæ ut spiritualis &amp; immortalis est, ita illa non visibilia sed spiritualia, non caduca sed perennia, esse necesse est. <i>Non est mortale quod opto.</i> Non qualecunque, sed infinitum esse debet, quod appetitum ejus ita satiet, ut suavem acquiescentiam generet: omni metu, ejus vel defecturi aut imminuendi vel ause- rendi, procul amandato. Quod demum Deus, &amp; solus quidem est. <i>Bonum nostrum de cujus fine inter Philosophos magna contentio est,</i>
+      </l>
+    </main_text>
+    <marginalia>
+      <note side="left" at="XXV. Ex hac" line_from="2" line_to="2">C. Summis Boni: cujus desiderium omnibus infusum.</note>
+      <note side="left" at="XXVI. Certè (" line_from="3" line_to="3">Quale, &amp; quodnam Bonum illud sit?</note>
+    </marginalia>
+    <notes>At the head, beside the page number, a small typographic ornament (fleuron) is printed. The catchword "nullum" stands at the foot right below the last line.</notes>
   </page>
   <page type="missing" n="29">
     <warning type="missing_page">page 29 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
   </page>
-  <page type="missing" n="30">
-    <warning type="missing_page">page 30 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="none" n="30" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>one page of text; notes in the left margin; catchword at the foot right</layout>
+    <page_number>24</page_number>
+    <bottom_margin>
+      <catchword>&amp;</catchword>
+    </bottom_margin>
+    <main_text>
+      <l n="1">nes, non solum honestati, justitiæ, officiis sibi &amp; proximo debitis adversas : sed imprimis à Dei amore, timoreque alienas : adeoque non tantùm societatem humanam vastantes, sed tranquillitatem propriam turbantes, imprimis Deum offendentes, hinc conscientiam accusantem &amp; divini judicii metu percellentem : tum tenebras mentis, aberrationum illarum radices, animadvertet. Ex quibus omnibus porrò conficiet, eidem Deo hanc ingratitudinem suam horrore esse : ipsumque adeò hominem Deo optimo manum quasi injicere, ne veræ felicitatis, cujus Deus autor &amp; fons est, rivos in ipsum effundat. Quanquam Ter optimus sit, has tamen ejus iras minimè negligendas &amp; contemnendas, sed idoneo medio opus esse, quô cum Deo in gratiam restitui queat : cujus ignarus homo, illâ miseriæ suæ convictione ad desperationis præcipitium deducatur : quod medium si ab ipso Deo ostendatur, imò donetur ac mittatur, &amp; Deo acceptum &amp; homini tutum sit.</l>
+      <l n="2" para="true">XXVIII. Cumque Deus gratiam nullam faciat, si ipsos reos iræ suæ victimas esse velit, ultrò consequitur, vel omnem veniam homini desperandam, quod entis optimi natura non fert; omnesque homines sic frustra à Deo conditi essent : vel vicariam aliquam concipiendam. Quæ, sive res sint homine inferiores, v. gr. omnes feræ Ps. 50:8. sqq. Sive homo impurus, qui ipse piaculo eget; vel etiam ἄνθρωπος καὶ ἅγιος (cujusmodi hominum nemo est) sed merus homo sit; nulli tamen peccatori, nedum pluribus, de eo fiduciam concipere licebit, quòd ejusmodi homo iram Dei ab ipsis depulsurus : eosque à præsenti malo liberaturus sit. Itaque unicus peccatori receptus, una anchora relinquitur. Deum ut optimum ita sapientissimum esse, cui ἐν ἀπόροις πόρον εὑρεῖν reperire &amp; aperire facile sit. Quis hic inficiabitur, eam Religionem πάσης ἀντιδοξίας ἀξίαν, omnium calculo recipi dignissimam esse, quæ præter sanctitatis &amp; justitiæ divinæ explicationem (ex qua Dei reconciliandi necessitas elucet), etiam bonitatem &amp; clementiam Dei (absque qua Deus neque perfectissimus à nobis cognosceretur, neque homo salutis compos fieri, id est, plenum ex Religione fructum capere potest), ita proferat, ut personam tantæ rei idoneam, ostendat quam ipse Deus elegerit, &amp; in mundum miserit : &amp; quæ indisiis irrefragabilibus se talem esse demonstrabit, ut de ea doceri queat</l>
+    </main_text>
+    <marginalia>
+      <note side="left" at="XXVIII. Cumque Deus" line_from="2" line_to="2">Cujusmodi is Mediator esse debeat ?</note>
+    </marginalia>
+    <notes>Greek in the text is printed in ligature-heavy type; the reading "ἀντιδοξίας" is uncertain. The reference "Ps. 50:8." is printed with a colon.</notes>
   </page>
   <page type="text" lines="none" n="31" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
@@ -407,14 +452,15 @@ tio.</note>
   <page type="missing" n="40">
     <warning type="missing_page">page 40 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
   </page>
-  <page type="missing" n="41">
-    <warning type="missing_page">page 41 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="empty" n="41" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one blank page; no printed text</layout>
   </page>
   <page type="missing" n="42">
     <warning type="missing_page">page 42 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
   </page>
-  <page type="missing" n="43">
-    <warning type="missing_page">page 43 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="empty" n="43" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one blank page; no printed text</layout>
+    <notes>Blank leaf with faint show-through, small stains and a few dark spots; no printed text, page number, running head, signature or catchword.</notes>
   </page>
   <page type="missing" n="44">
     <warning type="missing_page">page 44 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
