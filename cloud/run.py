@@ -15,7 +15,11 @@ Each shard takes every N-th work of works.tsv (from the top), downloads its PDF 
 one another into out/<work>/, all with Haiku on the subscription (claude -p):
   1. transcribe.py --via claude (pictures are cut as part of it); a work of profile_works.tsv (columns, heavy margin
      notes) with --profile: Haiku first chooses its layout standard from a few pages (layout_profile.json)
-  2. the pages in failed.txt once more
+  2. the pages in failed.txt once more; with --via sail (owner, 18-12: "for failed pages: retry with deespseek, then
+     bigger output tokens, then with haiku") up to three rounds, each for the pages still failed: DeepSeek again,
+     DeepSeek with --max-tokens 16000 (instead of 4000: "hit max_tokens"), then Haiku on the subscription (claude -p,
+     its own model; left out once the usage limit is reached). After a repair the OCR line check (3) is made again.
+     A work with pages left in failed.txt is taken again by a later run, also when its other files are there.
   3. ocr_check/line_compare.py: every line beside the scan's OCR (ocr_regels.json; no model)
   4. contents/toc_context.py: the contents (toc_context.json)
   5. translation/translate.py --lang en --via claude (translation_en.json); skipped with --no-translate
@@ -75,6 +79,15 @@ def listed(name: str) -> set[str]:
     """The works of a list beside works.tsv (their first column); none when the list is not there."""
     f = ROOT / name
     return {l.split("\t")[0] for l in f.read_text().splitlines() if l.strip()} if f.exists() else set()
+
+
+def failed_pages(work: str) -> str:
+    """The page numbers in out/<work>/failed.txt, comma-separated ("" when none). Only the lines that begin with a page
+    number: a refusal of the CLI can put a message of many lines in failed.txt, whose lines made --pages too long for
+    the command line (owner, 10-12: "Ja, fix run.py")."""
+    failed = OUT / work / "failed.txt"
+    return ",".join(dict.fromkeys(f for f in (l.split("\t")[0].strip() for l in failed.read_text().splitlines())
+                                  if f.isdigit())) if failed.exists() else ""
 
 
 def needs_layer(pdf: Path) -> bool:
@@ -194,16 +207,21 @@ def main() -> None:
     ahead = ThreadPoolExecutor(1)          # the next work is made ready while this one is read
     ready: dict[str, object] = {}
     claude_off = False                     # the subscription's usage limit was reached: Sail goes on without steps 4-5
+
+    def to_do(x: str) -> bool:
+        """Not all its files yet, or (--via sail) pages left in failed.txt, for the three rounds of step 2."""
+        return not all((OUT / x / f).exists() for f in done_files) or (sail and bool(failed_pages(x)))
+
     done = 0
     for i, w in enumerate(mine):
         # another session on this shard (--reverse) may have done it meanwhile: take its pushes first
         sh("git", "pull", "-q", "--no-rebase", "--no-edit", "origin", branch, check=False)
-        if all((OUT / w / f).exists() for f in done_files):
+        if not to_do(w):
             continue
         pdf = PDFS / f"{w}.pdf"
         t0 = time.time()
         fut = ready.pop(w, None) or ahead.submit(prepare, w)
-        nxt = next((x for x in mine[i + 1:] if not all((OUT / x / f).exists() for f in done_files)), None)
+        nxt = next((x for x in mine[i + 1:] if to_do(x)), None)
         if sail and nxt and nxt not in ready:
             ready[nxt] = ahead.submit(prepare, nxt)
         if (err := fut.result()):
@@ -213,18 +231,24 @@ def main() -> None:
         profile = ["--profile"] if w in special else []
         # --geen-proef: the check whether the library has the text already needs the server's index and books, not here
         via = ["--via", "sail", "--poll", "60"] if sail else ["--via", "claude", "--workers", str(a.workers)]
+        repaired = bool(failed_pages(w))       # pages missing before step 1, which may fill them
         rc = step(w, "transcribe", ["transcription/transcribe.py", str(pdf), *via, "--geen-proef", *profile], env)
         own_layer = sail and w not in layered
         push(w, branch, own_layer)
-        failed = OUT / w / "failed.txt"
-        # only the lines that begin with a page number: a refusal of the CLI can put a message of many lines in
-        # failed.txt, whose lines made --pages too long for the command line (owner, 10-12: "Ja, fix run.py")
-        pages = ",".join(dict.fromkeys(f for f in (l.split("\t")[0].strip() for l in failed.read_text().splitlines())
-                                       if f.isdigit())) if failed.exists() else ""
-        if pages:
-            step(w, "repair", ["transcription/transcribe.py", str(pdf), *via, "--pages", pages, *profile], env)
+        # step 2 (owner, 18-12: "for failed pages: retry with deespseek, then bigger output tokens, then with haiku"):
+        # each round only for the pages still in failed.txt
+        rounds = [("repair", via)]
+        if sail:
+            rounds.append(("repair_tokens", [*via, "--max-tokens", "16000"]))
+            if not claude_off:
+                rounds.append(("repair_haiku", ["--via", "claude", "--workers", str(a.workers)]))
+        for name, how in rounds:
+            if not (pages := failed_pages(w)):
+                break
+            step(w, name, ["transcription/transcribe.py", str(pdf), *how, "--pages", pages, *profile], env)
+            repaired = True
         if (OUT / w / "book.json").exists():
-            if not (OUT / w / "ocr_regels.json").exists():
+            if repaired or not (OUT / w / "ocr_regels.json").exists():   # after a repair: the new pages checked too
                 step(w, "ocr_regels", ["ocr_check/line_compare.py", str(OUT / w), "--pdf", str(pdf)], env)
             if not claude_off and not (OUT / w / "toc_context.json").exists():
                 step(w, "toc_context", ["contents/toc_context.py", wid], env)
@@ -238,10 +262,12 @@ def main() -> None:
                                               str(ROOT / "cloud" / "interlinear_priors.json")], env)
         pdf.unlink(missing_ok=True)
         text = "".join((OUT / w / f).read_text(errors="replace") for f in
-                       ("transcribe.log", "repair.log", "toc_context.log", "translate.log") if (OUT / w / f).exists())
+                       ("transcribe.log", "repair.log", "repair_tokens.log", "repair_haiku.log", "toc_context.log",
+                        "translate.log") if (OUT / w / f).exists())
         ok = (OUT / w / "book.json").exists()
+        left = len(failed_pages(w).split(",")) if failed_pages(w) else 0
         print(f"{time.strftime('%H:%M:%S')} {w} rc={rc} book.json={ok} "
-              f"en={(OUT / w / 'translation_en.json').exists()} {(time.time()-t0)/60:.1f} min", flush=True)
+              f"en={(OUT / w / 'translation_en.json').exists()} failed={left} {(time.time()-t0)/60:.1f} min", flush=True)
         push(w, branch, own_layer)
         done += 1
         if "UsageLimit" in text or "usage limit" in text.lower():
