@@ -1,0 +1,279 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732</h1>
+<p>11 scans met tekst, 11 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 214 regels vergeleken, gemiddelde overeenkomst 90%.</p>
+<div class=bar><i style='width:74.29906542056075%;background:var(--goed)' title='goed: 159'></i><i style='width:22.897196261682243%;background:var(--redelijk)' title='redelijk: 49'></i><i style='width:1.4018691588785046%;background:var(--afwijkend)' title='afwijkend: 3'></i><i style='width:1.4018691588785046%;background:var(--geen)' title='geen: 3'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 159</span><span style='color:var(--redelijk)'>redelijk: 49</span><span style='color:var(--afwijkend)'>afwijkend: 3</span><span style='color:var(--geen)'>geen: 3</span><span>OCR-regels zonder transcriptie: 0</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=2' target=_blank>scan 2</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Q. B. V. D.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>THESES THEOLOGICÆ</mark></td><td class=o><mark>THESESTHEOLOGICA</mark></td><td class=s>97%</td></tr>
+<tr><td class=n>3</td><td>DE</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>4</td><td><mark>VOCATIONE</mark></td><td class=o><mark>O C AT I O N E</mark></td><td class=s>94%</td></tr>
+<tr><td class=n>5</td><td>AD</td><td class=o></td><td class=s></td></tr>
+<tr class=geen><td class=n>6</td><td>FOEDUS GRATIÆ.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>7</td><td>Quas</td><td class=o>Quas</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Pro consequendo <mark>SS.</mark> Ministerij honore,</td><td class=o>Pro consequendo <mark>88.</mark> Ministerij honore,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Divinâ adspirante Gratiâ,</mark></td><td class=o><mark>Divinä adjpirante Gratia.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>10</td><td>Præside</td><td class=o>Praeside</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>JACOBO</mark> HORTINO,</td><td class=o>HORTINO,</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>V.</mark> D. M. atque <mark>Theologiæ Didacticæ</mark> in illu-</td><td class=o>D. M. atque <mark>Theologi« Didactic «</mark> in illu¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>13</td><td>stri Bernatum Lycæo Professore ordinario.</td><td class=o>stri Bernatum Lycaeo Professore ordinario.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Publicè</mark> pro viribus <mark>defendent,</mark></td><td class=o><mark>Publice</mark> pro viribus <mark>defindent ,</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>NICOLAUS JERSIN,</mark> NID. Bernensis.</td><td class=o><mark>E R S I N,</mark> NID .Bernensis.</td><td class=s>79%</td></tr>
+<tr class=afwijkend><td class=n>16</td><td><mark>SAMUEL STANTZ,</mark> Bernas.</td><td class=o>Bernas.</td><td class=s>50%</td></tr>
+<tr class=goed><td class=n>17</td><td>Ad diem 15. Septembris horis matutinis.</td><td class=o>Ad diem <mark>Is</mark> . Septembris horis matutinis.</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>BERNÆ,</mark></td><td class=o><mark>BERNiE,</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Ex</mark> Officina Typogr. <mark>Illustriss.</mark> Reipubl. Bernensis,</td><td class=o>Officina Typogr <mark>. lllustriss</mark> Reipubl <mark>.</mark> Bernensis,</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>MDCCXXXII.</mark></td><td class=o><mark>MDCGXXXI1.</mark></td><td class=s>82%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>THESES</mark> THEOLOGICÆ.</td><td class=o>THEOLOGICAE-</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>De</mark> VOCATIONE AD</td><td class=o>VOCATIONE AD</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td>FOEDUS <mark>GRATIÆ.</mark></td><td class=o>FOEDUS <mark>GKATJ/E.</mark></td><td class=s>88%</td></tr>
+<tr><td class=n>4</td><td>§. I.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>5</td><td><mark>PEr</mark> Vocationem ad <mark>Fœdus</mark> Gra-</td><td class=o><mark>Er</mark> Vocationem ad <mark>Foedas</mark> Gra¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>6</td><td>tiæ intelligimus illam <mark>DEI</mark></td><td class=o>tiae intelligimus illam</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>7</td><td>actionem, qua homines quos-</td><td class=o>actionem ,qua homines quos¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>dam in</mark> æterno Testamento</td><td class=o>aeterno Testamento</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>9</td><td>scriptos, <mark>cæteris naturâ</mark> nihilo</td><td class=o>scriptos <mark>, caeterisnatura</mark> nihilo</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td>meliores per præconium <mark>E-</mark></td><td class=o>meliores per praeconium</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>vangelij &amp;</mark> Virtutem Spiritus S. ad sui <mark>communionem</mark></td><td class=o><mark>E-</mark> Virtutem Spiritus S. ad fui <mark>com¬</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>12</td><td>invitat, <mark>&amp;</mark> infallibiliter adducit.</td><td class=o>invitat <mark>, &amp;c</mark> infallibiliter adducit.</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr><td class=n>1</td><td>§. II.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Distinguenda</mark> est Vocatio Divina, una</td><td class=o>est Vocatio Divina <mark>,</mark> una</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>3</td><td>est ad Deum Creatorem, alia ad Deum Re-</td><td class=o>est ad Deum Creatorem <mark>,</mark> alia ad Deum Re¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>demptorem. Illa non est invitatio ad Gratiam;</td><td class=o>demptorem <mark>.</mark> Illa non est invitatio ad Gratiam;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>sed ad faciendum <mark>officium.</mark> Rom. 2: 4. An ig-</td><td class=o>sed ad faciendum <mark>osticium</mark> .Rom <mark>. r</mark> : 4. An ig¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>6</td><td>noras, benignitatem <mark>Dei</mark> ad resipiscentiam te de-</td><td class=o>noras <mark>,</mark> benignitatem <mark>De /</mark> ad resipiscentiam te de¬</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>ducere? Et Communis</mark> est Electis &amp; Reprobis,</td><td class=o>est Electis &amp; Reprobis,</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>imò</mark> Universalis est omnibus &amp; singulis homi-</td><td class=o><mark>imo</mark> Universalis est omnibus &amp; singulis homi¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td>nibus.</td><td class=o>nibus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>§.</mark> III.</td><td class=o>III.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Hæc verò</mark> fit per solum Evangelij præco-</td><td class=o><mark>Haecverö</mark> fit per solum Evangelij praeco-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>nium. Nihil <mark>hîc</mark> potest meditatio operum na-</td><td class=o>nium <mark>.</mark> Nihil <mark>hic</mark> potest meditatio operum na¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td>turæ, nec cujusdam universalis Misericordiæ</td><td class=o>turae <mark>,</mark> nec cujusdam universalis Misericordiae</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Dei; quantumvis Patroni ejus meritum <mark>Chri-</mark></td><td class=o>Dei 3quantumvis Patroni ejus meritum <mark>Chrb</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>sti <mark>prætexant &amp;</mark> præsupponant, Deus enim vult,</td><td class=o>sti <mark>praetexant&amp;</mark> praesupponant ,Deus enim vult,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>ut omnes honorent <mark>Filium sicut</mark> honorant Patrem.</td><td class=o>ut omnes honorent <mark>Viliumsicut</mark> honorant Patrem*</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Joh. 5: 23. Quomodò verò</mark> honorare pos-</td><td class=o><mark>vero</mark> honorare pos¬</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>18</td><td>sunt, quem prorsus ignorant?</td><td class=o>sunt <mark>,</mark> quem prorsus ignorant?</td><td class=s>100%</td></tr>
+<tr><td class=n>19</td><td>§. IV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>20</td><td>Vocatio ad Deum Redemptorem dua-</td><td class=o>Vocatio ad Deum Redemptorem dua¬</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>bus partibus constat <mark>;</mark> Partim est Externa per</td><td class=o>bus partibus constat <mark>r</mark> Partim est Externa per</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Ministerium hominum</mark> : Partim Interna ,</td><td class=o>: Partim Interna ,</td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>3</td><td>quæ Externam præsupponit, &amp; perficitur po-</td><td class=o>quae Externam praesupponit <mark>,</mark> &amp; perficitur po¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>tenti operatione Spiritus S. Illa <mark>promiscuè</mark> est</td><td class=o>tenti operatione Spiritus S. Illa <mark>promiscue</mark> est</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>omnium , qui Evangelium <mark>audiunt. Hæc</mark></td><td class=o>omnium , qui Evangelium</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>verò</mark> nonnisi Electorum.</td><td class=o><mark>vero</mark> nonnisi Electorum*</td><td class=s>95%</td></tr>
+<tr><td class=n>7</td><td>§. V.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>8</td><td>Quando illam vocamus Externam, non</td><td class=o>Quando illam vocamus Externam <mark>,</mark> non</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>ita intellectam volumus , quasi nihil <mark>internè</mark></td><td class=o>ita intellectam volumus , quasi nihil <mark>interne</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td>in mente admittat ; hypocritæ enim perveni-</td><td class=o>in mente admittat ; hypocritae enim perveni¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>re possunt ad cognitionem mysteriorum salu-</td><td class=o>re possunt ad cognitionem mysteriorum salu¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>tis, <mark>eò usquè</mark> ut alios <mark>quoquè</mark> de veritate Evan-</td><td class=o>tis, <mark>eo usque</mark> ut alios <mark>quoque</mark> de veritate Evan-</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>13</td><td>gelij convincant &amp; gaudio perfundantur pro-</td><td class=o>gelij convincant &amp; gaudio perfundantur pro¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>pter acquisita privilegia Novi Testamenti.</td><td class=o>pter acquisita privilegia Novi Testamenti*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>Matth. 13: 20. Sed vocatur Externa , quia</td><td class=o>Matth <mark>. 13X</mark> 20 * Sed vocatur Externa , quia</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>destituitur <mark>internâ efficaciâ</mark> gratiæ , sive obse-</td><td class=o>destituitur <mark>interna efficacia</mark> gratiae , sive obse¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>quiô</mark> fidei.</td><td class=o><mark>quio</mark> fidei.</td><td class=s>89%</td></tr>
+<tr><td class=n>18</td><td>§. VI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>19</td><td>In <mark>utraquè</mark> Vocatione, tam Interna, <mark>quàm</mark></td><td class=o>In <mark>utraque</mark> Vocatione <mark>,</mark> tam Interna <mark>,quam</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>20</td><td>Externa, Deus agit cum homine convenien-</td><td class=o>Externa <mark>,</mark> Deus agit cum homine convenien¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>ter naturæ rationali , præscribendo officium</td><td class=o>ter naturae rationali , praescribendo officium</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>tare debent, hoc sui <mark>esse officij: Et</mark> si, id negli-</td><td class=o>tare debent <mark>,</mark> hoc sui <mark>eile osticij:Et</mark> si, id negli-</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>2</td><td>gant, sese novi peccati reos facere.</td><td class=o>gant »sese novi peccati reos facere.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>XII.</mark></td><td class=o><mark>XIX,</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Hôc probé observatô,</mark> non <mark>ampliùs</mark> me-</td><td class=o><mark>Hoc probe observato ,</mark> non <mark>amplius</mark> me¬</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>5</td><td>tuendum est, ne Deus Reprobos vocans cum</td><td class=o>tuendum est, ne Deus Reprobos vocans cum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>intentione non dandi fidem, <mark>à</mark> nobis Reforma-</td><td class=o>intentione non dandi fidem, <mark>a</mark> nobis Reforma¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td>tis statuatur <mark>minùs</mark> sincerus ac serius. Ita enim</td><td class=o>tis statuatur <mark>minus</mark> sincerus ac ferius. Ita enim</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>solent argumentari adversarij: Si Deus vocat</td><td class=o>solent argumentari adversarij <mark>:</mark> Si Deus vocat</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>reprobos non cum voluntate <mark>conditionata &amp;</mark></td><td class=o>reprobos non cum voluntate</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>10</td><td>incompleta, tunc Reformati faciunt Deum</td><td class=o>incompleta <mark>,</mark> tunc Reformati faciunt Deum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>hypocritam. Atqui Reformati docent prius.</td><td class=o>hypocritam <mark>.</mark> Atqui Reformati docent prius.</td><td class=s>100%</td></tr>
+<tr class=afwijkend><td class=n>12</td><td><mark>Resp. 1. Voluntas</mark> incompleta, <mark>Vellei-</mark></td><td class=o>incompleta</td><td class=s>53%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>tas, &amp; Conditionata <mark>est Deo indigna. 2.</mark></td><td class=o>tas <mark>,</mark> &amp; Conditionata</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>14</td><td>Nec ullam hypocrisin <mark>hîc</mark> admittimus: Deus</td><td class=o>Nec ullam hypocrisin <mark>hic</mark> admittimus <mark>:</mark> Deus</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>enim palam &amp; <mark>publicé</mark> testatur suam <mark>in-</mark></td><td class=o>enim palam &amp; <mark>publice</mark> testatur suam <mark>inten-</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>ten- tionem,</mark> (hypocrita autem suam intentio-</td><td class=o><mark>tentionem , (</mark> hypocrita autem suam intentio¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>nem omni studio occultat) <mark>quòd</mark> quicunque</td><td class=o>nem omni studio occultat <mark>) qubd</mark> quicunque</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>non</mark> crediderit <mark>Filio, sub</mark> ira Dei <mark>mansurus sit:</mark></td><td class=o><mark>mn</mark> crediderit <mark>Filio,sub</mark> ira Dei <mark>manfurmsit :</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>19</td><td>Vult, ut resipiscant, Deo gloriam dent, vo-</td><td class=o>Vult <mark>,</mark> ut resipiscant <mark>,</mark> Deo gloriam dent <mark>,</mark> vo¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>luntate</mark> præcipiente &amp; approbante; <mark>etsi id</mark></td><td class=o>praecipiente &amp; approbante</td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>non velit voluntate <mark>decernente. Jure suo</mark></td><td class=o>non velit voluntate</td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>utitur Deus, postulando <mark>ab homine Rever-</mark></td><td class=o>utitur Deus <mark>,</mark> postulando</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>23</td><td>sionem ad <mark>DEUM</mark> creatorem <mark>suum. Vel,</mark></td><td class=o>sionem ad <mark>DE UM</mark> creatorem</td><td class=s>86%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Deusne</mark> per sanctitatem <mark>suam</mark> aliter potest,</td><td class=o><mark>Deusnc</mark> per sanctitatem <mark>luam</mark> aliter potest,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>quàm à</mark> creatura rationali postulare amorem</td><td class=o><mark>quam a</mark> creatura rationali postulare amorem</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>3</td><td>Dei &amp; odium peccati?</td><td class=o>Dei &amp; odium peccati</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>§.</mark> XIII.</td><td class=o>XIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Velleitas, Voluntas incompleta, condi-</td><td class=o>Velleitas, Voluntas incompleta <mark>,</mark> condi-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>tionata, antecedens, quam Adversarij Deo</td><td class=o>tionata <mark>,</mark> antecedens <mark>,</mark> quam Adversarij Deo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>tribuere non verentur, <mark>malè</mark> probatur ex Mat.</td><td class=o>tribuere non verentur <mark>, male</mark> probatur ex Mat.</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>26:</mark> 39. vid. <mark>Limb.</mark> lib. <mark>3.</mark> cap. 13. §. 17. &amp;</td><td class=o><mark>26t</mark> $9* vid <mark>. Eimb.</mark> lib. <mark>Z.</mark> cap. <mark>iz</mark> . §. 17. &amp;</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>parum abest ab hypocrisi. <mark>Eccur quæso Om-</mark></td><td class=o>parum abest ab hypocrisi.</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>10</td><td>nipotens vellet aliquid <mark>incompletè,</mark> qui om-</td><td class=o>nipotens vellet aliquid <mark>incomplete&#x27; ,</mark> qui om¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td>nia obstacula tollere potest?</td><td class=o>nia obstacula tollere potest <mark>i</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>§. XIV.</td><td class=o>§. XIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>Sed conantur probare hanc velleitatem</td><td class=o>Sed conantur probare hanc velleitatem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>in Deo <mark>aliquô ratiociniô, eôque conditionatô,</mark></td><td class=o>in Deo <mark>aliquo ratiocinio ,eoque conditionato,</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>quod <mark>Adversarijs solenne est. Dicunt, Deum</mark></td><td class=o>quod <mark>Ad versarijs solenneest.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>reverà</mark> velle <mark>Reprobòrum</mark> salutem, sub hac</td><td class=o><mark>revera</mark> velle <mark>Reproborum</mark> salutem <mark>,</mark> sub hac</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td>conditione, si sibi ipsis non desint. <mark>Resp. 1.</mark></td><td class=o>conditione <mark>,</mark> si sibi ipsis non desint.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>18</td><td>Nego, Deum velle reproborum salutem:</td><td class=o>Nego <mark>,</mark> Deum velle reproborum salutem:</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Deus enim</mark> quicquid voluit facit. Psal. 115: <mark>3.</mark></td><td class=o><mark>*Deu$enim</mark> quicquid voluit facit, Psal- <mark>II</mark> $1 <mark>Z.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Resp.</mark> 2. Pernegamus, in Deo <mark>esse,</mark> vel <mark>esse</mark></td><td class=o><mark>Relp.</mark> 2. Pernegamus <mark>,</mark> in Deo <mark>este,</mark> vel <mark>este</mark></td><td class=s>90%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>posse</mark> voluntatem conditionatam ; <mark>Deum</mark></td><td class=o>voluntatem conditionatam ;</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>2</td><td>quippe incertum , mutabilem , ignorantem <mark>,</mark></td><td class=o>quippe incertum , mutabilem , ignorantem,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>nec omnipotentem , nec <mark>summè</mark> beatum ar-</td><td class=o>nec omnipotentem , nec <mark>summe</mark> beatum ar¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>4</td><td>gueret.</td><td class=o>gueret.</td><td class=s>100%</td></tr>
+<tr><td class=n>5</td><td>§. XV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>6</td><td>Medium Vocationis ad Fœdus Gratiæ,</td><td class=o>Medium Vocationis ad Foedus Gratiae,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>non est quodvis verbum Dei indiscrimina-</td><td class=o>non est quodvis verbum Dei indiscrimina-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>tim : Non illud ,</mark> quod vocatur litera oc-</td><td class=o>quod vocatur litera oc-</td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>cidens , &amp; iram operans : <mark>Sed requiritur</mark></td><td class=o>cidens , &amp; iram operans :</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>10</td><td>verbum Evangelij , quod est verbum invita-</td><td class=o>verbum Evangelij , quod est verbum invita¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>tionis ad acceptandam gratiam &amp; misericor-</td><td class=o>tionis ad acceptandam gratiam &amp; misericor¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>diam per Christum acquisitam , quale est il-</td><td class=o>diam per Christum acquisitam , quale est il¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>lud Apoc. 21: 6.</mark> Ego dabo sitienti ex fonte</td><td class=o>Ego dabo sitienti ex fonte</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>aquæ vitæ gratis.</mark> 2. Cor. 5: 20. Nomine <mark>Christi</mark></td><td class=o><mark>aqu£ vit&lt;egratis* 2</mark> . Cor. 5: 20. Nomine <mark>Christ</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>legatione <mark>fungimur , &amp; quasi Deo rogante per</mark></td><td class=o>legatione <mark>fungimur&amp;</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>16</td><td>nos , oramus Christi nomine , <mark>Reconciliamini</mark></td><td class=o>nos , oramus Chrifti nomine , <mark>Inconciliamini</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td>Deo.</td><td class=o>Deo,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>§.</mark> XVI.</td><td class=o>XVI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Finis Vocationis Externæ apud Deum est</td><td class=o>Finis Vocationis Externae apud Deum est</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>certissimus, <mark>idquè</mark> tum respectu Electorum ,</td><td class=o>certissimus, <mark>idque</mark> tum respectu Electorum ,</td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>qui vocationi obtemperant <mark>per obedientiam</mark></td><td class=o>qui vocationi obtemperant</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>2</td><td>fidei; tum respectu reproborum, ubi gloria</td><td class=o>fidei <mark>;</mark> tum respectu reproborum <mark>,</mark> ubi gloria</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>Dei asseritur in libera dispensatione <mark>gratiæ &amp;</mark></td><td class=o>Dei asseritur in libera dispensatione <mark>gratias ZL</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>4</td><td>judicij, secundum illud Matth. 11: 25.</td><td class=o>judicij <mark>,</mark> secundum illud Matth . <mark>IN 2s</mark> . <mark>Cw*</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Confiteor</mark> tibi Pater, Domine <mark>cœli &amp; terræ; quòd</mark></td><td class=o><mark>fiteor</mark> tibi Pater <mark>,</mark> Domine <mark>coeli&amp;</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>hæc</mark> occultaveris sapientibus, &amp; intelligentibus,</td><td class=o><mark>hac</mark> occultaveris sapientibus, &amp; intelligentibus,</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>&amp;</mark> ea detexeris infantibus: Etiam Pater, quia</td><td class=o><mark>O</mark> ea detexeris infantibus <mark>:</mark> Etiam Pater <mark>,</mark> quia</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>ita libuit tibi. Joh. 9: 39.</mark> Ad judicium veni in</td><td class=o>Ad judicium veni in</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>9</td><td>hunc mundum, ut non videntes videant, <mark>&amp;</mark></td><td class=o>hunc mundum <mark>,</mark> ut non videntes videant <mark>E ,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>videntes <mark>cæci</mark> fiant.</td><td class=o>videntes <mark>caci</mark> fiant <mark>.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>§.</mark> XVII.</td><td class=o>XVII.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>Vocatio</mark> Interna fit per Spiritum <mark>San-</mark></td><td class=o>Interna fit per Spiritum</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>ctum, qui virtute</mark> sua supernaturali &amp; om-</td><td class=o>sua supernaturali &amp; om¬</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>14</td><td>nipotente, cui nemo resistit, vel resistere po-</td><td class=o>nipotente <mark>,</mark> cui nemo resistit, vel resistere po~</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>test, cor peccatoris flectit ad obsequium <mark>fi-</mark></td><td class=o>test <mark>,</mark> cor peccatoris flectit ad obsequium</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td>dei, sive, ut adstipuletur Fœderi Gratiæ. Est</td><td class=o>dei <mark>,</mark> sive <mark>,</mark> ut adstipuletur Foederi Gratiae. Est</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>quidem actus totius <mark>SS. Trinitatis;</mark> sed tribui-</td><td class=o>quidem actus totius <mark>SS*Trinitatis ;</mark> sed tribui¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>tur Spiritui S. propter œconomiam <mark>salutis,</mark></td><td class=o>tur Spiritui S. propter oeconomiam</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>ubi fons omnium <mark>beneficiorum est Pater,</mark></td><td class=o>ubi fons omnium</td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>20</td><td>Christus ea acquisivit, &amp; Spiritus S. appli-</td><td class=o>Christus ea acquisivit <mark>,</mark> &amp; Spiritus S. appli*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>cat.</td><td class=o>cat.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>22</td><td>§. XVIII.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>sivè se habeat?</mark> prorsus inutilem &amp; supervaca-</td><td class=o><mark>sivesehabeat ?</mark> prorsus inutilem &amp; supervaca¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td>neam arbitramur: Homo enim in <mark>primo, secun-</mark></td><td class=o>neam arbitramur .Homo enim in <mark>primo,fecun¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>do &amp; tertio momento novæ vitæ agit, Deum</td><td class=o>do &amp; tertio momento novae vitae agit <mark>,</mark> Deum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>amando; sed <mark>à</mark> voluntate Divina, ut id agat,</td><td class=o>amando <mark>/</mark> sed <mark>ä</mark> voluntate Divina <mark>,</mark> ut id agat,</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>prædeterminatus, congruenter <mark>naturæ ratio-</mark></td><td class=o>praedeterminatus <mark>,</mark> congruenter</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>6</td><td>nali, ubi occurrit &amp; Jussio Dei, &amp; obsequium</td><td class=o>nali <mark>,</mark> ubi occurrit &amp; Jussio Dei <mark>,</mark> &amp; obsequium</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>hominis, <mark>idquè</mark> non coactum, <mark>sed lubentis-</mark></td><td class=o>hominis <mark>, idque</mark> non coactum</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>8</td><td>simum. <mark>Utriusquè</mark> instar habetur <mark>Ps.</mark> 27: <mark>8.</mark></td><td class=o>simum <mark>. Utriusque</mark> instar habetur <mark>ks. 27t</mark> 8.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>9</td><td>Tibi, vice <mark>tuâ,</mark> dicit cor meum; <mark>Quærite faciem</mark></td><td class=o>Tibi »vice <mark>tua ,</mark> dicit cor meum <mark>/ Quiritefaciem</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td>meam: <mark>Quæram</mark> faciem tuam <mark>Jehova.</mark> Quod</td><td class=o>meam <mark>: Qu^ram</mark> faciem tuam <mark>fehoua.</mark> Quod</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>11</td><td>obsequium soli gratiæ operanti acceptum fe-</td><td class=o>obsequium soli gratiae operanti acceptum fe¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>rimus.</td><td class=o>rimus.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>§. XXI.</mark></td><td class=o><mark>XXL</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>14</td><td>Quia peccatori nullæ vires supersunt,</td><td class=o>Quia peccatori nullae vires supersunt,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>se Deo subjiciendi, nihil auxilij <mark>superest, præ-</mark></td><td class=o>se Deo subjiciendi <mark>,</mark> nihil auxilij <mark>superest,prae¬</mark></td><td class=s>100%</td></tr>
+<tr class=afwijkend><td class=n>16</td><td><mark>ter unicam</mark> Dei GRATIAM, <mark>per quam in-</mark></td><td class=o>Dei GRATIAM</td><td class=s>53%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>telligimus gratuitum <mark>Dei amorem erga nos,</mark></td><td class=o>telligimus gratuitum</td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>propter <mark>Christum, unà</mark> cum <mark>potenti ejus o-</mark></td><td class=o>propter <mark>Cliristum , una</mark> cum</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>19</td><td>peratione &amp; efficacia: Quæ duo non sunt se-</td><td class=o>peratione &amp; efficacia <mark>:</mark> Quae duo non sunt se¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>jungenda. 1. Cor. 15: <mark>10. Gratiâ Dei sum,</mark></td><td class=o>jungenda <mark>. I</mark> * Cor * <mark>ist</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>quod sum, favore</mark> erga me, &amp; efficacia in <mark>me.</mark></td><td class=o>erga me <mark>»</mark> &amp; efficacia in</td><td class=s>72%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>§.</mark> XXII.</td><td class=o>XXII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>Gratia Dei <mark>ergò</mark> non potest significare</td><td class=o>Gratia Dei <mark>ergo</mark> non potest significare</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>auxilium ut possim si velim; nec qualitatem</td><td class=o>auxilium ut possim si velim <mark>;</mark> nec qualitatem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>infusam,</mark> quæ tamen in mea potestate sit;</td><td class=o><mark>infulam ,</mark> quae tamen in mea potestate sit;</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>5</td><td>quasi gratia <mark>à</mark> mea voluntate pro arbitrio regi</td><td class=o>quasi gratia <mark>a</mark> mea voluntate pro arbitrio regi</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>possit, ejusque</mark> motus vel admitti vel excludi.</td><td class=o><mark>possit,ejusque</mark> motus vel admitti vel excludi*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>Qui Error universi Pelagianismi fundamen-</td><td class=o>Qui Error universi Pelagianifmi fundamen¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>tum &amp; compendium <mark>est.</mark></td><td class=o>tum &amp; compendium</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>§.</mark> XXIII.</td><td class=o>XXIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>Actus <mark>Spiritûs S.</mark> in hac Vocatione com-</td><td class=o>Actus <mark>SpititusS</mark> *in hac Vocatione com¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>11</td><td>muniter statuuntur tres. <mark>1.</mark> Mentem excitat,</td><td class=o>muniter statuuntur tres, <mark>i</mark> ♦Mentem excitat,</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>12</td><td>ut ad verbum annunciatum attendere velit.</td><td class=o>ut ad verbum annunciatum attendere velit*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>2.</mark> Intellectum illuminat, ut de veritate <mark>&amp;</mark></td><td class=o>2*Intellectum illuminat <mark>»</mark> ut de veritate <mark>Lc</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td>bonitate Evangelij convincatur. 3. Volun-</td><td class=o>bonitate Evangelij convincatur * <mark>z*</mark> Volun¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>15</td><td>tatem flectit, ut sermonem Evangelij cum</td><td class=o>tatem flectit <mark>,</mark> ut sermonem Evangelij cum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>obsequio fidei amplectatur. Duo priores</td><td class=o>obsequio fidei amplectatur <mark>.</mark> Duo priores</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>actus non sunt proprij solis Electis, quod</td><td class=o>actus non sunt proprij solis Electis <mark>,</mark> quod</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>patet ex Hebr. 6: 4. &amp; Matth. 13: 20. solus</td><td class=o>patet ex Hebr *6: 4. &amp; Matth . 13: <mark>20</mark> *solus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>tertius reddit vocationem <mark>efficacem.</mark></td><td class=o>tertius reddit vocationem <mark>efticacem*</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>§.</mark> XXIV.</td><td class=o>§*XXIV.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10075_Hortin_Theses_theologicae_de_vocatione_ad_foedus_gratiae_1732.pdf#page=21' target=_blank>scan 21</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>sit. Act. 16: 30. 31.</mark> Quid me oportet face-</td><td class=o>Quid me oportet face¬</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>re,</mark> ut salvus siam? At <mark>illi</mark> dixerunt, <mark>Cre-</mark></td><td class=o><mark>, Cre¬</mark> ut salvus fiam <mark>T</mark> At <mark>ilh</mark> dixerunt <mark>re ,</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>de in Dominum JESum <mark>Christum, &amp; salvus</mark></td><td class=o>de in Dominum jEfum <mark>meam &gt;1 e.</mark></td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>sies.</mark> Ps. 27: 8. <mark>Quærite</mark> faciem <mark>meam, i. e.</mark></td><td class=o>Ps. 27! 8. <mark>Quante</mark> faciem</td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Gratiam</mark> in angelo faciei. <mark>Apoc. 22: 17. Qui</mark></td><td class=o><mark>Qratiam</mark> in angelo faciei,</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>sitit, veniat;</mark> &amp; qui vult, accipiat aquam vi-</td><td class=o>&amp; qui vult <mark>,</mark> accipiat aquam vi¬</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>tæ gratis. Errant hîc Arminiani,</mark> qui ne-</td><td class=o><mark>sitit , veniat ; Armi niani ,</mark> qui ,ne¬</td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>8</td><td>gant; Habitus infusos cadere <mark>sub</mark> præceptum:</td><td class=o>gant <mark>;</mark> Habitus infusos cadere <mark>(ub</mark> praeceptum:</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>9</td><td>qui negant, sapiente monitore dignum <mark>esse,</mark></td><td class=o>qui negant <mark>,</mark> sapiente monitore dignum <mark>este,</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>eadem in homine <mark>operari, quæ præcipit.</mark></td><td class=o>eadem in homine <mark>a</mark></td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Nempè</mark> Sapientia Christi &amp; Apostolorum <mark>à</mark></td><td class=o>Sapientia Christi &amp; Apostolorum</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>subtilibus hisce Doctoribus <mark>habetur pro stul-</mark></td><td class=o>subtilibus hisce Doctoribus</td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>titia.</mark></td><td class=o><mark>ritia.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>§.</mark> XXX.</td><td class=o>XXX.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>O El Schaddai!</mark> qui misero peccato-</td><td class=o><mark>!</mark> qui misero peccato</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>ri fieri potes in DEUM, <mark>ejusqué DEUS</mark></td><td class=o>ri fieri potes in DEUM</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>17</td><td>fœderatus esse vis in Christo <mark>Filio</mark> tuo; quan-</td><td class=o>foederatus esse vis in Christo <mark>Eilio</mark> tuo ;quan¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td>tum tibi debeo, <mark>quòd</mark> non exspectare volueris</td><td class=o>tum tibi debeo <mark>, quod</mark> non exspectare volueris</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>meum velle, meam</mark> aptitudinem <mark>&amp; con-</mark></td><td class=o>aptitudinem</td><td class=s>55%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>gruitatem!</mark> nam <mark>æternum exspectare debuis-</mark></td><td class=o><mark>grüitatem !</mark> nam <mark>seternum exfpectaredebuis-</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>ses, &amp; frusta exspectasses. <mark>Tu verò pro tua</mark></td><td class=o>ses <mark>,</mark> &amp; frusta exspectasses.</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>impromerita</mark> gratia &amp; misericordia me mise-</td><td class=o><mark>impromerica</mark> gratia &amp; misericordia me mise¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>23</td><td>rum,</td><td class=o>rum»</td><td class=s>100%</td></tr>
+</table></section>
