@@ -3,33 +3,21 @@
  "pages": [
   {
    "n": 1,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 1 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Photograph of the worn leather front cover of a closed book; no printed page is visible."
   },
   {
    "n": 2,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 2 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank endpaper or cover leaf. Handwritten inscriptions at the top (\"Insunt 22 Dissertationes Tigurinses praeside Joh. Jac. Hottinger.\" and \"J 7045.\") and the pasted modern German label (\"Wegen Schimmelpilzbefall wurde dieser Band im Jahr 2001 durch Gamma-Bestrahlung sterilisiert. Verfärbungen sind ohne Bedeutung\") are not printed text of the book."
   },
   {
    "n": 3,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 3 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank leaf with light staining and a faint pencil inscription (possibly a shelf mark or number) near the upper right; no printed text."
   },
   {
    "n": 4,
@@ -51,39 +39,173 @@
   },
   {
    "n": 7,
-   "type": "missing",
-   "warnings": [
+   "type": "title",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 7 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": null,
+     "text": "ΔΥΟΔΕΚΑΣ",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "ASSERTIONUM",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "THEOLOGICARUM,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Quas,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "De O. T. M. favente & faciente,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "PRÆSIDE",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "JOH. JACOBO HOTTIN-",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "GERO,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "SS. Theol. Profess.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Pro consequendo Examine Theologico",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "tuebuntur,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "JACOBUS BERGERUS.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "CASPARUS BACHOFENIUS,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "H. L. Q. S.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Ad diem Maji.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "TIGURI, Typis GESSNERIANIS,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "AN. MDCCXIX.",
+     "heading": 0
     }
-   ]
+   ],
+   "notes": "Ornamental tailpiece between \"Ad diem Maji.\" and the horizontal rule. A handwritten \"8.\" appears in the upper right corner (not printed)."
   },
   {
    "n": 8,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 8 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: salutem"
+    },
+    {
+     "type": "merged_lines",
+     "text": "1 line(s) contain several printed lines merged together (longest 265 chars, median 42); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "Thes. I.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "DEUS summum bonum se esse abundè declaravit, tum hominis ad imaginem suam creatione, tum gratiâ quam perduelli fecit: & <i>Filii sui</i> hominem maledictioni obnoxium, sanguine suo ab ira redemturi: & <i>Spiritûs</i> in homine spiritualiter mortuo, fidem & resipiscentiam operaturi, promissione & missione.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "II.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "Personæ Filii Dei dignitas, quosvis alios <i>Mediatores</i>: obedientiæ ab eo præstitæ perfectio, & sacrificii ab eo in cruce oblati pretium, omne aliud <i>meritum, satisfactiones, sacrificium</i> propriè dictum excludunt. Tanta autem Dei in Christo per Spiritum S. nobis & oblata & collata beneficia, nos Deo ad eum amandum & colendum enixissimè devinciunt.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "III.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "Et beneficia illa nobis ab æterno destinata, & in tempore donata: & <i>officia</i> hæc Deo debita, in Prophetarum & Apostolorum scriptis tam perfectè & clarè traduntur, ut Ecclesia neque Doctore, sive uno (qualem Papa R. se jactitat): sive pluribus junctim deliberantibus (ut Concilia nonullis esse videntur): aut seorsim loquentibus (ut qui hodie <i>Infirmatorum</i> nomen sibi sumunt): nullo inquam Doctore, vel Magistri & judicis, vel interpretis αὐτεξοῦς immediata & peculiari divina luce serenati partes sustinente, indigeat.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "IV.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "Scriptura divinam suam originem piis & gnavis lectoribus ad conscientiam demonstrat: Verum hominis bonum: media id certò consequendi: Solidam consolationem in adversis, ipsaque morte, pandit. Ut Christianissimus, isque solus, vera sit religio, in qua homini",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    }
+   ],
+   "catchword": "salutem",
+   "notes": "Ornamental headpiece above the text; the catchword \"salutem\" repeats the last word of the final line."
   },
   {
    "n": 9,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 9 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
-  },
-  {
-   "n": 10,
    "type": "text",
    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "number": "IX.",
    "warnings": [
     {
      "type": "line_split",
@@ -93,7 +215,86 @@
    "lines": [
     {
      "n": 1,
-     "text": "Evangelio, & Doctrinæ de Salutari gratia, Satanas in vidiam conciliare satagit consequentiis. V. Gr. de aliquorum electione, aliorum reprobatione Rom. 9: 6. 14. 19. de justificatione gratuita in Christo per solam fidem Rom. 6: 1. 15. Conf. Rom. 3: 5. 8. At quod conscientiæ nostræ in verbo Dei se ostendit, pressa manutenendum & constanter asserendum est. Consequentiæ autem ei evertendo excogitatæ, tanquam vel petitiones Principii, vel ignorationes Elenchi, aut aliis vitiis suisque sophisticis laborantes ossutiæ, contemptu vindicandæ sunt. Videsis 1. Cor. 1: 18. 2: 14. 2. Cor. 2: 10. 5.",
+     "text": "salutem & sperare & consequi licet. Itaque quicunque sive Verbo Dei scripto omnino carent, sive novum verbum, sive novam salutis viam, sive medium cum Christo & ejus justitia conjungendi aliud comminiscuntur, spe gratiæ Dei & vitæ æternæ destituuntur. Qui vero fidem moresque ad V. D. Canonem pro virili sua non componunt, se ipsos vita æternâ indignos judicant.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "V.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Cùm Ecclesia Rom. heic ubique impingat, Verbo Dei traditiones humanas assuat, Pontificis R. tanquam Dictatoris placito unicè se subjiciat, hæreses ejus & idololatriam, tanquam totidem oracula & ipsa veneretur, & aliis obtrudat, eam ceu Antichristianam ac Babelem, & Majores nostri jure meritò deseruerunt, & nos etiamnum aversamur.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "VI.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "Qui dissensiones in Ecclesia Christi excitant, etiamsi de rebus fundamentum vel prima fronte, vel propius non spectantibus contendant, omni studio observandi, monendi, coërcendi sunt, Rom. 16:17. 1. Tim. 6:4.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "VII.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "Usus consequentiarum, sed necessariarum, in doctrina & elencho, pro argumenti conditione, vel adhiberi vel negligi potest. Quandoquidem & verum & falsum ita secundum est, ut eorum quodvis plura sibi similia in sinu gerat. Sed quandoque ita in profundo latentiâ, ut nisi alio nos monente vix observari à nobis queant.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "VIII.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "Omnis hypothesis, ex qua Thesis cum Doctrina sive Rationis, sive Revelationis lumine nota, aut cum bonis moribus adversa fronte concurrens fluit, falsa & rejectanea est. Fructus malus prodit arboris, id est principii in quo error is, tanquam in radice latet, & ex quo necessario pullulat, pravitatem. Conf. Matth. 15:13. Ita negantes resurrectionem, a S. Paulo 1. Cor 15:32 ist hoc premuntur absurdo: <i>Si mortui non resurgunt, edamus & bibamus. Cras enim morimur.</i> Tales consequentiae oppidò ponderosæ sunt. Dogma autem quod impietatem, gulæ studium, Epicuræismum &c. inspirat, à Deo dictatum, verum, bonum esse nequit.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "IX. Evan-",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "IX. Evan-",
+   "notes": "In the last line of the paragraph under VIII, \"ist hoc\" appears to be printed for \"isto hoc\"; \"1. Cor 15:32\" is printed without a full stop after \"Cor\". The final line \"IX. Evan-\" is set at the right as the catchword and is not repeated in the text."
+  },
+  {
+   "n": 10,
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "IX.",
+   "warnings": [
+    {
+     "type": "word_doubled",
+     "text": "the word broken over the page written whole here: Evangelio -> gelio"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
+    }
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "gelio, & Doctrinæ de Salutari gratia, Satanas in vidiam conciliare satagit consequentiis. V. Gr. de aliquorum electione, aliorum reprobatione Rom. 9: 6. 14. 19. de justificatione gratuita in Christo per solam fidem Rom. 6: 1. 15. Conf. Rom. 3: 5. 8. At quod conscientiæ nostræ in verbo Dei se ostendit, pressa manutenendum & constanter asserendum est. Consequentiæ autem ei evertendo excogitatæ, tanquam vel petitiones Principii, vel ignorationes Elenchi, aut aliis vitiis suisque sophisticis laborantes ossutiæ, contemptu vindicandæ sunt. Videsis 1. Cor. 1: 18. 2: 14. 2. Cor. 2: 10. 5.",
      "heading": 0,
      "para": true
     },
@@ -136,33 +337,21 @@
   },
   {
    "n": 14,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 14 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank leaf with light staining, a horizontal crease across the middle, and a small tear at the lower edge; no printed text, running head, page number, or show-through."
   },
   {
    "n": 15,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 15 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank pastedown with a pasted paper label at upper left bearing the printed shelf mark \"Be 5710\" and handwritten \"T 4045\"; handwritten pencil notes at lower right (\"Theolog.\", \"Scripta coll.\", \"II. inde a se. 16.\", \"3. Reform.\", \"335\"); a modern barcode sticker at lower left (\"SBB\", \"N12<153483439010\"). None of this is printed book text."
   },
   {
    "n": 16,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 16 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Photograph of the worn brown leather cover of a closed book, with the edges of the text block visible at the top; no printed page is shown."
   },
   {
    "n": 17,
