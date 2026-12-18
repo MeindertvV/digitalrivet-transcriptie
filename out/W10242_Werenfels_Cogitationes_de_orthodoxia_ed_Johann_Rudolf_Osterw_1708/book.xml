@@ -1,21 +1,43 @@
 <?xml version='1.0' encoding='utf-8'?>
 <book source="W10242_Werenfels_Cogitationes_de_orthodoxia_ed_Johann_Rudolf_Osterw_1708.pdf">
-  <page type="missing" n="1">
-    <warning type="missing_page">page 1 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="empty" n="1" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>blank page; a modern yellow shelf label at the upper left</layout>
+    <notes>Blank endpaper or flyleaf with foxing and stains; the yellow label at the upper left is a modern library shelf mark, not printed text.</notes>
   </page>
   <page type="empty" n="2" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <layout>blank page; handwritten shelf marks at the top; two black clips at the left edge and bottom centre</layout>
     <notes>Blank page with handwritten library annotations at the top (not printed text) and two black clips holding the page.</notes>
   </page>
-  <page type="missing" n="3">
-    <warning type="missing_page">page 3 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="empty" n="3" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>blank page; library label at lower centre</layout>
+    <notes>Blank page with a modern library label at lower centre reading "&lt;36640172070017 / &lt;36640172070017 / Bayer. Staatsbibliothek"; the label is not printed book text.</notes>
   </page>
   <page type="empty" n="4" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <layout>blank page; no printed text, only paper texture and faint show-through</layout>
     <notes>Blank leaf with visible paper fibres and faint show-through; no printed text, page number, running head, catchword or signature.</notes>
   </page>
-  <page type="missing" n="5">
-    <warning type="missing_page">page 5 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="title" n="5" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one printed title page; single centred column of title lines; ornamental printer's device between the author's name and the imprint; horizontal rule above the printer's imprint; handwritten shelf mark at the foot</layout>
+    <main_text>
+      <l>B. C. D.</l>
+      <l>COGITATIONES</l>
+      <l>De</l>
+      <l>ORTHODOXIA</l>
+      <l>Quas</l>
+      <l>SUB PRÆSIDIO</l>
+      <l>Viri Plur. Reverendi atque Excellentissimi</l>
+      <l>D. SAMUELIS WERENFELSII</l>
+      <l>S. Th. Doctoris, V. Test. Profess. Facult.</l>
+      <l>Theol. p. t. Decani,</l>
+      <l>Ad diem 19 Martij, M DCC VIII.</l>
+      <l>H. L. Q. S.</l>
+      <l>Placidæ &amp; amicæ disquisitioni sistit</l>
+      <l>JOH. RODOLPHUS OSTERVALDIUS,</l>
+      <l>Neoc, S. T. S. Aut. &amp; Resp.</l>
+      <l>BASILEÆ,</l>
+      <l>Typis JOH. BRVNDMYLLERI. Jun.</l>
+    </main_text>
+    <notes>Ornamental printer's device (floral/arabesque block) centred between "Neoc, S. T. S. Aut. &amp; Resp." and "BASILEÆ,"; a horizontal rule separates "BASILEÆ," from the printer's imprint. The handwritten number "8947" at the foot is a shelf mark and is not transcribed. Mirrored text visible in the paper is show-through from the reverse side.</notes>
   </page>
   <page type="missing" n="6">
     <warning type="missing_page">page 6 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
@@ -23,8 +45,19 @@
   <page type="missing" n="7">
     <warning type="missing_page">page 7 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
   </page>
-  <page type="missing" n="8">
-    <warning type="missing_page">page 8 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="none" n="8" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="merged_lines">1 line(s) contain several printed lines merged together (longest 491 chars, median 111); line numbering is unreliable</warning>
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>one page of text; catchword at the foot right</layout>
+    <main_text>
+      <l n="1">aut, quo vocabulo Apostolus utitur, τὸ ἑτεροδιδασκαλεῖν, id est, in docendo à recta via aberrare, 1. Tim. 6. 3.</l>
+      <l n="2" para="true">II. Est itaque <i>Orthodoxia</i>, ut hoc vocabulum ad præsens institutum applicem, <i>recta ac sana opinio, de dogmatibus, ad Christianam Religionem pertinentibus.</i> Dico: <i>Recta opinio</i>, non recepta, aut quæ post varias altercationes priores partes in orbe obtinuit, &amp; de opposita sententia triumphavit. Quo sensu olim Cultores imaginum, postquam superiores facti sunt, suam Idolomaniam Orthodoxiam appellarunt: usque eò, ut in memoriam imaginum restitutarum festum anniversarium instituerint, quod vocarunt, πανήγυριν, aut ἑορτὴν τῆς ὀρθοδοξίας, <i>festum Orthodoxiæ.</i> Nobis contra ille Theologus magis aut minus orthodoxus est, prout ejus opiniones de Christianæ Religionis capitibus, magis, aut minus sunt veritati consentaneæ: Ille magis, aut minus Orthodoxiæ amator, qui magis, aut minus est amator veritatis.</l>
+      <l n="3" para="true" merged="true">III. Hæc Orthodoxia minime spectanda est velut res nullius aut parvi momenti: in quam sententiam multi propendere videntur; qui putant parum referre, cuinam sententiæ, inter eas quæ Christianos hòdie dividunt, addictus sis; dummodo in ea, in quam incidisti sedta, pietati &amp; probitati studeas. Verum quidem est, totam nostram Theologiam ad pietatis praxin referendam, eosque non habere quod de Orthodoxia sua glorientur, qui in nuda veritatis cognitione subsistunt: &amp;, ut loquitur Apostolus, <i>formam, sive ideam, pietatis habentes, vim ipsius abnegant</i>, 2. Tim. 3. 5. 1. Corinth. 13. 1. Joh. 2. v. 4. &amp; 9. Sed ab altera parte &amp; hoc certum est, nullam praxin Deo gratam esse, quæ falsæ, aut in Deum contumeliosæ Theoriæ superstruitura, pietatemque sine veritate non pietatem esse, sed superstitionem.</l>
+    </main_text>
+    <bottom_margin>
+      <catchword>Unde</catchword>
+    </bottom_margin>
+    <notes>In the last paragraph "incidisti sedta" appears to be a printing error for "incidisti secta"; "superstruitura" is printed as such. A small ink mark at the foot right is not printed text.</notes>
   </page>
   <page type="missing" n="9">
     <warning type="missing_page">page 9 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
@@ -43,8 +76,18 @@
     </bottom_margin>
     <notes>Greek text in the quotation from 1 Tim. 6.3 is printed in small type; the reading "τοῖς τῦ" is uncertain and may be "τοῖς τοῦ".</notes>
   </page>
-  <page type="missing" n="11">
-    <warning type="missing_page">page 11 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="none" n="11" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>one column of text; catchword at the foot right</layout>
+    <bottom_margin>
+      <catchword>dare,</catchword>
+    </bottom_margin>
+    <main_text>
+      <l n="1">Christianæ Religionis essentiam pertinentibus, &amp;, ut loqui solent, fundamentalibus. <i>Priori sensu</i> si Orthodoxia accipitur, facile concedimus, non omnia dogmata, in quibuscunque Doctores inter se diffidere possunt, tam perspicuè in scriptura sacra definita esse, ut circa illa Theologi etiam pii, docti, veritatisque studiosi diversum statuere non possint. Sed inde minimè sequitur, sacram scripturam esse imperfectam Orthodoxiæ normam, etiam quoad ista dogmata; quousque videlicet in talibus DEus servos suos in hac vita Orthodoxos esse voluit. In hac enim caligine nihil aliud ab illis poscit, quam ut veritatem sincere quærant, à quibuslibet erroribus sibi sedulò caveant, iis etiam qui leviores videntur: cum sæpe pronus sit, (quæ dogmatum Religionis est connexio,) ab his in graviores lapsus: Ut propterea nulla media negligant, ad eos evitandos necessaria, scripturas scrutentur, dociles, modesti, humiles sint, &amp; in obscuris definiendis non temerarii, meliora monenti cedant, <i>omnia probent, &amp; quod bonum est retineant.</i>
+      </l>
+      <l n="2" para="true">VIII. Hæc ferè nostra est, circa dogmata Religionis non essentialia, Orthodoxia, in hujus vitæ tenebris, in quibus etiam perspicacissimi ex parte tantum cognoscunt; Orthodoxia, quæ, si verum fateri volumus, in sincero potius veritatis studio, quàm in ejus comprehensione consistit. Ex quo enim Apostoli terris adempti sunt, nulli amplius doctores, etiam sanctissimi, &amp; ne Martyres quidem, qui Christianam fidem sanguine suo confirment, ἀναμάρτητοι fuere: imo nonnulli eorum, ut ex scriptis etiamnunc extantibus liquet, in errores, qui vix hodie tolerarentur, inciderunt: Deo procul dubio id permittente: ut disceremus nostris opinionibus non nimiùm tribuere, &amp; errorum veniam quotidie &amp; aliis</l>
+    </main_text>
+    <notes>Show-through from the reverse side is visible in the lower left margin and is not transcribed.</notes>
   </page>
   <page type="missing" n="12">
     <warning type="missing_page">page 12 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
@@ -52,23 +95,45 @@
   <page type="missing" n="13">
     <warning type="missing_page">page 13 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
   </page>
-  <page type="missing" n="14">
-    <warning type="missing_page">page 14 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="none" n="14" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>one page of text; catchword at the foot right</layout>
+    <main_text>
+      <l n="1">Quod de Fausto Socino judicat summi judicii Vir Steph. Gaussenus, cujus verba non ab re erit hic describere: <i>Nos profecto, inquit, cum Fausti Socini libros legimus, hoc nobis videmur videre, in id laborasse hominem, ut sibi Theologiam pareret, quæ humanæ rationi maximè probaretur, ad quam postea, ut ingenio suo mirum in modum considebat, verbum DEI otiose detorqueret. Diss. de Nat. Theol.</i> II. Causa hujus rei est, quod negliguntur <i>media</i> ad Sacram Scripturam, etiam ubi clarissimè loquitur, rectè &amp; salutariter intelligendam necessaria; quod si sit, nihil tam perspicuum Deus hominibus dare potuisset, quod non insufficiens fidei &amp; Orthodoxiæ norma fuisset.</l>
+      <l n="2" para="true">XI. <i>Media autem hæc, quæ pariter media præcipua sunt Orthodoxiæ in Ecclesia conservandæ, &amp; restituendæ, &amp; quorum neglectus omnis Heterodoxiæ causa est, ad tria referimus</i> 1. <i>Devota &amp; humilis inquisitio rectæ &amp; salutaris doctrinæ in S. Scriptura.</i> Non posco simpliciter Sacræ Scripturæ lectionem, ut innuam quo scopo Divinus iste liber legendus sit, si quis velit rectam salutis viam in ea invenire, &amp; ab hac non aberrare. Seriò considerandum semper est, scripturam ad hoc nobis datam esse, ut <i>nos ad salutem sapientes reddat</i>, &amp; hoc potissimum, non aliud, in ea quærendum. Qui sibi hic alium finem proponunt, &amp; scripturam legunt, vel ut vanæ curiositati satisfaciant, vel ut in ea inveniant exercendi ingenii materiam, velut ex ea aliquid discant aut retineant, quod ostentent: vel denique in ea potius quærunt viam ad gloriam, dignitates &amp; emolumenta, quàm viam salutis æternæ; ii omnes in evolvendo sacro isto libro nihil aut aliud agunt: &amp; mirum non est, si id, quod ne quidem quærunt, non inveniunt, imò si quando turpis hujus abusus Scripturæ pœnas dant, &amp;, DEO</l>
+    </main_text>
+    <bottom_margin>
+      <catchword>ex</catchword>
+    </bottom_margin>
   </page>
-  <page type="missing" n="15">
-    <warning type="missing_page">page 15 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="none" n="15" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>one column of text; signature and catchword at the foot</layout>
+    <main_text>
+      <l n="1">ex justo judicio id permittente, in exitiales errores incidunt. Sed hæc inquisitio <i>devota</i> esse debet, ut scripturas non legamus tanquam librum profanum, sed, ut revera est, tanquam verbum DEI, &amp; identidem cogitemus, nos, cum illud evolvimus, ipsum os Domini consulere, &amp; quidem de re maximi momenti, nempe de modo salutis æternæ consequendæ: debet etiam hæc lectio esse <i>humilis</i>, ut ea quæ clare tradita sunt, quantumcunque in se difficilia sint, submissâ mente accipiamus, &amp;, si quorundam sensum non assequimur, ignorantiam nostram candidè agnoscamus.</l>
+      <l n="2" para="true">XII. <i>Alterum medium</i>, sunt fervidæ ad DEum preces, sine quibus lectio Scripturæ nunquam est aggredienda: sed petendum semper, cum id facimus, a DEO, ut nobis oculos retegat, quo <i>cernamus mirabilia, quæ in verbo suo revelavit</i>: Spiritu suo nos regat &amp; <i>in omnem veritatem ducat</i>. Hoc si quis negligit, mirum non est, si is sibi relictus, à recta salutis semita graviter aberrat. Contra si quis seriò persuasus, se nulla in re magis, quam in negotio tanti ponderis, <i>sapientia indigere; hanc petit a DEO, qui dat omnibus benignè, neque exprobrat, illi certò hæc sapientia dabitur. Iacob: 1, 5.</i>
+      </l>
+      <l n="3" para="true">XIII. <i>Tertium medium</i> est constans &amp; sincerum pietatis studium; Cui enim hæc ante omnia cordi est, ita ut hujus studium, studium veritatis semper dirigat; is in cognitione mysteriorum fidei, quæ mysteria pietatis sunt, i. e. mysteria ad pietatem tendentia, &amp; ad eam credentes efficacissimè incendentiæ, is, inquam, in horum cognitione à recta via nunquam periculosè aberrabit. Ideo Scriptura Sacra docet, <i>DEI timorem esse initium sapientiæ &amp; DEum arcana sua retegere se timentibus. Psal. 111. 10. Proverb. 1. 7. Psal. 25. 14.</i>, Quemadmodum contra</l>
+    </main_text>
+    <bottom_margin>
+      <catchword>Auctor</catchword>
+      <signature>B 2</signature>
+    </bottom_margin>
   </page>
   <page type="missing" n="16">
     <warning type="missing_page">page 16 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
   </page>
-  <page type="missing" n="17">
-    <warning type="missing_page">page 17 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="empty" n="17" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>blank page; no printed text</layout>
+    <notes>Blank leaf with paper texture and small specks; no printing, stamps, or show-through.</notes>
   </page>
-  <page type="missing" n="18">
-    <warning type="missing_page">page 18 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="empty" n="18" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>blank page; only paper texture and faint show-through</layout>
+    <notes>Blank leaf with faint mirrored show-through from the other side; no printed text.</notes>
   </page>
-  <page type="missing" n="19">
-    <warning type="missing_page">page 19 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="empty" n="19" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>blank page; no printed text; two dark clips at the right and bottom edges</layout>
+    <notes>Blank page with no printed text; only paper texture and two dark clips at the right and bottom edges.</notes>
   </page>
   <page type="empty" n="20" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <layout>blank page with only stains and show-through</layout>

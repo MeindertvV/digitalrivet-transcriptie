@@ -3,13 +3,9 @@
  "pages": [
   {
    "n": 1,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 1 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank endpaper or flyleaf with foxing and stains; the yellow label at the upper left is a modern library shelf mark, not printed text."
   },
   {
    "n": 2,
@@ -19,13 +15,9 @@
   },
   {
    "n": 3,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 3 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank page with a modern library label at lower centre reading \"<36640172070017 / <36640172070017 / Bayer. Staatsbibliothek\"; the label is not printed book text."
   },
   {
    "n": 4,
@@ -35,13 +27,96 @@
   },
   {
    "n": 5,
-   "type": "missing",
-   "warnings": [
+   "type": "title",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 5 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": null,
+     "text": "B. C. D.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "COGITATIONES",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "De",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "ORTHODOXIA",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Quas",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "SUB PRÆSIDIO",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Viri Plur. Reverendi atque Excellentissimi",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "D. SAMUELIS WERENFELSII",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "S. Th. Doctoris, V. Test. Profess. Facult.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Theol. p. t. Decani,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Ad diem 19 Martij, M DCC VIII.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "H. L. Q. S.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Placidæ & amicæ disquisitioni sistit",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "JOH. RODOLPHUS OSTERVALDIUS,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Neoc, S. T. S. Aut. & Resp.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "BASILEÆ,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Typis JOH. BRVNDMYLLERI. Jun.",
+     "heading": 0
     }
-   ]
+   ],
+   "notes": "Ornamental printer's device (floral/arabesque block) centred between \"Neoc, S. T. S. Aut. & Resp.\" and \"BASILEÆ,\"; a horizontal rule separates \"BASILEÆ,\" from the printer's imprint. The handwritten number \"8947\" at the foot is a shelf mark and is not transcribed. Mirrored text visible in the paper is show-through from the reverse side."
   },
   {
    "n": 6,
@@ -65,13 +140,40 @@
   },
   {
    "n": 8,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 8 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "merged_lines",
+     "text": "1 line(s) contain several printed lines merged together (longest 491 chars, median 111); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "aut, quo vocabulo Apostolus utitur, τὸ ἑτεροδιδασκαλεῖν, id est, in docendo à recta via aberrare, 1. Tim. 6. 3.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "II. Est itaque <i>Orthodoxia</i>, ut hoc vocabulum ad præsens institutum applicem, <i>recta ac sana opinio, de dogmatibus, ad Christianam Religionem pertinentibus.</i> Dico: <i>Recta opinio</i>, non recepta, aut quæ post varias altercationes priores partes in orbe obtinuit, & de opposita sententia triumphavit. Quo sensu olim Cultores imaginum, postquam superiores facti sunt, suam Idolomaniam Orthodoxiam appellarunt: usque eò, ut in memoriam imaginum restitutarum festum anniversarium instituerint, quod vocarunt, πανήγυριν, aut ἑορτὴν τῆς ὀρθοδοξίας, <i>festum Orthodoxiæ.</i> Nobis contra ille Theologus magis aut minus orthodoxus est, prout ejus opiniones de Christianæ Religionis capitibus, magis, aut minus sunt veritati consentaneæ: Ille magis, aut minus Orthodoxiæ amator, qui magis, aut minus est amator veritatis.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "III. Hæc Orthodoxia minime spectanda est velut res nullius aut parvi momenti: in quam sententiam multi propendere videntur; qui putant parum referre, cuinam sententiæ, inter eas quæ Christianos hòdie dividunt, addictus sis; dummodo in ea, in quam incidisti sedta, pietati & probitati studeas. Verum quidem est, totam nostram Theologiam ad pietatis praxin referendam, eosque non habere quod de Orthodoxia sua glorientur, qui in nuda veritatis cognitione subsistunt: &, ut loquitur Apostolus, <i>formam, sive ideam, pietatis habentes, vim ipsius abnegant</i>, 2. Tim. 3. 5. 1. Corinth. 13. 1. Joh. 2. v. 4. & 9. Sed ab altera parte & hoc certum est, nullam praxin Deo gratam esse, quæ falsæ, aut in Deum contumeliosæ Theoriæ superstruitura, pietatemque sine veritate non pietatem esse, sed superstitionem.",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    }
+   ],
+   "catchword": "Unde",
+   "notes": "In the last paragraph \"incidisti sedta\" appears to be a printing error for \"incidisti secta\"; \"superstruitura\" is printed as such. A small ink mark at the foot right is not printed text."
   },
   {
    "n": 9,
@@ -117,13 +219,29 @@
   },
   {
    "n": 11,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 11 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "Christianæ Religionis essentiam pertinentibus, &, ut loqui solent, fundamentalibus. <i>Priori sensu</i> si Orthodoxia accipitur, facile concedimus, non omnia dogmata, in quibuscunque Doctores inter se diffidere possunt, tam perspicuè in scriptura sacra definita esse, ut circa illa Theologi etiam pii, docti, veritatisque studiosi diversum statuere non possint. Sed inde minimè sequitur, sacram scripturam esse imperfectam Orthodoxiæ normam, etiam quoad ista dogmata; quousque videlicet in talibus DEus servos suos in hac vita Orthodoxos esse voluit. In hac enim caligine nihil aliud ab illis poscit, quam ut veritatem sincere quærant, à quibuslibet erroribus sibi sedulò caveant, iis etiam qui leviores videntur: cum sæpe pronus sit, (quæ dogmatum Religionis est connexio,) ab his in graviores lapsus: Ut propterea nulla media negligant, ad eos evitandos necessaria, scripturas scrutentur, dociles, modesti, humiles sint, & in obscuris definiendis non temerarii, meliora monenti cedant, <i>omnia probent, & quod bonum est retineant.</i>",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "VIII. Hæc ferè nostra est, circa dogmata Religionis non essentialia, Orthodoxia, in hujus vitæ tenebris, in quibus etiam perspicacissimi ex parte tantum cognoscunt; Orthodoxia, quæ, si verum fateri volumus, in sincero potius veritatis studio, quàm in ejus comprehensione consistit. Ex quo enim Apostoli terris adempti sunt, nulli amplius doctores, etiam sanctissimi, & ne Martyres quidem, qui Christianam fidem sanguine suo confirment, ἀναμάρτητοι fuere: imo nonnulli eorum, ut ex scriptis etiamnunc extantibus liquet, in errores, qui vix hodie tolerarentur, inciderunt: Deo procul dubio id permittente: ut disceremus nostris opinionibus non nimiùm tribuere, & errorum veniam quotidie & aliis",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "dare,",
+   "notes": "Show-through from the reverse side is visible in the lower left margin and is not transcribed."
   },
   {
    "n": 12,
@@ -147,23 +265,60 @@
   },
   {
    "n": 14,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 14 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "Quod de Fausto Socino judicat summi judicii Vir Steph. Gaussenus, cujus verba non ab re erit hic describere: <i>Nos profecto, inquit, cum Fausti Socini libros legimus, hoc nobis videmur videre, in id laborasse hominem, ut sibi Theologiam pareret, quæ humanæ rationi maximè probaretur, ad quam postea, ut ingenio suo mirum in modum considebat, verbum DEI otiose detorqueret. Diss. de Nat. Theol.</i> II. Causa hujus rei est, quod negliguntur <i>media</i> ad Sacram Scripturam, etiam ubi clarissimè loquitur, rectè & salutariter intelligendam necessaria; quod si sit, nihil tam perspicuum Deus hominibus dare potuisset, quod non insufficiens fidei & Orthodoxiæ norma fuisset.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "XI. <i>Media autem hæc, quæ pariter media præcipua sunt Orthodoxiæ in Ecclesia conservandæ, & restituendæ, & quorum neglectus omnis Heterodoxiæ causa est, ad tria referimus</i> 1. <i>Devota & humilis inquisitio rectæ & salutaris doctrinæ in S. Scriptura.</i> Non posco simpliciter Sacræ Scripturæ lectionem, ut innuam quo scopo Divinus iste liber legendus sit, si quis velit rectam salutis viam in ea invenire, & ab hac non aberrare. Seriò considerandum semper est, scripturam ad hoc nobis datam esse, ut <i>nos ad salutem sapientes reddat</i>, & hoc potissimum, non aliud, in ea quærendum. Qui sibi hic alium finem proponunt, & scripturam legunt, vel ut vanæ curiositati satisfaciant, vel ut in ea inveniant exercendi ingenii materiam, velut ex ea aliquid discant aut retineant, quod ostentent: vel denique in ea potius quærunt viam ad gloriam, dignitates & emolumenta, quàm viam salutis æternæ; ii omnes in evolvendo sacro isto libro nihil aut aliud agunt: & mirum non est, si id, quod ne quidem quærunt, non inveniunt, imò si quando turpis hujus abusus Scripturæ pœnas dant, &, DEO",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "ex"
   },
   {
    "n": 15,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 15 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "ex justo judicio id permittente, in exitiales errores incidunt. Sed hæc inquisitio <i>devota</i> esse debet, ut scripturas non legamus tanquam librum profanum, sed, ut revera est, tanquam verbum DEI, & identidem cogitemus, nos, cum illud evolvimus, ipsum os Domini consulere, & quidem de re maximi momenti, nempe de modo salutis æternæ consequendæ: debet etiam hæc lectio esse <i>humilis</i>, ut ea quæ clare tradita sunt, quantumcunque in se difficilia sint, submissâ mente accipiamus, &, si quorundam sensum non assequimur, ignorantiam nostram candidè agnoscamus.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "XII. <i>Alterum medium</i>, sunt fervidæ ad DEum preces, sine quibus lectio Scripturæ nunquam est aggredienda: sed petendum semper, cum id facimus, a DEO, ut nobis oculos retegat, quo <i>cernamus mirabilia, quæ in verbo suo revelavit</i>: Spiritu suo nos regat & <i>in omnem veritatem ducat</i>. Hoc si quis negligit, mirum non est, si is sibi relictus, à recta salutis semita graviter aberrat. Contra si quis seriò persuasus, se nulla in re magis, quam in negotio tanti ponderis, <i>sapientia indigere; hanc petit a DEO, qui dat omnibus benignè, neque exprobrat, illi certò hæc sapientia dabitur. Iacob: 1, 5.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "XIII. <i>Tertium medium</i> est constans & sincerum pietatis studium; Cui enim hæc ante omnia cordi est, ita ut hujus studium, studium veritatis semper dirigat; is in cognitione mysteriorum fidei, quæ mysteria pietatis sunt, i. e. mysteria ad pietatem tendentia, & ad eam credentes efficacissimè incendentiæ, is, inquam, in horum cognitione à recta via nunquam periculosè aberrabit. Ideo Scriptura Sacra docet, <i>DEI timorem esse initium sapientiæ & DEum arcana sua retegere se timentibus. Psal. 111. 10. Proverb. 1. 7. Psal. 25. 14.</i>, Quemadmodum contra",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "Auctor",
+   "signature": "B 2"
   },
   {
    "n": 16,
@@ -177,33 +332,21 @@
   },
   {
    "n": 17,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 17 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank leaf with paper texture and small specks; no printing, stamps, or show-through."
   },
   {
    "n": 18,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 18 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank leaf with faint mirrored show-through from the other side; no printed text."
   },
   {
    "n": 19,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 19 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank page with no printed text; only paper texture and two dark clips at the right and bottom edges."
   },
   {
    "n": 20,
