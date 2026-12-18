@@ -95,6 +95,9 @@ def main() -> None:
                     help="the shard's works from the bottom up: a second session on the same shard, meeting the first")
     a = ap.parse_args()
     sail = a.via == "sail"
+    if sys.version_info < (3, 14):   # backend/ is the server's code, written for its Python (3.14); 3.13 fails on it
+        sys.exit("Python 3.14 nodig (die van de server): uv venv -p 3.14 .venv && . .venv/bin/activate && "
+                 "uv pip install -r requirements.txt, dan dit opnieuw met die python")
     if sail and not os.environ.get("SAIL_API_KEY"):
         sys.exit("--via sail: zet SAIL_API_KEY in de omgeving van de sessie (niet in git)")
     done_files = DONE[:2] if sail else DONE[:-1] if a.no_translate else DONE

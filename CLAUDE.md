@@ -37,9 +37,12 @@ one exception to "Haiku only" above, on the owner's word. The key is `SAIL_API_K
 it is never written to a file or to git. Without it the run stops at once.
 
 ```bash
-pip install -r requirements.txt
+uv venv -p 3.14 .venv && . .venv/bin/activate && uv pip install -r requirements.txt   # Python 3.14, as on the server
 python cloud/run.py --via sail --shard 0 --of 4 --base "$PDF_BASE"
 ```
+
+Python 3.14 is needed: `backend/` is the server's code, and on 3.13 it fails at import (an annotation in
+`pdf_source.py`, 18-12). `run.py` refuses an older Python.
 
 It pushes each work to the branch `results-sail-<shard>`, which the server takes in every hour. Only steps 1-3 run (transcription, the failed pages once more, the OCR line check); no model is asked on the
 subscription, so no contents and no translation. A work of `profile_works.tsv` is left out. Sail fails many requests
