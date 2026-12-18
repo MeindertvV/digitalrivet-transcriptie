@@ -155,23 +155,29 @@
   },
   {
    "n": 5,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 5 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank page with mirrored show-through of a title page from the reverse (including the reversed title \"ANGLIAE HONOR\" and \"HENRICVS OCTO DVXIS\"); a handwritten mark at the lower left and the edge of the facing page at the right are not part of this page."
   },
   {
    "n": 6,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 6 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "TRISTES. SEDENT. MVSAE. DVM. PATRONVS. MVSARVM. EGREGIVS. MORTE. EREPTVS. EST. MOERORE. AFFICIVNTVR. MVSARVM. FILII. OBITV. DOCTORIS. RERVM. HVMANARVM. ET. DIVINARVM. IVSTI. ATQVE. INIVSTI. PERITISSIMI. DOLENT. ANTECESSORES. ORDINIS. IVRIDICI. IACTVRAM. ICTI. LONGE. CELEBERRIMI. LVGENT. PROCERES. VNIVERSITATIS. FATVM. COLLEGAE. AESTVMATISSIMI. PLANGIT. ACADEMIA. LETHVM. SENIORIS. GRAVISSIMI. GEMVNT. LIBERI. DIGNITATIBVS. CONSPICVI. MORTEM. PATRIS. OPTIMI. DEPLORAT. VIDVA. MOESTISSIMA. EVTHANASIAM. MARITI. SEMPER. DILECTISSIMI. OMNES. ET. SINGVLI. LACRYMIS. SPARGVNT. CINERES. VIRI. ILLVSTRIS. ATQVE. EXCELLENTISSIMI. DN. IOANNIS. FRIDERICI. HOMBERGK. ZV. VACH. IVRIVM. DOCTORIS. ET. PROFESSORIS. PRIMARII. VNIVERSITATIS. MARBVRGENSIS. PRO-CANCELLARII. MAGNIFICI. <i>QVI. A. PATRE.</i> DN. OTTONE. FRIDERICO. HOMBERGK. ZV. VACH. QVONDAM. REGIMINIS. MARBVRGENSIS. CONSILIARIO. <i>ET. MATRE.</i> DN. ANNA. MARIA. EX. GENTE. WALTHERIANA. SPECTATAE. VIRTVTIS. MATRONA. NATVS. MARBVRGI. CATTORVM. XVII. CALEND. MAII. cIↄ Iↄ CLXXIII. IBIDEM. PLACIDA. OBIIT. MORTE. X. CALEND. MARTII. cIↄ Iↄ CXXXVIII.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "notes": "Three small circular ornaments (rosettes) are printed above the first line. The date numerals are printed in the old reversed-C form (CIↃ IↃ = MD); transcribed as ordinary Roman capitals. The final date reads cIↄ Iↄ CXXXVIII (MDXXXVIII)."
   },
   {
    "n": 7,
@@ -195,13 +201,206 @@
   },
   {
    "n": 9,
-   "type": "missing",
-   "warnings": [
+   "type": "title",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 9 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": null,
+     "text": "QVOD. SVPEREST.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "DE. VITA. BENE. REDDITA. MERITISQVE.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "BEATI, DOMINI. PRO-CANCELLARII.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "NEC. NON.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "DE. MORBI. GENERE. CVI. SVCCVBVIT.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "VERBA. FACTVRVS. EST. ORATOR. ACADEMIAE.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "DN. HENRICVS. OTTO. DVYSING.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "HISTORIARVM. ET. ELOQVENTIAE. PROFESSOR.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "IN. ORATIONE. FVNEBRI.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "POST. EXVVIAS. MAIORVM. TVMVLO. TRADITAS.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "HABENDA.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "IN. MAIORI. AD. LANVM. AVDITORIO.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "RECITANDA.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "OMNES. ITAQVE. ET. SINGVLI.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "CIVIVSCVNQVE. ORDINIS. ATQVE. DIGNITATIS.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "POTISSIMVM.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "VNIVERSITATIS. PROCERES.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "EXCELLENTISSIMI. CELEBERRIMI.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "PERILLVSTRES, LIBERI. BARONES.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "NEC. NON.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "RELIQVI. CIVES, ACADEMICI.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "GENEROSISSIMI. NOBILISSIMI.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "DENIQVE.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "OMNES. LIBERALIVM. ARTIVM. FAVTORES, CVLTORES.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "ACTVM. HVNC. LVGVBREM. QVIDEM. ATTAMEN. SOLENNEM.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "FREQVENTISSIMA, PRAESENTIA. REDDERE. SOLENNIOREM.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "INSIMVL.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "VLTIMOS. MANIBVS. EXHIBERE. HONORES.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "ET",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "EXEQVIAS. HORA. II. POMERIDIANA. DVCENDAS.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "COMITARI.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "HAVD. DEDIGNABVNTVR.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "ID. QVOD.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "LVGENTIVM.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "ET.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "SVO. NOMINE.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "OMNI. HVMANITATE. ROGAT.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "IOANNES. CAROLVS. KOENIG.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "ACADEMIAE. PRO-RECTOR.",
+     "heading": 0
     }
-   ]
+   ],
+   "notes": "Show-through from the reverse side is visible throughout the lower half of the page; it is not transcribed. A small strip of the facing page appears at the right edge."
   },
   {
    "n": 10,
@@ -604,13 +803,36 @@
   },
   {
    "n": 28,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "( 27 )",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 28 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "quum percrebuisset rumor similem laborem moliri I. F. BREITHAVPT, Consiliarium Caesareum atque Saxonicum, paulisper turbatus, agitabat consilia de abrumpendo labore, atque exspectare malebat, quid promissa illa praestaret versio. Sed monuit Amicum Illustris A MASTRICHT, ne id faceret, neu crederet, inutile fore, eiusdem argumenti duos habuisse Auctores: suasit potius ut urgeret opus et praeveniret Aemulum, si modo unquam ille metuendus esset, qualem nunquam futurum non immerito Vir sagacissimus iam eo tempore divinauit, quum nec dum orbis promissum illum laborem viderit unquam.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "Factum ergo tandem est, ut anno cIɔ Iɔ ccxvii. in nostra urbe absolutum opus et integra Nouellarum versio, quae tot annorum otium hauserat, nostris excuderetur typis; cui quidem perficiendae rei Illustris A MASTRICHT Professorem nostrum solum indicauerat parem, quum plerisque Iure Consultis aliis, ut Ipsius verbis utar, haec studia vere manserint <i>Graeca</i>. Sed nec Commentarius ille Iuridicus, quem singulis Nouellis subiungere constituerat Doctissimus Auctor, ne nimium excresceret Libri moles, tum adparebat; nec Graecus Textus, ob typorum penuriam (O triste Musarum nostrarum fatum!) poterat ad marginem versionis poni, ut adeo, sed fero nimis, doleret MASTRICHTIVS, quod suum non prius tentasset WETSTEINIVM. Neque vero stabat illud penes ILLVSTREM AVCTOREM, qui quantum in se fuit subiectis annotationibus, in quibus suae versionis rationem reddit, Lectoribus consulere studuit. Non eget sane opus illud nostris, Auditores! laudibus, quo vniversum Litterarum Orbem ipsamque Iurisprudentiam demeruit, atque Nomini suo immortale ILLVSTRIS HOMBERGK monumentum struxit. Quod nisi reapse constaret, ex summorum Virorum, quos prior et nostra aetas vidit, testimoniis et plausu patescere potest.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Anno, qui proxime sequutus est cIɔ Iɔ ccxviii. (neque enim viuere VIR ILLVSTRIS sine labore poterat) <i>Dubia Iuris Naturae</i>, nullo indicato Auctoris Nomine, <i>Duaci</i>, quem locum prae se fert Titulus, prodiere in lucem. Qui liber quum nodos saltem et Difficultates nectat, quas Iuris naturae Doctores sicco quidem solent transire pede, sed soluere nesciunt, ingentes inter Eruditos excitauit motus. Erant, qui se ipsos",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "falle-",
+   "signature": "G 2"
   },
   {
    "n": 29,
@@ -897,13 +1119,29 @@
   },
   {
    "n": 41,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "( 40 )",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 41 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "summe Deus, ut iisdem, quas Viro Tuo, Duci nostro, dede- ras, instructi viribus, eodem etiam, quo ille, animo Tuam quae- ramus Gloriam. Redde nobis, si fieri potest, Virum, qui eo- dem animatus spiritu, eandem nobis in exercenda pietate, to- lerando labore, promouenda aliorum salute praeferat facem: neu unquam inter nos sortiatur locum, qui alia sentiat. Fiet sane, si Tua nobis porro succurrat Gratia, ut nostra haec Scho- la, quam Tibi o Deus! dicatam habe, in posterum floreat, at- que Diuinarum humanarumque virtutum fiat Officina.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "D I X I.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "notes": "Below \"D I X I.\" is a woodcut ornament (a vase of flowers flanked by two columns, with foliage and scrollwork beneath); the faint mirrored text in the lower half of the page is show-through from the reverse side."
   },
   {
    "n": 42,
