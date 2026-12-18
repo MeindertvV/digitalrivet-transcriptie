@@ -3,8 +3,9 @@ Or the works of sail_works.tsv with DeepSeek in batch at Sail Research (--via sa
 mogelijk", "Doe dit via een cloud sessie"): the key comes from SAIL_API_KEY in the environment, never from git. With
 --via sail (owner, 18-12: "voortaan ook altijd zw-compressie en wat er hoort bij de pijplijn") a PDF without a text
 layer first gets its OCR layer here (Tesseract, as cloud/ocr.py), so the pages are cut into printed lines at once; the
-layer is pushed with the work. The next work is downloaded and OCR'd while Sail reads the current one. Steps 4-6 run
-as with Haiku; once the subscription's usage limit is reached they are left out and Sail goes on (a restart does them).
+layer is pushed with the work. The next work is downloaded and OCR'd while Sail reads the current one. The contents
+and the translation (steps 4-5) are asked of DeepSeek at Sail too (owner, 18-12: "alles via Deepseek sail"), so the
+subscription is not used.
 A work of profile_works.tsv is left out (its layout standard reads with Haiku only). Black and white comes after: the
 server's desk gives the newly transcribed works first (ops/cloud/werk_taken.Zwartwit).
 
@@ -226,10 +227,11 @@ def main() -> None:
         if (OUT / w / "book.json").exists():
             if not (OUT / w / "ocr_regels.json").exists():
                 step(w, "ocr_regels", ["ocr_check/line_compare.py", str(OUT / w), "--pdf", str(pdf)], env)
+            ask = ["--via", "sail"] if sail else ["--via", "claude"]   # owner, 18-12: "alles via Deepseek sail"
             if not claude_off and not (OUT / w / "toc_context.json").exists():
-                step(w, "toc_context", ["contents/toc_context.py", wid], env)
+                step(w, "toc_context", ["contents/toc_context.py", wid, *ask], env)
             if not claude_off and not a.no_translate and not (OUT / w / "translation_en.json").exists():
-                step(w, "translate", ["translation/translate.py", str(OUT / w), "--lang", "en", "--via", "claude",
+                step(w, "translate", ["translation/translate.py", str(OUT / w), "--lang", "en", *ask,
                                       "--workers", str(a.workers)], env)
             if (OUT / w / "translation_en.json").exists() and not (OUT / w / "interlinear_en" / "links.json.gz").exists():
                 step(w, "interlinear_links", ["sentences/interlinear.py", "--src", str(OUT / w / "translation_en.json"),
@@ -251,7 +253,7 @@ def main() -> None:
             if not claude_off:
                 print("usage limit of the subscription reached: Sail goes on, without contents and translation", flush=True)
             claude_off = True
-        if sail and ("sail refused the batch (402" in text.lower() or "insufficient" in text.lower()):
+        if sail and any(x in text.lower() for x in ("sail refused the batch (402", "insufficient", "sail credit is spent")):
             print("Sail-tegoed op: stopping", flush=True)
             break
         if a.limit and done >= a.limit:
