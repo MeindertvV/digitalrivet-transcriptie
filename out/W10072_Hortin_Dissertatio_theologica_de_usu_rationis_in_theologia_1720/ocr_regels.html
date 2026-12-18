@@ -1,0 +1,297 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720</h1>
+<p>11 scans met tekst, 10 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 234 regels vergeleken, gemiddelde overeenkomst 88%.</p>
+<div class=bar><i style='width:72.64957264957265%;background:var(--goed)' title='goed: 170'></i><i style='width:23.931623931623932%;background:var(--redelijk)' title='redelijk: 56'></i><i style='width:0.0%;background:var(--afwijkend)' title='afwijkend: 0'></i><i style='width:3.4188034188034186%;background:var(--geen)' title='geen: 8'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 170</span><span style='color:var(--redelijk)'>redelijk: 56</span><span style='color:var(--afwijkend)'>afwijkend: 0</span><span style='color:var(--geen)'>geen: 8</span><span>OCR-regels zonder transcriptie: 1</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=2' target=_blank>scan 2</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>DISSERTATIO <mark>THEOLOGICA,</mark></td><td class=o>DISSERTATIO</td><td class=s>69%</td></tr>
+<tr><td class=n>2</td><td>DE</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>USU</mark> RATIONIS <mark>IN</mark></td><td class=o>RATIONIS</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>4</td><td>THEOLOGIA.</td><td class=o>THEOLOGIA.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Quam speciminis <mark>locô</mark></td><td class=o>Quam speciminis <mark>locd</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Pro consequendo</mark> SS. Ministerii honore,</td><td class=o>SS. Ministerii honore»</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>7</td><td>Adjuvante <mark>Divinâ Gratiâ</mark></td><td class=o>Adjuvante <mark>Divina Gratia</mark></td><td class=s>90%</td></tr>
+<tr class=geen><td class=n>8</td><td>PRÆSIDE</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>9</td><td>JACOBO HORTINO,</td><td class=o>JACOBO HORTINO,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>V. D.</mark> M. SS. Theologiæ <mark>apud Bernates</mark></td><td class=o><mark>apud</mark> M. SS. Theologiae</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>11</td><td>Profess. P.</td><td class=o>Profess, P.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Publicè defendendam</mark> suscipiunt</td><td class=o><mark>Publice defindendam</mark> suscipiunt</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>ZACHARIAS</mark> GÜNTISPERGER ] <mark>Helv. Bernates</mark></td><td class=o>GÜNTISPERGER ] <mark>Hdv. ZACHARIAS</mark></td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>&amp; ] SS. Theol. Stud.</mark></td><td class=o><mark>JSS .Theol.Stud.</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>SAMUEL <mark>HOPFF</mark></td><td class=o>SAMUEL</td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>Ad Diem</mark> Septembris 1720. <mark>horâ locoquè solitis.</mark></td><td class=o>Septembris 1720 <mark>. horälocoque</mark></td><td class=s>69%</td></tr>
+<tr class=geen><td class=n>17</td><td>B E R N Æ.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Ex Officina</mark> Typog. <mark>Illustrissimæ Reipublicæ</mark> Bernensis.</td><td class=o><mark>E B</mark> Typog <mark>. lllustriffimse Reipublicse</mark> Bernensis.</td><td class=s>82%</td></tr>
+<tr class=geen><td class=n>19</td><td>M DCCXX.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=3' target=_blank>scan 3</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>DISSERTATIO <mark>THEOLOGICA,</mark></td><td class=o>DISSERTATIO</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>DE</mark> USU RATIONIS <mark>IN</mark></td><td class=o>USU <mark>&#x27;</mark> RATIONIS</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>3</td><td>THEOLOGIA.</td><td class=o>THEOLOGIA.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>4</td><td>Thesis I.</td><td class=o></td><td class=s>geen</td></tr>
+<tr><td class=n>5</td><td>A-</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>D Theologiæ</mark> Christianæ tra-</td><td class=o>Christianae tra¬</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>7</td><td>ctationem animum <mark>applicantino-</mark></td><td class=o>ctationem animum <mark>applicanti no-</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>cessarium esse</mark> Pietatis studium,</td><td class=o><mark>ce flari um efle</mark> Pietatis studium*</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td>nemo opinor est, qui ambigat,</td><td class=o>nemo opinor est <mark>,</mark> qui ambigat,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>scripturâ</mark> id <mark>passim</mark> docente, &amp;</td><td class=o><mark>scriptura</mark> id <mark>paflim</mark> docente <mark>,</mark> &amp;</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>experi entiâ</mark> confirmante. Etenim</td><td class=o><mark>experientia</mark> confirmante <mark>.</mark> Etenim</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>familiare commercium, quo <mark>solo</mark></td><td class=o>familiare commercium, quo</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>13</td><td>Jehova se homini revelat, non nisi timentibus ipsum</td><td class=o>Jehova se homini revelat <mark>,</mark> non nisi timentibus ipsum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>contingit. Psal. 25: 14. Nemo hocce pietatis studio</td><td class=o>contingit <mark>.</mark> Psal. 25: 14. Nemo hocce pietatis studio</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>destitutus, quantumvis <mark>scholasticè</mark> doctus, verum</td><td class=o>destitutus <mark>,</mark> quantumvis <mark>scholastice</mark> doctus <mark>,</mark> verum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>&amp; genuinum conceptum habere potest Fidei salvi-</td><td class=o>&amp; genuinum conceptum habere potest Fidei salvi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>sicæ;</mark> ad unguem <mark>fortè</mark> callere potest, quid alii de</td><td class=o><mark>fica ;</mark> ad unguem <mark>forte</mark> callere potest <mark>,</mark> quid alii de</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td>fide scripserint, ipse <mark>verò,</mark> quia fides sensu constat,</td><td class=o>fide scripserint <mark>,</mark> ipse <mark>vero ,</mark> quia fides sensu constat,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>in hac materia semper peregrinus erit.</td><td class=o>in hac materia semper peregrinus erit.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr><td class=n>1</td><td>II.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Verùm</mark> non cujusvis generis Pietas <mark>hìc</mark> com-</td><td class=o><mark>Verum</mark> non cujusvis generis Pietas <mark>htc</mark> com¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>mendatur</mark> : Non fucata illa , corporalibus exerci-</td><td class=o>: Non fucata illa , corporalibus exerci¬</td><td class=s>89%</td></tr>
+<tr class=geen><td class=n>4</td><td>tiis tantùm occupata , identidem ingeminans</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>5</td><td>consuetum suum , <mark>Ne</mark> tangito , ne <mark>gustato</mark> , ne con-</td><td class=o>consuetum suum , <mark>2Ve</mark> tangito , ne <mark>gußato</mark> , ne con¬</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>trectato &amp;c. Col. 2: 21. Sed</mark> cordata &amp; mascula,</td><td class=o>cordata &amp; mascula,</td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>7</td><td>animum <mark>æquè</mark> informans ac in obsequium Dei flec-</td><td class=o>animum <mark>aeque</mark> informans ac in obsequium Dei flec¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>tens , ac in corpus dominium exercens ; præjudi-</td><td class=o>tens , ac in corpus dominium exercens ; praejudi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>ciis libera , <mark>nullisquè</mark> , perversis affectibus occæ-</td><td class=o>ciis libera , <mark>nullisque</mark> , perversis affectibus occae¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>cata. Jac. 3: <mark>15. seq.</mark> uno <mark>verbô</mark> , requiritur Pie-</td><td class=o>cata, Jac. <mark>z:</mark> 15. <mark>seqq,</mark> uno <mark>verbö</mark> , requiritur Pie¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>11</td><td>tas rationalis.</td><td class=o>tas rationalis.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>III.</td><td class=o>III.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>Et <mark>certè</mark> , antequam quis Christianus <mark>fiat, Ho-</mark></td><td class=o>Et <mark>certe</mark> , antequam quis Christianus <mark>fiat,Ho-</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>mo sit oportet, id est Creatura Rationalis. <mark>Gratia</mark></td><td class=o>mo sit oportet <mark>,</mark> id est Creatura Rationalis.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>15</td><td>autem , dum ex homine Christianum facit , Ratio-</td><td class=o>autem , dum ex homine Christianum facit , Ratio¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>nem non destruit, sed perficit ; idque non <mark>tantùm</mark></td><td class=o>nem non destruit <mark>,</mark> sed perficit ; idque non <mark>tantum</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>in meditandis Notionibus <mark>communibus , aliisque</mark></td><td class=o>in meditandis Notionibus</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>18</td><td>rebus natura notis, sed etiam in ipsis S. Scripturæ</td><td class=o>rebus natura notis <mark>,</mark> sed etiam in ipsis S. Scripturae</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>mysteriis. Hinc facilè</mark> perspicitur , in quo censu sa-</td><td class=o><mark>mystcrijs.Hinc facile</mark> perspicitur , in quo censu sa¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>na Ratio sit habenda homini ad veram &amp; solidam</td><td class=o>na Ratio sit habenda homini ad veram &amp; solidam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>pietatem contendenti , &amp; <mark>porrò</mark> ad congnitionem</td><td class=o>pietatem contendenti , &amp; <mark>porro</mark> ad congnitionem</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>rerum Theologicarum</mark> aspiranti , scilicet, illam non</td><td class=o>aspiranti , scilicet, illam non</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>23</td><td>tanquam noxiam <mark>esse</mark> ejiciendam &amp; ejurandam, <mark>(ut</mark></td><td class=o>tanquam noxiam <mark>este</mark> ejiciendam &amp; ejurandam <mark>, sut</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td>quidam docent , abutentes <mark>locô</mark> Gal. 4: <mark>30. Ejice</mark></td><td class=o>quidam docent , abutentes <mark>loco</mark> Gal. 4: <mark>zo.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>25</td><td>ancillam: ) sed tanquam individuam &amp; necessariam</td><td class=o>ancillam&#x27;. &#x27;) sed tanquam individuam &amp; necessariam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Pietatis comitem <mark>esse</mark> retinendam.</td><td class=o>Pietatis comitem <mark>este</mark> retinendam.</td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr><td class=n>1</td><td>IV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>2</td><td>Quidam peccant <mark>Rationem in</mark> Theologia <mark>ni-</mark></td><td class=o>Quidam peccant <mark>Ustionem irr</mark> Theologia</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>3</td><td>mis extollendo, <mark>alii verò,</mark> illam nimium deprimen-</td><td class=o>mis extollendo <mark>, alit verö ,</mark> illam nimium deprimen¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>4</td><td>do : Et sic accerrime disputando hæc materia de u-</td><td class=o>do : Et sic accerrime disputando haec materia de u-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>su Rationis in Theologia facta est <mark>eò</mark> difficilior. Nos</td><td class=o>su Rationis in Theologia facta est <mark>eo</mark> difficilior. Nos</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>ipso Deo duce mediam calcantes viam ostendemus,</td><td class=o>ipso Deo duce mediam calcantes viam ostendemus,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>sana Rationis eximium</mark> esse Usum in Theologia, <mark>eum-</mark></td><td class=o>esse Vfum in Theologia <mark>, emn*</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>8</td><td>que non <mark>tantùm</mark> esse licitum, sed &amp; necessarium. <mark>Ubi</mark></td><td class=o>que non <mark>tantum</mark> esse licitum <mark>,</mark> sed &amp; necessarium.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td>ante omnia examinabimus, quid per Rationem sit</td><td class=o>ante omnia examinabimus <mark>,</mark> quid per Rationem fit</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>intelligendum</mark> ; Deinde investigabimus, <mark>an</mark> talis</td><td class=o><mark>inteliigendum</mark> ; Deinde investigabimus <mark>, fan</mark> talis</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>Ratio usum aliquem præstare possit in explicanda</td><td class=o>Ratio usum aliquem praestare possit in explicanda</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>S. Scriptura, &amp; quotuplex <mark>ille sit. Quæ hacce Dif-</mark></td><td class=o>S. Scriptura <mark>,</mark> &amp; quotuplex</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>13</td><td>sertatione, ea qua possumus brevitate <mark>&amp; perspicui-</mark></td><td class=o>sertatione <mark>-</mark> ea qua possumus brevitate <mark>&amp;perspicui¬</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>tate tractare constituimus. <mark>Quod Deus O. M. fœ-</mark></td><td class=o>tate tractare constituimus <mark>.</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>lix faustumque <mark>esse jubeat.</mark></td><td class=o>lix saustumque</td><td class=s>72%</td></tr>
+<tr><td class=n>16</td><td>V.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>17</td><td>Quid ratio in homine sit, nemo sine aliqua in</td><td class=o>Quid ratio in homine sit <mark>,</mark> nemo sine aliqua in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>propriam suam dignitatem injuria ignorare potest,</td><td class=o>propriam suam dignitatem injuria ignorare potest,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>cùm</mark> sit id, quo <mark>præcipuè</mark> homo est, quo sancti-</td><td class=o><mark>cum</mark> fit id <mark>,</mark> quo <mark>praecipue</mark> homo est <mark>,</mark> qUo sancti¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>20</td><td>us reliquis ac divinius animal habetur. <mark>Verùm</mark> ho-</td><td class=o>us reliquis ac divinius animal habetur <mark>. Verüm</mark> ho¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>mines communiter omnium aliarum rerum curio-</td><td class=o>mines communiter omnium aliarum rerum curio¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>si, sui <mark>quàm maximè</mark> incurii atque <mark>ignari sunt, ut</mark></td><td class=o>si, fui <mark>quam maxime</mark> jncurii atque</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>23</td><td>quid Ratio sit, rationi inculcari non sine ratione</td><td class=o>quid Ratio sit <mark>,</mark> rationi inculcari non sine ratione</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>debeat.</mark> Per Rationem non intelligimus id, quod</td><td class=o>Per Rationem non intelligimus id <mark>,</mark> quod</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>25</td><td>cum ratione convenire <mark>tantùm</mark> videtur, ut est opi-</td><td class=o>cum ratione convenire <mark>tantum</mark> videtur <mark>,</mark> ut est opi¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>nio, conjectura, præjudicium &amp;c. <mark>Sed est clarus</mark></td><td class=o>nio <mark>,</mark> conjectura <mark>,</mark> praejudicium &amp;c.</td><td class=s>82%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>nē</mark> judicandi : Si enim meæ propriæ rationi nec <mark>pos-</mark></td><td class=o><mark>ne</mark> judicandi : SI enim meae propriae rationi nec <mark>po£</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td>sum nec debeo fidere, nullus Judex superest, qui</td><td class=o>sum nec debeo fidere <mark>,</mark> nullus Judex superest <mark>,</mark> qui</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>dubium <mark>aliquòd</mark> tollere possit. <mark>Per sanam ratio-</mark></td><td class=o>dubium <mark>aliquod</mark> tollere possit.</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>nem non <mark>intelligo</mark> illam <mark>mentem, quæ nulla ulte-</mark></td><td class=o>nem non <mark>inteliigo</mark> illam <mark>ruentem ,</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>5</td><td>riore sanatione opus habet; sic enim nequidem in</td><td class=o>riore sanatione opus habet <mark>;</mark> fic enim nequidem in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>homine regenito sana ratio reperietur : sed <mark>intelli-</mark></td><td class=o>homine regenito fana ratio reperietur : sed <mark>intelii¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td>go simpliciter sensum communem, quo mediante</td><td class=o>go simpliciter sensum communem <mark>,</mark> quo mediante</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Scripturam, saltem in <mark>necessarijs, intelligere queat.</mark></td><td class=o>Scripturam <mark>,</mark> saltem in <mark>nccessarijs,intelligercqueat.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>9</td><td>VIII.</td><td class=o>VIII,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>Ex hoc triplici significatu patet, primum illo-</td><td class=o>Ex hoc triplici significatu patet <mark>,</mark> primum illo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>rum non venire in quæstionem : Non putem, ul-</td><td class=o>rum non venire in quaestionem : Non putem <mark>,</mark> ul¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>lum Fanaticum <mark>eò</mark> usque <mark>insanivisse,</mark> ut statuerit,</td><td class=o>lum Fanaticum <mark>eo</mark> usque <mark>infanivisle ,</mark> ut statuerit,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>13</td><td>mentem ipsam in addiscendis Theologiæ capitibus</td><td class=o>mentem ipsam in addiscendis Theologiae capitibus</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>deponendam esse.</mark> Disputationis cardo vertitur cir-</td><td class=o>Disputationis cardo vertitur cir¬</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>15</td><td>ca reliquos duos significatus; hoc <mark>propemodum</mark></td><td class=o>ca reliquos duos fignificatus <mark>;</mark> hoc <mark>propemodutn</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>sensu : An facultas ratiocinandi &amp; notiones com-</td><td class=o>sensu : An facultas ratiocinandi &amp; notiones com¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>munes rebus Theologicis applicari possint? Et per</td><td class=o>munes rebus Theologicis applicari possint <mark>?</mark> Et per</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>consequens; An rationis usus in Theologia non tan-</td><td class=o>consequens <mark>;</mark> An rationis usus in Theologia non tan¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>tùm</mark> sit licitus, <mark>sed</mark> &amp; <mark>necessarius?</mark></td><td class=o><mark>tum</mark> sit licitus <mark>, (cd</mark> &amp; <mark>neceßärius l</mark></td><td class=s>86%</td></tr>
+<tr><td class=n>20</td><td>IX.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>21</td><td>Rationem hic nondum <mark>consideramus ut fide</mark></td><td class=o>Rationem hic nondum</td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>sanctificatam,</mark> sed naturalem; Attamen ut lumine</td><td class=o><mark>senctificatam ,</mark> sed naturalem <mark>;</mark> Attamen ut lumine</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>Revelationis instructam : Sive, (ut simili mentem</td><td class=o>Revelationis instructam : Sive <mark>, (</mark> ut simili mentem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>meam explicem) consideramus Rationem tanquam</td><td class=o>meam explicem <mark>)</mark> consideramus Rationem tanquam</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>oculum, sed tubo optico armatum. <mark>Hypocritæ</mark></td><td class=o>oculum <mark>,</mark> sed tubo optico armatum <mark>.</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>26</td><td>enim, ceu homines naturales, plurima ex S. Scri-</td><td class=o>enim <mark>,</mark> ceu homines naturales <mark>,</mark> plurima ex S. Scri¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>ptura</td><td class=o>ptura</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>men ratio se habet tantum ut oculus, qui <mark>observat</mark></td><td class=o>men ratio se habet tantum ut. oculus <mark>,</mark> qui <mark>observm</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td>pondus rerum, vel in Scriptura, vel in propriæ</td><td class=o>pondus rerum <mark>,</mark> vel in Scriptura <mark>.,</mark> vel in propriae</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>conscientiæ</mark> sinu contentarum. Rom. 1:19. Quidam</td><td class=o><mark>conscientia</mark> sinu contentarum <mark>.</mark> Rom . <mark>»‘,19 .</mark> Quidam</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>4</td><td>ex nostris addunt usum principalem, ut ratio se ha-</td><td class=o>ex nostris addunt usum principalem&gt; ut ratio se ha¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>beat ad modum <mark>principij,</mark> ex <mark>quo Theologus ar-</mark></td><td class=o>beat ad modum <mark>principi}</mark> ex</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>gumenta depromit.</mark> Sed nec necesse est, nec tu-</td><td class=o>Sed nec necesse est:, nec tu¬</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>7</td><td>tum, <mark>eò</mark> devenire. Simpliciter hi duo mentis actus</td><td class=o>tum <mark>» eo</mark> devenire <mark>.</mark> Simpliciter hi duo mentis actus</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>probè</mark> sunt distinguendi. <mark>Unus vice Dei proponit</mark></td><td class=o><mark>probe</mark> sunt distinguendi <mark>.</mark></td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>9</td><td>notiones communes, omnium cordibus <mark>ex æquo</mark></td><td class=o>notiones communes <mark>,</mark> omnium cordibus</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>inscriptas.</mark> Alter attendit, legit &amp; judicat. (quem-</td><td class=o>Alter attendit <mark>,</mark> legit &amp; judicat ,(quem¬</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>admodum</mark> in Conscientiæ Syllogismo <mark>practico ju-</mark></td><td class=o>in Conscientiae Syllogismo <mark>admodum</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>12</td><td>nius mentis plures actus solent distingui.) Non <mark>de</mark></td><td class=o>nius mentis plures actus solent distingui <mark>:) |</mark> Non</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>priore, sed de posteriore hic sermo est, cujus</td><td class=o>priore <mark>,</mark> sed de posteriore hic sermo est <mark>,</mark> cujus <mark>0^-</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>objectum</mark> est Lex Dei, non <mark>effectum,</mark> quam <mark>legem ut</mark></td><td class=o><mark>jellum</mark> est Lex Dei <mark>»</mark> non <mark>effeclum</mark> quam <mark>,</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>oculus inspicit, <mark>ut</mark> manus recipit. <mark>Patet ergò,</mark></td><td class=o>oculus inspicit <mark>, üt</mark> manus recipit <mark>.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>usum</mark> Rationis <mark>esse merè</mark> organicum &amp; <mark>ministerialem.</mark></td><td class=o><mark>ium</mark> Rationis <mark>este mere</mark> organicum &amp; <mark>ministerialera.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>17</td><td>XII.</td><td class=o>XII</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Hunc</mark> Rationis usum faciunt communiter qua-</td><td class=o>Rationis usum faciunt communiter qua¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>19</td><td>druplicem; Perceptivum, Discretivum, <mark>Illustra-</mark></td><td class=o>druplicem <mark>;</mark> Perceptivum <mark>,</mark> Difcretivum <mark>,</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>tivum, &amp; Collativum.</mark> Nos brevitatis &amp; perspi-</td><td class=o>Nos brevitatis &amp; perspi¬</td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>cuitatis <mark>gratiâ</mark> duos ponimus; <mark>Noëticum &amp; Dia-</mark></td><td class=o>cuitatis <mark>gratia</mark> duos ponimus <mark>j</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>noëticum. Noëticus</mark> est, quo percipimus <mark>termi-</mark></td><td class=o>est <mark>,</mark> quo percipimus</td><td class=s>60%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>nos Scripturæ S., quibus</mark> prolatis ideæ quædam</td><td class=o><mark>noeticum .</mark> prolatis ideae quaedam</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>24</td><td>menti nostræ <mark>observantur,</mark> quarum unam cum al-</td><td class=o>menti nostrae <mark>obversantur ,</mark> quarum unam cum al¬</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>tera connectimus &amp; affirmamus. <mark>V. g. Rationi per</mark></td><td class=o>tera connectimus &amp; affirmamus <mark>.</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>26</td><td>se notum est, quid vox Deus, sanguis, redimere &amp;c.</td><td class=o>se notum est, quid vox Deus <mark>,</mark> sanguis <mark>,</mark> redimere &amp;c.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>significet: sed quod Deus proprio sanguine Eccle-</td><td class=o>significet <mark>*</mark> sed quod Deus proprio sanguine Eccle¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>siam acquisiverit, id ex S. Scriptura mediantibus il-</td><td class=o>siam acquisiverit <mark>,</mark> id ex S. Scriptura mediantibus il-</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>ri?</mark> quomodo Virgo potuerit concipere? &amp;c. <mark>(qua in</mark></td><td class=o><mark>fi</mark> ?quomodo Virgo potuerit concipere ?&amp;c. <mark>s( qual„</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>2</td><td>re ratio formalis mysterii consistit,) illud quomodo</td><td class=o>re ratio formalis mysterii .consistit, <mark>)</mark> illud quomodo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>non <mark>tantùm</mark> scitu &amp; creditu necessarium non est, sed</td><td class=o>non <mark>tantum</mark> scitu &amp; creditu necessarium non est, sed</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>nequidem</mark> est <mark>possibile: Quamprimum enim modum</mark></td><td class=o><mark>nequi dem</mark> est <mark>postibi leQuampri</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>5</td><td>hunc perspectum habuero, desinet mihi esse myste-</td><td class=o>hunc perspectum habuero <mark>,</mark> desinet mihi esse myste-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>rium.</mark></td><td class=o><mark>yrium.</mark></td><td class=s>89%</td></tr>
+<tr class=geen><td class=n>7</td><td>XIV.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>8</td><td>Ad usum <mark>Rationis Dianoëticum referimus quic-</mark></td><td class=o>Ad usum <mark>RationisDianoeticum</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>9</td><td>quid post perceptionem verborum &amp; sententiarum</td><td class=o>quid post perceptionem verborum &amp; sententiarum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>in</mark> mente operamur. <mark>Conferimus v. g. unum</mark> verbum</td><td class=o><mark>an</mark> mente operamur <mark>. Confer/musv.g.unum</mark> verbum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>Dei cum alio. Illustramus illud <mark>ope linguarum &amp; ar-</mark></td><td class=o>Dei cum alio, illustramus illud <mark>opeiinguarumSt</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>tium.</mark> Sed <mark>præcipuum est, quòd</mark> judicamus <mark>de</mark> con-</td><td class=o>Sed <mark>praecipuumest , quod</mark> judicamus <mark>At</mark> con¬</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>sequente, <mark>quod in virtute verborum in Scriptura ex-</mark></td><td class=o>sequente <mark>, quodin virtuteverborum</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>14</td><td>pressorum continetur, <mark>indeque secundùm Regulam</mark></td><td class=o>pressorum continetur <mark>, indequesecundurn</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>bonæ <mark>consequentia</mark> elicitur. <mark>Ipse Salvator nos do-</mark></td><td class=o>bonae <mark>consequentiae</mark> elicitur <mark>.</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>16</td><td>cuit, ex Scriptura <mark>&amp;</mark> ratione consequentias nectere.</td><td class=o>cuit <mark>,</mark> ex Scriptura <mark>8t</mark> ratione consequentias nectere.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>17</td><td>Matth. <mark>22: 31.</mark> 32. De <mark>Resurrectione</mark> mortuorum <mark>nonne</mark></td><td class=o>Matth.22.: <mark>zi.</mark> 52. De <mark>RefurreBsone</mark> mortuorum <mark>nonno</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>legistis,</mark> quod vobis <mark>à</mark> Deo dicitur, dicente; <mark>Ego sum</mark></td><td class=o><mark>kgtstis ,</mark> quod vobis <mark>a</mark> Deo dicitur <mark>,</mark> dicente <mark>&#x27;,</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>19</td><td>Deus <mark>Abrahami,</mark> Deus Isaaci, &amp; Deus <mark>Jacobi?</mark> Deus non</td><td class=o>Deus <mark>Abrahams,</mark> Deus Ifaaci <mark>,</mark> &amp; Deus <mark>Jacobs ?</mark> Deus non</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>est mortuorum Deus, sed viventium. <mark>Imò</mark> asserit, eum</td><td class=o>est mortuorum Deus <mark>,</mark> sed viventium. <mark>1 md</mark> asserit, eum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td>qui ignorat consequentiam Scripturæ, ipsam ignora-</td><td class=o>qui ignorat consequentiam Scripturae, ipsam ignora¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>re Scripturam, quando dicit ibid. <mark>v.</mark> 19. Erratis, quia</td><td class=o>re Scripturam <mark>,</mark> quando dicit ibid <mark>.f .</mark> 19. Erratis <mark>,</mark> quia</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>Scripturam nescitis. <mark>Paulus non tantùm hunc usum</mark></td><td class=o>Scripturam nescitis.</td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>24</td><td>commendat suis Auditoribus. 1. Cor. 10: <mark>15. Ut in-</mark></td><td class=o>commendat suis Auditoribus . <mark>1.</mark> Cor . <mark>10,*a5. Vtin-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>telligentibus loquor, judicate Vos, quod dico, <mark>scil.</mark> per</td><td class=o>telligentibus loquor <mark>,</mark> judicate Vos <mark>,</mark> quod dico, <mark>seil.</mark> per</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td>legitimam consequentiam. 1. <mark>Thess. 5:</mark> 21. Omnia pro-</td><td class=o>legitimam consequentiam . <mark>i.Thess</mark> 5:2.1. Omnia pro¬</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>bate, <mark>quod bonum est,</mark> retinete. <mark>Sed &amp; ipse ubiquè per</mark></td><td class=o>bate <mark>, quodbonumest ,</mark> retinete.</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>28</td><td>consequentias argumentatur; &amp; tamen <mark>negat, se</mark> quic-</td><td class=o>consequentias argumentatur <mark>,</mark> &amp; tamen <mark>negat,se</mark> quic-</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>ptura</mark> est aurifodina; Fossores sunt <mark>plebeij æquè ac</mark></td><td class=o><mark>ptufa</mark> est aurifodina <mark>:</mark> Fossores sunt <mark>pieoeij aeque ae</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>docti:</mark> Instrumentum fossorium, quo tum plebejus</td><td class=o><mark>doctk:</mark> Instrumentum fossorium, quo tum plebejus</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td>tum doctus <mark>utitur, nullum</mark> aliud esse <mark>potest, quàm</mark> sen-</td><td class=o>tum doctus <mark>utitur,nullum</mark> aliud esse <mark>potest,quam</mark> sen¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>4</td><td>sus communis sive, sana <mark>Ratio. Hactenus</mark> clarum est,</td><td class=o>sus communis sive, fana <mark>Ratio»Hactenus</mark> clarum est,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>principium, unde aurum spirituale effoditur, nullum</td><td class=o>principium <mark>,</mark> unde aurum spirituale effoditur <mark>,</mark> nullum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>aliud <mark>à</mark> nobis agnosci <mark>quàm S. Scripturam. Porrò,</mark></td><td class=o>aliud <mark>ä</mark> nobis agnosci <mark>quäm S.Scripturam .</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>7</td><td>Norma, ad quam aurum effodiendum examinari de-</td><td class=o>Norma, ad quam aurum effodiendum examinari de¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>bet, est congruentia cum auro <mark>optimæ notæ</mark> jam ef-</td><td class=o>bet, est congruentia cum auro <mark>optima?notae</mark> jam ef¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>9</td><td>fosso, quam congruentiam oculus observat in lapide</td><td class=o>fosso, quam congruentiam oculus observat in lapide</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>Lydio, &amp; dijudicat, &amp; approbat: Non autem appro-</td><td class=o>Lydio, &amp; dijudicat <mark>,</mark> &amp; approbat <mark>:</mark> Non autem appro¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>bat, quia observat, sed quia cum auro optimo con-</td><td class=o>bat, quia observat <mark>,</mark> sed quia cum auro optimo con¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>gruit.</mark> Sic etiam Norma interpretationis Scripturæ</td><td class=o>Sic etiam Norma interpretationis Scripturae</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>sunt</mark> aliæ Veritates Theologicæ, quæ extra omnem</td><td class=o><mark>linit</mark> aliae Veritates Theologicae <mark>,</mark> quae extra omnem</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td>Controversiæ aleam positæ sunt, secundum quas sen-</td><td class=o>Controversiae aleam positae sunt, fecundum quas sen¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>sus <mark>communis, spiritualia</mark> cum spiritualibus tanquam</td><td class=o>sus <mark>communis,spiritualia</mark> cum spiritualibus tanquam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>oculus conferens dijudicat, &amp; novum illud inven-</td><td class=o>oculus conferens dijudicat <mark>,</mark> &amp; novum illud inven¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>tum <mark>ex nova</mark> Scripturæ interpretatione <mark>erutum vel</mark></td><td class=o>tum <mark>ex.nova</mark> Scripturae interpretatione</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>approbat vel rejicit.</mark> Ex his omnibus clarum est, in-</td><td class=o>Ex his omnibus clarum est, in-</td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>strumentum &amp; Normam</mark> in Theologicis non magis</td><td class=o>in Theologicis non magis</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>20</td><td>posse confundi, ac lapis Lydius cum ligone vel alio</td><td class=o>posse confundi <mark>,</mark> ac lapis Lydius cum ligone vel alio*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>instrumento fossorio confundi potest.</td><td class=o>instrumento fossorio confundi potest,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>Atque hæc ad explicandam, probandam, &amp; vin-</td><td class=o>Atque haec ad explicandam <mark>,</mark> probandam, .&amp; vin-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>dicandam Thesin</mark> nostram sufficiant. Metus fastidio-</td><td class=o><mark>dicandamT hesin</mark> nostram sufficiant. Metus fastidio-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>sæ</mark> prolixitatis nos festinare jubet ad</td><td class=o><mark>fe</mark> prolixitatis nos festinare jubet ad</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>U S <mark>U S.</mark></td><td class=o>U s.</td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>XXI.</mark></td><td class=o><mark>XXL</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Dídasc.</mark> Si <mark>Rationis</mark> usus in Theologia non <mark>tantùm</mark></td><td class=o><mark>DMafc,</mark> Si <mark>RatVonis</mark> usus in Theologia non <mark>tan-</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>est licitus,</mark> sed <mark>&amp;</mark> necessarius; sequitur, Religio-</td><td class=o><mark>EWesslicitus</mark> „sed^ necessarius <mark>;</mark> sequitur <mark>,</mark> Religio¬</td><td class=s>93%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=19' target=_blank>scan 19</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>jus consequentiae</mark> absurditatem ipse <mark>Apostolus often-</mark></td><td class=o><mark>|us consequentis</mark> absurditatem ipse <mark>A postolus offen¬</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>2</td><td>dit, quando nimis curiosum percontatorem <mark>circa ro-</mark></td><td class=o>dit <mark>,</mark> quando nimis curiosum percontatorem</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>mōs quomodo</mark> mortui <mark>sint resurrecturi?</mark> sic alloquitur;</td><td class=o><mark>7mcquomodo</mark> mortui <mark>sint,resurrecturil</mark> sic alloquitur;</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>Ἄφρων!</mark> insipiens! <mark>quod tu seris, non renascetur, nisi priùs</mark></td><td class=o><mark>Ä&#x27;ipeßo’/l</mark> infipiens <mark>Jquodtuferh 3nm renafcetur^niß prius</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>5</td><td>emoriatur. 1. <mark>Cor.</mark> 15: 36. <mark>Insipiens</mark> habetur ab Apo-</td><td class=o>emoriatur. <mark>r.Lor</mark> . <mark>rz</mark> : <mark>Z6.</mark> 1 <mark>nsipiens</mark> habetur ab Apo¬</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>6</td><td>stolo, qui non credere vult rem, nisi <mark>priùs</mark> perspe-</td><td class=o>stolo <mark>,</mark> qui non credere vult rem <mark>,</mark> nisi <mark>prius</mark> perspe¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td>ctum <mark>habeat modum rei.</mark></td><td class=o>ctum <mark>habeatmodumrei</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>XXIV.</td><td class=o>XXIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Epanorth.</mark> Si Rationis usus eximius est in Spiri-</td><td class=o><mark>Bpanorth .</mark> Si Rationis usus eximius est in Spiri¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>ti-</mark> tualibus, annon <mark>ergò</mark> turpe est, homines Rationem,</td><td class=o>tualibus <mark>,</mark> annon <mark>ergo</mark> turpe est, homines Rationem.</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>ἔξαιρετον θεῖ δῶρον,</mark> excellentissimum <mark>illud donum,</mark> uni-</td><td class=o><mark>sa &#x27; tske&amp;V)</mark> excellentissimum <mark>illuddonum,</mark> uni¬</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>cè impendere rebus</mark> nihili, <mark>imò</mark> noxiis? Res spiritua-</td><td class=o><mark>ce impendererebus</mark> nihili <mark>, imo</mark> noxiis <mark>?.</mark> Res spiritua¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>les, solas ratione digniores,</mark> dedignari? <mark>Redite tandem</mark></td><td class=o><mark>lem, soias.rationedigniores ,</mark> dedignari <mark>?Reditctandetm</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>ad sobriam Rationem,</mark> qui <mark>hactenus miserè detenti fuistis in</mark></td><td class=o><mark>adsobriamRationem,</mark> qui <mark>haBenus misere,detenti sitißia</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>laqueis</mark> Diaboli, <mark>2.</mark> Tim. 2: <mark>6.</mark></td><td class=o><mark>mlaqueit</mark> Diaboli, 2.,Tim«.2: £.</td><td class=s>91%</td></tr>
+<tr class=geen><td class=n>16</td><td>XXV.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Paed.</mark> a. ad Pastores <mark>&amp;</mark> Doctores. <mark>Si Rationis</mark></td><td class=o><mark>Psdi</mark> .a; ad Pastores; <mark>8r</mark> Doctores <mark>..</mark></td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>18</td><td>usus &amp;c. <mark>Ergò</mark> utamur Ratione, <mark>omnemque ejus</mark></td><td class=o>usus &amp;c <mark>. Ergo</mark> utamur Ratione <mark>, omnemqueejus;</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>vim intendamus</mark> in convincendis &amp; convertendis</td><td class=o>in convincendis <mark>.</mark> &amp; convertendis;</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>auditoribus.</mark> Non leviculis utamur argumentis,</td><td class=o>Non leviculis; utamur argumentis <mark>„</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>sed fortissimis. Malè refutare est bis confirmare,</mark></td><td class=o><mark>Male;re suta re-est; bis.confirmare,,</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>inquit Luth. Imitemur <mark>Paulum, qui bonitati causae</mark></td><td class=o>inquit Luth <mark>;</mark> Imitemur <mark>Paulumqui</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>suae</mark> fidens, illos <mark>ipsos, quos</mark> accusat judices con-</td><td class=o><mark>sua:</mark> fidens <mark>,</mark> illos, <mark>ipsos;,,quos ;</mark> accusat; judices <mark>,</mark> con¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>24</td><td>stituit: <mark>Intelligentibus</mark> loquor, <mark>Vos ipsi judicate,</mark></td><td class=o>stituit <mark>t IinteUigentihusf</mark> loquor <mark>,, Fos; ipfi&#x27;judicate „</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>25</td><td>quod <mark>dico,</mark> 1. Cor. <mark>10:</mark> 15. Commendemus nos mani-</td><td class=o>quod <mark>dicoy r</mark> , Cor; 10:.-15. Commendemus nos mani-</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>festatione</mark> &amp; demonstratione <mark>Veritatis</mark> ad unius <mark>cu- jus-</mark></td><td class=o><mark>ßßationz</mark> &amp; demonstratione <mark>Feritatis</mark> ad unius, <mark>« r-</mark></td><td class=s>84%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10072_Hortin_Dissertatio_theologica_de_usu_rationis_in_theologia_1720.pdf#page=20' target=_blank>scan 20</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>juscuuque</mark> conscientiam coram facie Dei. 1. <mark>Corinth. 4. 2.</mark></td><td class=o><mark>fuscunque</mark> conscientiam coram facie Dei. <mark>I</mark> . <mark>Corintfrv</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Pæd. β. Ad Auditores.</mark> Ne sitis contenti, si</td><td class=o>Ne sitis contenti <mark>,</mark> si</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>3</td><td>Rationis usum de Veritatibus Theologicis convin-</td><td class=o>Rationis usum de Veritatibus ;Theologicis convin¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>centem in vobis experimini. <mark>Talis quippe usus &amp;</mark></td><td class=o>centem in vobis experimini <mark>.</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>5</td><td>in Reprobis <mark>esse</mark> potest. <mark>Vestræ partes</mark> erunt, orare</td><td class=o>in Reprobis <mark>etTe</mark> potest. <mark>Vestraepartes</mark> erunt <mark>,</mark> orare</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>6</td><td>&amp; exorare Patrem luminum, ut is lumen rationis</td><td class=o>&amp; exorare Patrem luminum <mark>,</mark> ut is lumen rationis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>vestræ <mark>sanctificare</mark> dignetur, ut in lumine <mark>Spiritûs</mark></td><td class=o>vestrae <mark>sancti ficare</mark> dignetur <mark>,</mark> ut in lumine <mark>Spiritus</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>sui possitis <mark>videre &amp;</mark> lumen naturæ, &amp; lumen reve-</td><td class=o>fui possitis <mark>videre&amp;</mark> lumen naturae <mark>,</mark> &amp; lumen reve¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>lationis. Psalm. <mark>36: 10.</mark> quo Spiritu suo flectamini</td><td class=o>lationis. Psalm. <mark>16X iov</mark> quo Spiritu suo flectamini</td><td class=s>95%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>tudv in oblequium</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>10</td><td>ὀχλεῖσθε πνεύματι καὶ ψυχῇ ὑμῶν in obsequium gene-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>11</td><td>rosæ fidei illius, qua omnem altitudinem efferen-</td><td class=o>rosae fidei illius <mark>,</mark> qua omnem altitudinem efferen¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>tem se contra cognitionem <mark>Dei, imò</mark> mundum vin-</td><td class=o>tem se contra cognitionem <mark>Dei,imo</mark> mundum vin¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td>cere possitis.</td><td class=o>cere possitis..</td><td class=s>100%</td></tr>
+</table></section>
