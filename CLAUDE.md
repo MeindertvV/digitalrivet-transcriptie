@@ -44,8 +44,12 @@ python cloud/run.py --via sail --shard 0 --of 4 --base "$PDF_BASE"
 Python 3.14 is needed: `backend/` is the server's code, and on 3.13 it fails at import (an annotation in
 `pdf_source.py`, 18-12). `run.py` refuses an older Python.
 
-It pushes each work to the branch `results-sail-<shard>`, which the server takes in every hour. Only steps 1-3 run (transcription, the failed pages once more, the OCR line check); no model is asked on the
-subscription, so no contents and no translation. A work of `profile_works.tsv` is left out. Sail fails many requests
+It pushes each work to the branch `results-sail-<shard>`, which the server takes in every hour. The whole pipeline runs (owner, 18-12: "voortaan ook altijd zw-compressie en wat er hoort bij de pijplijn"): a PDF
+without a text layer first gets its OCR layer (Tesseract, as `cloud/ocr.py`; pushed with the work), then the
+transcription, the failed pages once more, the OCR line check, the contents and the English translation (Haiku on
+the subscription, as above) and the interlinear links. Once the subscription's usage limit is reached, the contents
+and the translation are left out and Sail goes on; a restart does them. Black and white follows on the server: its
+desk gives the newly transcribed works first. A work of `profile_works.tsv` is left out. Sail fails many requests
 ("task failed during processing"): `run_sail` sends such a page again, up to three rounds; a page that stays failed
 is in `failed.txt` and goes again in step 2. Most of the time is waiting for Sail, so more shards (other sessions,
 `--shard i --of N`) make it faster; each work's pages go as batches of 40. The run stops when Sail refuses for lack of
