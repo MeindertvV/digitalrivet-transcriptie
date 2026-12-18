@@ -331,13 +331,46 @@
   },
   {
    "n": 7,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "7",
+   "running_head": "von der Creutz= oder Bett= Wochen.",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 7 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "catchword_in_word",
+     "text": "catchword taken out of the broken word: ratione -> ra-"
+    },
+    {
+     "type": "merged_lines",
+     "text": "1 line(s) contain several printed lines merged together (longest 1168 chars, median 331); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "a præsenti negotio, exorando scilicet Clementissimo Numine, avocet, imo in eas non raro reducat cogitationes, quæ Parochia Marianam statuam pretiosiore vestium apparatu exornarit, prærogativamque ex ea ipsa re merita videatur, absurdam hanc esse Ceremoniam, nemo non, a partium studio alienus & præjudiciis liber, secum definierit.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "§. VIII.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Ubi etiam data liberis esculenta & potulenta, quæ corbibus conclusa e brachio gestant quis intuebitur, pronum ei erit, judicare, ab his ipsis rebus animum puerilem a præsenti negotio, exorando nimirum Clementissimo Deo, avocari, imo pueros, dulciarum cupidos, & novæ illius voluptatis, quæ a captis in viridi prato, aut sub arbore, folia & Gemmas protrudente, cibis percipi potest, avidos, alia omnia cogitare, atque ut preces digna Ente Perfectissimo attentione, pietate & religione fundant. Neque alia licet exspectare ab adultioribus, utpote quibus cognitum, se ea, quæ secum gestare ipsi erubescunt, a dulciarum & potulentorum venditoribus pretio comparare posse, unde & frequenter accidit, ut hi, inita diebus præcedentibus plurium societate, hortum aliquem aut locum alium amœnum animo designatum habeant, in quo conventuri sint, & percipiendæ a novo vere voluptati concordibus animis sint litaturi. Quæ ipsa an non & animos illorum a præsenti avocent negotio & ad aliena trahant, vix quisquam, humanarum actionum non omnino rudis, &, quid memoria & imaginatio in serie cogitationum turbare soleat, non penitus ignarus, aulit indubium vocare, eaque simul ra-",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    }
+   ],
+   "catchword": "tione",
+   "notes": "In the last line \"aulit\" is printed thus (probably for \"audet\")."
   },
   {
    "n": 8,
@@ -538,13 +571,42 @@
   },
   {
    "n": 12,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "12",
+   "running_head": "Dissertatio de Ambarvalibus Pontificiorum,",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 12 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "lium hostiis Deum O. M. nequaquam placari posse, ritum tamen solennem agros, qnod Romani faciebant, circumcundi adoptavit, cui, cum, teste DEMPSTER ad Antiq. Roman. Rosin. pag. 23. Romani nunquam sua celebrarent Ambarvalia, quin epulis Deos agrorum præsides ipsi colerent, ii, qui nova hæc MAMERTI Ambarvalia imitati sunt, suas etiam epulas aut jentacula, voluptatis causa, addidere.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "§. XVII.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Verum, si hic fuerit Propositus MAMERTO institutarum harum ceremoniarum finis, nemo non, nobis etiam non monentibus, facile perspiciet, illam ipsam institutionem laudem nequaquam mereri posse, quod Gentiles, easdem fere a Christianis ceremonias exerceri videntes, cum polytheismo assuevissent, in externa Christianorum castra transire potuerint, animo a priscis superstitionibus nequaquam penitus avocato, ideoque institutionem horum Ambarvalium merito statuimus esse rejiciendam.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "TANTUM.",
+     "heading": 3,
+     "para": true
+    }
+   ],
+   "notes": "Ornamental tailpiece below the text. Handwritten shelf mark at the foot (\"Coll. diss. A 47, misc. 53\") and the digitiser's banner are not transcribed. \"qnod\" is printed as such."
   }
  ]
 }
