@@ -10,12 +10,19 @@ keys/SailKey.txt (never in a script).
 
 message() gives each answer the shape of an API Message (model, usage, stop_reason, content), so
 transcription/page_store.py stores it like Haiku's.
+
+ask() is one question for the scripts that ask one at a time from many threads (owner, 18-12: "alles via Deepseek
+sail": translation/translate.py, contents/toc_context.py, titlepages/make.py with --via sail). The questions asked
+within a few seconds of each other go to Sail as one batch; each thread waits for its own answer. Its content is
+text, or a list of blocks as the Messages API has them (text and base64 images).
 """
 
 import base64
+import itertools
 import json
 import threading
 import time
+from concurrent.futures import Future
 import urllib.error
 import urllib.request
 from types import SimpleNamespace
@@ -39,6 +46,10 @@ def key() -> str:
             if not _key:
                 raise RuntimeError("Sail key not found: set SAIL_API_KEY or put it in keys/SailKey.txt")
     return _key
+
+
+class NoCredit(RuntimeError):
+    """Sail refused for lack of credit (402): every later request fails the same way, so the run stops."""
 
 
 class Usage(SimpleNamespace):
@@ -100,6 +111,8 @@ def submit(groups: list[list[dict]], label: str, log=print) -> list[tuple[str, l
             log(f"Sail: te veel verzoeken per minuut, {RATE_WAIT} s wachten")
             time.sleep(RATE_WAIT)
             continue
+        if st == 402:
+            raise NoCredit(f"Sail refused the batch (402): {str(r)[:300]}")
         if st not in (200, 201, 202) or not isinstance(r, dict):
             raise RuntimeError(f"Sail refused the batch ({st}): {str(r)[:500]}")
         sent.append((r["id"], requests))
@@ -143,3 +156,94 @@ def results(batch: dict) -> list[tuple[str, object, str | None]]:
         else:
             out.append((x.get("custom_id"), message(resp), None))
     return out
+
+
+def params_content(system: str, content, model: str = MODEL, max_tokens: int = 8000, cache_key: str | None = None) -> dict:
+    """params() for content as the Messages API has it: a text, or blocks of text and base64 images."""
+    if isinstance(content, str):
+        content = [{"type": "text", "text": content}]
+    parts = []
+    for b in content:
+        if b.get("type") == "image":
+            src = b["source"]
+            parts.append({"type": "input_image", "image_url": f"data:{src.get('media_type', 'image/jpeg')};base64,{src['data']}"})
+        elif b.get("type") == "text":
+            parts.append({"type": "input_text", "text": b["text"]})
+    p = params(system, [], "", model, max_tokens, cache_key)
+    p["input"] = [{"role": "user", "content": parts}]
+    return p
+
+
+class _Batcher:
+    """Gathers the questions of many threads into batches: every WAIT seconds what came in goes as one batch, and the
+    batches sent are looked at every POLL seconds."""
+    WAIT, POLL = 5.0, 15.0
+
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.queue: list[tuple[str, dict, Future]] = []
+        self.sent: dict[str, dict[str, Future]] = {}
+        self.ids = itertools.count(1)
+        self.thread = None
+
+    def ask(self, p: dict) -> Future:
+        f = Future()
+        with self.lock:
+            self.queue.append((f"q{next(self.ids):07d}", p, f))
+            if self.thread is None or not self.thread.is_alive():
+                self.thread = threading.Thread(target=self.loop, daemon=True, name="sail-batcher")
+                self.thread.start()
+        return f
+
+    def loop(self):
+        looked = 0.0
+        while True:
+            time.sleep(self.WAIT)
+            with self.lock:
+                todo, self.queue = self.queue, []
+            if todo:
+                try:
+                    for bid, reqs in submit([[{"custom_id": c, "params": p}] for c, p, _ in todo], "vragen", log=lambda *a: None):
+                        futs = {c: f for c, _, f in todo}
+                        self.sent[bid] = {r["custom_id"]: futs[r["custom_id"]] for r in reqs}
+                except Exception as e:   # NoCredit too: every thread that asked gets it
+                    for _, _, f in todo:
+                        f.set_exception(e)
+            if self.sent and time.time() - looked >= self.POLL:
+                looked = time.time()
+                for bid in list(self.sent):
+                    try:
+                        info = status(bid)
+                    except Exception:
+                        continue
+                    if info.get("status") not in ("completed", "failed", "expired", "cancelled"):
+                        continue
+                    futs = self.sent.pop(bid)
+                    for c, msg, err in results(info):
+                        f = futs.pop(c, None)
+                        if f is not None:
+                            f.set_result(msg) if msg is not None else f.set_exception(RuntimeError(f"Sail: {err}"))
+                    for f in futs.values():
+                        f.set_exception(RuntimeError(f"Sail: no answer in batch {bid} ({info.get('status')})"))
+            with self.lock:
+                if not self.queue and not self.sent:
+                    self.thread = None
+                    return
+
+
+_batcher = _Batcher()
+
+
+def ask(system: str, content, model: str = MODEL, max_tokens: int = 8000, timeout: int = 4 * 3600, tries: int = 3):
+    """One question, answered through a batch (see _Batcher): an object shaped like an API Message. A request Sail
+    failed on ("task failed during processing") is asked again, up to tries in all; NoCredit at once."""
+    import hashlib
+    p = params_content(system, content, model, max_tokens, hashlib.sha256(system.encode()).hexdigest()[:16])
+    for k in range(tries):
+        try:
+            return _batcher.ask(p).result(timeout=timeout)
+        except NoCredit:
+            raise
+        except RuntimeError:
+            if k == tries - 1:
+                raise

@@ -44,7 +44,8 @@ from lxml import etree
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common.via_claude import LIMIT_RE, UsageLimit, call  # noqa: E402
 from common.paths import CLAUDE_LOCAL, PROMPTS  # noqa: E402
-from common.llm import MODEL_HAIKU, cost_of  # noqa: E402
+from common import via_sail  # noqa: E402
+from common.llm import MODEL_DEEPSEEK, MODEL_HAIKU, cost_of  # noqa: E402
 from common import llm  # noqa: E402
 from contents import headings as T  # noqa: E402  (was toc_haiku: REFACTOR_PLAN.md steps 36 and 37)
 
@@ -69,7 +70,8 @@ SHORT = 0.6                 # share of a promised series below which the outline
 SHORT_MIN = 5               # members of a series from which that says something
 EMPTY = 0.5                 # share of a book's scans without an entry from which the outline is doubted
 EMPTY_MIN = 100             # scans from which that says something
-VIA = "claude"              # "claude": the command line, on the subscription; "api": the API key (--via api)
+VIA = "claude"              # "claude": the command line, on the subscription; "api": the API key (--via api); "sail": DeepSeek in batch (--via sail)
+SAIL_TOKENS = 64000         # of an answer via Sail
 MAX_TOKENS = 128000         # of an answer via the API (streamed): the thickest books of the 9 November run gave over 100,000
 LIMITED = threading.Event()   # the subscription's limit was reached: every later question fails at once
 LINE_NUMBER = re.compile(r"^(\d+) l\d+ ")
@@ -193,6 +195,8 @@ def ask(prompt: Path, content: list[dict], raw: Path, key: str) -> dict:
         return json.loads(path.read_text(encoding="utf-8"))
     if VIA == "api":
         return asked_api(system, content, path)
+    if VIA == "sail":
+        return asked_sail(system, content, path)
     if LIMITED.is_set():
         raise UsageLimit("usage limit reached earlier in this run")
     # common/via_claude.call: no API key and no CLAUDE* in its environment (the subscription, and not as part of a
@@ -235,6 +239,21 @@ def asked_api(system: str, content: list[dict], path: Path) -> dict:
     kept = {"answer": json.loads(body[body.index("{"):body.rindex("}") + 1]), "cost": cost_of(MODEL, r.usage, False),
             "input": get("input_tokens") + get("cache_creation_input_tokens") + get("cache_read_input_tokens"),
             "output": get("output_tokens"), "seconds": (dt.datetime.now() - t0).seconds, "via": "api"}
+    path.write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
+    return kept
+
+
+def asked_sail(system: str, content: list[dict], path: Path) -> dict:
+    """ask() via Sail (owner, 18-12: "alles via Deepseek sail"): DeepSeek in batch, kept at path like an answer of the
+    command line. An answer cut off is not kept (it would not parse)."""
+    t0 = dt.datetime.now()
+    r = via_sail.ask(system, content, MODEL, SAIL_TOKENS)
+    body = "".join(b.text for b in r.content if b.type == "text")
+    if r.stop_reason == "max_tokens" or "{" not in body:
+        raise RuntimeError(f"sail: answer {r.stop_reason}, {r.usage.output_tokens} tokens: {body[-200:]!r}")
+    kept = {"answer": json.loads(body[body.index("{"):body.rindex("}") + 1]), "cost": cost_of(MODEL, r.usage, True),
+            "input": r.usage.input_tokens + r.usage.cache_read_input_tokens, "output": r.usage.output_tokens,
+            "seconds": (dt.datetime.now() - t0).seconds, "via": "sail"}
     path.write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
     return kept
 
@@ -524,14 +543,17 @@ def main():
     ap.add_argument("--sheet", action="store_true", help="only write the sheet, ask nothing")
     ap.add_argument("--parallel", type=int, default=3, help="books at once")
     ap.add_argument("--force", "--redo", dest="redo", action="store_true", help="also the books that have their outline already")
-    ap.add_argument("--via", choices=("claude", "api"), default="claude",
+    ap.add_argument("--via", choices=("claude", "api", "sail"), default="claude",
                     help="claude: the command line on the subscription (the default); api: the API key, Haiku")
     args = ap.parse_args()
     if args.count:
         print(len(without_outline(T.DATA)))
         return
-    global VIA
+    global VIA, MODEL
     VIA = args.via
+    if VIA == "sail":   # DeepSeek V4.1 Flash at Sail: its answers are kept under its own name
+        MODEL = MODEL_DEEPSEEK
+        args.parallel = max(args.parallel, 16)
     if args.out:
         args.out.mkdir(parents=True, exist_ok=True)
     works = args.works + (args.list.read_text().split() if args.list else []) + (without_outline(T.DATA) if args.all else [])
