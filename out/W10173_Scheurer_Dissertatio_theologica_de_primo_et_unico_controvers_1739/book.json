@@ -3,23 +3,107 @@
  "pages": [
   {
    "n": 1,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 1 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Digitiser's cover sheet (e-rara / Visual Library), not part of the printed book; no printed text of the book appears on this scan."
   },
   {
    "n": 2,
-   "type": "missing",
-   "warnings": [
+   "type": "title",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 2 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": null,
+     "text": "DISSERTATIO THEOLOGICA,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "DE",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "PRIMO ET UNICO",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "CONTROVERSIARU[illegible, ~1 letter]",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "RELIGIONIS FONTE,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Quam",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Pro consequendo S. S. Ministerij honore,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Sub præsidio",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Viri plurimùm Venerandi ac Celeberrimi",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "SAMUELIS SCHEURER",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "V.D.M. S. S. Theologiæ Professoris Publici.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Placidæ ventilationi proponit",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "JOH. HENRICUS MOSCHARD",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "A. & R.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Ad diem 5. [illegible, ~6 letters] hora locoque solitis.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "B E R N Æ ,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Ex Officina Typographica Illustrissimæ Reipublicæ Bernensis.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Anno MDCCXXXIX.",
+     "heading": 0
     }
-   ]
+   ],
+   "notes": "Title page. The final letter of \"CONTROVERSIARU[M]\" is cut off at the right edge of the sheet. In the line beginning \"Ad diem 5.\" the month is written in by hand over the printed text and cannot be read with certainty. A decorative floral rule separates \"BERNÆ,\" from the imprint. Handwritten shelf marks and a library stamp at the foot are not transcribed."
   },
   {
    "n": 3,
@@ -29,13 +113,116 @@
   },
   {
    "n": 4,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "( 3 )",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 4 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "VIRIS",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "Generis prosapiâ , Munerum Honore,",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Scientiæ ac Prudentiæ laude Clarissimis,",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "Spectatissimis.",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "FRANCISCO LUDOVICO SCHÖNI,",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "Illustrissimæ Reipublicæ Bernensis Senatoris Or-",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "dinario, Tribuno ejusdem ac Oeconomo Dig-",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "nissimo, &c. &c.",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "CHRISTIANO WILLADING,",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "Illustrissimæ Reipublicæ Bernensis Senatoris Ordi-",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "nario, Præfectura Badensi summa cum laude-",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "defuncto &c. &c.",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "ABRAHAMO à GRAFFENRIED,",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 14,
+     "text": "Illustrissimæ Reipublicæ Bernensis Ducentum-",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "Viro, Frisiæ Cohortium Centurioni strenuissi-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "mo, &c.",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "Hanc Dissertationem grati & vene-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 18,
+     "text": "rabundi animi tesseram offert.",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "JOH. HENR. MOSCHARD.",
+     "heading": 0,
+     "para": true
     }
-   ]
+   ],
+   "catchword": "DIS-",
+   "signature": "A 2",
+   "notes": "Ornamental headpiece above the text; show-through from the reverse side is visible but not transcribed."
   },
   {
    "n": 5,
@@ -79,13 +266,164 @@
   },
   {
    "n": 9,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "( 8 )",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 9 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "mines pronuntiantis, quam Divinæ æquiparant, alij",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "normam suæ fidei faciunt. Eaque est <i>vel</i> per tempo-",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "ris decursum à nobis remota, ad nos perveniens per tra-",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "ditionem, <i>vel</i> nobis est coæva, rursusque ad nos per-",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "venit, <i>vel</i> per unum hominem, pro tribunali seden-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "tem & peremptoriè pronuntiantem, quicum in finem",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "statuendus est, esse infallibilis, <i>vel</i> per plurium suf-",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "fragium in Concilio. Quæ sententia est eorum, qui",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "à Pontificibus Romanis denominantur; ex parte &",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "Græcorum; qui Scripturæ Sacræ addunt ejus explica-",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "tionem per Concilia Oecumenica.",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "§. VI.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 13,
+     "text": "Quarta denique sententia est eorum, qui solam",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 14,
+     "text": "<i>Revelationem Divinam</i> pro principio fidei habent,",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "ijque sumus nos, quibus à <i>protestatione</i> contra erro-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "res & abusus Ecclesiæ Romanensis nomen datum est;",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "Ea tamen cum differentia, ut præsertim qui Refor-",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "mati audiunt, Theologiæ Naturalis quidem princi-",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "pium à ratione petamus, in Dogmatibus nempe &",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "Quæstionibus, quæ ad scientiam potiùs quàm ad fi-",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "dem faciunt; v. g. de <i>DEI Existentia, animæ im-</i>",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "<i>mortalitate</i> &c. quæ quippe Sacra Scriptura non tam",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "probat, quàm probata supponit. Quæ verò Revela-",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "tio tradit mysteria, ea non quidem contra, sed supra",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "rationem posita, firmâ fide tenenda credimus. Nul-",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "lam interim admittimus veritatem, veritati directè",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "contrariam, quod faciunt alij, nobis affines, sententiæ & Dogmatibus suis litaturi: Dum Pontificij vide-",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "ri quidem volunt Revelationem agnoscere, sed ejus",
+     "heading": 0
     }
-   ]
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "Quarta denique sententia",
+     "line_from": 13,
+     "line_to": 13,
+     "text": "IV. Revelatio Divina."
+    }
+   ],
+   "catchword": "ejus",
+   "notes": "Show-through from the reverse side is visible in the lower left margin and is not transcribed."
   },
   {
    "n": 10,
@@ -159,13 +497,133 @@
   },
   {
    "n": 17,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "16",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 17 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "nis matæologia invasit & infecit Theologiam <i>Ju-</i>",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "<i>daicam & Pontificiam.</i>",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "VI. Tota Religio <i>Pontificia</i> in merum honorum &",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "bonorum aucupium abijt.",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "VII. Nullum dogma apud <i>Pontificios</i> est determina-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "tæ veritatis, sed fides eorum semper fluctuans.",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "VIII. Sufficientissimæ fuere Patribus nostris ex Com-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "munione Romana secedendi causæ.",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "IX. Nullæ verò, vel ipsis vel nobis, redeundi ad eam,",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "frustra sucum facere tentantibus VALERIANO",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "MAGNO Cappº. DE ROXAS Episcopo Thi-",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "nensi, BENIGNO BOSSUETO Condomensi,",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "JOHANNE DEZIO Soc. Jesu, FRIDERICO",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "KARGIO Consiliario Bambergensi, ADOLPHO",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "GODEFREDO VOLUSIO, Theologo Mogun-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "tino, MATTHÆO PRÆTORIO, alijsque ve-",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "lut pacis Religiosæ sicialibus.",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "X. Sola ergo S. Scriptura, quatenus nobis exhibet",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 19,
+     "text": "Verbum DEI, est in Religione Christiana, pri-",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "mum credibile, principium Theologiæ Doctrina-",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "le, & objectum fidei formale, in quod omnes ejus",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "conclusiones ultimò resolvuntur.",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "FINIS.",
+     "heading": 0,
+     "para": true
     }
-   ]
+   ],
+   "notes": "In item IX, \"sucum\" and \"sicialibus\" are printed as they appear (possibly for \"suc[c]um\" and \"fecialibus\")."
   }
  ]
 }
