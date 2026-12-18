@@ -1,27 +1,74 @@
 <?xml version='1.0' encoding='utf-8'?>
 <book source="W10132_Neuhaus_Oratio_epigrammatica_funebris_in_beatissimum_at_toti_1713.pdf">
-  <page type="missing" n="1">
-    <warning type="missing_page">page 1 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="empty" n="1" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one dark book cover; no printed text</layout>
+    <notes>Book cover with a paper label at the lower left bearing the printed text "Hist. Boruss." and the handwritten shelf mark "87,40". A digitiser's banner runs along the bottom edge.</notes>
   </page>
   <page type="empty" n="2" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <layout>one blank page; no printed text</layout>
     <notes>Blank leaf with foxing, stains, a tear at the top edge, and a digitiser's banner at the foot.</notes>
   </page>
-  <page type="missing" n="3">
-    <warning type="missing_page">page 3 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="title" n="3" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one printed page of centred title text; a small engraved emblem below the text; imprint line at the foot</layout>
+    <main_text>
+      <l>ORATIO EPIGRAMMATICA FUNEBRIS,</l>
+      <l>in Beatissimum, at toti Borussiæ Regno, quin &amp; Imperio Ro-</l>
+      <l>mano-Germanico Bonisque omnibus imperatissimum,</l>
+      <l>luctuosissimum ac maxime flebilem</l>
+      <l>OBITUM</l>
+      <l>Augustissimi Potentissimique Borussorum</l>
+      <l>REGIS</l>
+      <l>FRIDERICI I.</l>
+      <l>PRINCIPIS OPTIMI, PATRIÆ PATRIS, ET DOMINI NOSTRI,</l>
+      <l>DUM VIVERET, LONGE CLEMENTISSIMI,</l>
+      <l>&amp;c. &amp;c. &amp;c.</l>
+      <l>Qui</l>
+      <l>Deo vocante</l>
+      <l>In Aula Regia Berolinensi</l>
+      <l>Patientia vere Regia &amp; Christiana, aliquot dierum morbo ma-</l>
+      <l>ceratus, Ætatis suæ anno LVI. XXV. Febr. clɔ Iɔ ccxii,</l>
+      <l>triumphata morte, meliore sui parte Illustrissimo Cælitum</l>
+      <l>Ordini adscriptus, terras &amp; mortalitatem</l>
+      <l>feliciter deseruit; Nobis autem,</l>
+      <l>Præter monumenta innumera Regiarum Virtutum &amp; maximo-</l>
+      <l>rum in Rempubl. quâ Politicam, quâ Ecclesiasticam, quâ Litera-</l>
+      <l>riam, &amp;c. &amp;c. Meritorum, quæ nulla unquam vetu-</l>
+      <l>stas obruet, nulla delebit oblivio:</l>
+      <l>Tristes exuvias &amp; ardentissimum SVI desiderium reliquit.</l>
+      <l>In testimonium Publici Doloris, humillimo pioque animi affectu,</l>
+      <l>inter suspiria &amp; lacrymas, titubante calamo, &amp; sine lege,</l>
+      <l>effusa potius quam conscripta</l>
+      <l>A</l>
+      <l>WILHELMO NEUHAUS, SS. Theol. Doct. Philosoph. Eloquent. &amp;</l>
+      <l>Histor. in Illustri Schola Hammonensi Prof. Publ. &amp;</l>
+      <l>Ampliss. Senat. Scholast. h. t.</l>
+      <l>PRÆSIDE.</l>
+      <l>HAMMONÆ Literis Utzianis.</l>
+    </main_text>
+    <notes>Engraved emblem between "PRÆSIDE." and the imprint: a shield-like base with three ears of wheat, a rose on the left and a tulip on the right, and a ribbon above inscribed "MEMENTO MORI". Handwritten shelf marks at the head and lower right, and the digitiser's banner at the foot, are not transcribed.</notes>
   </page>
   <page type="text" lines="none" n="4" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="catchword_in_text">catchword taken out of the main text:  Auspi-</warning>
     <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
     <layout>one page of verse, centred, with a decorative headpiece at the top; catchword at the foot right</layout>
     <main_text>
-      <l n="1" para="true">O <i>Musa</i> infelix ! Quæ inter umbriferas &amp; vivaces bicipitis Parnassi laurus, Vultu sereno &amp; splendidiore amictu nitida, Ingenioso pollice fides lacessere sueta Quondam canere solebas <i>Clementissimi tui Regis, Patriæ Patris Optimi Pietatem, Sapientiam, Coronam, Triumphos:</i> O Musa infelix! Infelix ter &amp; amplius, Nunc Fatis ita jubentibus Inter ferales cupressos &amp; lurida papaverum capita, Vestem indue, sed squalentem, Et Cimmeria nocte nigriorem, Citharæque languenti æternum indicito silentium: Fluat, Fluat perennis lacrymarum imber ! Verum ut video Infandi magnitudo doloris, Animique ægritudo Ætna gravior Ostia præclusit fletui: Quare Quod unum potes, Heu nimium adflictæ tibi Plangendum, mœrendum, lamentandum! Non ficta Præficarum nenia, sed vero apparatu, In testimonium pii amoris; Nam <i>Princeps Celsissimus,</i> Qui non indecoram corporis sui mediocritatem Augusta Virtutum Magnitudine assatim pensabat, Ac proinde Christiani Orbis &amp; Humani generis Merebatur DeLICIVM appellari: Ante annos sex &amp; quinquaginta, duodecimo Quintilis, In <i>Monte Regio, Borussiæ Metropoli,</i> Auspi-</l>
+      <l n="1" para="true">O <i>Musa</i> infelix ! Quæ inter umbriferas &amp; vivaces bicipitis Parnassi laurus, Vultu sereno &amp; splendidiore amictu nitida, Ingenioso pollice fides lacessere sueta Quondam canere solebas <i>Clementissimi tui Regis, Patriæ Patris Optimi Pietatem, Sapientiam, Coronam, Triumphos:</i> O Musa infelix! Infelix ter &amp; amplius, Nunc Fatis ita jubentibus Inter ferales cupressos &amp; lurida papaverum capita, Vestem indue, sed squalentem, Et Cimmeria nocte nigriorem, Citharæque languenti æternum indicito silentium: Fluat, Fluat perennis lacrymarum imber ! Verum ut video Infandi magnitudo doloris, Animique ægritudo Ætna gravior Ostia præclusit fletui: Quare Quod unum potes, Heu nimium adflictæ tibi Plangendum, mœrendum, lamentandum! Non ficta Præficarum nenia, sed vero apparatu, In testimonium pii amoris; Nam <i>Princeps Celsissimus,</i> Qui non indecoram corporis sui mediocritatem Augusta Virtutum Magnitudine assatim pensabat, Ac proinde Christiani Orbis &amp; Humani generis Merebatur DeLICIVM appellari: Ante annos sex &amp; quinquaginta, duodecimo Quintilis, In <i>Monte Regio, Borussiæ Metropoli,</i>
+      </l>
     </main_text>
     <bottom_margin>
       <catchword>Auspi-</catchword>
     </bottom_margin>
   </page>
-  <page type="missing" n="5">
-    <warning type="missing_page">page 5 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="none" n="5" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>one page of verse, centred; catchword at the foot right</layout>
+    <main_text>
+      <l n="1" para="true">Auspicatissimo certe præsagio Capessendæ tandem Majestatis Regiæ, Quæ ingentibus Ipsius Virtutibus prima debebatur In Ornamentum &amp; Felicitatem ineuntis Sæculi : Maximo Dei T.O.M. munere Cœlitus datus atque in lucem editus, Immo cum incredibili Bonorum omnium applausu, Tanquam tutissimum Patriæ Palladium exceptus : Nempe <i>Patriæ Pater ac Dominus noster longe indulgentissimus</i> FRIDERICUS I. BORUSSIÆ REX, Quem Nestore vivaciorem sperabamus &amp; immortalẽ, Heu! inexorabili imperio Regis Supremi, Supremique vitæ juxta &amp; mortis Arbitri Die infausta XXV. Mensis Febr. Horreo dicere, <i>Diem suum obiit supremum Berolini !</i> Musa quid cessas? Verba hæc, pauca quidem, sed ferrea, Stentoreæ vocis conatu Millies milliesque clamitato : eheV! DeLICII LethVM! O dies nubila, nocte terribilior, o hora flebilis! Fac istu fulmineo hæc sine mora personent potentius, Vt extremi quoque Regni ceterarumque terrarum fines, Quam citissime accepto tristi hoc nuntio, Communibus suspiriis nobiscum testari possint : <i>Quanti semper virentem fecerint, Et quanto mortuum desiderio prosequantur !</i> At cave Musa Quæ Christianæ spei sacramento teneris, Ne gemitu profano ac sacrilego Dehonestare videaris <i>Pientissimos Beatissimi Regis Manes :</i> Gratulare potius ex animo <i>Tantæ Felicitati,</i> Quæ æterna erit, decrementi prorsus nescia.</l>
+    </main_text>
+    <bottom_margin>
+      <catchword>REX</catchword>
+    </bottom_margin>
+    <notes>Line 27 prints "Beatiffimi" with ff for ss; line 28 "prorsus" appears with long s after r (possibly "prorfus").</notes>
   </page>
   <page type="text" lines="none" n="6" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
@@ -65,8 +112,12 @@
       <catchword>Non</catchword>
     </bottom_margin>
   </page>
-  <page type="missing" n="10">
-    <warning type="missing_page">page 10 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="none" n="10" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>one page of verse, centred, with no margins or notes</layout>
+    <main_text>
+      <l n="1" para="true">Non deficiet, inquam, apud Eos, Quotquot in venis suis calentem habebunt <i>Brandenburgici Sanguinis purpuram:</i> Quoad in Orbe terrarum Usque ad rerum humanarum finem Homines hominibus imperitabunt. Quare o Deus Quoniam per TE Reges dominantur, Salvum esse jube <i>Principem</i> ac <i>Regem</i> nostrum FRIDERICVM II. Sit secundus in omnibus, &amp; primus in secundis, <i>Vita</i> utatur ad extremam usque canitiem vegeta, Videat Regii Sanguinis <i>Filios</i> ac <i>Nepotes,</i> Et qui nascuntur ab ipsis, Inexhausta Regalis Tori foecunditate. Sit melior <i>Augusto</i> &amp; felicior <i>Trajano!</i> Ut <i>Subditi</i> omnes uno ore atque adfectu Sub ipsius Sceptro Clementissimo <i>Aureum</i> sibi fateantur reddi <i>Saculum.</i> Fiat: Fiat! Vale Musa, Tantum volebam. Pluscula tecum loqui nunc non licet, Prohibet id ipsum <i>dolor,</i> ex vulnere recenti; Nam cheu! Adhuc oculis animoque obversatur Moestissima <i>Regii Funeris imago.</i> Interea Quisquis es Mortalem te esse memineris, Et disce mori: Maxime cum mors propter incertos casus Quotidie omnibus imminet, Et propter vitæ fugacis brevitatem Nunquam longe possit a quovis abesse; Ne a regibus quidem potentissimis, Quibus etiam inter tot Corporis Regii custodes Bipenniferos Satellites &amp; Medicorum mortalium greges Non licet a fatali hac lege esse immunibus, Ita est, Vale &amp; abi.</l>
+    </main_text>
   </page>
   <page type="empty" n="11" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <layout>one blank page; no printed text; library stamp and handwriting only</layout>
