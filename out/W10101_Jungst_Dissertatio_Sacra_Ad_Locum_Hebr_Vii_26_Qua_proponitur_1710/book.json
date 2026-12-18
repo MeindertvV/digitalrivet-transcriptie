@@ -21,23 +21,132 @@
   },
   {
    "n": 4,
-   "type": "missing",
-   "warnings": [
-    {
-     "type": "missing_page",
-     "text": "page 4 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
-    }
-   ]
+   "type": "empty",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "notes": "Blank leaf with a faint circular library stamp in the lower left; no printed text."
   },
   {
    "n": 5,
-   "type": "missing",
-   "warnings": [
+   "type": "title",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 5 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": null,
+     "text": "DISSERTATIO SACRA,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Ad Locum Hebr. VII. 26.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Qua proponitur",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Christus Sacerdos",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "altior coelis factus,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "ad S. Synaxin ϑεοπνευστικήν,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "בתח עליון",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "PRÆSIDE",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Rectore Magnifico,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "GODEFRIDO JÜNGST,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "S. S. Theol. Doct. ejusdemque Prof. Ord. F.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "& Mysteriorum Evangelii ad D. Ansgar.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Dispensatore,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "a. d. Lunæ, qui erit XVI. Jun. cIↄ Iↄ CC X.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "h. l. q. f.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "placidæ ventilationi exponetur",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "per",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Guilielmum Henricum Mangerum,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Eisemrodenfem Nassovicum S. M. C.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "A. & R.",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "BRÊMÆ,",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Typis HERMANNI & BERTHOLDI BRAUERI, Illustris",
+     "heading": 0
+    },
+    {
+     "n": null,
+     "text": "Gymnaii Typogr.",
+     "heading": 0
     }
-   ]
+   ],
+   "notes": "Hebrew line reads right to left: בתח עליון. The Greek word is printed in a ligature-heavy italic face; transcribed as ϑεοπνευστικήν. The date numeral is printed with reversed-C forms for M and D: cIↄ Iↄ CC X. Show-through from the reverse side and library stamps at the head are not transcribed."
   },
   {
    "n": 6,
@@ -169,13 +278,42 @@
   },
   {
    "n": 7,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "(1)",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 7 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "merged_lines",
+     "text": "1 line(s) contain several printed lines merged together (longest 1098 chars, median 95); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "Dissertatio Sacra ad locum Hebr. VII, 26. Qua proponitur Christus Sacerdos altior cœlis factus.",
+     "heading": 1,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "Breviarium.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Proœmium § I. Disputationis methodus & textus Analysis § II. Literalis verborum resolutio § III. IV. V. Variæ interpretationes Virorum Doctissimorum §. VI. Ex scopo, quem nexus Epistolæ exhibet, sententia Apostoli eruitur § VII. & Nervosè proponitur § VIII. Verba applicantur Christo Primum nudè considerato §. IX. Deindè, quâ sacerdoti. In genere, ostendunt ejus excellentiam præ Pontifice typico V. Testamenti § X. In specie excellentia Sacerdotis collocatur; Primò in eo quòd cœlestium minister sit § XI. Secundò, quod cœlum inhabitet § XII. Tertiò, quòd quæ ex sacerdotio peragenda habet reliqua, in glorioso statu administret, pro suis efficaciter intercedens, illisq; cumulatè benedicens §. XIII. Quartò, quòd in hac sua gloria necessario cœlis altior esse debeat § XIV. XV. Ex quo apparet Christi sacerdotium cum Regno intimè conjunctum § XVI. Talem Pontificem nos decere demonstratur, tum ex naturâ rei § XVII. tum ex iis, quæ Apostolus de hoc sacerdote jam recensuerat § XVIII. Collatio hujus requisiti sacerdotalis cum reliquis hoc versu notatis § XIX. Conclusio Elenchtico-practica § XX.",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    }
+   ],
+   "signature": "A",
+   "notes": "At the foot right, beside the signature, is printed \"§. I.\""
   },
   {
    "n": 8,
@@ -189,13 +327,54 @@
   },
   {
    "n": 9,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "(3)",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 9 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "merged_lines",
+     "text": "1 line(s) contain several printed lines merged together (longest 656 chars, median 67); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "qui esset ἱερεὺς, ἄναξ τε, ἀμίαντος, κεχαρισμένος ἀπὸ τῶν ἁμαρτωλῶν, nondum tamen hæc quasi corona argentea sufficiebat, verùm aurea quoq; ipsi imponenda erat, quam ideo etiam h.l. Apostolus Christo tribuit, dum statim subjungit, καὶ ὑψηλότερος τῶν ἱερέων γέγονεν. Eam gloriam Christus ἱεράτευμα post consummationem in cœlis, quâ sacerdos unicus atque excellentissimus, apud patrem suum consecutus est; De quâ materiâ ceu veri sacerdotis Melchisedeciani requisito, pauculis disserere constitui, inprimis cum & hisce diebus celebratur gloria Jesu Christi, quæ passiones ejus subsecuta est, quâ meditatione homini christiano nulla alia jucundior esse potest.",
+     "heading": 0,
+     "merged": true
+    },
+    {
+     "n": 2,
+     "text": "§. II.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Ut autem hæc gloria Christi summi sacerdotis nostri, quæ ipsi, (perfectâ peccatorum expiatione factâ) concedi debuit, concinno ordine lustretur, elegimus hanc methodum I. <i>verba ipsa in quantum ratio instituti nostri permittit, explicabimus, II. sententiam Apostoli eruemus.</i> Proponit autem prærogativam nostro huic Pontifici propriam, in qua scil. requiritur ut sit <i>sublimior cœlis.</i> Ubi illam considerat in relatione ad cœlos, & eorum respectu ipsi tribuit <i>sublimitatem,</i> & quidem comparativè <i>majorem.</i> Deindè aperit, <i>quomodo</i> id Pontifici nostro competere queat? requirit nempè, ut sit sublimior cœlis <i>factus.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "§. III.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "Vox græca ἱερέων pluralis, respondet hebrææ כהנים ad indigandandum <i>plures</i> juxtâ scripturam <i>cœlos;</i> quorum utique <i>tres</i> recenset, Aërium, Matt. VI. 26. ἐμβλέψατε εἰς τὰ πετεινὰ τοῦ οὐρανοῦ, respicite volucres cœli: Stelliferum, seu vulgò nuncupatum Firmamentum, Matt. XXIV. 29. οἱ ἀστέρες πεσοῦνται ἀπὸ τοῦ οὐρανοῦ. <i>Stellæ decident è cœlo.</i> conf. Ps. VIII. 4. Dan. XII. 3. Denique cœlum supremum & gloriosum, quod variis nominibus in scripturis insignitur; dicitur per Hebraïsmum, שמי שמים <i>cœli cœlorum,</i> 1. Reg. VIII. 27. <i>Cœlum tertium,</i> 2. Cor. XII. 2. <i>Paradisus,</i> Luc. XXIII. 23. <i>Locus,</i> ubi Deum thronum suum fixisse, omnium ferè nationum religio præscripsit; Notatu digna de hoc legi possunt ex Orph. apud Cl. Alex. Strom. lib. V. p. 607. 608. Hinc & scriptura verum Deum יהוה אלהים <i>Deum cœli</i> nominat, Jon. I. 9. 1. Chron. XXXVI. 23.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "Neh.",
+   "signature": "A 2",
+   "notes": "In the Greek quotation in §. III. the printed word appears as οὐρανοῦ (with a circumflex-like mark over the final syllable); the reference \"Luc. XXIII. 23\" is printed as such. The Hebrew in the last line is printed right-to-left as יהוה אלהים."
   },
   {
    "n": 10,
