@@ -1,0 +1,278 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W10260_Burckhard_Thesium_philosophicarum_collectio_I_quam_pro_summi_1737</h1>
+<p>7 scans met tekst, 7 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 232 regels vergeleken, gemiddelde overeenkomst 92%.</p>
+<div class=bar><i style='width:82.32758620689656%;background:var(--goed)' title='goed: 191'></i><i style='width:15.948275862068966%;background:var(--redelijk)' title='redelijk: 37'></i><i style='width:0.0%;background:var(--afwijkend)' title='afwijkend: 0'></i><i style='width:1.7241379310344827%;background:var(--geen)' title='geen: 4'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 191</span><span style='color:var(--redelijk)'>redelijk: 37</span><span style='color:var(--afwijkend)'>afwijkend: 0</span><span style='color:var(--geen)'>geen: 4</span><span>OCR-regels zonder transcriptie: 1</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W10260_Burckhard_Thesium_philosophicarum_collectio_I_quam_pro_summi_1737.pdf#page=2' target=_blank>scan 2</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Q. D. B. V.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td>THESIUM PHILO-</td><td class=o>THESIUM PHILO-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>SOPHICARUM <mark>COL-</mark></td><td class=o>sophicarum</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>4</td><td>LECTIO I.</td><td class=o>LECTIO I.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>QUAM</td><td class=o>Q.UAM</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>SUB</mark> AUSPICIIS <mark>DIVINÆ</mark> MAJESTATIS</td><td class=o>AUSPICIIS <mark>DIVINAS</mark> MAJESTATIS</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>7</td><td>JUSSU MAGNIFICI PHILOSOPHO-</td><td class=o>JUSSU MAGNIFICI PHILOSOPHO¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>RUM ORDINIS</td><td class=o>RUM ORDINIS</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>PRO SUMMIS IN PHILOSOPHIA HONORIBUS</td><td class=o>PRO SUMMIS IN PHILOSOPHIA HONORIBUS</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>rite capessendis</td><td class=o>rite capessendis</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>IN</mark> ACADEMIA <mark>PATRIA</mark></td><td class=o>^ACADEMIA</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Ad</mark> D. 30. Aprilis, Anni M D CC <mark>XXXVII.</mark></td><td class=o>D . <mark>‘it’</mark> Aprilis <mark>,</mark> Anni M D CC <mark>XXXIII.</mark></td><td class=s>88%</td></tr>
+<tr class=geen><td class=n>13</td><td>h. l. q. c.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>14</td><td>PRÆSIDE</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>JOH.</mark> BALT. BURCARDO,</td><td class=o>BALT .BURCARDO,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>16</td><td>Rhet. Prof.</td><td class=o>Rhet <mark>.</mark> Pros!</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>defendendam suscepit</td><td class=o>defendendam suscepit</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>EMANUEL BURCARDUS, <mark>Mag. Cand.</mark></td><td class=o>EMANUEL BURCARDUS <mark>, Mag.Cand.</mark></td><td class=s>100%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>RirchsntMiolkek!</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>BASILEÆ,</mark> Typis JOH. <mark>HENRICI</mark> DECKERI, Acad. <mark>Typogr.</mark></td><td class=o><mark>BASILEjE,</mark> Typis Joh <mark>,</mark> Deckeri <mark>,</mark> Acad.</td><td class=s>78%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10260_Burckhard_Thesium_philosophicarum_collectio_I_quam_pro_summi_1737.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Thes.</mark> I.</td><td class=o><mark>The/;</mark> I.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Nihil</mark> Mente præstabilius Naturam homini</td><td class=o><mark>Ihil</mark> Mente praestabilius Naturam homini</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>3</td><td>dedisse, Animamque adeo humanam om-</td><td class=o>dedisse, Animamque adeo humanam om-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>nium, quæ sub Cælo sunt condita,</td><td class=o><mark>i</mark> nium <mark>,</mark> quae sub Caelo sunt condita,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>multo excellentissimam esse, quin Cœ-</td><td class=o><mark>&#x27;</mark> multo excellentiffimam esse, quin Coe¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>los ipsos dignitate ac præstantia ante-</td><td class=o>los ipsos dignitate ac praestantia ante¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>cedere, non Ethnicorum <mark>solum Phi-</mark></td><td class=o>cedere <mark>,</mark> non Ethnicorum</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>losophorum</mark> Principes, sed &amp; illi ipsi,</td><td class=o>Principes <mark>,</mark> sed &amp; illi ipsi,</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>9</td><td>quorum mentes sanctior de Christo il-</td><td class=o>quorum mentes sanctior de Christo il¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>lustravit doctrina, uno ore fatentur omnes. <mark>Quod si vero</mark></td><td class=o>lustravit doctrina <mark>,</mark> uno ore fatentur omnes <mark>.</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>11</td><td>tanta ipsius est Excellentia atque <mark>Perfectio, non</mark> male profecto</td><td class=o>tanta ipsius est Excellentia atque <mark>Perfectio,non</mark> male profecto</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>mihi operam</mark> suam collocasse videntur illi, qui in investi-</td><td class=o>suam collocasse videntur illi <mark>,</mark> qui in investi¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>13</td><td>ganda, &amp; rimanda Mentis natura atque abditis ipsius per-</td><td class=o>ganda &amp; rimanda Mentis natura atque abditis ipsius per¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>scrutandis diligenter <mark>industrieque versati sunt. Est vero</mark></td><td class=o>scrutandis diligenter</td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>15</td><td>istud studium, quod vocatur Psychologicum, <mark>elegantioris</mark></td><td class=o>istud studium <mark>,</mark> quod vocatur Psychologicum <mark>, eiegantioris</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>doctrinæ Studiosis tanto majore tractandum cura, quanto</td><td class=o>doctrinae Studiosis tanto majore tractandum cura <mark>,</mark> quanto</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>istud non Philosophiæ solum Moralis principia <mark>atque fun-</mark></td><td class=o>istud non Philosophiae solum Moralis principia</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>18</td><td>damenta ponit, verum etiam ad Dei ter Optimi <mark>Maximi</mark></td><td class=o>damenta ponit <mark>,</mark> verum etiam ad Dei ter Optimi</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>attributa penitius cognoscenda, <mark>ipsamque adeo nostram</mark></td><td class=o>attributa penitius cognoscenda <mark>,</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>20</td><td>summam felicitatem perducit.</td><td class=o>summam felicitatem perducit.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>21</td><td>Thes. II.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>22</td><td>Sed hæc fusius nunc non <mark>persequemur,</mark> fiet istud, si</td><td class=o>Sed haec fusius nunc non <mark>perscquemur ,</mark> fiet istud <mark>,</mark> si</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>Deo vires vitamque benigne largiente, aliæ prius discussæ</td><td class=o>Deo vires vitamque benigne largiente <mark>,</mark> aliae prius discussae</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td>fuerint quæstiones. Jam vero accuratius <mark>ea examinare ani-</mark></td><td class=o>fuerint quaestiones. Jam vero accuratius</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>mus est, quæ Doctrinæ de libertate <mark>hominis fundamenti</mark></td><td class=o>mus est <mark>,</mark> quae Doctrinae de libertate</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>26</td><td>loco præmitti debent, &amp; cum ista ad explorandos profec-</td><td class=o>loco praemitti debent <mark>,</mark> &amp; cum ista ad explorandos profec¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>tus Respondentium nostrorum mirifice facere videntur, haud</td><td class=o>tus Respondentium nostrorum mirifice facere videntur <mark>,</mark> haud</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>difficulter nos ab idoneis</mark> harum rerum <mark>Æstimatoribus ve-</mark></td><td class=o><mark>ve¬</mark> harum rerum <mark>iEstimatoribus</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>niam impetraturos confidimus,</mark> si in pertractandis quæstio-</td><td class=o>si in pertractandis quaestio¬</td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>30</td><td>nibus Psychologicis, earum utilitatem non tam sublimitate</td><td class=o>nibus Psychologicis <mark>,</mark> earum utilitatem non tam sublimitate</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>aut implexione, quam vero captu Respondentium <mark>(in quo-</mark></td><td class=o>aut implexione <mark>,</mark> quam vero captu Respondentium</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>32</td><td>rum gratiam unice hæc exercitia disputatoria instituta sunt)</td><td class=o>rum gratiam unice haec exercitia disputatoria instituta sunt)</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td>metiamur.</td><td class=o>metiamur,</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10260_Burckhard_Thesium_philosophicarum_collectio_I_quam_pro_summi_1737.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Thes. III.</td><td class=o>Thes. III.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>Quicunque germanæ Libertatis solidam &amp; expressam ef-</td><td class=o>Quicunque germanae Libertatis solidam &amp; expressam ef¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>figiem, non umbram ipsius aut vanam imaginem <mark>tenere</mark></td><td class=o>figiem <mark>,</mark> non umbram ipsius aut vanam imaginem</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>4</td><td>vult, illum Animi sui complicatam notionem evolvere, at-</td><td class=o>vult <mark>,</mark> illum Animi fui complicatam notionem evolvere <mark>,</mark> at¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>que internas sui ipsius actiones diligentius ratione animo-</td><td class=o>que internas fui ipsius actiones diligentius ratione animo¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>que lustrare juberem.</mark> Nemo profecto ibit inficias, se alia</td><td class=o>Nemo profecto ibit inficias, fe alia</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>7</td><td>appetere, alia aversari, omnia autem illa, quæ appetit, spe-</td><td class=o>appetere <mark>,</mark> alia aversari, omnia autem illa <mark>,</mark> quae appetit <mark>,</mark> spe¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>ciem boni, &amp; illa, quæ aversatur, speciem mali habere.</td><td class=o>ciem boni <mark>,</mark> &amp; illa <mark>,</mark> quae aversatur <mark>,</mark> speciem mali habere.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>Est hæc jam veterum calculis confirmata sententia. <mark>Aristo-</mark></td><td class=o>Est haec jam veterum calculis confirmata sententia <mark>.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td>teles &amp; in libris Moralium Nicomachiorum <mark>&amp; in Rhetorica</mark></td><td class=o>teles &amp; in libris Moralium Nicomachiorum</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>11</td><td>ad Theodecten &amp; cæteris in scriptis passim illa utitur. <mark>Solet</mark></td><td class=o>ad Theodecten &amp; caeteris in scriptis passim illa utitur <mark>.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td>autem dictum istud generaliter ita <mark>enunciari: Quicquid ap-</mark></td><td class=o>autem dictum istud generaliter ita <mark>enuntiari :</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>13</td><td>petimus, appetimus <mark>sub</mark> ratione boni, quicquid aversamur, aver-</td><td class=o>petimus, appetimus <mark>jub</mark> ratione boni, quicquid aversamur, aver¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td>samur sub ratione mali.</td><td class=o>samur sub ratione mali,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Thes.</mark> IV.</td><td class=o><mark>Thefi</mark> IV.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>16</td><td>Etsi vero sæpius accidat, ut <mark>omissis</mark> bonis ad mala fera-</td><td class=o>Etsi vero saepius accidat, ut <mark>omiflis</mark> bonis ad mala fera¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>mur, non est tamen, quod veritatem asserti nostri ullo modo</td><td class=o>mur ,non est tamen <mark>,</mark> quod veritatem asserti nostri ullo modo</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>ea re <mark>læbefactari</mark> existimemus. <mark>Non enim hic in discepta-</mark></td><td class=o>ea re <mark>labefactari</mark> existimemus <mark>.</mark></td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>19</td><td>tionem venit, utrum objectum Appetitus nostri vere bonum</td><td class=o>tionem venit <mark>,</mark> utrum objectum Appetitus nostri vere bonum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>sit, sufficit,</mark> si modo, ut ita dicam, apparentiam <mark>&amp; spe-</mark></td><td class=o>si modo <mark>,</mark> ut ita dicam <mark>,</mark> apparentiam</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>21</td><td>ciem boni præ se ferat, sufficit, si illud quod appetimus,</td><td class=o>ciem boni prae se ferat <mark>,</mark> sufficit <mark>,</mark> si illud quod appetimus,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>nobis malum non tantum videatur, quam alterum illud,</td><td class=o>nobis malum non tantum videatur <mark>,</mark> quam alterum illud,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>quod præ isto aversamur.</mark> Nam cum inter duo mala aliud</td><td class=o>Nam cum inter duo mala aliud</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>24</td><td>minus, aliud majus <mark>est, eo</mark> ipso illud, quod minus est, ratione</td><td class=o>minus <mark>,</mark> aliud majus <mark>est,eo</mark> ipso illud <mark>,</mark> quod minus est, ratione</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>mali majoris, bonum dici debet. Ille igitur, qui in hac ter-</td><td class=o>mali majoris <mark>,</mark> bonum dici debet <mark>.</mark> Ille igitur <mark>,</mark> qui in hac ter¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>ra multis miseriis &amp; calamitatibus agitatus, tandem despera-</td><td class=o>ra multis miseriis &amp; calamitatibus agitatus <mark>,</mark> tandem despera-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>bundus sibimet ipsi violentas infert manus, licet nullus du-</td><td class=o>bundus sibimet ipsi violentas infert manus <mark>,</mark> licet nullus du¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>bitet, quin mortem</mark> sibi ipsi <mark>conficere</mark> noxium sit, minus</td><td class=o>sibi ipsi <mark>consciscere</mark> noxium sit, minus</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>29</td><td>tamen istud malum judicat, quam vero in hac terra fortunæ</td><td class=o>tamen istud malum judicat <mark>,</mark> quam vero in hac terra fortunae</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>ludibrio esse expositum, atque cruciatus, quibus talis homo</td><td class=o>ludibrio esse expositum <mark>,</mark> atque cruciatus <mark>,</mark> quibus talis homo</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>31</td><td>angitur, diutius perferre. <mark>Breviter argumentamur hic ex</mark></td><td class=o>angitur <mark>,</mark> diutius perferre <mark>.</mark></td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>32</td><td>opinione appetentis vel aversantis, ad ipsam vero Rei veri-</td><td class=o>&#x27;opinione appetentis vel aversantis <mark>,</mark> ad ipsam vero Rei veri¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td>tatem nullo modo respicimus.</td><td class=o>tatem nullo modo respicimus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>34</td><td>Thes. V.</td><td class=o>Thes. V.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>35</td><td>Sed &amp; istud porro observo; Evenit sæpius, &amp; certe ni-</td><td class=o>Sed &amp; istud porro observo <mark>;</mark> Evenit saepius, &amp; certe ni¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>36</td><td>mium</td><td class=o>mium</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10260_Burckhard_Thesium_philosophicarum_collectio_I_quam_pro_summi_1737.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>nium,</mark> quam par est, evenit, ut objectum, quod accurata</td><td class=o><mark>mium ,</mark> quam par est <mark>,</mark> evenit <mark>,</mark> ut objectum <mark>,</mark> quod accurata</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td>Mentis trutina examinatum pro malo agnoscimus, repug-</td><td class=o>Mentis trutina examinatum pro malo agnoscimus <mark>,</mark> repug¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>nante quasi Voluntate <mark>appetamus. Istud sane non Seneca</mark></td><td class=o>nante quasi Voluntate</td><td class=s>58%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>solum Homo Ethnicus</mark> agnovit, quando ad Lucilium ita</td><td class=o><mark>Ethfticus</mark> agnovit <mark>,</mark> quando ad Lucilium ita</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>verba</mark> facit: Quid est hoc Lucili, quod nos alio tendentes <mark>alio</mark></td><td class=o><mark>yerba</mark> facit <mark>:</mark> Quid est hoc Lucili, quod nos alio tendentes</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>6</td><td>trahit, &amp; eo, unde recedere cupimus, impellit? Quid <mark>collucta-</mark></td><td class=o>trahit <mark>,</mark> &amp; eo <mark>,</mark> unde recedere cupimus <mark>,</mark> impellit <mark>?</mark> Quid <mark>coliuCla- ^</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>tur cum Animo nostro,</mark> nec permittit nobis quicquam semel velle.</td><td class=o>nec permittit nobis quicquam semel velle,</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Fluctuamus</mark> inter varia consilia, nihil libere volumus, nihil ab-</td><td class=o><mark>Fluffuamus</mark> inter varia confilia, nihil libere volumus, nihil ab¬</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>solute, nihil semper.</mark> Et Ovidius sub persona Medeæ Euri-</td><td class=o>Et Ovidius sub persona Medeae Euri¬</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>10</td><td>pidis dictum egregie expressit.</td><td class=o>pidis dictum egregie expreffit <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>Video meliora, proboque;</td><td class=o>Video meliora <mark>,</mark> proboque;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>Deteriora <mark>sequor</mark></td><td class=o>Deteriora <mark>iequor</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>13</td><td>Sed &amp; ipse Divus Paulus <mark>extra ordinariis</mark> licet Spiritus S. do-</td><td class=o>Sed &amp; ipse Divus Paulus <mark>extraordinariis</mark> licet Spiritus S. do- <mark>Rom.VII.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td>nis instructus idem istud sibi sæpius usu venire <mark>est conque-</mark></td><td class=o>nis instructus idem istud sibi saepius usu venire</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>stus.</mark> Causam hujus rei inquirere non attinet, illud vero</td><td class=o>Causam hujus rei inquirere non attinet <mark>,</mark> illud vero</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>16</td><td>hic certissimum est, discrimen inter Appetitum <mark>sensitivum &amp;</mark></td><td class=o>hic certissimum est, discrimen inter Appetitum <mark>sensitivum&amp;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>rationalem vel Aversationem sensitivam &amp; rationalem, modum,</td><td class=o>rationalem vel Aversationem sensitivam &amp; rationalem, modum,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>quo hæc res fieri <mark>possit,</mark> clarissime demonstrare. <mark>Quemad-</mark></td><td class=o>quo haec res fieri <mark>postit ,</mark> clarissime demonstrare <mark>.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>19</td><td>modum enim affectus contra Rationem sæpissime pugnant,</td><td class=o>modum enim affectus contra Rationem saepissime pugnant,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>ita certe haud raro illius dictamen præponderant; Quando</td><td class=o>ita certe haud raro illius dictamen praeponderant <mark>;</mark> Quando</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>igitur bonum distincte cognitum pro tali habetur, tum vero</td><td class=o>igitur bonum distincte cognitum pro tali habetur <mark>,</mark> tum vero</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>idem istud confuse perceptum, malum apparere potest, &amp;</td><td class=o>idem istud confuse perceptum <mark>,</mark> malum apparere potest <mark>,</mark> &amp;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>quod distincte perceptum, malum visum est, confuse animo</td><td class=o>quod distincte perceptum <mark>,</mark> malum visum est, confuse animo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>repræsentatum, sæpius boni speciem præ se fert, tunc au-</td><td class=o>repraesentatum <mark>,</mark> saepius boni speciem prae se fert <mark>,</mark> tunc au¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>tem contentio oritur atque pugna inter Appetitum sensitivum</td><td class=o>tem contentio oritur atque pugna inter Appetitum sensitivum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>&amp; rationalem, impedit</mark> ille consilium istius, &amp; mentis, ut ita</td><td class=o>ille consilium istius <mark>,</mark> &amp; mentis <mark>,</mark> ut ita</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>27</td><td>dicam</td><td class=o>dicam</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>Appetitus sensitivus est inclinatio <mark>mentis ad objectum</mark></td><td class=o>Appetitus sensitivus est inclinatio</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>29</td><td>pro ratione boni confuse in eo percepti.</td><td class=o>pro ratione boni confuse in eo percepti <mark>,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>Aversatio sensitiva est reclinatio mentis ab objecto pro</td><td class=o>Aversatio sensitiva est reclinatio mentis ab objecto pro</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>ratione mali confuse in eo percepti.</td><td class=o>ratione mali confuse in eo percepti <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>32</td><td>Appetitus rationalis est inclinatio <mark>animæ ad objectum pro</mark></td><td class=o>Appetitus rationalis est inclinatio</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>33</td><td>ratione boni, quod in eo distincte cognoscere nobis vide-</td><td class=o>ratione boni <mark>,</mark> quod in eo distincte cognoscere nobis vide- <mark>§•1</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>34</td><td>mur.</td><td class=o>mur <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>35</td><td>Aversatio rationalis est reclinatio mentis, ab objecto pro</td><td class=o>Aversatio rationalis est reclinatio mentis <mark>,</mark> ab objecto pro</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>36</td><td>ratione mali, quod in eo distincte cognoscere nobis videmur.</td><td class=o>ratione mali <mark>,</mark> quod in eo distincte cognoscere nobis videmur,</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10260_Burckhard_Thesium_philosophicarum_collectio_I_quam_pro_summi_1737.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>dicam præstringit</mark> oculos, eoque pacto vel invitum tandem</td><td class=o><mark>dicampraestringit</mark> oculos <mark>,</mark> eoque pacto vel invitum tandem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>in <mark>suas pertrahit</mark> partes.</td><td class=o>in <mark>suaspertrahit</mark> partes,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Thes.</mark> VI.</td><td class=o><mark>The/.</mark> VI <mark>;</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>4</td><td>Quicquid igitur appetimus, illud sub ratione boni ap-</td><td class=o>Quicquid igitur appetimus <mark>,</mark> illud sub ratione boni ap¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>petimus, &amp; quicquid</mark> aversamur, sub ratione mali aversa-</td><td class=o>aversamur <mark>,</mark> sub ratione mali aversa¬</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>mur.</mark> Hæ autem boni &amp; mali repræsentationes vocantur</td><td class=o>Hae autem boni &amp; mali repraesentationes vocantur</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td>Motiva; Anima igitur in appetendo vel aversando nunquam</td><td class=o>Motiva; Anima igitur in appetendo vel aversando nunquam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>non ducitur motivis; Nec certe est, quod hic nos <mark>fulpen-</mark></td><td class=o>non ducitur motivis <mark>;</mark> Nec certe est <mark>,</mark> quod hic nos <mark>suspen¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td>fos detineat error quorundam speciosus, qui id, quod mo-</td><td class=o>sos detineat error quorundam speciosus <mark>,</mark> qui id <mark>,</mark> quod mo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>do affirmavimus, de anima quidem humana <mark>concedunt,</mark></td><td class=o>do affirmavimus <mark>,</mark> de anima quidem humana</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>de Deo autem ejusdemque</mark> actionibus non semper <mark>affirmari</mark></td><td class=o>actionibus non semper <mark>affimari</mark></td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>posse contendunt.</mark> Sicut enim voluntas, quæ sine motivis</td><td class=o>Sicut enim voluntas <mark>,</mark> quae sine motivis</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>13</td><td>agit, non male fortuito Atomorum concursui <mark>ab</mark> Epicuro <mark>&amp;</mark></td><td class=o>agit, non male fortuito Atomorum concursui <mark>ass</mark> Epicuro <mark>8c</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>aliis in medium prolato</mark> comparatur, ita profecto multo</td><td class=o>comparatur <mark>,</mark> ita profecto multo</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>15</td><td>magis æquum est, ut id, quod Homine Ente rationali indi-</td><td class=o>magis aequum est <mark>,</mark> ut id, quod Homine Ente rationali indi¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>gnum censetur, quam procul <mark>a sapientissimo &amp; omnium</mark></td><td class=o>gnum censetur <mark>,</mark> quam procul</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>17</td><td>perfectissimo Ente abesse statuamus.</td><td class=o>perfectissimo Ente abesse statuamus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Thes.</mark> VII.</td><td class=o><mark>The/.</mark> VII.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>19</td><td>At enim hic silentio non sunt prætereunda, quæ ab acu-</td><td class=o>At enim hic silentio non sunt praetereunda <mark>,</mark> quae ab acu¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>tissimo Clarkio contra hanc nostram sententiam sunt propo-</td><td class=o>tissimo Clarkio contra hanc nostram sententiam sunt propo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>sita.</mark> Non satis conveniebat inter se Pari Clarissimorum Vi-</td><td class=o>Non satis conveniebat inter se Pari Clariffimorum Vi¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td>rorum Leibnitio &amp; Clarkio de sensu Principii Rationis suffici-</td><td class=o>rorum Leibnitio &amp; Clarkio de sensu Principii Rationis suffici¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>entis, cujus ille vim ad omnia extendi, iste vero in quibus-</td><td class=o>entis <mark>,</mark> cujus ille vim ad omnia extendi <mark>,</mark> iste vero in quibus¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>dam limitibus certis circumscribi dicebat; Quænam enim,</td><td class=o>dam limitibus certis circumscribi dicebat <mark>;</mark> Quaenam enim,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>inquit <mark>Clarckjus,</mark> subest ratio, quod Deus spatio A istam po-</td><td class=o>inquit <mark>Clarcl/us,</mark> subest ratio <mark>,</mark> quod Deus spatio A istam po¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td>tius incluserit materiam, &amp; non aliam, cum perinde fuerit,</td><td class=o>tius incluserit materiam <mark>,</mark> &amp; non aliam <mark>,</mark> cum perinde fuerit,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>utrum spatio A an B materiam, quæ in cæteris omnibus alte-</td><td class=o>utrum spatio A an B materiam <mark>,</mark> quae in caeteris omnibus alte¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>ri æqualis supponitur, assignaret? hujus certe ratio alia <mark>dari</mark></td><td class=o>ri aequalis supponitur <mark>,</mark> assignaret <mark>?</mark> hujus certe ratio alia <mark>dapi</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>non potest, quam ipsissima voluntas Dei, quæ ex duabus</td><td class=o>non potest <mark>,</mark> quam ipsissima voluntas Dei <mark>,</mark> quae ex duabus</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>corporum</mark> quantitatibus sibi invicem in omnibus <mark>æqualibus</mark></td><td class=o>quantitatibus sibi invicem in omnibus</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>31</td><td>istam potius spatio A tribuerit, quam alteram.</td><td class=o>istam potius spatio A tribuerit <mark>,</mark> quam alteram.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>Thes.</mark> VIII.</td><td class=o><mark>The/.</mark> VIII.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>33</td><td>Sed hæc omnia recte diluuntur, negando dari unquam</td><td class=o>Sed haec omnia recte diluuntur <mark>,</mark> negando dari unquam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>duo Entia sibi</mark> in omnibus æqualia, <mark>actantum</mark> abesse, Deum</td><td class=o><mark>duoEntiasibi</mark> in omnibus aequalia, <mark>ac tantum</mark> abesse, Deum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>35</td><td><mark>sapientissimum</mark> istud Ens ( quod sine ratione <mark>gravissima</mark></td><td class=o>istud Ens ( quod sine ratione</td><td class=s>66%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10260_Burckhard_Thesium_philosophicarum_collectio_I_quam_pro_summi_1737.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>nunquam agere summa ipsius perfectio satis clare &amp; lucu-</td><td class=o>nunquam agere summa ipsius perfectio fatis clare &amp; lucu¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>lenter docet) duo vel plurima æqualia inter se ordinare, ut</td><td class=o>lenter docet <mark>)</mark> duo vel plurima aequalia inter fe ordinare <mark>,</mark> ut</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>potius ceu Auctor &amp; Origo rerum <mark>eadem ista nunquam sit</mark></td><td class=o>potius ceu Auctor &amp; Origo rerum</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>4</td><td>producturus; Age autem, astringamus breviter nunc quoque</td><td class=o>producturus <mark>;</mark> Age autem <mark>,</mark> astringamus breviter nunc quoque</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>cætera, quæ nescio, an non quibusdam <mark>gravissima,</mark> omnique</td><td class=o>caetera <mark>,</mark> quae nescio <mark>,</mark> an non quibusdam <mark>graviflima ,</mark> omnique</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>exceptione majora videantur; Dicunt <mark>autem, nullam esse</mark></td><td class=o>exceptione majora videantur <mark>;</mark> Dicunt</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>7</td><td>rationem qua Deus inductus illum, quem <mark>nunc habet mo-</mark></td><td class=o>rationem qua Deus inductus illum <mark>,</mark> quem</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>8</td><td>tum systemati Mundi tribuerit, &amp; non potius in oppositum</td><td class=o>tum systemati Mundi tribuerit <mark>,</mark> &amp; non potius in oppositum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>direxerit; Pone enim rotari omnia in contrariam <mark>partem, non-</mark></td><td class=o>direxerit ;Pone enim rotari omnia in contrariam <mark>partem,non-</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>ne ista eadem, quæ nunc, apparebunt <mark>Phænomena. Nonne</mark></td><td class=o>ne ista eadem <mark>,</mark> quae nunc <mark>,</mark> apparebunt</td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Mundus</mark> talis huic nostro, unico <mark>excepto motu, similli-</mark></td><td class=o>talis huic nostro <mark>,</mark> unico</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>12</td><td>mus erit?</td><td class=o>mus erit <mark>?</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Thes.</mark> IX.</td><td class=o><mark>The/.</mark> IX.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td>Sunt <mark>hæc, fateor,</mark> istiusmodi, <mark>quæ non</mark> sine specie veritatis</td><td class=o>Sunt <mark>haec,fateor ,</mark> istiusmodi <mark>, quae,non</mark> sine specie veritatis</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>producuntur, omnesque</mark> adeo <mark>illos, qui Methaphisices</mark> non val-</td><td class=o>adeo <mark>illos,quiMethaphifices</mark> non val¬</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>16</td><td>de sunt periti, facile in errorem pertrahere possunt; verum e-</td><td class=o>de sunt periti <mark>,</mark> facile in errorem pertrahere possunt <mark>;</mark> verum e-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>nim vero ostendit jam satis Illustris Leibnitius omnia ista fi-</td><td class=o>nim vero ostendit jam satis Illustris Leibnitius omnia ista fi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>culneo niti fundamento &amp; realitate spatii sublata cætera quæ-</td><td class=o>culneo niti fundamento &amp; realitate spatii sublata caetera quae¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>vis corruere; non est, inquit Leibnitius, quod nobis persua-</td><td class=o>vis corruere <mark>;</mark> non est, inquit Leibnitius <mark>,</mark> quod nobis persua¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>deamus spatium reale quid <mark>esse, quod</mark> sublatis, quæ compre-</td><td class=o>deamus spatium reale quid <mark>esse,quod</mark> sublatis <mark>,</mark> quae compre¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>hendit, corporibus per se subsistat; Notio certe spatii distin-</td><td class=o>hendit <mark>,</mark> corporibus per se subsistat <mark>;</mark> Notio certe spatii distin-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>cte evoluta nil aliud continet, quam Ordinem <mark>coexistentium seu</mark></td><td class=o>cte evoluta nil aliud continet <mark>,</mark> quam Ordinem <mark>coexistentiumseu</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>simultaneorum,</mark> vi cujus primum est extra secundum, quemadmodum</td><td class=o><mark>stmultaneorum,</mark> vi cujus primum est extra fecundum, quemadmodum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>secundum extra tertium. &amp; ita porro. Sublatis <mark>igitur rebus si-</mark></td><td class=o>secundum extra tertium. &amp; ita porro. Sublatis</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>multaneis,</mark> perit quoque illarum Ordo, atque adeo tum nul-</td><td class=o><mark>multanes ,</mark> perit quoque illarum Ordo <mark>,</mark> atque adeo tum nul¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>26</td><td>lum potest esse spatium; Ponamus nunc Mundum, qui in <mark>cæ-</mark></td><td class=o>lum potest esse spatium <mark>;</mark> Ponamus nunc Mundum <mark>,</mark> qui in <mark>cse-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td>teris omnibus huic nostro simillimus, hoc uno discrimine,</td><td class=o>teris omnibus huic nostro simillimus <mark>,</mark> hoc uno discrimine,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>quod omnia in contrariam partem <mark>moveantur, tum vero illud</mark></td><td class=o>quod omnia in contrariam partem <mark>moveantur,tum</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>29</td><td>ipsum discrimen, si recte consideratur, nullum dico <mark>esse, Mun-</mark></td><td class=o>ipsum discrimen <mark>,</mark> si recte consideratur <mark>,</mark> nullum dico <mark>esse.Mun-</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>dus talis</mark> esset idem iste mundus, qui nunc existit, nec Ange-</td><td class=o><mark>dustalis</mark> esset idem iste mundus <mark>,</mark> qui nunc existit <mark>,</mark> nec Ange¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>lus aliquis, ne quid amplius dicam, duos istiusmodi mundos</td><td class=o>lus aliquis <mark>,</mark> ne quid amplius dicam <mark>,</mark> duos istiusmodi mundos</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>à</mark> se invicem distinguere posset.</td><td class=o><mark>a</mark> se invicem distinguere posset.</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>33</td><td><mark>Thes. X.</mark></td><td class=o><mark>The/</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>34</td><td>Idem dicendum de <mark>tempore, cum</mark> quæritur, an non Deus</td><td class=o>Idem dicendum de <mark>tempore,cum</mark> quaeritur <mark>,</mark> an non Deus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>35</td><td>potuerit prius creare mundum, ita quidem, ut mundus, qui</td><td class=o>potuerit prius creare mundum <mark>,</mark> ita quidem <mark>,</mark> ut mundus <mark>,</mark> qui</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>36</td><td>hic repræsentatur per <mark>A C</mark> E F D B, &amp; initium ponitur habuis-</td><td class=o>hic repraesentatur per <mark>AC</mark> E F D B, &amp; initium ponitur habuis¬</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W10260_Burckhard_Thesium_philosophicarum_collectio_I_quam_pro_summi_1737.pdf#page=9' target=_blank>scan 9</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>G · · · H se in Linea A B. inciperet <mark>à</mark> Linea G H. tum <mark>statim</mark></td><td class=o>G &#x27; * ** &#x27;H se in Linea A B. inciperet <mark>a</mark> Linea G H. tum <mark>sa^</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>2</td><td>ne ille, qui istud quærit non <mark>videretur</mark> mihi satis</td><td class=o><mark>»</mark> ne ille <mark>,</mark> qui istud quaerit non <mark>videtur</mark> mihi satis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td>intelligere quod dicit: quærere enim cur Deus</td><td class=o><mark>*</mark> intelligere quod dicit <mark>:</mark> quaerere enim cur Deus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Mundum</mark> non hoc aut illo tempore crearit, est</td><td class=o>non hoc aut illo tempore crearit, .est</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>5</td><td>statuere tempus per se subsistere remotis rebus</td><td class=o><mark>a</mark> statuere tempus per se subsistere remotis rebus</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>6</td><td>cæteris; Jam vero cum Deus ab æterno ex pluri-</td><td class=o>caeteris <mark>;</mark> Jam vero cum Deus ab aeterno ex pluri-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>bus Mundis possibilibus, quorum Imagines in</td><td class=o><mark>pj</mark> bus Mundis possibilibus <mark>,</mark> quorum Imagines in</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>animo conceperat,</mark> statueret optimum <mark>atque</mark></td><td class=o><mark>,</mark> statueret optimum</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>9</td><td>perfectissimum ex statu possibilitatis, ut cum phi-</td><td class=o>perfectissimum ex statu possibilitatis, ut cum phi-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>losophis vocabulis istis utar, in <mark>actualitatem</mark> per-</td><td class=o>losophis vocabulis istis utar <mark>,</mark> in <mark>atlualitatern</mark> per¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>11</td><td>ducere, tum quidem eo ipso necesse erat, ut idem</td><td class=o>ducere <mark>,</mark> tum quidem eo ipso necesse erat, ut idem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>istud de proprietatibus atque relationibus, quas</td><td class=o>istud de proprietatibus atque relationibus <mark>,</mark> quas</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>inter se partes hujus Mundi optimi habent, <mark>dep-</mark></td><td class=o>inter se partes hujus Mundi optimi habent <mark>, de-</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>rehenderet;</mark> Relatio autem illa, quam inter se ha-</td><td class=o><mark>— F cerneret ;</mark> Relatio autem illa <mark>,</mark> quam inter se ha¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>15</td><td>bent res successivæ, vocatur tempus; quamprimum <mark>igitur</mark></td><td class=o>bent res successivae, vocatur tempus <mark>;</mark> quamprimum</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>16</td><td>creatio Mundi decreta, eo ipso etiam tempus creationis con-</td><td class=o>creatio Mundi decreta <mark>,</mark> eo ipso etiam tempus creationis con¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>stitutum fuit, neque <mark>certe, Mundi</mark> creatione <mark>decreta, liberum</mark></td><td class=o>stitutum fuit <mark>,</mark> neque <mark>certe,Mundi</mark> creatione <mark>decreta,liberum</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>fuit aliquid de tempore aut <mark>ipatio</mark> decernere.</td><td class=o>fuit aliquid de tempore aut <mark>spatio</mark> decernere.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td>ANNEXA.</td><td class=o>ANNEXA.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>1. Homero</mark> in iis, quæ in Iliade atque <mark>Odissæa</mark> memoriæ</td><td class=o>in iis <mark>,</mark> quae in Iliade atque <mark>Odissea</mark> memoriae</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>21</td><td>prodidit, fides non est habenda.</td><td class=o>prodidit <mark>,</mark> fides non est habenda.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>2. Falsum est, quod quidam <mark>dicunt, Aristotelem sibimet ipsi</mark></td><td class=o>2. Falsum est, quod quidam <mark>dicunt,Aristotelemsibimet</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>23</td><td>violentas intulisse manus.</td><td class=o>violentas intulisse manus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>3. Contra principia negantem non esse disputandum, tritum est Pro-</td><td class=o>3. Contra principia negantem non esse disputandum ,tritum est Pro¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>verbium; illud tamen generaliter nequaquam verum esse dici-</td><td class=o>verbium <mark>}</mark> illud tamen generaliter nequaquam verum esse dici¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>mus, Imo potius contra principia negantem acerrime est dispu-</td><td class=o>mus <mark>,</mark> Imo potius contra principia negantem acerrime est dispu¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>tandum.</td><td class=o>tandum.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>4. Erasmi symbolum est Deus</mark> Terminus cum inscriptione;</td><td class=o><mark>estDeus</mark> Terminus cum inscriptione;</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>29</td><td>Nulli concedo; neque istud homine Christiano indignum est.</td><td class=o>Nulli concedo <mark>;</mark> neque istud homine Christiano indignum est.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>5. Epicuri Philosophi illius famigeratissimi nomen non rudi</td><td class=o><mark>f</mark> , Epicuri Philosophi illius famigeratissimi nomen non rudi</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>31</td><td>plebeculæ solum, sed multis etiam Eruditis maxime invisum esse,</td><td class=o>plebeculae solum <mark>,</mark> sed multis etiam Eruditis maxime invisum esse,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>inprimis vero in Ethicorum scholis male audire, nemo <mark>opinor</mark></td><td class=o>inprimis vero in Ethicorum scholis male audire <mark>,</mark> nemo</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>33</td><td>ignorat; Verum si rei veritas non ex numero <mark>opinantium, sed</mark> ex</td><td class=o>ignorat <mark>;</mark> Verum fi rei veritas non ex numero <mark>opinantium,sed</mark> ex</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>34</td><td>rationum momentis æstimanda est, Epicurum putidæ istius do-</td><td class=o>rationum momentis aestimanda est, Epicurum putidae istius do¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>35</td><td>ctrinæ, quasi <mark>obscœna</mark> Corporis voluptas summum bonum mo-</td><td class=o>ctrinae, quasi <mark>obsccena</mark> Corporis voluptas summum bonum mo¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>36</td><td><mark>rale sit,</mark> Patronum haud fuisse, vero per quam est simile.</td><td class=o>Patronum haud fuisse, vero per quam est simile,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>37</td><td>FINIS.</td><td class=o>FINIS,</td><td class=s>100%</td></tr>
+</table></section>
