@@ -146,13 +146,135 @@
   },
   {
    "n": 4,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "3",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 4 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "initial_missing",
+     "text": "first letter (initial) missing? Aud: Haud"
+    },
+    {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: rum"
+    },
+    {
+     "type": "repaired_xml",
+     "text": "missing or unbalanced tag(s) repaired by the script; the words are unchanged"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "DISSERTATIONUM THEOLOGICARUM.",
+     "heading": 1,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "DE RELIGIONE COMMUNI,",
+     "heading": 1
+    },
+    {
+     "n": 3,
+     "text": "PRIMA.",
+     "heading": 1
+    },
+    {
+     "n": 4,
+     "text": "§. I.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "Aud immeritò Eruditus ad celebris",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "illius Angli, Thomæ Brownes Li-",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "bellum de <i>Religione Medici</i> anno-",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "tator, ut Terrarum ita & Religio-",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "num Geographiam quandam es-",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "se, nec regiones Legibus dunta-",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "xat & finibus, sed Doctrinæ quo-",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "que & fidei Canonibus circumscribi asserit. Quàm",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "id veritati consonum sit, omnes terræ partes testan-",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "tur: Asia & Africa hujus rei documenta nobis ma-",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "nifestissima suppeditant, ubi summa Religionum Di-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "versitas, non inter Gentiles solùm, prout Chinenses",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "& Japponenses, sed inter Muhammedanos quoque",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "in varias divisos partes: De Christicolis per Asiam",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "olim & Africam dispersis, ac de ijsdem in ijsdem",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "Terræ partibus etiamnum degentibus idem omninò",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "affirmandum esse nemo ambigit; ubi tanta sententia-",
+     "heading": 0
+    }
+   ],
+   "catchword": "rum",
+   "signature": "A 2"
   },
   {
    "n": 5,
@@ -456,43 +578,631 @@
   },
   {
    "n": 7,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "6",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 7 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "Jacobo & Carolo primis consiliarius in libris de <i>Reli-</i>",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "<i>gione Gentilium</i> & de <i>Veritate</i> cunctis vitæ æternæ por-",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "tam latè aperiens, modò cum Gentilium prudentio-",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "ribus hos quinque Capitales admittant articulos. 1.",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "Esse supremum aliquod Numen, idque. 2. Co-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "lendum. 3. Virtuti pietatique Operam dandam.",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "4. Vitia sceleraque debitâ pœnitentiâ expianda. 5.",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "Pœnam præmiaquè post hanc Vitam exspectanda:",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "In quibus cùm sit consensus universalis, summa-",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "què inter omnes Concordia, salutis Cardinem,",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "atquè unicam veritatis Cynosuram collocat.",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "§. V.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 13,
+     "text": "Sed quid similibus nos hominibus regeren-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 14,
+     "text": "dum habeamus, vel ex levi horum 5. Articulo-",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "rum inspectione abundè constabit. Etenim 1. <i>Cog-</i>",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "<i>noverunt summum Deum Gentiles, & ex innata om-</i>",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "<i>nibus ὑπολήψει, rebusquè conditis mente animad-</i>",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "<i>versis, æternam Dei potentiam & divinitatem ra-</i>",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "<i>tiocinando concludere potuerunt; at quò, quæso,</i>",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "<i>eventu & successu, an cognoverunt Deum, ut na-</i>",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "<i>cti fuerint salutem? Id Gentium doctor non docet;</i>",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "<i>sed ut facti fuerint ἀναπολόγητοι, quandoquidem</i>",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "<i>Deum ita cognoscere valentes, Deum non ut ta-</i>",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "<i>lem glorificarunt, nec ei gratias egerunt, sed ἐμα-</i>",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "<i>ταιώθησαν evanuerunt in cogitationibus suis, perinde</i>",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "<i>cum illo agentes ac cum vilissimo homine, & ve-</i>",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "<i>ritatem mutantes in mendacium; hinc tradendi à</i>",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "<i>Deo justo judice εἰς ἀδόκιμον νοῦν: quæ omnia multis</i>",
+     "heading": 0
     }
-   ]
+   ],
+   "catchword": "perfe-",
+   "notes": "In the second paragraph the italic type begins at \"Cog-\" and continues to the end of the paragraph. The Greek words are printed in Greek type; the reading \"ἀναπολόγητοι\" is uncertain (possibly \"ἀναπολόγητοι\" with a different accent)."
   },
   {
    "n": 8,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "7",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 8 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: tur."
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "persequitur Apostolus. Rom. 1: 19 - - 28. 2. Per-",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "suasum habuerunt, <i>Colendum esse Numen</i>; at quis",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "fuit illorum cultus? annon satiùs fuisset coluisse",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "nunquàm, quàm eô quô Deum coluerunt modô,",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "Dum non affecerunt Deum cultu ei conveniente,",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "gloriamquè alteri non - Deo dederunt; Tàm ille",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "erat abnormis & deflectens à voluntate Dei, ut",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "rectè censeatur à Dei potiùs adversario dictatus &",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "suggestus, quàm à Deo ipso præscriptus. 3. <i>Vir-</i>",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "<i>tutem sciverunt præcipuam esse partem divini cultûs.</i> Sed",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "quæ fuit illa Gentilium Virtus, quæ referri ad Re-",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "ligionem possit, cùm ad Deum illam non retule-",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "rint, ut pote fide, sine qua Deo est ἀδύνατον",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "εὐαρεστῆσαι, destituti? Nonnulli quidem, videri poterant",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "cæteris saniores, sed an non suam illi virtutem ido-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "lum fecerunt, tantùm non illam adorantes? an non",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "eam suum sibi finem constituerunt, Deoquè ipsi",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "prætulerunt, cujus amore, quanquàm Virtutis sit",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "Sol & Sal, ita vacui fuêre, ut ex φιλαυτίᾳ, & pro-",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "prio amore omnia egerint? præterquàm quòd A-",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "postolus Gentilium virtutes, Rom. 1: 29. 30. 31. ita",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "describat, ut nihil cum vera virtute commune illas",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "habuisse oporteat. 4. <i>Noverunt Resipiscendum esse à</i>",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "<i>peccato</i>, at quô pactô resipiscere Gentiles potuêre non",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "vocati ad resipiscentiam? Etenim vocati ad illam de-",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "mùm fuerunt, postquàm <i>dissimulatis temporibus Ig-</i>",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "<i>norantiæ Deus nunc denunciat omnibus ubiquè homi-</i>",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "<i>nibus, ut resipiscant.</i> Act. 17: 30. nim. resipiscentiâ",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "verâ, non fucatâ, Deo acceptâ, cum fide vera con-",
+     "heading": 0
+    },
+    {
+     "n": 30,
+     "text": "junctâ, qualis illis ignorantiæ temporibus opponi-",
+     "heading": 0
+    }
+   ],
+   "catchword": "tur."
   },
   {
    "n": 9,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "8",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 9 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "catchword_in_word",
+     "text": "catchword taken out of the broken word: habet -> ha-"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "tur. At quæ fuit in temporibus illis resipiscentia?",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "annon ea, quæ multa turpissima facinora pro pec-",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "catis non habuit, quæquè severitatem æstumquè i-",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "ræ Divinæ adversus peccata non agnovit? Et posito",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "Gentiles nonnullos ex peccatis concepisse dolo-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "rem, fuit ille dolor Mundi, atquè adeò munda-",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "norum hominum mortem operans ad desperatio-",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "nem, non verò dolor secundùm Deum, qui <i>μετάνοιαν εἰς σωτηρίαν ἀμεταμέλητον</i>",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "<i>κατεργάζεται.</i> 2. Corinth. 7: 10. 5to Compertum quoque habuerunt, <i>dari præ-</i>",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "<i>mium & pœnam benè aut malè agentibus & in hac &</i>",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "<i>in futura vita.</i> At quæ Gentilium fuerunt suspicio-",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "nes & conjecturæ de altera vita? quàm non illæ in-",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "certæ fuerunt? docent sanè id Philosophorum scri-",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "pta; Eorum paucissimi animarum crediderunt im-",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "mortalitatem; & quæ de statu futuro prodiderunt,",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "febricitantium potiùs somniis, quàm sobriæ ratio-",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "ni conveniunt, scripturæque è diametro adversan-",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "tur.",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "§. VI.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 20,
+     "text": "Atquè hæc est præclara illa ad Salutem æter-",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 21,
+     "text": "nam via Ethnicis ostensa, quam ipsam meris na-",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "turæ Viribus calcare, vel debito modo observare",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "nunquàm potuerunt; Si enim Regentus Spiritu,",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "ob carnis reliquias, non quæcunque vult, facit.",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "Rom. 7: 15. 18. 19. 21. quanto minus homo animalis,",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "Spiritum Christi non habens, qui totus caro est, &",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "in quo peccatum & <i>τὸ φρόνημα τῆς σαρκὸς</i> summum ha-",
+     "heading": 0
+    }
+   ],
+   "catchword": "bet",
+   "notes": "Page number 8 is printed between ornamental fleurons at the head. The catchword \"bet\" at the foot right completes the broken word \"habet\" at the end of the last line."
   },
   {
    "n": 10,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "9",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 10 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: Jesu"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "bet imperium, & cui ipsa Lex, simul ac aliquam",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "ejus nactus est intelligentiam, sit δύναμις τῆς",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "ἀρχῆς, præstare poterit, quod sui officij est, quodquè Lex",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "ab eo requirit?",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "§. VII.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "Quàm porrò insufficiens sit hicce 5. articulorum",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "numerus, ex eo 1. patet, quòd in illis nulla fiat Idolo-",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "latriæ studiosè evitandæ mentio, haut aliter ac si",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "quis articulos illos retentâ πολυθεΐᾳ & imaginum",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "cultu servare piequè & decenter secundùm eos vitam",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "instituere atquè ita Idololatra vitam æternam conse-",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "qui posset: Cùm contrà tàm indecens & irrationalis",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "cultus nec cum summi Numinis unitate, reliquis-",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "què attributis, nec cum Reverentia illi debita con-",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "sistere queat, & hinc in regnum cœlorum Idolola-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "tris ingressus denegetur, 1 Corinth. 6: 9. Eph. 5: 5.",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "Apoc. 22: 15. Si enim Idololatris hæc Cœli porta pa-",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "teret, quibus clauderetur? An ex porta angusta sic",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "non fieret lata? ex via arcta, tota spatiosa? & ex ea",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "quæ deducit ad interitum, ducens ad vitam? at-",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "què ex paucis illam invenientibus innumeri, quia",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "& Idololatræ, constituerentur, contrà effatum Do-",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "ctoris nostri infallibilis, Matth. 7: 13. 14.? Vel annon",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "ex Regno Dei sic fieret Hara porcorum, & sanctum",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "daretur Canibus, contra ejusdem Magistri nostri",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "monitum, Matth. 7: 6.? Cùm econtrà introitus in",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "regnum cœlorum non concedatur nisi <i>ablutis, nisi</i>",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "<i>sanctificatis & justificatis,</i> idquè <i>in nomine Domini</i>",
+     "heading": 0
+    }
+   ],
+   "catchword": "Jesu",
+   "signature": "B"
   },
   {
    "n": 11,
@@ -2695,6 +3405,12 @@
    "type": "text",
    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "number": "24",
+   "warnings": [
+    {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: tium"
+    }
+   ],
    "lines": [
     {
      "n": 1,
@@ -2849,64 +3565,825 @@
      "text": "Verum enimverò pro hypothesi Remonstran-",
      "heading": 0,
      "para": true
-    },
-    {
-     "n": 31,
-     "text": "tium",
-     "heading": 0
     }
    ],
    "catchword": "tium"
   },
   {
    "n": 26,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "25",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 26 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "tium tuenda assertionis nostræ objectari varia possunt.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "Scil. Fidem Abrahami fuisse in Deum Creatorem po-",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "tius quàm Redemptorem; Legem, quæ fidei opponi-",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "tur, Legem esse Ceremonialem non moralem; ope-",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "ra itaque Ceremonialia, veluti circumcisionem nul-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "lam homini justitiam afferre, moralium verò",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "contrariam esse rationem; deniquè alium Abrahami,",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "alium fidelium N. T. esse statum. Sed hæc objecta-",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "menta sunt omnia Paulo contraria, hæreditas quip-",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "pe dicitur esse ex fide, ut sit per Gratiam, & sic fir-",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "ma sit promissio; unde sequitur manifestè nulla hîc",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "opera s. Cerem. s. Moralia in censum venire, dum",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "credidit Abraham <i>Deo, qui mortuos vivificat & vocat,</i>",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "<i>quæ non sunt tanquam sint</i>; v. 17. qualis certè fides",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "nulla præsupponit opera, eaque credit, quæ naturæ vi-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "res suppetant. Porrò credidit contrà spem sub spe,",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "<i>נאמן</i> securè ad indicandum, fidei suæ objectum suis-",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "se promissionem certam, quam habuit ex Revelatio-",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "ne, non verò Legem vel Legis opera, vel etiam Deum",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "ceu Creatorem; dum credidit contra spem & naturæ",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "cursum, fore ut ipse fieret multarum gentium Pater,",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "nihil corpore suo jam emortuo ceu 100. annorum",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "intercedente. vers 18 - - 20.",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "§. XXVI.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 25,
+     "text": "Credidit prætereà <i>Abraham in eum, qui justifi-</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 26,
+     "text": "<i>cat impium</i>. v. 5. De tali verò sola ratio revelatione",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "destituta nihil novit, nec fides istiusmodi de proprijs",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "operibus quicquam scit, quoniam Deus justificare",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "dicitur <i>impium</i>, exclusâ igitur justitia propria, quæ",
+     "heading": 0
     }
-   ]
+   ],
+   "catchword": "in",
+   "signature": "D"
   },
   {
    "n": 27,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "26",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 27 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "in impio nulla est, in subsidium vocatâ alienâ, quæ",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "Christi est, qui ceu מָגֵן scutum Abrahamo proposi-",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "tus fuit, unde beatus declaratur homo, cui Deus impu-",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "tat justitiam absque operibus, v. 6. sed qualibus? an",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "ceremonialibus tantùm? hanc hoc in loco distinctio-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "nem nescit Apostolus: imo & moralibus, quando-",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "quidem ex Davide addit Apostolus? <i>Beati, quorum</i>",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "<i>remissa sunt iniquitates, quorum obtecta sunt peccata.</i>",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "<i>Beatus vir, cui non imputaverit Deus peccatum;</i> Suppo-",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "nuntur adeò iniquitates & peccata adversùs Legem",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "moralem commissa, non verò supponitur Legis mora-",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "lis justitia. Hoc autem <i>Scriptum est,</i> an propter Abra-",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "hamum solum? hoc negat Paulus v. 24. Quia &",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "scriptum est <i>propter nos, quibus futurum est, ut impu-</i>",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "<i>tetur, ijs nimirum qui credunt in eum, qui suscitavit Jesum</i>",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "<i>Dominum nostrum è mortuis, traditum propter offensas</i>",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "<i>nostras & suscitatum ad nostri Justificationem.</i> v. 25.",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "Qualis igitur Abrahami fuit ratio justificandi, talis",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "est fidelium omnium temporum, atque adeò N. T.",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "per meritum nim. & obedientiam Servatoris Jesu,",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "cujus adeò cognitio ac fides Abrahamo non dene-",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "ganda est, ut hoc ei testimonium reddiderit ipse",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "Christus, de illo affirmans, quòd gestiverit videre",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "τὴν ἡμέραν τὴν ἐμὴν, καὶ εἶδε καὶ ἐχάρη, quod viderit illam",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "& gavisus fuerit.",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "§. XXVII.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 27,
+     "text": "Quid tàm evidenti assertionis opponi potest? An",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 28,
+     "text": "Abraham sumendus est pro Abrahamo demùm in",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "diebus N. T. facto, ut vellent Socini nepotes? at vel",
+     "heading": 0
     }
-   ]
+   ],
+   "catchword": "Lim-",
+   "notes": "Hebrew word in line 3 appears to be מָגֵן (possibly מָגֵן with vowel points)."
   },
   {
    "n": 28,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "27",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 28 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "Limburgius ipse operis sui Theologici pagina 98. b.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "hancce Socini <i>explicationem contortam vocat & violen-</i>",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "tam, eoque solo nomine meritò suspectam. Quid igi-",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "tur ad illustre hocce Christi Testimonium Remon-",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "strantes? Limburgius illud non tangit, tangit au-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "tem sed brevissimis tantùm Verbis Curcellæus insitit.",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "Christ. lib. 4. cap. 13. §. 6. dùm ait; <i>quantam illorum</i>",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "<i>(Christi nim. & vitæ æternæ) cognitionem Abrahamus</i>",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "<i>& alij Vet. Test. fideles habuerint, non opus est hic anxiè</i>",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "<i>inquirere. Longo quidem intervallo distitit ab ea, quæ</i>",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "<i>jam nobis affulget, sed tamen non fuit planè nulla;</i> quam",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "in rem citat hocce præsens dictum. Joh. 8: 56. & Heb. 11:",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "10. &c. prius quidem ad Christi, posterius verò ad vitæ",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "æternæ qualemcunque cognitionem probandam.",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "At quâ vult ratione Author ille Arminianus diem",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "Christi vidisse Abrahamum? <i>spiritu tantùm ceu Pro-</i>",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "<i>phetam, & in Isaaci filij sui typo, de cujus nativitate</i>",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "<i>gaudens, simul de Christi, quem repræsentabat, adven-</i>",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "tu lætatus fuerit. Sed si excellentiori sensu Abraha-",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "mus diem Christi vidisse dicendus non est, satius",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "haud dubiè Authori illi & ὁμοφρονος fuisset Jesum",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "hocce planè dictum omisisse, cùm idem de omni-",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "bus profectò prophetis prædicari posset, nec Abra-",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "hamo hac in parte eximia quædam concessa fuisset",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "prærogativa: De Prophetis autem & justis testatur Christus, ὅτι ἐπεθύμησαν ἰδεῖν, ἃ βλέπετε, καὶ οὐκ εἶδον,",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "καὶ ἀκοῦσαι, ἃ ἀκούετε, καὶ οὐκ ἤκουσαν. Matth. 13: 17. Quod verò Abrahamus tanquàm propheta eminùs vidit,",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "id videre gestijt, non spiritu duntaxat, veluti in <i>spi-</i>",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "ritu Dominum eum vocasse dicitur David. Matth. 22:",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "43. Sed revera, actu ipso proprijsque oculis, quando",
+     "heading": 0
     }
-   ]
+   ],
+   "marginalia": [
+    {
+     "side": "right",
+     "at": "eoque solo nomine",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "Quid igi-"
+    },
+    {
+     "side": "right",
+     "at": "ad illustre hocce",
+     "line_from": 4,
+     "line_to": 4,
+     "text": "tur ad illustre"
+    },
+    {
+     "side": "right",
+     "at": "Limburgius illud non",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "strantes? Limburgius"
+    },
+    {
+     "side": "right",
+     "at": "lætatus fuerit. Sed",
+     "line_from": 19,
+     "line_to": 19,
+     "text": "tu lætatus fuerit."
+    },
+    {
+     "side": "right",
+     "at": "hocce planè dictum",
+     "line_from": 22,
+     "line_to": 22,
+     "text": "hocce planè dictum"
+    },
+    {
+     "side": "right",
+     "at": "profectò prophetis prædicari",
+     "line_from": 23,
+     "line_to": 23,
+     "text": "bus profectò prophetis"
+    },
+    {
+     "side": "right",
+     "at": "43. Sed revera,",
+     "line_from": 29,
+     "line_to": 29,
+     "text": "43. Sed revera,"
+    }
+   ],
+   "catchword": "do",
+   "signature": "D 2",
+   "notes": "Greek text in the penultimate lines is small and partly faint; accents and breathings are transcribed as far as legible. The word \"ὁμοφρονος\" appears without final sigma as printed. The catchword \"do\" is printed at the foot right, and the signature \"D 2\" at the foot centre."
   },
   {
    "n": 29,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "28",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 29 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "dó vidit Jehovam & duos Angelos, Genef. 18. nec",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "enim cuncti illi tres creati fuerunt Angeli, cùm ver-",
+     "heading": 0
+    },
+    {
+     "n": 3,
+     "text": "su capitis illius 22. dicantur viri illi, id est, bini ex tri-",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "bus; quorum sit mentio vers. 2. Sodomam versus",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "abivisse, Abrahamum verò adhuc stetisse coram Jeho-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "va: ubi Jehova disertè à meris distinguitur angelis.",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "Sed quid Jehovam dixisse oportuit, quare diem Do-",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "mini videre gestiverit Abrahamus? Id Moses nobis",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "versibus hujus capitis 17. & 18. his verbis recludit:",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "<i>Dixit autem Jehova, occultem ne ego ab Abrahamo, quod</i>",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "<i>sum facturus? cùm Abraham prorsus futurus sit pater</i>",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "<i>gentis magnæ ac potentis & in eo benedicenda sint omnes</i>",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "<i>gentes terræ?</i> hæc jam fuit lætitiæ & exultationis suæ,",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "qua Cor suum totum perfundebatur, abundantiffi-",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "ma materia. Similis visio similequè gaudium Abraha-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "mi prolixè describitur Gen. 22. ubi Angelus Jehovæ,",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "imò Angelus Jehova ipse Abrahamo bis apparuit è",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "Cœlo, vers 11. & 15. eum inclamans & posteriori vice",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "ita alloquens: <i>Per meipsum juro, dicitum Jehova</i>",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "<i>(Angelus ergo ille fuit increatus & Deus ipse) quan-</i>",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "<i>doquidem fecisti rem hanc (scil. offerre Isaacum in ho-</i>",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "<i>locaustum non detrectando) & non subtraxisti filium</i>",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "<i>tuum unicum tuum, me prolixè benedicturum tibi &</i>",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "<i>cumulatissimè multiplicaturum semen tuum & hæredita-</i>",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "<i>rio jure possessurum semen tuum portam inimicorum</i>",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "<i>suorum, & benedictas fore in semine tuo omnes gentes</i>",
+     "heading": 0
+    },
+    {
+     "n": 27,
+     "text": "<i>terræ, quandoquidem auscultasti voci meæ,</i> vers. 16. 17.",
+     "heading": 0
+    },
+    {
+     "n": 28,
+     "text": "18. his ita visis & auditis quanto cum gaudio ad pue-",
+     "heading": 0
+    },
+    {
+     "n": 29,
+     "text": "ros suos reversus fuerit & cum illis abiverit Abraha-",
+     "heading": 0
+    },
+    {
+     "n": 30,
+     "text": "mus, percipere similibus bonis gaudenti veroque",
+     "heading": 0
+    },
+    {
+     "n": 31,
+     "text": "Abrahami filio proclive est.",
+     "heading": 0
     }
-   ]
+   ],
+   "signature": "XXVII",
+   "notes": "Signature at foot right reads \"XXVII\" (possibly \"XXVII.\" with a faint final mark)."
   },
   {
    "n": 30,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "29",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 30 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "§. XXVIII.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "Verùm cæcutiunt, taliaquè non vident, qui",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "<i>Jehova</i> eminentissimum nomen Creaturis & specia-",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "tim creatis Angelis communicabile esse opinantur;",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "qui Patres sub promissione veteriquè Testamento a-",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "liâ prorsus viâ quam fideles N. T. consecutos fuisse",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "salutem, & fœdus cum Patribus illudquè cum N. T.",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "fidelibus initum substantialiter atquè adeò toto Cœ-",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "lo dissere docent; quiquè Rationis humanæ & libe-",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "ri arbitrij idolum tantum non adorant, & ad illud",
+     "heading": 0
+    },
+    {
+     "n": 11,
+     "text": "Legem Divinam, Evangelium, omne Dei Verbum,",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "Deumque denique ipsum temerè inflectunt & de-",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "torquent, tuiturific justificationem per opera, etiam",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "ea quæ sunt Legis naturæ, negaturiquè satisfactionis",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "Christi necessitatem & asserturi Redemptionem uni-",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "versalem etiam sine fide aut cognitione Christi. At-",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "què ista de Abrahami fide.",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "Ἐνώμετρα Respondentis.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 19,
+     "text": "1. Malè negant Anabaptistæ verum Deum",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 20,
+     "text": "in Scriptura S. appellari nominibus, æter-",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "nam & necessariam ejus essentiam signifi-",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "cantibus, adeoquè nominibus Deo propriis",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "non appellativis & communibus.",
+     "heading": 0
     }
-   ]
+   ],
+   "catchword": "Aben",
+   "signature": "D 3",
+   "notes": "In the Greek subheading the printed word appears as \"Ἐνώμετρα\" (possibly a misprint for \"Ἐνώματα\" or similar); the reading is uncertain. \"tuiturific\" is printed as such (possibly a misprint for \"justific\")."
   },
   {
    "n": 31,
@@ -3036,21 +4513,285 @@
   },
   {
    "n": 32,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "31",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 32 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "Præstantißimo Domino Respondenti.",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "Mensibus his vernis cùm garrula redditur ales",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Gutture tam dulci perstrepet hicce locus.",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "Ast en quid rostro fert, quo stipata sodali?",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "Rarâ avi in his terris. Est ea vera fides.",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "<i>Omnimodæ εἰλικρινείας testan-</i>",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "<i>da gratiâ properanter appo-</i>",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "<i>suit.</i>",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "S. S. P. E.",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "Eidem",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "Vera fides, & viva fides, rarissima res est;",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 12,
+     "text": "Tu fœlix Vögelin clarus utraquè nites:",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "Ense fidem, calamoque Fidem tutaris, & ornas,",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "Sit fidei tantæ terna corona, DEUS.",
+     "heading": 0
+    },
+    {
+     "n": 15,
+     "text": "<i>Gratulabundo animo accinuit</i>",
+     "heading": 0
+    },
+    {
+     "n": 16,
+     "text": "Keller, Prof. Pros.",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "Eidem",
+     "heading": 3,
+     "para": true
+    },
+    {
+     "n": 18,
+     "text": "Dum monstras alijs, quæ sit via vera salutis",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 19,
+     "text": "Demonstras illam Te didicisse viam.",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "<i>Hac crassa Minerva conamina</i>",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "Apposuit",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "Ornatissimi Domini Respondentis",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "<i>infimus Amicorum</i>",
+     "heading": 0
+    },
+    {
+     "n": 24,
+     "text": "Joh. Rod. Nuefperli. Theol.",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "Cult.",
+     "heading": 0
     }
-   ]
+   ],
+   "notes": "Page number 31 is printed between ornamental fleurons at the head. The final line \"Cult.\" is centred below the name."
   },
   {
    "n": 33,
-   "type": "missing",
-   "warnings": [
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "32",
+   "lines": [
     {
-     "type": "missing_page",
-     "text": "page 33 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "n": 1,
+     "text": "An den Herrn Verfechter.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "Glaub und Liebe Flügel sind /",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Die zum Sternen-Himmel führen /",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "Armer Herbert und sein Gsind /",
+     "heading": 0
+    },
+    {
+     "n": 5,
+     "text": "Als berupfft / ihn nicht anrühren.",
+     "heading": 0
+    },
+    {
+     "n": 6,
+     "text": "Diß zeigt uns Herz Vögelein",
+     "heading": 0
+    },
+    {
+     "n": 7,
+     "text": "/ Weiler uns nicht thut betriegen;",
+     "heading": 0
+    },
+    {
+     "n": 8,
+     "text": "Sonder lehrt zum Heyland fliegen / Er",
+     "heading": 0
+    },
+    {
+     "n": 9,
+     "text": "hat den Triumph allein.",
+     "heading": 0
+    },
+    {
+     "n": 10,
+     "text": "Also thut mit Mund und",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "Herz zuruffen",
+     "heading": 0
+    },
+    {
+     "n": 12,
+     "text": "Des Herrn wolbekannter",
+     "heading": 0
+    },
+    {
+     "n": 13,
+     "text": "J. R. C. M. Q. M. M.",
+     "heading": 0
+    },
+    {
+     "n": 14,
+     "text": "Freundes-Zuruff.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 15,
+     "text": "So kommt / mein werther Freund / bewaffnet auffgetretten",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 16,
+     "text": "Zu d’haupten / daß Vernunfft nichts als ein Irr-Liecht sey;",
+     "heading": 0
+    },
+    {
+     "n": 17,
+     "text": "Daß wir / da andre sie abgöttisch thun anbätten /",
+     "heading": 0
+    },
+    {
+     "n": 18,
+     "text": "Ihm folgen / und das Heyl dem Heyland stellen bey.",
+     "heading": 0
+    },
+    {
+     "n": 19,
+     "text": "Die Wahrheit wird fürwahr gar nicht verborgen bleiben /",
+     "heading": 0
+    },
+    {
+     "n": 20,
+     "text": "Sollt gleich die Reger-Schaar sie in die Enge treiben.",
+     "heading": 0
+    },
+    {
+     "n": 21,
+     "text": "Sie wird erhalten Sieg / gleich ihm / und Lob zur Beut.",
+     "heading": 0
+    },
+    {
+     "n": 22,
+     "text": "Ach Jesu Gnaden-Glang! verklär sein’ Seel auff heut.",
+     "heading": 0
+    },
+    {
+     "n": 23,
+     "text": "So wollte sein innigste",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 24,
+     "text": "Freud’s Bezeugung mit eylfertiger",
+     "heading": 0
+    },
+    {
+     "n": 25,
+     "text": "Feder beyfügen.",
+     "heading": 0
+    },
+    {
+     "n": 26,
+     "text": "Daniel Rodolf. SS. Theol. Stud.",
+     "heading": 0
     }
    ]
   }
