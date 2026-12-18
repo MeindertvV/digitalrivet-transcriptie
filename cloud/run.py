@@ -1,8 +1,12 @@
 """Transcribe the works of works.tsv in a cloud session: Haiku only, through `claude -p` (--via claude).
 Or the works of sail_works.tsv with DeepSeek in batch at Sail Research (--via sail; owner, 18-12: "Transcribeer zo snel
 mogelijk", "Doe dit via een cloud sessie"): the key comes from SAIL_API_KEY in the environment, never from git. With
---via sail only steps 1-3 run (no model is asked on the subscription), and a work of profile_works.tsv is left out
-(its layout standard reads with Haiku only).
+--via sail (owner, 18-12: "voortaan ook altijd zw-compressie en wat er hoort bij de pijplijn") a PDF without a text
+layer first gets its OCR layer here (Tesseract, as cloud/ocr.py), so the pages are cut into printed lines at once; the
+layer is pushed with the work. The next work is downloaded and OCR'd while Sail reads the current one. Steps 4-6 run
+as with Haiku; once the subscription's usage limit is reached they are left out and Sail goes on (a restart does them).
+A work of profile_works.tsv is left out (its layout standard reads with Haiku only). Black and white comes after: the
+server's desk gives the newly transcribed works first (ops/cloud/werk_taken.Zwartwit).
 
   python cloud/run.py --shard 0 --of 4 [--workers 4] [--base https://.../pdfs]
   python cloud/run.py --via sail --shard 0 --of 4 [--base https://.../pdfs]
@@ -28,6 +32,7 @@ they meet in the middle. At its start it merges origin/main into results-<shard>
 the branch began.
 """
 import argparse, os, subprocess, sys, time, urllib.request
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -41,8 +46,9 @@ def sh(*cmd, check=True):
     return subprocess.run(cmd, cwd=ROOT, check=check, text=True, capture_output=True)
 
 
-def push(work: str, branch: str) -> None:
-    sh("git", "add", "-f", "--", f"out/{work}", f":(exclude)out/{work}/ocr_layer")   # the layer is the server's own
+def push(work: str, branch: str, layer: bool = False) -> None:
+    """layer: the OCR layer was made here (--via sail), so it goes with the work; one fetched from the server is its own."""
+    sh("git", "add", "-f", "--", f"out/{work}", *([] if layer else [f":(exclude)out/{work}/ocr_layer"]))
     if sh("git", "diff", "--cached", "--quiet", check=False).returncode == 0:
         return
     sh("git", "commit", "-q", "-m", f"transcribed {work}")
@@ -69,6 +75,40 @@ def listed(name: str) -> set[str]:
     """The works of a list beside works.tsv (their first column); none when the list is not there."""
     f = ROOT / name
     return {l.split("\t")[0] for l in f.read_text().splitlines() if l.strip()} if f.exists() else set()
+
+
+def needs_layer(pdf: Path) -> bool:
+    """A PDF whose text layer is missing on a third or more of ten pages spread through it."""
+    import pymupdf
+    with pymupdf.open(pdf) as d:
+        n = d.page_count
+        idx = sorted({min(n - 1, round(n * k / 11)) for k in range(1, 11)})
+        return sum(len(d[i].get_text().strip()) < 20 for i in idx) >= len(idx) / 3
+
+
+def make_layer(pdf: Path, dest: Path, pool) -> int:
+    """The OCR layer of pdf (cloud/ocr.py: Tesseract, the server's settings) as dest; its words."""
+    import shutil
+    import pymupdf
+    import ocr
+    parts_dir = Path(os.environ.get("OCR_WORK", "/tmp/ocr_work")) / "parts" / pdf.stem
+    parts_dir.mkdir(parents=True, exist_ok=True)
+    with pymupdf.open(pdf) as d:
+        pages = d.page_count
+    jobs = [(str(pdf), s, min(s + ocr.PART, pages), str(parts_dir / f"{s:05d}.pdf")) for s in range(0, pages, ocr.PART)]
+    parts = list(pool.map(ocr.ocr_part, jobs))
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    with pymupdf.open() as out:
+        for p in parts:
+            with pymupdf.open(p) as src:
+                out.insert_pdf(src)
+        if out.page_count != pages:
+            raise RuntimeError(f"layer has {out.page_count} pages, the PDF {pages}")
+        words = sum(len(pg.get_text("words")) for pg in out)
+        out.save(str(dest) + ".tmp", garbage=3, deflate=True)
+    os.replace(str(dest) + ".tmp", dest)
+    shutil.rmtree(parts_dir, ignore_errors=True)
+    return words
 
 
 def step(work: str, name: str, cmd: list[str], env: dict) -> int:
@@ -100,7 +140,7 @@ def main() -> None:
                  "uv pip install -r requirements.txt, dan dit opnieuw met die python")
     if sail and not os.environ.get("SAIL_API_KEY"):
         sys.exit("--via sail: zet SAIL_API_KEY in de omgeving van de sessie (niet in git)")
-    done_files = DONE[:2] if sail else DONE[:-1] if a.no_translate else DONE
+    done_files = DONE[:-1] if a.no_translate else DONE
     if not a.base:
         sys.exit("give --base or PDF_BASE")
     # Sail's results on branches of their own (still results-*: ops/cloud/import_results.sh takes them in)
@@ -132,28 +172,50 @@ def main() -> None:
     env.pop("ANTHROPIC_API_KEY", None)          # the subscription, never the API
     if sail:
         mine = [w for w in mine if w not in special]   # --profile reads with Haiku only
+    ocr_pool = ProcessPoolExecutor(os.cpu_count() or 2) if sail else None
+
+    def prepare(w: str) -> str:
+        """The work's PDF (and its OCR layer) on disk: "" when ready, else what went wrong."""
+        pdf, layer = PDFS / f"{w}.pdf", OUT / w / "ocr_layer" / f"{w}.pdf"
+        try:
+            if w in layered and not layer.exists():
+                fetch(f"{a.base.rstrip('/')}/ocr_layers/{w}.pdf", layer)
+            if not pdf.exists():
+                fetch(f"{a.base.rstrip('/')}/{w}.pdf", pdf)
+            if sail and not layer.exists() and needs_layer(pdf):
+                t = time.time()
+                words = make_layer(pdf, layer, ocr_pool)
+                print(f"{time.strftime('%H:%M:%S')} {w[:6]} OCR-laag: {words} woorden, {(time.time()-t)/60:.1f} min",
+                      flush=True)
+            return ""
+        except Exception as e:
+            return f"{type(e).__name__}: {e}"
+
+    ahead = ThreadPoolExecutor(1)          # the next work is made ready while this one is read
+    ready: dict[str, object] = {}
+    claude_off = False                     # the subscription's usage limit was reached: Sail goes on without steps 4-5
     done = 0
-    for w in mine:
+    for i, w in enumerate(mine):
         # another session on this shard (--reverse) may have done it meanwhile: take its pushes first
         sh("git", "pull", "-q", "--no-rebase", "--no-edit", "origin", branch, check=False)
         if all((OUT / w / f).exists() for f in done_files):
             continue
         pdf = PDFS / f"{w}.pdf"
         t0 = time.time()
-        try:
-            layer = OUT / w / "ocr_layer" / f"{w}.pdf"
-            if w in layered and not layer.exists():
-                fetch(f"{a.base.rstrip('/')}/ocr_layers/{w}.pdf", layer)
-            fetch(f"{a.base.rstrip('/')}/{w}.pdf", pdf)
-        except Exception as e:
-            print(f"download failed {w}: {e}", flush=True)
+        fut = ready.pop(w, None) or ahead.submit(prepare, w)
+        nxt = next((x for x in mine[i + 1:] if not all((OUT / x / f).exists() for f in done_files)), None)
+        if sail and nxt and nxt not in ready:
+            ready[nxt] = ahead.submit(prepare, nxt)
+        if (err := fut.result()):
+            print(f"download failed {w}: {err}", flush=True)
             continue
         wid = w.split("_")[0]
         profile = ["--profile"] if w in special else []
         # --geen-proef: the check whether the library has the text already needs the server's index and books, not here
         via = ["--via", "sail", "--poll", "60"] if sail else ["--via", "claude", "--workers", str(a.workers)]
         rc = step(w, "transcribe", ["transcription/transcribe.py", str(pdf), *via, "--geen-proef", *profile], env)
-        push(w, branch)
+        own_layer = sail and w not in layered
+        push(w, branch, own_layer)
         failed = OUT / w / "failed.txt"
         # only the lines that begin with a page number: a refusal of the CLI can put a message of many lines in
         # failed.txt, whose lines made --pages too long for the command line (owner, 10-12: "Ja, fix run.py")
@@ -164,9 +226,9 @@ def main() -> None:
         if (OUT / w / "book.json").exists():
             if not (OUT / w / "ocr_regels.json").exists():
                 step(w, "ocr_regels", ["ocr_check/line_compare.py", str(OUT / w), "--pdf", str(pdf)], env)
-            if not sail and not (OUT / w / "toc_context.json").exists():
+            if not claude_off and not (OUT / w / "toc_context.json").exists():
                 step(w, "toc_context", ["contents/toc_context.py", wid], env)
-            if not sail and not a.no_translate and not (OUT / w / "translation_en.json").exists():
+            if not claude_off and not a.no_translate and not (OUT / w / "translation_en.json").exists():
                 step(w, "translate", ["translation/translate.py", str(OUT / w), "--lang", "en", "--via", "claude",
                                       "--workers", str(a.workers)], env)
             if (OUT / w / "translation_en.json").exists() and not (OUT / w / "interlinear_en" / "links.json.gz").exists():
@@ -180,11 +242,15 @@ def main() -> None:
         ok = (OUT / w / "book.json").exists()
         print(f"{time.strftime('%H:%M:%S')} {w} rc={rc} book.json={ok} "
               f"en={(OUT / w / 'translation_en.json').exists()} {(time.time()-t0)/60:.1f} min", flush=True)
-        push(w, branch)
+        push(w, branch, own_layer)
         done += 1
         if "UsageLimit" in text or "usage limit" in text.lower():
-            print("usage limit reached: stopping", flush=True)
-            break
+            if not sail:
+                print("usage limit reached: stopping", flush=True)
+                break
+            if not claude_off:
+                print("usage limit of the subscription reached: Sail goes on, without contents and translation", flush=True)
+            claude_off = True
         if sail and ("sail refused the batch (402" in text.lower() or "insufficient" in text.lower()):
             print("Sail-tegoed op: stopping", flush=True)
             break
