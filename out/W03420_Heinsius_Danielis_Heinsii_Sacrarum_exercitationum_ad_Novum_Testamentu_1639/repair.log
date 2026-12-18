@@ -109,3 +109,15 @@ Mended words: long_s 463, cut 5, cut_inline 767
 First letter missing? 4 word(s): ./rivet initialen lets Haiku look at the scan
 Merged 737 page(s) into /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/book.xml and book.json
 38 page(s) without an OCR layer, not split into lines: listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/no_ocr.txt
+
+=== retry of pages (max_tokens: 409,635) --via claude ===
+W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639.pdf: 737 pages -> /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639
+Transcribing 2 page(s) with claude-haiku-5-5, effort low
+1 page(s) failed, listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/failed.txt
+  page 635: ok (warning: only 15% of the letters found in the OCR layer: line breaks partly missing; 2 line(s) contain several printed lines merged together (longest 369 chars, median 78); line numbering is unreliable; "..." in the text: a passage was skipped or a remark written as print)  [subscription/claude-haiku-5-5, $0.0000, total $0.00]
+  page 409: ok (warning: no usable OCR layer: paragraphs could not be split into printed lines)  [subscription/claude-haiku-5-5, $0.0000, total $0.00]
+Spent this run: $0.00
+Mended words: long_s 463, cut 5, cut_inline 768
+First letter missing? 4 word(s): ./rivet initialen lets Haiku look at the scan
+Merged 737 page(s) into /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/book.xml and book.json
+39 page(s) without an OCR layer, not split into lines: listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/no_ocr.txt
