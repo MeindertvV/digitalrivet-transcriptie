@@ -82,3 +82,30 @@ Mended words: long_s 461, cut 5, cut_inline 767
 First letter missing? 4 word(s): ./rivet initialen lets Haiku look at the scan
 Merged 737 page(s) into /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/book.xml and book.json
 38 page(s) without an OCR layer, not split into lines: listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/no_ocr.txt
+
+=== retry of pages (max_tokens: 73,169,409,445,609,635) --max-tokens 8000 ===
+W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639.pdf: 737 pages -> /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639
+Transcribing 6 page(s) with deepseek-ai/DeepSeek-V4.1-Flash-1214, in batch at Sail, no thinking
+Sail: batch batch_01a28a98-fff6-7c2a-a317-b413a3c29677 met 7 verzoek(en)
+Sail-batch batch_01a28a98-fff6-7c2a-a317-b413a3c29677: in_progress, 0 klaar van 7
+Sail-batch batch_01a28a98-fff6-7c2a-a317-b413a3c29677: in_progress, 1 klaar van 7
+Sail-batch batch_01a28a98-fff6-7c2a-a317-b413a3c29677: in_progress, 5 klaar van 7
+Sail-batch batch_01a28a98-fff6-7c2a-a317-b413a3c29677: in_progress, 6 klaar van 7
+5 page(s) failed, listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/failed.txt
+  page 73: ok (warning: only 37% of the letters found in the OCR layer: line breaks partly missing; 1 line(s) contain several printed lines merged together (longest 413 chars, median 85); line numbering is unreliable)  [deepseek-ai/DeepSeek-V4.1-Flash-1214, $0.0003, total $0.00]
+4 page(s) failed, listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/failed.txt
+  page 169: ok  [deepseek-ai/DeepSeek-V4.1-Flash-1214, $0.0003, total $0.00]
+4 page(s) failed, listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/failed.txt
+  page 409: FAILED: hit max_tokens (raise --max-tokens)  [deepseek-ai/DeepSeek-V4.1-Flash-1214, $0.0012, total $0.00]
+3 page(s) failed, listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/failed.txt
+  page 445: ok (warning: 1 line(s) contain several printed lines merged together (longest 703 chars, median 83); line numbering is unreliable)  [deepseek-ai/DeepSeek-V4.1-Flash-1214, $0.0003, total $0.00]
+2 page(s) failed, listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/failed.txt
+  page 609: ok (warning: only 37% of the letters found in the OCR layer: line breaks partly missing)  [deepseek-ai/DeepSeek-V4.1-Flash-1214, $0.0003, total $0.00]
+2 page(s) failed, listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/failed.txt
+  page 635: FAILED: hit max_tokens (raise --max-tokens)  [deepseek-ai/DeepSeek-V4.1-Flash-1214, $0.0012, total $0.00]
+2 page(s) failed, listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/failed.txt
+Spent this run: $0.00
+Mended words: long_s 463, cut 5, cut_inline 767
+First letter missing? 4 word(s): ./rivet initialen lets Haiku look at the scan
+Merged 737 page(s) into /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/book.xml and book.json
+38 page(s) without an OCR layer, not split into lines: listed in /home/user/sail/s61/out/W03420_Heinsius_Danielis_Heinsii_Sacrarum_exercitationum_ad_Novum_Testamentu_1639/no_ocr.txt
