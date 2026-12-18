@@ -268,19 +268,89 @@
   },
   {
    "n": 10,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 10 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "operandum quasi claudicet & peccet, id habet ex propria ἀσθενείᾳ ac naturali corruptione. Hinc eleganter dicit Deus apud Hoseam Cap. XIII. §. 7. <i>Corruptio tua est, sed auxilium à Deo.</i> Peccatum igitur non est in <i>operatione</i> ipsa, sed in defectu operationis, quare etiam non habet causam <i>efficientem</i>, sed potius <i>deficientem</i>. Hâc occasione dicitur, peccatum semper habitare in alieno fundo, quia cum à Deo non veniat, & originem suam trahat, se illi rei alligat, quæ esse suum à Deo habet, illi open & actioni videlicet, quam Deus operatur ac efficit, per accidens se adjungit: Est hedera, quæ ad parietem se annectit, atque illum corrumpit ac destruit. Hæc distinctio & hæc doctrina sunt res, quæ in Theologia Romana tam clare & nitide docentur ac in nostra. His rebus autem positis, tam clarum est, quàm quod clarissimum, dici sine manifesta contradictione non posse, Deum solummodo permittere peccatum permissione merè simplici, nisi separatâ illâ <i>realitate</i>, quæ in peccato occurrit, ab eo quod illi materiæ dat formam, i. e. formam, quæ illam vitiosam reddit, illam deformat, & turpem facit.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "THESIS II.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Terminus ille <i>permittere</i> usque adeò est ambiguus, ut absolutè necessarium sit certo sensu negare, Deum unquam peccatum permittere: Si enim Deus peccatum permitteret, quomodo peccator salvâ Dei justitiâ pœnæ subjici posset? Datur igitur permissio, quæ dat licentiam aliquid faciendi, & ad hæc verba redigi potest: <i>Si liber, licet</i>, i. e. Tibi permissum est rem talem facere, & illa permissio rem illam tibi reddit licitam. Talis permissio, <i>ethice, seu moralis</i> permissionis nomine venit, quæ <i>juris</i> est, <i>per relaxationem, vel dispensationem legis</i>, quæ opponitur prohibitioni, quò sensu si permitteret peccatum Deus, idem etiam approbaret tanquam licitum, aut justum, quod implicat: Tantum enim abest, ut illud permittat permissione morali, tanquam licitum & justum, quæ & approbatio & complacentia dicitur, ut prohibeat, improbet, odiô habeat, & puniat: Sed peccatum permittit <i>permissione physica</i>, quæ est <i>facti, per non impeditonem</i>, quæ opponitur <i>effectioni</i>. In hac permissione tamen providentia non est otiosa, quia non solùm decrevit peccatum permittere sensu supradictô ab omni ævo: sed etiam in executione decreti concurrit, agit hîc quod bonum dirigit ad bonum finem,",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "right",
+     "at": "Terminus ille permittere",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "Deus quoq;, non per-"
+    },
+    {
+     "side": "right",
+     "at": "absolutè necessarium sit",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "mittit pec-"
+    },
+    {
+     "side": "right",
+     "at": "peccatum permittere: Si",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "catum per-"
+    },
+    {
+     "side": "right",
+     "at": "quomodo peccator salvâ",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "missione il-"
+    },
+    {
+     "side": "right",
+     "at": "Datur igitur permissio,",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "la, quæ res"
+    },
+    {
+     "side": "right",
+     "at": "nomine venit, quæ",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "citas."
+    }
+   ],
+   "catchword": "finem,",
+   "notes": "Right margin notes are printed in italic and run as a narrow column beside the text; the note \"Deus quoq;, non per-\" begins beside the first line of the paragraph. The catchword \"finem,\" is set at the right below the last line."
   },
   {
    "n": 11,
    "type": "text",
    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "warnings": [
+    {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: relinquitur,"
+    },
     {
      "type": "line_split",
      "text": "no usable OCR layer: paragraphs could not be split into printed lines"
@@ -300,7 +370,7 @@
     },
     {
      "n": 3,
-     "text": "Ac si diceret: Nil me movet, ut putem, Deos esse sollicitos de eo, quod facies, sive non facies pro conservatione tui pudoris; quasi Dij humana curent? Ita latè potest capi <i>permissio & permittendi</i> vocabulum, ut idem sit quod <i>non curare</i>, quando cura alicujus circa rem aliquam, quam sic curare posset, intervenire potest. Ita hôc sensu qualitates vitiosæ, dum non curantur, possunt dici permitti. Ita permittitur morbus & vitiosa dispositio ab eo, à quo non curatur, cùm curari possit. Sic permitto errare eum, quem non instituo, permitto cadere, quem non admoneo periculi, cùm possim. Fatendum igitur est, peccati permissionem concipi non debere ideâ permissionis merè simplicis, siquidem hæc opinio locum non modò daret perversæ & pravæ illi cogitationi; Deum, eò momento, quò homo peccatum patret, oculos claudere, & somniò sopitum esse, sed & menti illam reverâ injiceret. Si sufficeret hoc, cùm dicitur, Deum non impedire hominem à peccati patratione, decrevisse id permittere merâ non impetitione; Deum circa peccatum negativè sese habere, & otiosum esse. Ut volebant olim Pelagiani veteres, & ut volunt hodiè eorum sequaces, Bellarminus & Pontificij, qui pessimè permissionem otiosam circa peccata Deo tribuunt, quâ homo sibi relinquitur,",
+     "text": "Ac si diceret: Nil me movet, ut putem, Deos esse sollicitos de eo, quod facies, sive non facies pro conservatione tui pudoris; quasi Dij humana curent? Ita latè potest capi <i>permissio & permittendi</i> vocabulum, ut idem sit quod <i>non curare</i>, quando cura alicujus circa rem aliquam, quam sic curare posset, intervenire potest. Ita hôc sensu qualitates vitiosæ, dum non curantur, possunt dici permitti. Ita permittitur morbus & vitiosa dispositio ab eo, à quo non curatur, cùm curari possit. Sic permitto errare eum, quem non instituo, permitto cadere, quem non admoneo periculi, cùm possim. Fatendum igitur est, peccati permissionem concipi non debere ideâ permissionis merè simplicis, siquidem hæc opinio locum non modò daret perversæ & pravæ illi cogitationi; Deum, eò momento, quò homo peccatum patret, oculos claudere, & somniò sopitum esse, sed & menti illam reverâ injiceret. Si sufficeret hoc, cùm dicitur, Deum non impedire hominem à peccati patratione, decrevisse id permittere merâ non impetitione; Deum circa peccatum negativè sese habere, & otiosum esse. Ut volebant olim Pelagiani veteres, & ut volunt hodiè eorum sequaces, Bellarminus & Pontificij, qui pessimè permissionem otiosam circa peccata Deo tribuunt, quâ homo sibi",
      "heading": 0,
      "para": true
     }
@@ -310,13 +380,23 @@
   },
   {
    "n": 12,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 12 was not transcribed: Sail: {\"code\": null, \"message\": \"task failed during processing\", \"type\": \"server_error\"}"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "relinquitur, & rotatili suo arbitrio & indifferentiæ permittitur, cum Deus interim an peccatum fiat, aut non, non curet; sed tantùm quasi in specula sedens eventum actionis permissæ spectet, eam nihilominus tamen in medio relinquens, non curet; quod cum summa ejus sapientia, omnificentia, & omnipotentia pugnat. Nam si Deus non curat actionem, quæ in peccato occurrit, id propterea fit, vel quia nescit, vel quia non potest, aut non vult: Sed quomodo hoc dici potest sine summa in Deum blasphemia, cum & sapientissimus sit, qui omnia & omnibus prospicit; & potentissimus, cui nihil est ἀδύνατον, & qui omnia vult, quæ faciunt ad manifestationem gloriæ suæ. Permissio ista igitur non est concipienda negative, quasi esset mera ἀργία seu cessatio voluntatis & Providentiæ in operibus malorum, quâ Deus quasi ex scientiæ mediæ specula spectaret tantùm futuritionem actionis permissæ, quæque ideò incerta, & ambigua relinqueretur, ut vult permissionis otiosæ & inertis ferculum recoquens, Bellarminus lib. II. de amiss. grat. Cap. 16. <i>Deus erga peccata non habet positive velle, aut nolle, sed negative non velle.</i> Sed concipienda est positive & affirmative, non simpliciter, ut Deus non velit impedire peccatum, quæ est otiosa negatio; sed ut velit non impedire, quæ efficax est affirmatio, ut permissio actum positivum voluntatis arcanæ importet, quâ Deus statuit consultò & volens non impedire peccatum, licèt nolle dicatur quoad voluntatem revelatam approbationis. Hoc sensu nostri non recusant uti permissionis vocabulo cum Scriptura; Quod si quando illud rejiciunt, ut Calvinus, Beza, & alij, eam intelligunt sensu Pelagianò de otiosa permissione, quæ Deum jure suo exuit, & idolum liberi Arbitrij in ejus locum erigit. Unde Beza in libello Quæst. & Responf. ait: <i>Si permissionis vocabulo intelligatur illud discrimen, quoniam videlicet in malis non agit Deus, sed eos Satana, & suis cupiditatibus permittit, id minimè repudio. Sin verò permissio opponitur voluntati, hoc ut falsum & absurdum rejicio; falsum esse ex eo constat, quod si Deus quispiam invitus permittit, Deus certè, id est, Omnipotens, non est; sin verò quasi non curans permittere quispiam dicatur, quantum absurdum ab Epicureismo? Superest ergo, ut volens permittat quod permittit. Voluntas igitur permissioni non opponitur.</i> Quamvis enim ipsa permissionis ratio formalis in non efficientia consistat, adeóque negativè se habeat, id tamen non potest fieri per meram volitionis negationem, sed",
+     "heading": 0
+    }
+   ],
+   "catchword": "necessa-",
+   "signature": "B"
   },
   {
    "n": 13,
