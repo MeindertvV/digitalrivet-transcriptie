@@ -1,0 +1,784 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726</h1>
+<p>23 scans met tekst, 23 met bruikbare OCR, waarvan 1 waar de OCR de pagina slecht volgt. 669 regels vergeleken, gemiddelde overeenkomst 89%.</p>
+<div class=bar><i style='width:73.24364723467862%;background:var(--goed)' title='goed: 490'></i><i style='width:23.61733931240658%;background:var(--redelijk)' title='redelijk: 158'></i><i style='width:1.7937219730941705%;background:var(--afwijkend)' title='afwijkend: 12'></i><i style='width:1.345291479820628%;background:var(--geen)' title='geen: 9'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 490</span><span style='color:var(--redelijk)'>redelijk: 158</span><span style='color:var(--afwijkend)'>afwijkend: 12</span><span style='color:var(--geen)'>geen: 9</span><span>OCR-regels zonder transcriptie: 3</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=2' target=_blank>scan 2</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>ΣΥΝΘΕΩ.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td>H O M O</td><td class=o>H O M O</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>DILUVII <mark>TESTIS</mark></td><td class=o>DILUVII</td><td class=s>70%</td></tr>
+<tr><td class=n>4</td><td>Et</td><td class=o></td><td class=s></td></tr>
+<tr class=geen><td class=n>5</td><td>ΘΕΟΣΚΟΠΟΣ</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=afwijkend><td class=n>6</td><td><mark>Publicæ συζητήσει</mark> expositus</td><td class=o>expositus</td><td class=s>51%</td></tr>
+<tr><td class=n>7</td><td>à</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>8</td><td><mark>JOH. JACOBO</mark> SCHEUCH-</td><td class=o><mark>JOH«JACOBO</mark> SCHEUCH-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>ZERO,</td><td class=o><mark>J</mark> ZERO,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>10</td><td>Med. <mark>D. Math.</mark> P. Acad. Imperialis Carolinæ</td><td class=o>Med <mark>.D.Math .</mark> P. Acad. Imperialis Carolinae</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>&amp; Societ. Regg. <mark>Anglicæ</mark> ac <mark>Prussicæ</mark> Membro.</td><td class=o>&amp; Societ <mark>.</mark> Regg. <mark>Anglic «</mark> ac <mark>Prufiic*</mark> Membro.</td><td class=s>91%</td></tr>
+<tr class=geen><td class=n>12</td><td>Respp.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Pro Examine</mark> Philosophico <mark>consequendo.</mark></td><td class=o>Philosophico <mark>conspuendo.</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>(In Classe Prima.)</mark> | (In Classe Secunda.)</td><td class=o>( In Classe Secunda</td><td class=s>70%</td></tr>
+<tr class=afwijkend><td class=n>15</td><td>HENRICO <mark>WOLPHIO, | CONRADO FUESLINO,</mark></td><td class=o><mark>CONRADO WOLPHIO,</mark> HENRICO <mark>FEERIO,</mark></td><td class=s>50%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>HENR.</mark> KILCHSPERGERO, <mark>| JOHANNE FEERIO,</mark></td><td class=o><mark>.</mark> KILCHSPERGERO, <mark>TOM ANNO,</mark></td><td class=s>72%</td></tr>
+<tr class=afwijkend><td class=n>17</td><td>JACOBO <mark>WASERO, | CASPARO TOMANNO,</mark></td><td class=o><mark>WASERO,</mark> JACOBO <mark>WAEBERO,</mark></td><td class=s>49%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>FELICE</mark> AMMIANO, | <mark>HENRICO WAEBERO,</mark></td><td class=o><mark>HENRICO</mark> AMMIANO &gt; <mark>FELICE SUTERO,</mark></td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>19</td><td>JOHANNE GROBIO, <mark>|</mark> JOHANNE <mark>SUTERO,</mark></td><td class=o>JOHANNE GROBIO, JOHANNE</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>CASPARO <mark>GROBIO,</mark></td><td class=o>CASPARO</td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>JACOBO <mark>Laub.</mark></td><td class=o>JACOBO</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>HULDRICO <mark>GROBIO, Togg.</mark></td><td class=o>HULDRICO</td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>In</mark> Auditorio <mark>Æstivo.</mark></td><td class=o>Auditorio</td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>24</td><td>Ad diem <mark>Junij H. L. Q. S.</mark></td><td class=o>Ad diem</td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>TIGURI.</mark></td><td class=o><mark>T1GURI.</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>Typis JOH. <mark>HENRICI BYRGKLINI,</mark></td><td class=o>Typis IOH <mark>. HENRI</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>27</td><td>Anno MDCCXXVI.</td><td class=o>Anno MDCCxXVI,</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>oooooooooooooooooooooooooooooooojoooooooooooooooooooooooooooocooo</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=goed><td class=n>1</td><td>HOMO</td><td class=o>HOMO</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>DILUVII TESTIS.</td><td class=o>DILUVII TESTIS.</td><td class=s>100%</td></tr>
+<tr><td class=n>3</td><td>I.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>4</td><td><mark>DElet</mark> res, rerumque memorias, <mark>Ætas,</mark> sed &amp; <mark>conservat.</mark></td><td class=o><mark>Elet</mark> res <mark>,</mark> rerumque memorias <mark>, ALtas,</mark> sed &amp; <mark>con¬</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>5</td><td>Fumi adinstar dissipantur <mark>Historiæ,</mark> &amp; <mark>Traditiones,</mark></td><td class=o>Fumi adinstar dissipantur <mark>Historia?,</mark> &amp;</td><td class=s>85%</td></tr>
+<tr class=afwijkend><td class=n>6</td><td><mark>nî</mark> conserventur <mark>Literarum monu-</mark></td><td class=o><mark>Traditiones , ni</mark> conserventur</td><td class=s>50%</td></tr>
+<tr class=goed><td class=n>7</td><td>mentis. Corrodit, ut Rubigo Ferrum, ita Tem-</td><td class=o><mark>**</mark> mentis. Corrodit <mark>,</mark> ut Rubigo Ferrum <mark>,</mark> ita Tem¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>pus dicta, acta, facta.</mark> Repagulo huic corruptioni sunt Li-</td><td class=o>Repagulo huic corruptioni sunt Li¬</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>9</td><td>terarum, Divinarum, Humanarum, Monumenta, Obelisci,</td><td class=o>terarum <mark>,</mark> Divinarum <mark>,</mark> Humanarum <mark>,</mark> Monumenta <mark>,</mark> Obelisci,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>Pyramides, Numi, Inscriptiones, <mark>Balsamationes,</mark> res <mark>ipsæ</mark></td><td class=o>Pyramides <mark>,</mark> Numi <mark>,</mark> Inscriptiones <mark>, Ballamationes ,</mark> res <mark>iplie</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>in Statu <mark>quo, vel</mark> quasi, <mark>residuæ.</mark> Delentur <mark>memoriâ Leges,</mark></td><td class=o>in Statu <mark>quo,vel</mark> quasi, <mark>residuX.</mark> Delentur</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>12</td><td>nisi authoritate <mark>supremâ</mark> DEI, Principum &amp; Magistratuum</td><td class=o>nisi authoritate <mark>suprema</mark> DEI <mark>,</mark> Principum &amp; Magistratuum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>renoventur.</mark> Excidunt beneficia, <mark>quæ vel</mark> solus benefacto-</td><td class=o>Excidunt beneficia <mark>, qua?vel</mark> solus benefacto¬</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>rum aspectus refricat.</mark> Evanescit sensim Probabilitas Histo-</td><td class=o><mark>renoventur .</mark> Evanescit sensim Probabilitas Histo¬</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>15</td><td>rica, tum <mark>quæ vivâ</mark> voce, tum <mark>quæ per</mark> Testimonia Scripta</td><td class=o>rica <mark>,</mark> tum <mark>qua? viva</mark> voce <mark>,</mark> tum <mark>qua?per</mark> Testimonia Scripta</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>transmittitur.</mark> Et quid, <mark>quæso,</mark> fieret de rebus in Veteri</td><td class=o>Et quid <mark>, qn&amp;sso,</mark> fieret de rebus in Veteri</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>17</td><td>Novoque Testamento actis, <mark>nî</mark> fundatissima esset Veritas in-</td><td class=o>Novoque Testamento actis, <mark>ni</mark> fundatissima esset Veritas in¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>dubio Scriptorum <mark>θεοπνεύσων</mark> Testimonio, cui <mark>nîl</mark> derogat</td><td class=o>dubio Scriptorum <mark>©eoxvsuVwv</mark> Testimonio <mark>,</mark> cui <mark>nil</mark> derogat</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>19</td><td>quantumvis longa Seculorum elapsorum <mark>Ætas? Quid de</mark></td><td class=o>quantumvis longa Seculorum elapsorum <mark>Ltas</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>20</td><td>Diluvio, <mark>nî, præter</mark> validissimum Sacrarum Literarum <mark>Testimonium,</mark></td><td class=o>Diluvio <mark>, m, pra?ter</mark> validissimum Sacrarum Literarum <mark>Te¬</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>certitudinem</mark> illius exhiberet, memoriamque</td><td class=o>illius exhiberet <mark>,</mark> memoriamque</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>refricaret nova indies <mark>λειψάνων inquisitio, atque detectio?</mark></td><td class=o>refricaret nova indies <mark>a si quis desi-</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>De Historiarum quarumcunque <mark>evanescentia si quis desi-</mark></td><td class=o>De Historiarum quarumcunque <mark>deret</mark></td><td class=s>70%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>deret</mark> Mathematicum Calculum, consulat is <mark>Joh.</mark> Craige</td><td class=o><mark>dcret</mark> Mathematicum Calculum <mark>,</mark> consulat is <mark>Jok</mark> Craige</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td>Theologia <mark>Christiana Principia</mark> Mathematica. Lond. 1699.</td><td class=o>Theologia <mark>chrtßiana Fnncipa</mark> Mathematica <mark>.</mark> Lond . <mark>1690 v</mark></td><td class=s>87%</td></tr>
+<tr><td class=n>3</td><td>II.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>Oculis iisdem gaudet &amp;</mark> Rusticus <mark>&amp;</mark> Philosophus,</td><td class=o><mark>8c</mark> Rusticus <mark>6c</mark> Philosophus <mark>,</mark></td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>uterque <mark>tamen</mark> rem eandem non eodem <mark>adspicit modo.</mark></td><td class=o>uterque <mark>ramen</mark> rem eandem non eodem</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>6</td><td>Attendit ille ad Sensum Corporis magis, hic ad Animi sui.</td><td class=o>Attendit ille ad Sensum Corporis magis, hic ad Animi fui.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>Errat ille, si non consideret nisi primam rerum faciem, hic,</td><td class=o>Errat ille <mark>,</mark> si non consideret nisi primam rerum faciem <mark>,</mark> hic,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>si Sensibus neglectis in Idearum suarum Labyrintho obam-</td><td class=o>si Sensibus neglectis in Idearum suarum Labyrintho obam¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>bulet.</mark> Uterque, si pro Nube aspiciat Junonem, vel pro</td><td class=o>Uterque <mark>,</mark> si pro Nube aspiciat Junonem <mark>,</mark> vel pro</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td>Junone Nubem. Ille ex ima plebis <mark>sæce</mark> simplici aliquan-</td><td class=o>Junone Nubem <mark>.</mark> Ille ex ima plebis <mark>fa?ce</mark> simplici aliquan¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>11</td><td>do &amp; immediato Ratiocinio Veritatem <mark>sæpe assequitur,</mark></td><td class=o>do &amp; immediato Ratiocinio Veritatem <mark>fepe adsequitur,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>quæ</mark> hunc in aviis ratiociniis oberrantem fugit. Sed &amp;</td><td class=o><mark>quse</mark> hunc in aviis ratiociniis oberrantem sugit <mark>.</mark> Sed &amp;</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>hic veritates in profundo veluti Democriti puteo latentes</td><td class=o>hic veritates in profundo veluti Democriti puteo latentes</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>eruit, quas ille vel non capit, vel pro ridiculis habet in</td><td class=o>eruit <mark>,</mark> quas ille vel non capit <mark>,</mark> vel pro ridiculis habet in¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>somniis, inprimis si præjudiciis <mark>occoecatus,</mark> totusque sit</td><td class=o>somniis <mark>,</mark> inprimis si praejudiciis <mark>occeecatus ,</mark> totusque sit</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>imbutus. Exemplis res clarior fiet, ad rem <mark>præsentem</mark> spe-</td><td class=o>imbutus <mark>.</mark> Exemplis res clarior fiet <mark>,</mark> ad rem <mark>präsentem</mark> spe¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td>ctantibus. Idiota quivis si <mark>Piscem</mark> videt Lapidi impres-</td><td class=o>ctantibus <mark>,</mark> Idiota quivis si <mark>Pistem</mark> videt Lapidi impres¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td>sum, proportionem in longitudine, latitudine, Pinnas,</td><td class=o>sum <mark>,</mark> proportionem in longitudine <mark>,</mark> latitudine <mark>,</mark> Pinnas.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Squamas, Spinas, Vertebras, <mark>Piscem</mark> videt, &amp; pro <mark>Pisce</mark></td><td class=o>Squamas <mark>,</mark> Spinas <mark>,</mark> Vertebras <mark>, Pistem</mark> videt <mark>,</mark> &amp; pro <mark>Piste</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>agnoscit: Hic Piscis si sit Montis &amp; Saxi incola, in loco</td><td class=o>agnoscit <mark>:</mark> Hic Piscis si sit Montis &amp; Saxi incola <mark>,</mark> in loco</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>à</mark> Fluviis, Mari, Lacubus, Aquis aliis remoto inventus,</td><td class=o><mark>a</mark> Fluviis <mark>,</mark> Mari <mark>,</mark> Lacubus <mark>,</mark> Aquis aliis remoto inventus,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>recurrit ad occasionem, <mark>quâ</mark> quidem hic <mark>Piscis ex</mark> Mari,</td><td class=o>recurrit ad occasionem <mark>, qua</mark> quidem hic <mark>Pistis cx</mark> Mari,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td>Fluviis, Lacubus illuc devenire potuerit, &amp; obviam men-</td><td class=o>Fluviis <mark>,</mark> Lacubus illuc devenire potuerit, &amp; obviam men¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>ti veniunt Inundationes, inprimis fatalis illa Diluvia-</td><td class=o>ti veniunt Inundationes <mark>,</mark> inprimis fatalis illa Diluvia-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>na. Judicat igitur, &amp; <mark>promptè, esse</mark> Piscem hunc <mark>λειψανον</mark></td><td class=o>na. Judicat igitur <mark>,</mark> &amp; <mark>prompte , este</mark> Piscem hunc <mark>asl^aw</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>26</td><td>Diluvii. Et ita judicat <mark>rectè,</mark> rem tangit acu, <mark>absque</mark> am-</td><td class=o>Diluvii Et ita judicat <mark>recte,</mark> rem tangit acu <mark>, abique</mark> am¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>27</td><td>bagibus ferit Veritatis scopum <mark>rectâ lineâ,</mark> non Parabo-</td><td class=o>bagibus ferit Veritatis scopum <mark>recta linea ,</mark> non Parabo-</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>licâ,</mark> non <mark>Hyperbolicâ. Eodem modo sentit de Plantis,</mark></td><td class=o><mark>lica ,</mark> non <mark>Hyperbolica ,</mark></td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>29</td><td>Lignis, Testaceis, Crustaceis, Infectis, <mark>fossilibus.</mark> Ast alia</td><td class=o>Lignis <mark>,</mark> Testaceis, Crustaceis <mark>,</mark> Insectis, <mark>foslilibus.</mark> Ast alia</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>longè,</mark> qui Philosophi titulum vel ambit, vel dudum pro-</td><td class=o><mark>longe ,</mark> qui Philosophi titulum vel ambit <mark>,</mark> vel dudum pro¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td>meruisse putat. Huic abjectum nimis, quod sese plebejo</td><td class=o>meruisse putat <mark>.</mark> Huic abjectum nimis <mark>,</mark> quod sese plebejo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>simplicitate sua commendat, ratiocinium: Altiora quærit,</td><td class=o>simplicitate sua commendat <mark>,</mark> ratiocinium <mark>:</mark> Altiora quaerit,</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>meteorizat; Obviam veniunt varii figurationis, etiam ge-</td><td class=o>meteorizat <mark>&gt;</mark> Obviam veniunt varii figurationis <mark>,</mark> etiam ge¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>nerationis</mark> modi, transcendit proprios captus sui &amp; vulgi</td><td class=o>modi <mark>,</mark> transcendit proprios captus fui &amp; vulgi</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>3</td><td>apices: <mark>Ariadneo</mark> cogitationum implexarum Filo Veritatem</td><td class=o>apices <mark>rAriadneo</mark> cogitationum implexarum Filo Veritatem</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>quærit, &amp; dum invenisse</mark> se eam putat, sibi aliisque <mark>illu-</mark></td><td class=o>se eam putat <mark>,</mark> sibi aliisque</td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>dit.</mark> Ne autem errasse sibi videatur, vel aliis, in Thea-</td><td class=o>Ne autem erraffe sibi videatur <mark>,</mark> vel aliis <mark>,</mark> in Thea¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>trum producit inania Cerebri altivagi <mark>Figmenta, Qualitates</mark></td><td class=o>trum producit inania Cerebri altivagi <mark>Figmenta,Qualitates</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>occultas, Facultates plasticas, <mark>Naturæ</mark> lusum, Ideas mun-</td><td class=o>occultas <mark>,</mark> Facultates plasticas <mark>, Natura ?</mark> lusum <mark>,</mark> Ideas mun¬</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>dum pervagantes, Archeum <mark>παντόμορφον, Salium Mechanicos</mark></td><td class=o>dum pervagantes <mark>,</mark> Archeum</td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>9</td><td>motus, &amp; quid non?</td><td class=o>motus <mark>,</mark> &amp; quid non <mark>?</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>III.</td><td class=o>III.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>In summis Alpium <mark>Rhæticarum,</mark> Vallesiarum, <mark>Lepont-</mark></td><td class=o>In summis Alpium <mark>Rha?ticarum ,</mark> Vallesiarum <mark>, Lepon-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>iarum,</mark> jugis, <mark>paucæ,</mark> vel nullæ, Diluvii adsunt <mark>Reliquiæ.</mark></td><td class=o><mark>darum ,</mark> jugis <mark>, pauca?,</mark> vel nullae, Diluvii adsunt <mark>Reliquia?.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>Demiserant sese, Stratis novæ <mark>terræ</mark> erectis, &amp; <mark>aquæ,</mark> &amp;</td><td class=o>Demiserant sese, Stratis novae <mark>terra?</mark> erectis <mark>,</mark> &amp; <mark>aqua?,</mark> &amp;</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td>cum iis Conchylia ad eam usque profunditatem Aquarum,</td><td class=o>cum iis Conchylia ad eam usque profunditatem Aquarum,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>quæ vitæ</mark> &amp; <mark>naturæ</mark> fuit congrua. <mark>Hinc forsan tanta copia</mark></td><td class=o><mark>qua?vita?</mark> &amp; <mark>natura?</mark> fuit congrua <mark>.</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>16</td><td>Testaceorum per totum <mark>Juræ</mark> tractum inde <mark>à</mark> Scafusiensi Ter-</td><td class=o>Testaceorum per totum <mark>Jura?</mark> tractum inde <mark>a</mark> Scafusienfi Ter-*</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td>ritorio &amp; <mark>Abnobæ</mark> Montibus, ad Principatum <mark>usque Neo-</mark></td><td class=o>ritorio &amp; <mark>Abnoba ?</mark> Montibus <mark>,</mark> ad Principatum</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>castrensem, &amp; fortè</mark> ultra. Qui montosus tractus haberi po-</td><td class=o><mark>Castrensem,&amp; forte</mark> ultra. Qui montosus tractus haberi po^</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>test, pro Alpium termino, ubi confederant. <mark>Potest au-</mark></td><td class=o>test <mark>,</mark> pro Alpium termino <mark>,</mark> ubi consederant <mark>,</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>20</td><td>tem pro initio <mark>Juræ</mark> haberi tractus ille supra Lithopolin <mark>ad</mark></td><td class=o>tem pro initio <mark>Jura?</mark> haberi tractus ille supra Lithopolin</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>21</td><td>Rhenum, ubi lapicidina est <mark>Oeningensis,</mark> varii generis re-</td><td class=o>Rhenum <mark>,</mark> ubi lapicidina est <mark>Öeningensis ,</mark> varii generis re¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>liquiis, Conchyliis, Piscibus, Crustaceis, Foliis, <mark>imò &amp; In-</mark></td><td class=o>liquiis <mark>,</mark> Conchyliis <mark>,</mark> Piscibus, Crustaceis <mark>,</mark> Foliis <mark>, imo</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>sectis referta, ut huc veluti <mark>λείψανα Inundationis illius fata-</mark></td><td class=o>fectis referta <mark>,</mark> ut huc veluti</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>24</td><td>lis omnimoda magno numero confluxisse dixeris. <mark>Nil hoc</mark></td><td class=o>lis omnimoda magno numero confluxisse dixeris <mark>.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>25</td><td>præjudicat ratiocinium reliquiis illis, <mark>quæ</mark> in prima <mark>fortè &amp;</mark></td><td class=o>praejudicat ratiocinium reliquiis illis <mark>, qua?</mark> in prima <mark>forte 8c</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>26</td><td>anteriori <mark>subsidentiâ hæsere</mark> in Montium Glaronensium, Sui-</td><td class=o>anteriori <mark>subsidentia hassere</mark> in Montium Glaronensium <mark>,</mark> Sui-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>27</td><td>tensium, <mark>Lucernensium</mark> jugis, ibi adhuc magno satis nume-</td><td class=o>tensium <mark>, Lucemensium</mark> jugis <mark>-</mark> ibi adhuc magno fatis nume¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>28</td><td>ro <mark>residuæ.</mark></td><td class=o>ro <mark>residua?.</mark></td><td class=s>95%</td></tr>
+<tr><td class=n>29</td><td>IV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>30</td><td><mark>Diluvianæ</mark> Inundationis, qua primus ille Orbis <mark>cum</mark></td><td class=o><mark>Diluviana ?</mark> Inundationis <mark>,</mark> qua primus ille Orbis <mark>eunt</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>31</td><td>suis incolis periit, tot <mark>hodiè</mark> habemus testes, quot moderni</td><td class=o>suis incolis periit <mark>,</mark> tot <mark>hodie</mark> habemus testes <mark>,</mark> quot moderni</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>32</td><td>Orbis Provincias, Urbes, Pagos, Montes, Valles, Lapi-</td><td class=o>Orbis Provincias <mark>,</mark> Urbes <mark>,</mark> Pagos <mark>,</mark> Montes <mark>,</mark> Valles <mark>,</mark> Lapi-</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>cidinas.</mark> Plantas <mark>numerosâ serie,</mark> easque <mark>ad Tournefortii</mark></td><td class=o>plantas <mark>numerosa, lerie ,</mark> easque</td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>2</td><td>methodum reductas, altera vice <mark>Literariæ Reipublicæ</mark> ex-</td><td class=o>methodum reductas <mark>,</mark> altera vice <mark>Literarue Reipublica</mark> ?ex¬</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>hibuit Herbarium meum <mark>Diluvianum. Pisces sibi ipsis,</mark></td><td class=o>hibuit Herbarium meum</td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>4</td><td>muti <mark>licèt,</mark> causam dixere in <mark>suis Querelis</mark> atque vindiciis.</td><td class=o>muti <mark>licet ,</mark> causam dixere in <mark>TuisQuerelis</mark> atque vindiciis.</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Alia exposuere alii.</mark> Et magis atque magis undique con-</td><td class=o>Et magis atque magis undique con¬</td><td class=s>76%</td></tr>
+<tr class=afwijkend><td class=n>6</td><td>quiruntur hujus generis <mark>λείψανα, sanè ὡς μυ[illegible] ἀνά[illegible] καὶ ἀμυ[illegible], quæ</mark></td><td class=o><mark>Q/u» sane</mark> quiruntur hujus generis</td><td class=s>41%</td></tr>
+<tr class=afwijkend><td class=n>7</td><td><mark>ansam dedere integro</mark> Antiquitatum <mark>Diluvia-</mark></td><td class=o>Antiquitatum</td><td class=s>49%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>narum Lexico, quod non nominale</mark> duntaxat, sed reale</td><td class=o><mark>ansam quX et/tert * )</mark> duntaxat <mark>,</mark> sed reale</td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>singula</mark> hactenus quidem reperta ad sua reducit Genera, Species</td><td class=o><mark>gula</mark> hactenus quidem reperta ad sua reducit Genera <mark>,</mark> Species:</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td>&amp; colligit undecunque <mark>Synonyma, ad</mark> prelum paratum. Pro-</td><td class=o>&amp; colligit undecunque <mark>Synonyma,ad</mark> prelum paratum 4Pro-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>voco ad Museum meum Diluvianum, <mark>&amp; Oryctophylacium</mark></td><td class=o>voco ad Museum meum Diluvianum</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>12</td><td>vivum, <mark>è</mark> quo multi hactenus rediere conversi, ut <mark>sanè</mark> sunt,</td><td class=o>vivum <mark>, e</mark> quo multi hactenus rediere conversi, ut <mark>sane</mark> sunt,</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>quæ solâ</mark> inspectione, &amp; attenta <mark>contemplatione, certius</mark></td><td class=o><mark>quX sola</mark> inspectione <mark>,</mark> &amp; attenta <mark>Eo tandem</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>14</td><td>convincunt, <mark>quàm</mark> verbosa Disputatione. <mark>Eò tandem</mark></td><td class=o>convincunt <mark>, quam</mark> verbosa Disputatione <mark>.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>certitudinis</mark> evehitur, quod hactenus fovi, Systema, ut</td><td class=o>evehitur <mark>,</mark> quod hactenus fovi <mark>,</mark> Systema <mark>,</mark> ut</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>non maneat</mark> incredulus, nisi qui præjudiciis inhærere mavult.</td><td class=o>incredulus <mark>,</mark> nisi qui praejudiciis inhaerere mavult,</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>quàm λείψανα</mark> nostra aspectu dignari. <mark>Hos sibi linquimus.</mark></td><td class=o>nostra aspectu dignari <mark>. quam</mark></td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>18</td><td>Ab assensu vel retinet, vel absterret, nonnullos <mark>ignoratio</mark></td><td class=o>Ab assensu vel retinet <mark>,</mark> vel absterret <mark>,</mark> nonnullos</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>modi, <mark>à</mark> qua per sinistram consequentiam <mark>procedunt ad</mark></td><td class=o>modi <mark>, ä</mark> qua per sinistram consequentiam</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>negationem existentiæ</mark> rei.</td><td class=o><mark>gationem existenthe</mark> rei.</td><td class=s>89%</td></tr>
+<tr><td class=n>21</td><td>V.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>HOMINUM in</mark> fatali illa Inundatione <mark>submerso-</mark></td><td class=o>fatali illa Inundatione</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>23</td><td>rum <mark>paucissimæ</mark> usque nunc <mark>inventæ reliquiæ. Dignior for-</mark></td><td class=o>rum <mark>paucissima</mark> usque nunc <mark>inventa reliquia .</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>tè,</mark> ut frequentior, innocentum Creaturarum, <mark>Plantarum,</mark></td><td class=o><mark>te ,</mark> ut frequentior <mark>,</mark> innocentum Creaturarum</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>25</td><td>Testaceorum, Crustaceorum, Piscium, <mark>imò</mark> vilissimorum</td><td class=o>Testaceorum <mark>,</mark> Crustaceorum <mark>,</mark> Piscium, <mark>imo</mark> vilissimorum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Insectorum</mark> memoria <mark>quàm</mark> Hominum, qui omnes, <mark>exceptâ</mark></td><td class=o><mark>sectorum</mark> memoria <mark>quam</mark> Hominum <mark>,</mark> qui omnes <mark>, excepta</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>Noachi Familiâ,</mark> neque hac <mark>integrâ,</mark> corruperant <mark>vias</mark></td><td class=o><mark>Familia ,</mark> neque hac <mark>integra ,</mark> corruperant</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>suas, non <mark>Physicâ</mark> duntaxat, sed infernali <mark>consumptione,</mark></td><td class=o>suas, non <mark>Physica</mark> duntaxat <mark>,</mark> sed infernali</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>29</td><td>&amp; <mark>æternâ</mark> oblivione, dignissimi. <mark>Natabant hi mortui</mark></td><td class=o>&amp; <mark>aternä</mark> oblivione <mark>,</mark> dignissimi.</td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>in</mark> undarum <mark>summitatibus, computruit caro, &amp; de Ossibus,</mark></td><td class=o><mark>summitatibus , computruit</mark> undarum</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>fortè</mark> submersis, non semper, nec <mark>facilè,</mark> judicare licet,</td><td class=o><mark>forte</mark> submersis, non semper <mark>,</mark> nec <mark>facile ,</mark> judicare licet</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>esse humana.</mark> Testacea deorsum traxit proprium, quo</td><td class=o>Testacea deorsum traxit proprium <mark>,</mark> quo</td><td class=s>86%</td></tr>
+<tr class=geen><td class=n>33</td><td>gau-</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>dent, pondus.</mark> Plantas, <mark>Insecta</mark> facilis ad corpora gravio-</td><td class=o>Plantas <mark>, Inlecta</mark> facilis ad corpora gravio¬</td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>ra adhæsio.</mark> Crustacea pleraque ob levitatem <mark>suam inna-</mark></td><td class=o>Crustacea pleraque ob levitatem</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>tārunt</mark> Aquarum superficiei, hinc rarus eorum, &amp; Conchy-</td><td class=o><mark>tarunt</mark> Aquarum superficiei <mark>,</mark> hinc rarus eorum <mark>,</mark> &amp; Conchy¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>liorum <mark>Aquâ specificè</mark> leviorum proventus. <mark>Piscibus acci-</mark></td><td class=o>liorum <mark>Aqua specifice</mark> leviorum proventus <mark>. in</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>5</td><td>dit idem, quod illis, qui <mark>evitatūri</mark> Charybdim <mark>incidunt in</mark></td><td class=o>dit idem <mark>,</mark> quod illis *qui <mark>evitaturi</mark> Charybdim</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Scyllam.</mark> Limo hi <mark>fuêre,</mark> mortis pericula evasuri, immer-</td><td class=o>Limo hi <mark>fuere,</mark> mortis pericula evasuri <mark>,</mark> immer¬</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>si, <mark>posteà</mark> pro ratione illius magis <mark>minùsve petrificati.</mark></td><td class=o>si <mark>, postea</mark> pro ratione illius magis <mark>minusve</mark></td><td class=s>82%</td></tr>
+<tr><td class=n>8</td><td>VI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Ex Homine</mark> non possedi hactenus nisi Vertebras duas</td><td class=o>non possedi hactenus nisi Vertebras duas</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>dorsales, atronitentis</mark> splendoris, petrefactas prorsus, fibra-</td><td class=o>splendoris <mark>,</mark> petrefactas prorsus <mark>,</mark> fibra¬</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>11</td><td>rum ossearum <mark>structurâ,</mark> Processuum situ, &amp; <mark>totâ formâ</mark> Ver-</td><td class=o>rum ossearum <mark>structura.</mark> Processuum situ, &amp; <mark>tota forma</mark> Ver¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>12</td><td>tebras dorsi <mark>exactè</mark> referentes, quas reperi olim in agro Al-</td><td class=o>tebras dorsi <mark>exacte</mark> referentes <mark>,</mark> quas reperi olim in agro AL</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>torffino ditionis</mark> Norimbergenfis, Saxo durissimo immersas,</td><td class=o>Norimbergensis <mark>,</mark> Saxo durissimo immersas*</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>sex aliis, quas dono amicis dedi, junctas. <mark>De quibus ipsis</mark></td><td class=o>fex aliis <mark>,</mark> quas dono amicis dedi <mark>,</mark> junctas.</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>15</td><td>tamen si quis contenderet, <mark>forsan</mark> esse <mark>Ichthyospondylos,</mark></td><td class=o>tamen si quis contenderet <mark>, forian</mark> esse <mark>Ichthyoipondylos,</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>cum eo serram contentionis <mark>reciprocari nollem. Minus</mark></td><td class=o>cum eo serram contentionis</td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>longè convicti esse</mark> possumus de Homine siliceo Worm. <mark>Mus.</mark></td><td class=o><mark>este</mark> possumus de Homine filiceo Worm. <mark>Muß</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>18</td><td>pag. 82. Pede Humano Saxeo, Pede Ocreato, Genu Lapideo,</td><td class=o>pag 82- Pede Humano Saxeo <mark>,</mark> Pede Ocreato, Genu Lapideo,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>quæ extant</mark> in Calceolarii <mark>Mus.</mark> pag. 412. &amp; 417. De Ossi-</td><td class=o>in Calceolarii <mark>Muß</mark> pag. <mark>4I2</mark> . &amp; <mark>4l7</mark> . De ossi¬</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>bus Cruris Humani duobus <mark>in vena Martis repertis Grevi</mark></td><td class=o>bus Cruris Humani duobus <mark>Hominis</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Mus. pag. 332. De</mark> Cheirite seu Chirite, Lapide <mark>Hominis</mark></td><td class=o>Cheirite seu chirite Lapide <mark>,</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>22</td><td>manum <mark>impressam</mark> gerente cinereo, qui extat in <mark>Besleri</mark> Mu-</td><td class=o>manum <mark>impreslam</mark> gerente cinereo <mark>,</mark> qui extat in <mark>Besten</mark> Mu¬</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>seo pag. 96. Tabula XXXIV. Alio <mark>ejusdem formæ propè</mark></td><td class=o>seo pag . <mark>96 .</mark> Tabula XXXIV <mark>.</mark> Alio</td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Arcem Blankenstein effosso apud Sachsum Gammarologiæ</mark></td><td class=o><mark>Sachsium Gammaro logia</mark></td><td class=s>56%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>pag. 159. Notum, adspici sæpe</mark> quid pro quo. Ut <mark>sanè</mark> Den-</td><td class=o><mark>Arcem sa?pe</mark> quid pro quo <mark>*</mark> Ut <mark>sane</mark> Den¬</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>26</td><td>tes illi Gigantum Lapidei, <mark>passim</mark> apud Scriptores Rerum Na-</td><td class=o>tes illi Gigantum Lapidei^ <mark>atimi</mark> apud Scriptores Rerum Na¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>27</td><td>turalium, &amp; in Museis obvii, Quadrupedum sunt potius,</td><td class=o>turalium <mark>,</mark> &amp; in Museis obvii <mark>,</mark> Quadrupedum sunt potius,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>imò ipsorum</mark> Elephantum, <mark>quàm</mark> Hominum.</td><td class=o><mark>imo iplorum</mark> Elephantum <mark>, quam</mark> Hominum*</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>29</td><td>VII.</td><td class=o>VII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>Sed non ita pridem Museo meo illatus Lapis, qui extra</td><td class=o>Sed non ita pridem Museo meo illatus Lapis, qui extra</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>omnem Controversiam</mark> referendus est ad Hominum Fami-</td><td class=o>reserendus est ad Hominum Fami¬</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>liam.</mark> Non adsunt Generalia, <mark>quædam &amp; obscura Linea-</mark></td><td class=o>Non adsunt- Generalia <mark>, quadam liam ,</mark></td><td class=s>76%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=9' target=_blank>scan 9</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>menta, ex quibus Imaginatio foecunda caput <mark>effingat,</mark> ut</td><td class=o>menta <mark>,</mark> ex quibus Imaginatio foecunda caput <mark>efhngat ,</mark> ut</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>sanè</mark> videmus Castella, Muros, dirutas ædes, cruces, <mark>mon-</mark></td><td class=o><mark>sane</mark> videmus Castella <mark>,</mark> Muros <mark>,</mark> dirutas aedes, cruces <mark>, moiv-</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>3</td><td>tes, nemora, lucos, muscos, literas, in marmoribus Flo-</td><td class=o>tes <mark>,</mark> nemora <mark>,</mark> lucos <mark>,</mark> muscos <mark>,</mark> literas <mark>,</mark> in marmoribus Flo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>rentinis, Achatibus, Jaspidibus Topiariis, Dendritis, Sili-</td><td class=o>rentinis <mark>,</mark> Achatibus <mark>,</mark> Jaspidibus Topiariis <mark>,</mark> Dendritis <mark>,</mark> Sili¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>cibus variis, speciatim literatis, sed partes, <mark>quæ</mark> partibus</td><td class=o>cibus variis <mark>,</mark> speciatim literatis <mark>,</mark> sed partes <mark>, quse</mark> partibus</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>Capitis tam sunt similes, <mark>quàm</mark> est ovum <mark>ovo, Cochlea</mark> Con-</td><td class=o>Capitis tam sunt similes, <mark>quam</mark> est ovum <mark>ovo,Cochlea</mark> Con¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>chave</mark> Diluviana <mark>Marinæ suæ analogæ: Imò</mark> quod plus est,</td><td class=o><mark>cha ve</mark> Diluviana <mark>Marinse fuse analogse : Imb</mark> quod plus est,</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>8</td><td>admirationem simul augens &amp; certitudinem, sunt partes</td><td class=o>admirationem simul augens &amp; certitudinem <mark>,</mark> sunt partes</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>ipsæ <mark>residuæ</mark> in Lapide conspicuæ non ejusdem cum Lapi-</td><td class=o>ipsae <mark>residuse</mark> in Lapide conspicuae non ejusdem cum Lapi¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>de ipso substantiæ, sed diversæ, &amp; quoad <mark>colorem, &amp; quo-</mark></td><td class=o>de ipso substantiae, sed diversae, &amp; quoad <mark>colorem,&amp; quö-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>ad soliditatem, <mark>imò verò</mark> Ossium Cranii &amp; Vertebrarum.</td><td class=o>ad soliditatem <mark>, imo vero</mark> Ossium Cranii &amp; Vertebrarum*</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>Addo, quod fidem <mark>penè superat, partium molliorum, Ce-</mark></td><td class=o>Addo <mark>,</mark> quod sidem <mark>pene superat,partium</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>13</td><td>rebri, Musculorum, reliquiæ induratæ. Accedit, <mark>quòd</mark> in</td><td class=o>rebri <mark>,</mark> Musculorum <mark>,</mark> reliquiae induratae. Accedit <mark>, quod</mark> in</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>eâdem Lapicidina, Oeningensi</mark> nempe, quæ Dioeceseos est</td><td class=o><mark>eadem Lapicidina,Oeningensi</mark> nempe <mark>,</mark> quae Dioeceseos est</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>Constantienfis, <mark>supersunt Plantæ, Folia,</mark> Conchæ, Cochleæ,</td><td class=o>Constantiensis <mark>, supersint Plan tae,Folia,</mark> Conchae <mark>,</mark> Cochleae,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>Insecta, Cancri, <mark>Pisces,</mark> &amp; hi quoque cum veris Spinarum,</td><td class=o>Insecta <mark>,</mark> Cancri <mark>, Pistes ,</mark> &amp; hi quoque cum veris Spinarum,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>Vertebrarum, Ossium &amp; Carnium reliquiis. Et ausim as-</td><td class=o>Vertebrarum <mark>,</mark> Ossium &amp; Carnium reliquiis <mark>.</mark> Et ausim as¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>serere, non fore quempiam, qui hujusmodi Lapidem, non</td><td class=o>serere <mark>,</mark> non fore quempiam <mark>,</mark> qui hujusmodi Lapidem <mark>,</mark> non</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>dicam <mark>attentè,</mark> sed vel obiter adspexerit, qui non pro vero</td><td class=o>dicam <mark>attente ,</mark> sed vel obiter adfpexerit <mark>,</mark> qui non pro vero</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td>Inundationis <mark>Diluvianæ λειψάνω</mark> sit agniturus.</td><td class=o>Inundationis <mark>DiluvianaeA.«4&#x27;*v«</mark> sit agniturus.</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>21</td><td>VIII.</td><td class=o>VIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>Sed satis faciet quoque rarissimum hoc Naturæ produ-</td><td class=o><mark>f</mark> Sed fatis faciet quoque rarissimum hoc Naturae produ¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>23</td><td>ctum Anatomico. En <mark>specialiores</mark> insuper <mark>Characteres, imò</mark></td><td class=o>ctum Anatomico <mark>.</mark> En <mark>ipecialiores</mark> insuper <mark>Characteres,imb</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>specificos,</mark> &amp; <mark>à</mark> quovis alio, etiam Animantium Capite di-</td><td class=o><mark>ipecificos ,</mark> &amp; <mark>a</mark> quovis alio <mark>,</mark> etiam Animantium Capite di-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>25</td><td>stinctivos. Cranii ambitus <mark>à</mark> processu <mark>Mastoidæ</mark> ad oppositum</td><td class=o>stinctivos .Cranii ambitus <mark>ä</mark> processu <mark>Mastoide</mark> ad oppositum</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td>11. <mark>poll. 10.</mark> lin. Quam eandem <mark>propè</mark> mensuram habet am-</td><td class=o><mark>I I.poll</mark> . <mark>IO.</mark> lin. Quam eandem <mark>prope</mark> mensuram habet am¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>27</td><td>bitus Cranii in Sceleto <mark>adulto, Sectione</mark> transeunte per Su-</td><td class=o>bitus Cranii in Sceleto <mark>adulto,Sectione</mark> transeunte per Su¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>turæ Lambdoideæ summum apicem, sive hujus &amp; Sagitta-</td><td class=o>turae Lambdoideae summum apicem <mark>,</mark> sive hujus &amp; Sagitta¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>lis commissuram. Transversalis linea inter Processus Ma-</td><td class=o>lis commissuram <mark>.</mark> Transversalis linea inter Processus Ma-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>stoides est 6 <mark>p. quæ</mark> in Sceleto <mark>adulto duntaxat</mark> est <mark>4. p. 6. l. Ut</mark></td><td class=o>stoides est 6 <mark>p.quae</mark> in sceleto <mark>adultoduntaxat</mark> est <mark>4.p.6.1.Dt</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>omninò</mark> judicare liceat, sustinuisse hoc Cranium in limum</td><td class=o><mark>omnino</mark> judicare liceat <mark>,</mark> sustinuisse hoc Cranium in limum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>32</td><td>demersum pressionem, &amp; majorem <mark>in</mark> basi sua dilatationem.</td><td class=o>demersum pressionem <mark>-</mark> &amp; majorem <mark>ia</mark> basi sua dilatationem*</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Cranii ipsius <mark>crassities</mark> in summo &amp; imo est 4. <mark>l. Ad</mark> latera</td><td class=o>Cranii ipsius <mark>crasiities</mark> in summo &amp; imo est 4. <mark>i.Ad</mark> latera</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>verò 6. l. Ubi</mark> tamen notandum, esse utrobique Cranium</td><td class=o>tamen notandum <mark>,</mark> esse utrobique Cranium</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>intropressum, imò pressione</mark> fractum, ut duplex conspici</td><td class=o><mark>, tmo preslione</mark> fractum <mark>,</mark> ut duplex conspici</td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>queat, &amp; unius duntaxat <mark>Cranii, inclusâ Diploe, crassities</mark></td><td class=o>queat <mark>,</mark> &amp; unius duntaxat</td><td class=s>58%</td></tr>
+<tr class=goed><td class=n>5</td><td>haud excedat 3. <mark>l.</mark> Linea recta <mark>à</mark> summo Cranio ad orificium</td><td class=o>haud excedat 3. <mark>1.</mark> Linea recta <mark>a</mark> summo Cranio ad orificium</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>usque Spinalis Medullæ</mark> magnum <mark>4. p. 3. l</mark> Eadem <mark>præcisè, quam</mark></td><td class=o><mark>usqueSpinalis Meduli «</mark> magnum <mark>4.p.Z.l</mark> Eadem <mark>pra?cise,quam</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>habeo in Sceleto adulti.</mark> Intra hoc Cranii Sepimentum</td><td class=o>Intra hoc Cranii Sepimentum</td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>adest Prominentia interior</mark> Ossis Occipitis, quæ Cerebelli</td><td class=o>Ossis Occipitis <mark>,</mark> quae Cerebelli</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>9</td><td>Lobos <mark>separat, inde à</mark> Margine Foraminis magni occipitalis</td><td class=o>Lobos <mark>separat,inde a</mark> Margine Foraminis magni occipitalis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>sursum <mark>9.</mark> lin. <mark>ferè</mark> in longum &amp; latum ossea. <mark>Ex Cavo</mark></td><td class=o>sursum 9.lin. <mark>fere</mark> in longum &amp; latum ossea.</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Osseo,</mark> quod dextrum Cerebelli <mark>Lobum excipit, adest sat</mark></td><td class=o><mark>Osleo ,</mark> quod dextrum Cerebelli</td><td class=s>69%</td></tr>
+<tr class=afwijkend><td class=n>12</td><td><mark>magna portio, cum principio triangulari</mark> cavi illius sulci,</td><td class=o>cavi illius fulci,</td><td class=s>47%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>per quem Sinus lateralis Cerebri <mark>dexter decurrit; Adsunt</mark></td><td class=o>per quem Sinus lateralis Cerebri <mark>vi¬</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>14</td><td>præterea <mark>reliquiæ</mark> ipsius <mark>Medullæ Oblongatæ,</mark> in qua <mark>vi-</mark></td><td class=o>praeterea <mark>reliquia?</mark> ipsius <mark>Medulla ? Oblongata ? ,</mark> in qua</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>deor mihi videre Corpora ipsa Pyramidalia</mark> &amp; Olivaria.</td><td class=o>&amp; Olivaria. <mark>ipla Pyramidalia Corpora</mark></td><td class=s>56%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Porrò primæ Vertebræ</mark> sinus lunati, qui excipiunt processus</td><td class=o><mark>Porro prima?Vertebra ?</mark> sinus lunati <mark>,</mark> qui excipiunt processus</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>17</td><td>occipitales, distantia est 1. <mark>poll.</mark> 7. lin. in Sceleto 1. <mark>p. 11. l.</mark></td><td class=o>occipitales <mark>,</mark> distantia est <mark>I. poll</mark> . 7. lin. in Sceleto <mark>I.p.</mark> 11.1.</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Tandem</mark> 7. <mark>Vertebræ</mark> colli, <mark>pleræque Lapideâ cute tectæ,</mark></td><td class=o><mark>Landern</mark> 7. <mark>Vertebra</mark> ?colli <mark>, plera?que Lapidea</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>19</td><td>quarum prima videtur anteriori sui parte ablata, vel intro-</td><td class=o>quarum prima videtur anteriori fui parte ablata <mark>,</mark> vel intro-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>pressa.</td><td class=o>pressa.</td><td class=s>100%</td></tr>
+<tr><td class=n>21</td><td>IX.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>22</td><td>Singulare, <mark>non</mark> Stoici Fati, sed <mark>Divinæ Providentiæ</mark></td><td class=o>Singulare, <mark>nön</mark> Stoici Fati <mark>,</mark> sed <mark>Divina ? Providenti«</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>Argumentum</mark> veneror, <mark>quòd</mark> ex Genere Humano, novus</td><td class=o>veneror <mark>, quod</mark> ex Genere Humano <mark>,</mark> novus</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Museum meum intraverit</mark> Hospes, quem juncta Disserta-</td><td class=o><mark>Argumentum</mark> Hospes <mark>,</mark> quem juncta Disserta¬</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>25</td><td>tioni sistit Figura, carior <mark>tantò,</mark> quia ex rarissimis, cha-</td><td class=o>tioni sistit Figura <mark>,</mark> carior <mark>tanto ,</mark> quia ex rarissimis <mark>,</mark> cha-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td>rior, <mark>quòd</mark> nec vestitu opus habeat, nec alimento, omnia</td><td class=o>rior <mark>, quod</mark> nec vestitu opus habeat <mark>,</mark> nec alimento <mark>,</mark> omnia</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>secum portans: Priorem, quem <mark>modò descripsi, vincens</mark></td><td class=o>fecum portans <mark>:</mark> Priorem <mark>,</mark> quem <mark>modo En De¬</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>28</td><td>&amp; magnitudine, &amp; curiositate, forsan &amp; <mark>ætate. En De-</mark></td><td class=o>&amp; magnitudine <mark>,</mark> &amp; curiositate <mark>,</mark> forsan &amp; <mark>«täte .</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>29</td><td>scriptionem, accuratam, <mark>quàm</mark> fieri potuit, collatam <mark>cum</mark></td><td class=o>scriptionem <mark>,</mark> accuratam <mark>, quam</mark> fieri potuit <mark>,</mark> collatam</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>30</td><td>Sceleto Hominis adulti, ejusque dimensionibus. Est autem,</td><td class=o>Sceleto Hominis adulti <mark>,</mark> ejusque dimensionibus <mark>.</mark> Est autem,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>ut in <mark>præcedenti</mark> Lapide pars Capitis posterior, heic ante-</td><td class=o>ut in <mark>procedenti</mark> Lapide pars Capitis posterior <mark>-</mark> heic ante¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>32</td><td>rior seu Facies, fissili impressa Lapidi.</td><td class=o>rior seu Facies <mark>-</mark> fissili impressa Lapidi.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>1. ABC. Circumferentia <mark>Ossis</mark> Frontalis <mark>ab imo</mark> An-</td><td class=o>1, ABC <mark>,</mark> Circumferentia <mark>O/Tis</mark> Frontalis <mark>abimo</mark> An¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td>gulo Ossis jugalis <mark>dextri</mark> A. ascendendo ad oppositum <mark>C.</mark></td><td class=o>gulo Ossis jugalis <mark>dextki</mark> A. ascendendo ad oppositum</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>lateris sinistri. 10. <mark>poll.</mark> 7. lin. <mark>Hæc</mark> si sequatur <mark>ductum</mark></td><td class=o>lateris sinistri. <mark>Io</mark> , <mark>poli . 7</mark> . lin <mark>. Ha?c</mark> si sequatur</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Suturæ</mark> Coronalis in adulto Sceleto est <mark>12. poll. 9. lin.</mark> Unde</td><td class=o><mark>tura&#x27;</mark> Coronalis ,in adulto Sceleto est <mark>I2,poll</mark> Unde</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>5</td><td>judico, transire Sectionem <mark>Scleti</mark> hujus <mark>Diluviani</mark> per me-</td><td class=o>judico <mark>,</mark> transire Sectionem <mark>Sceleti</mark> hujus per me¬</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>6</td><td>dium Frontem.</td><td class=o>dium frontem.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>2. DB. A summa orbita Oculorum</td><td class=o>2. DB <mark>,</mark> A summa orbita Oculorum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>D. obliquè ad me-dium</mark> Frontem B. 21. <mark>l.</mark></td><td class=o><mark>dium</mark> Frontem B. 21. <mark>1,</mark></td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>9</td><td>3. <mark>DEGH.</mark> Diametri Orbitarum <mark>in latum</mark> &amp; altum,</td><td class=o><mark>Z. DEGH</mark> . Diametri Orbitarum &amp; altum*</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>10</td><td>utrobique <mark>18. lin.</mark></td><td class=o>utrobique</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>11</td><td>GH. Ab exteriore angulo Oculi dextri <mark>ad</mark></td><td class=o>GH <mark>.</mark> Ab exteriore angulo Oculi dextri</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>eundem ex-ternum</mark> sinistri 4. <mark>poll.</mark> 3. lin. <mark>quæ</mark> Distantia <mark>in Sceleto</mark> meo</td><td class=o><mark>ternum</mark> sinistri 4 . <mark>poli A.</mark> lin <mark>. qua</mark> Distantia meo</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>13</td><td>recenti est <mark>3.</mark> p. 6. <mark>l.</mark></td><td class=o>recenti est <mark>Z.</mark> p. 6. <mark>i</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>14</td><td>4. <mark>KL.</mark> Os Frontis <mark>crassum 1½,</mark> 2. <mark>&amp; 2½.</mark> lin. Ubi con-</td><td class=o>4 <mark>. K L.</mark> Os Frontis <mark>crasium &amp;</mark> 2| <mark>,</mark> lin. Ubi con-</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>spicua</mark> utraque Tabula &amp; Diploe Striata, <mark>Striis</mark></td><td class=o><mark>Ipicua</mark> utraque Tabula &amp; Diploe Striata</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>perpendicu-lari</mark> ductu descendentibus ab una Tabula <mark>ad alteram.</mark></td><td class=o>ductu descendentibus ab una Tabula</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>17</td><td>5. E. Vestigium Foraminis Infraorbitalis 2. lin. in</td><td class=o>5. E. Vestigium Foraminis Infraorbitalis 2. lin. in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>Diametro, pro transitu Nervorum Quinti paris. Est id in</td><td class=o>Diametro <mark>,</mark> pro transitu Nervorum Quinti paris. Est id in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>uno</mark> Lapidum Fissilium concavum, sed <mark>vix</mark></td><td class=o>Lapidum Fissilium concavum <mark>,</mark> sed</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>conspicuum, in</mark> altero convexum, in conum veluti assurgens, <mark>&amp; in</mark></td><td class=o>altero convexum <mark>,</mark> in conum veluti assurgens</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>utra-que</mark> Orbita evidens.</td><td class=o>Orbita evidens.</td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>6. N. Supra Orbitas <mark>reliquiæ adsunt vel ipsius</mark></td><td class=o>6. N <mark>.</mark> Supra Orbitas <mark>reliquia?adsunt</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Cerebri,</mark> vel id tegentis Duræ Matris.</td><td class=o>vel id tegentis Durae Matris.</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>24</td><td>7. O. <mark>W.</mark> G. Orbitarum Ocularium tam superiorum</td><td class=o>7. O. G. Orbitarum Ocularium tam superiorum</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>quàm</mark> inferiorum fragmina lacera.</td><td class=o><mark>quam</mark> inferiorum fragmina lacera.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>26</td><td>8. P. <mark>Ossa</mark> Cribrosa &amp; Spongiosa veluti in Sectione</td><td class=o>8. P. <mark>Osta</mark> Cribrosa &amp; Spongiosa veluti in Sectione</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Orthographica</mark> (quæ &amp; totius est Capitis anterioris.)</td><td class=o><mark>Orthographie a (</mark> quae &amp; totius est Capitis anterioris <mark>;)</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>9. Cum Vomeris Osse Nasum <mark>Discriminante</mark> P Q. ad</td><td class=o>9. Cum Vomeris Osse Nasum <mark>Disterminante</mark> P Q <mark>.</mark> ad</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>14.</mark> lin.</td><td class=o>lin.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>10. ARS. CRS. Jugalis Ossis prominentia lata 9. <mark>l.</mark></td><td class=o>10. ARS <mark>.</mark> CRS. Jugalis Ossis prominentia lata 9</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>in</mark> Triangulum surgens, uti in Archetypo, in uno Lapi-</td><td class=o>Triangulum surgens <mark>,</mark> uti in Archetypo <mark>,</mark> in uno Lapi¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>dum</mark> Concava, in <mark>altero,</mark> ei contiguo, convexa.</td><td class=o>Concava <mark>,</mark> in <mark>assero ,</mark> ei contiguo <mark>,</mark> convexa <mark>*</mark></td><td class=s>90%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>11. U. <mark>Ossis</mark> quarti Maxillaris <mark>lata portio, quæ Ge-</mark></td><td class=o><mark>U</mark> . U <mark>. Ostis</mark> quarti Maxillaris</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>nas</mark> constituit, inprimis Tempora <mark>versus.</mark></td><td class=o>constituit <mark>,</mark> inprimis Tempora <mark>versu«.</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>12. W. Supra Orbitam</mark> dextram Oculi Fragmentum</td><td class=o>dextram -Oculi Fragmentum</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Carnis</mark> striatum, quod referri potest ad Musculum Fron-</td><td class=o>striatum <mark>,</mark> quod referri potest ad Musculum Fron¬</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>talem, vel</mark> ipsam Duram Matrem.</td><td class=o>ipsam Duram Matrem.</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>6</td><td>13. X. Nasi <mark>reliquiæ.</mark></td><td class=o><mark>IZ</mark> . X. Nasi <mark>reliquia ?.</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>7</td><td>14. Y. Masseteris Musculi portio ampla lata <mark>23. lin.</mark></td><td class=o>14. Y. Masseteris Musculi portio ampla lata <mark>2Z. iin.</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>alta <mark>10. lin.</mark></td><td class=o>alta</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>9</td><td>15. <mark>XA.</mark> Distantia <mark>à</mark> linea, <mark>quæ</mark> per imas orbitas tran-</td><td class=o>15. <mark>X A.</mark> Distantia <mark>ä</mark> linea <mark>, qua?</mark> per imas orbitas tran-</td><td class=s>96%</td></tr>
+<tr class=afwijkend><td class=n>10</td><td><mark>sit</mark> ad radices <mark>Dentium inferioris Maxillæ 26. lin. Tota</mark></td><td class=o><mark>inferioris Dentium</mark> ad radices <mark>iit</mark></td><td class=s>44%</td></tr>
+<tr class=goed><td class=n>11</td><td>Carne <mark>residuâ</mark> tecta, ut <mark>nulli</mark> Dentes in conspectum veniant.</td><td class=o>Carne <mark>residua</mark> tecta <mark>,</mark> ut <mark>milii</mark> Dentes in conspectum veniant.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>16. BC. Crucem</mark> figit vel incauto, vel <mark>Anatomes im-</mark></td><td class=o>figit vel incauto <mark>,</mark> vel <mark>Anatomesim¬</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>perito. Sed est Orthographica <mark>Sectio, quæ transit per Apo-</mark></td><td class=o>perito <mark>.</mark> Sed est Orthographica <mark>usque</mark></td><td class=s>74%</td></tr>
+<tr class=afwijkend><td class=n>14</td><td><mark>physin Condyloden Maxillæ</mark> inferioris <mark>ad Angulum usque</mark></td><td class=o><mark>Maxilla ?</mark> inferioris</td><td class=s>52%</td></tr>
+<tr class=goed><td class=n>15</td><td>hujusdem <mark>Maxillæ</mark> 25. <mark>lin.</mark> In medio angustior, <mark>Musculi</mark> in-</td><td class=o>hujusdem <mark>Maxilla</mark> ? <mark>2 5. Iin.</mark> In medio angustior <mark>, Museuli</mark> in¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>star</mark> Digastrici, sed verum Os, sed vi, <mark>quæ</mark> corpus presserat,</td><td class=o>Digastrici <mark>,</mark> sed verum Os <mark>-</mark> sed vi <mark>, qua?</mark> corpus presserat,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>extra <mark>versum.</mark></td><td class=o>extra <mark>versiim.</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>18</td><td>17. D. Inferioris <mark>Maxillæ portiones</mark> utrinque ad Men-</td><td class=o>17. D. Inferioris <mark>Maxilla? pörtiones</mark> utrinque ad Men¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td>tum, in eodem cum Vertebra prima Horizonte <mark>residuæ.</mark></td><td class=o>tum <mark>,</mark> in eodem cum Vertebra prima Horizonte</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>18. I. Vertebræ primæ</mark> anterioris media pars <mark>crassa 4½. lin.</mark></td><td class=o><mark>Vertebra prima?</mark> anterioris media pars <mark>craP i.</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>19. 2.</mark> Vertebra <mark>secunda.</mark></td><td class=o>Vertebra</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>20. 3. - -</mark> tertia.</td><td class=o>tertia.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>21. 4. - -</mark> quarta.</td><td class=o>quarta.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>22. 5. - -</mark> quinta.</td><td class=o>quinta.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>23. 6. - - sexta.</mark></td><td class=o><mark>lexta.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>24. 7. - -</mark> septima.</td><td class=o>septima.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>25. 8. - -</mark> octava.</td><td class=o>octava.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>26. 9. - -</mark> nona.</td><td class=o>nona.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>27. 10. - -</mark> decima.</td><td class=o>decima.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>28. 11. - -</mark> undecima.</td><td class=o>undecima.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>29. 12. - -</mark> duodecima.</td><td class=o>duodecima,</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>30. 13. - -</mark> decima tertia.</td><td class=o>decima tertia.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>31. 14. - -</mark> decima quarta.</td><td class=o>decima quarta.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>32. 15. - -</mark> decima quinta.</td><td class=o>decima quinta.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>33. 16. - -</mark> decima <mark>sexta.</mark></td><td class=o>decima <mark>iexta.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Pleræque</mark> cum suis Processibus transversis, nunc</td><td class=o><mark>Pleraque</mark> cum suis Processibus transversis, nunc</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>6</td><td>tectis, nunc detectis, concavis &amp; convexis, in Natura re-</td><td class=o>tectis, nunc detectis, concavis &amp; convexis <mark>,</mark> in Natura re¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>siduis: <mark>Quæ</mark> tota series inde <mark>à</mark> prima Vertebra est <mark>13. poll. 9. lin.</mark></td><td class=o>siduis: <mark>Qua;</mark> tota series inde <mark>a</mark> prima Vertebra est <mark>IZ. poli</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>8</td><td>Huic longitudini si addas Lineam <mark>à</mark> prima Vertebra</td><td class=o>Huic longitudini si addas Lineam <mark>a</mark> prima Vertebra</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td>ad summum Frontem, Faciei nempe altitudinem, 5. <mark>p. 2. l.</mark></td><td class=o>ad summum Frontem <mark>,</mark> Faciei nempe altitudinem , <mark>Z.p. 2.i</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td>habebit totum hoc <mark>Skeleton</mark> 18. p. 11. <mark>l.</mark></td><td class=o>habebit totum hoc <mark>Sceleton</mark> 18. p. 11. <mark>1.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>11</td><td>34. E F. Processus Coracoides <mark>Scapulæ</mark> detectus, in</td><td class=o>34. E F. Processus Coracoides <mark>Scapula;</mark> detectus <mark>,</mark> in</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>12</td><td>Natura residuus 1. <mark>p. 9. l.</mark></td><td class=o>Natura residuus <mark>I. p. Y.</mark> 1.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>13</td><td>Distantia <mark>à Spinæ</mark> Vertebralis <mark>sextæ</mark> Centro ad extre-</td><td class=o>Distantia <mark>a Spina;</mark> Vertebralis <mark>sexta;</mark> Centro ad extre¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>mum Processum F. 4. p. 6. <mark>l.</mark></td><td class=o>mum Processum F. 4. p. 6. <mark>1.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>35. G H. <mark>Costæ primæ</mark> media portio convexa, cute</td><td class=o>35. G H. <mark>Costa; prima;</mark> media portio convexa, cute</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Lapideâ</mark> tecta.</td><td class=o><mark>Lapidea</mark> tecta.</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>36.</mark> J. Hepatis haud obscura <mark>λείψανα.</mark></td><td class=o><mark>Z6.</mark> J. Hepatis haud obscura</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>18</td><td>Ex proportione hujus <mark>Skeleti, qualis sese</mark> habet ad in-</td><td class=o>Ex proportione hujus <mark>Sceleti,qualis fele</mark> habet ad in¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td>tegrum <mark>Hominem, colligo,</mark> Hominis hujus fuisse Staturam</td><td class=o>tegrum <mark>Hominem,colligo ,</mark> Hominis hujus fuisse Staturam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>eandem, <mark>quæ</mark> circiter mea est, <mark>58½.</mark> Digitorum Parisiensium,</td><td class=o>eandem <mark>, qua;</mark> circiter mea est, 58;.Digitorum Parisiensium,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>qui <mark>respondent</mark> Pedibus decimalibus Tigurinis 5. 9 2/17. <mark>l.</mark></td><td class=o>qui <mark>reipondent</mark> Pedibus decimalibus Tigurinis 5* 9^. 1.</td><td class=s>96%</td></tr>
+<tr><td class=n>22</td><td>X.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>23</td><td>Qui Corporis Humani compagem <mark>attentè,</mark> ut quidem</td><td class=o>Qui Corporis Humani compagem <mark>attente ,</mark> ut quidem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>Philosophum decet, considerat, Structuram videt, Mecha-</td><td class=o>Philosophum decet <mark>,</mark> considerat, Structuram videt <mark>,</mark> Mecha¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>nicis quidem Legibus Subjectam, sed non productam, opus</td><td class=o>nicis quidem Legibus Subjectam, sed non productam, opus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>formatum, creatum <mark>à</mark> Deo, infiniti artificii. <mark>Naturæ si</mark></td><td class=o>formatum <mark>,</mark> creatum <mark>a</mark> Deo <mark>,</mark> infiniti artificii.</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>quid, Evolutionis gloria relicta. <mark>Hinc si quod offendimus</mark></td><td class=o>quid, Evolutionis gloria relicta.</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>λείψανον,</mark> in Pyramidibus illis <mark>Ægyptiis,</mark> Sepulchralibus Mo-</td><td class=o>in Pyramidibus illis <mark>Ägyptiis ,</mark> Sepulchralibus Mo¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>29</td><td>numentis, Terra, Arena, quod in omni sua Dimensione</td><td class=o>numentis <mark>,</mark> Terra <mark>,</mark> Arena <mark>,</mark> quod in omni sua Dimensione</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>atque Proportione, convenit cum Structura Hominis vel</td><td class=o>atque Proportione <mark>,</mark> convenit cum Structura Hominis vel</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>viventis, vel mortui in <mark>Skeleton</mark> redacta, Hominis fuisse,</td><td class=o>viventis <mark>,</mark> vel mortui in <mark>Sceleton</mark> redacta <mark>,</mark> Hominis -fuisse,</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>qui olim ad suam usque ultimam ætatem vixerit, <mark>rectè</mark> ju-</td><td class=o>qui olim ad suam usque ultimam aetatem vixerit <mark>, recte</mark> ju¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td>dicamus, <mark>tantò</mark> autem certius, si ipsa adsint rudera, si Ossa,</td><td class=o>dicamus <mark>, tanto</mark> autem certius <mark>,</mark> si ipsa adsint rudera <mark>,</mark> si Ossa,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>si</mark> Cartilagines, si Musculi, Tendines, &amp; hujusmodi <mark>alia.</mark></td><td class=o><mark>ii</mark> Cartilagines <mark>,</mark> si Musculi <mark>,</mark> Tendines <mark>,</mark> &amp; hujusmodi</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>4</td><td>Cur non, si easdem numero, magnitudine, <mark>proportione,</mark></td><td class=o>Cur non <mark>,</mark> si easdem numero <mark>,</mark> magnitudine</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>5</td><td>substantia, figura, situ offendimus reliquias, durissimis licet</td><td class=o>substantia <mark>,</mark> figura <mark>,</mark> situ offendimus reliquias <mark>,</mark> durissimis licet</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Saxis immersas.</mark> Ut <mark>rectè</mark> de Culicibus, Formicis, Araneis</td><td class=o>Ut <mark>recte</mark> de Culicibus <mark>,</mark> Formicis <mark>,</mark> Araneis</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>Succino Pellucido</mark> inclusis judicamus, fuisse olim &amp; hæc</td><td class=o>inclusis judicamus <mark>,</mark> fuisse olim &amp; haec</td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>nobili adeò</mark> &amp; gemmeo sepulchro recondita <mark>Insecta olim</mark></td><td class=o><mark>adeo</mark> &amp; gemmeo sepulchro recondita <mark>nobili</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>viventia, succo resinoso fluido involuta. <mark>Liquidum primo</mark></td><td class=o>viventia <mark>,</mark> succo resinoso fluido involuta <mark>.</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>destillare,</mark> argumento sunt <mark>quædam</mark> intus <mark>translucenta, ut</mark></td><td class=o><mark>defhllare &gt;</mark> argumento sunt <mark>quadam</mark> intus</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>11</td><td>Formica, aut Culices, <mark>Lacertæque,</mark> quas <mark>adhæsisse musteo</mark> non</td><td class=o>Formica <mark>,</mark> aut Culices, <mark>Lacertaque ,</mark> quas <mark>adhafise mußeo</mark> non</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>est</mark> dubium, &amp; inclusas indurescenti. Plin. L. XXXVII. c. 3.</td><td class=o><mark>efl</mark> dubium »&amp; inclusas indurescenti. Plin <mark>.</mark> L. XXXVII <mark>.</mark> c. 3.</td><td class=s>98%</td></tr>
+<tr><td class=n>13</td><td>XI.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>14</td><td>Manu veluti <mark>ducit allegatum modò Ratiocinium ad</mark></td><td class=o><mark>ducit allegatum</mark> Manu veluti</td><td class=s>55%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>aliam, quam Homo</mark> noster, ejusdem nobiscum Prosapiæ,</td><td class=o>noster <mark>,</mark> ejusdem nobiscum Prosapiae*</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>nobis detegit, veritatem.</mark> Clarum est, non impressisse La-</td><td class=o>Clarum est, non impressisse La¬</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>17</td><td>pidem figuram suam Homini, sed Hominem, sive, ut press-</td><td class=o>pidem figuram suam Homini <mark>,</mark> sed Hominem <mark>,</mark> sive <mark>,</mark> ut press</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>ius</mark> dicam, Sceleton Hominis, Hominis Cadaver putredine</td><td class=o><mark>sius</mark> dicam <mark>,</mark> Sceleton Hominis <mark>,</mark> Hominis Cadaver putredine</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>diffluum, Lapidi.</mark> En quod solidissimo de Solido intra <mark>so-</mark></td><td class=o>En quod solidissimo de Solido intra <mark>fa-</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>lidum Dissertationis</mark> prodromo Axiomatis loco præsternit <mark>Nic.</mark></td><td class=o><mark>diffluum , Lapidi .</mark> prodromo Axiomatis loco praesternit <mark>Nie.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>21</td><td>Steno p. m. 15. Si Corpus solidum alio Corpore solido undique</td><td class=o>Steno p. m. 15* Si Corpus solidum alio Corpore solido undique</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>ambitur, Sceleton hîc Hominis</mark> Lapide, illud ex <mark>iis primò</mark></td><td class=o>Lapide <mark>,</mark> illud ex <mark>tis primo</mark></td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>23</td><td>induruit, quod in mutuo <mark>contactu sua superficie</mark> alterius super-</td><td class=o>induruit <mark>,</mark> quod in mutuo <mark>contaclu Jua superf cie</mark> alterius super-</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>ficiei</mark> proprietates exprimit; <mark>induruit heic primò Sceleton,</mark></td><td class=o><mark>sciei</mark> proprietates exprimit</td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>sive, durum</mark> ante fuit, <mark>quàm</mark> Lapis fissilis continens; exem-</td><td class=o>ante fuit <mark>, quam</mark> Lapis fissilis continens <mark>,</mark> exem¬</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>26</td><td>pli loco sit figura qualiscunque, quam imprimas Luto, Si-</td><td class=o>pli loco sit figura qualiscunque <mark>,</mark> quam imprimas Luto <mark>,</mark> Si¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>gillum Ceræ Hispanicæ.</td><td class=o>gillum Cerae Hispanicae.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>XII.</td><td class=o>XII.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>Animadvertendum porrò, imò verò</mark> Consectarii loco</td><td class=o><mark>porro , imo vero</mark> Consectarii loco</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>30</td><td>ex prædictis fluit, non natum <mark>esse, vel genitum, Hominem,</mark></td><td class=o>ex praedictis fluit&#x27; <mark>,</mark> non natum <mark>este,vel genitum,Hominem,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>cujus Sceleton</mark> considerationi nostræ subjecimus, in Lapi-</td><td class=o>considerationi nostrae subjecimus <mark>,</mark> in Lapi¬</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>32</td><td>de, cui nunc est immersus, sed aliquando vixisse extra La-</td><td class=o>de <mark>,</mark> cui nunc est immersus <mark>,</mark> sed aliquando vixisse, extra La¬</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>pidem, <mark>vicitasse</mark> alimentis, spiraffe <mark>Aërem,</mark> ascendisse a</td><td class=o>pidem <mark>, victitafle</mark> alimentis <mark>,</mark> spirasse <mark>Aerem ,</mark> ascendisse a</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td>prima infantia ad adultam ætatem. Si Corpus solidum alii</td><td class=o>prima infantia ad adultam aetatem. Si Corpus solidum alii</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>Corpori solido non modo <mark>quà</mark> superficiei Conditiones, sed etiam</td><td class=o>Corpori solido non modo <mark>qua</mark> superficiei Conditiones, sed etiam</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>quà</mark> intrinsecam partium <mark>particularumque</mark> Ordinationem, per</td><td class=o><mark>qua</mark> intrinsecam partium <mark>parttcularumque</mark> Ordinationem <mark>,</mark> per</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>omnia</mark> simile fuerit, etiam <mark>quà</mark> modum, &amp; locum <mark>productio-</mark></td><td class=o><mark>omma</mark> fimile suerit <mark>»</mark> etiam <mark>qua</mark> modum <mark>,</mark> &amp;* locum <mark>produEHo-</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>6</td><td>nis illi simile erit. Steno <mark>Lib. cit. p.</mark> 16. Nimirum adest heic</td><td class=o>nis illi fimile erit. Steno <mark>Lib*cit.p.</mark> 16. Nimirum adest heic</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>non umbratilis figura, non substantia <mark>merè</mark> Lapidea, quæ</td><td class=o>non umbratilis figura <mark>,</mark> non substantia <mark>mere</mark> Lapidea <mark>,</mark> quae</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>ipsa non semper obvia excludit Reliquiarum Diluvianarum</td><td class=o>ipsa non semper obvia excludit Reliquiarum Diluvianarum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>Societate, sed compages Ossea, Structura Fibrosa, Porosa,</td><td class=o>Societate <mark>,</mark> sed compages Ossea <mark>,</mark> Structura Fibrosa <mark>,</mark> Porosa,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>licèt</mark> aliquam mutationem <mark>passa.</mark></td><td class=o><mark>licet</mark> aliquam mutationem</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>XIII</mark></td><td class=o><mark>XIIL</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>12</td><td>Aliud pro nobis Argumentum militat <mark>desumtum</mark> ex</td><td class=o>Aliud pro nobis Argumentum militat <mark>deiumtum</mark> ex</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>Origine &amp; Natura Fissilis Lapidis, qui Sceleton hocce in</td><td class=o>Origine &amp; Natura Fissilis Lapidis <mark>,</mark> qui Sceleton hocce in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>sinu <mark>suo</mark> fovet. Non hic referri potest ad Incrustationes,</td><td class=o>sinu <mark>luo</mark> fovet <mark>.</mark> Non hic referri potest ad Incrustationes,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>quales <mark>ostendimus</mark> in Stalactitis, Achate, Onyche, Chal-</td><td class=o>quales <mark>offendimus</mark> in Stalactitis <mark>,</mark> Achate <mark>,</mark> Onyche <mark>,</mark> Chal-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>cedonio, <mark>Aëtite,</mark> Lapide <mark>Bezoar,</mark> Calculo Renum &amp; Vesi-</td><td class=o>cedonio <mark>, Aetite ,</mark> Lapide <mark>Bczoar ,</mark> Calculo Renum &amp; Vesi¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>cæ,</mark> ubi equidem superficies Lamellarum sunt inter se paral-</td><td class=o><mark>ca?,</mark> ubi equidem superficies Lamellarum sunt inter se paral¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>18</td><td>lelæ, sed non in Planum extensæ, &amp; in confinio fluidi at-</td><td class=o>lelae, sed non in Planum extensae <mark>,</mark> &amp; in confinio fluidi at-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>que solidi Crustarum figura figuræ loci respondet. Sed per-</td><td class=o>-que solidi Crustarum figura figurae loci respondet <mark>.</mark> Sed per¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>tinent hi Lapides <mark>perfectè</mark> plani, Strati invicem &amp; super-</td><td class=o>tinent hi Lapides <mark>persecte</mark> plani <mark>,</mark> Strati invicem &amp; super¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>strati, <mark>passim</mark> fracti, ad ipsa Strata Terræ, proin Originem</td><td class=o>strati <mark>, paflim</mark> fracti <mark>,</mark> ad ipsa Strata Terrae, proin Originem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>debent solido, quod <mark>altissimæ</mark> columnæ fluidi immixtum</td><td class=o>debent solido <mark>,</mark> quod <mark>altiflimae</mark> columnae fluidi immixtum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>subsederat, &amp; quidem juxta Gravitatis Leges, <mark>imò</mark> &amp; fi-</td><td class=o>subsederat <mark>,</mark> &amp; quidem juxta Gravitatis Leges <mark>, imb</mark> &amp; si¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>tum post subsidentiam obtinuit Horizonti parallelam,</td><td class=o>tum post subsidentiam obtinuit Horizonti parallelam,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>quum <mark>è</mark> contra in Crustis superior superficies inferiori, utut</td><td class=o>quum <mark>e</mark> contra in Crustis superior superficies inferiori <mark>,</mark> utut</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td>variis eminentiis asperæ, semper sit parallela. <mark>Quò</mark> subti-</td><td class=o>variis eminentiis asperae, semper sit parallela <mark>. Quo</mark> subti¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td>liores autem <mark>fuêre</mark> particulæ solidæ, in fluido olim fluitan-</td><td class=o>liores autem <mark>fuere</mark> particulae solidae, in fluido olim fluitan¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>tes, nunc in solidos, &amp; aliquando Marmoreæ <mark>duritie</mark> fis-</td><td class=o>tes <mark>,</mark> nunc in solidos <mark>,</mark> &amp; aliquando Marmoreae <mark>duritiei</mark> fis¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>29</td><td>siles conversæ, <mark>eò</mark> antiquius est Stratum, &amp; ad prima post</td><td class=o>siles conversae <mark>, eo</mark> antiquius est Stratum <mark>,</mark> &amp; ad prima post</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>30</td><td>Inundationem illam fatalem Tempora referendum.</td><td class=o>Inundationem illam fatalem Tempora referendum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>XIV.</td><td class=o>XIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>Ne quis autem <mark>prætendat,</mark> esse fissiles Lapides postre-</td><td class=o>Ne quis autem <mark>protendat ,</mark> esse fissiles Lapides postre¬</td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>morum forsan Seculorum productum, adscribendum parti-</td><td class=o>morum forsan Seculorum productum <mark>,</mark> adscribendum parti¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>culis terrestribus per Torrentes, Rivos, Flumina advectis:</td><td class=o>culis terrestribus per Torrentes <mark>,</mark> Rivos <mark>,</mark> Flumina advectis <mark>•</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>Qualem</mark> utique formationem <mark>exhibent Tosi Balneorum</mark></td><td class=o>utique formationem <mark>Qualem</mark></td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>4</td><td>Thermarum, <mark>crustatim</mark> concreti, tum &amp; illi, <mark>è</mark> quibus inte-</td><td class=o>Thermarum, <mark>*crustarim</mark> concreti <mark>,</mark> tum &amp; illi, <mark>e</mark> quibus inte¬</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>gri <mark>penè</mark> colles &amp; montes <mark>constant; Alia longè est heic</mark></td><td class=o>gri <mark>pene</mark> colles &amp; montes <mark>constanti</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>6</td><td>Toforum, Stalactitarum quoque ratio, <mark>quàm</mark> fissilium: Illi</td><td class=o>Toforum <mark>,</mark> Stalactitarum quoque ratio <mark>, quam</mark> fissilium <mark>:</mark> Illi</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td>figuram <mark>suam</mark> coæquant solido cuivis subjecto, tum &amp; inor-</td><td class=o>figuram <mark>fiiam</mark> coaequant solido cuivis subjecto <mark>,</mark> tum &amp; inor-</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>dinatim <mark>admodùm,</mark> pro particularum <mark>infinitè variante ap-</mark></td><td class=o>dinatim <mark>admodum ,</mark> pro particularum</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>positione sunt concreti, comparandi <mark>haud ineptè Exostosi-</mark></td><td class=o>positione sunt concreti <mark>,</mark> comparandi</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>10</td><td>bus; Dum <mark>Fissiles</mark> summa gaudent regularitate, situque Ho-</td><td class=o>bus <mark>i</mark> Dum <mark>Fifliles</mark> summa gaudent regularitate <mark>,</mark> situque Ho¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>rizontali.</mark> Accedit Lapicidinæ, ex qua noster extractus ad-</td><td class=o>Accedit Lapicidinae <mark>,</mark> ex qua noster extractus ad¬</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>12</td><td>vena, situs, qui est, in Monte satis eminenti, centenos a-</td><td class=o>vena <mark>,</mark> situs, qui est <mark>,</mark> in Monte fatis eminenti <mark>,</mark> centenos a-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>liquot pedes supra Horizontem <mark>Lacus Bodamici elevatus,</mark></td><td class=o>liquot pedes supra Horizontem <mark>Ut</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>ut nec Rivis, Torrentibus, <mark>Lacubus pateat accessus. Ut</mark></td><td class=o>ut nec Rivis <mark>,</mark> Torrentibus</td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>vel sola hæc consideratio</mark> certos nos reddat, non <mark>heic ha-</mark></td><td class=o>certos nos reddat <mark>,</mark> non <mark>heic;ha¬</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>buisse locum Inundationem <mark>quandam particularem.</mark></td><td class=o>buisse locum Inundationem</td><td class=s>71%</td></tr>
+<tr><td class=n>17</td><td>XV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>18</td><td>Neque silentio est prætereundum, in ipsa hac Lapici-</td><td class=o>Neque silentio est praetereundum <mark>,</mark> in ipsa hac Lapici-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>dina fissuras <mark>Stratorum</mark> repletas passim esse Fluoribus Cry-</td><td class=o>dina fissuras <mark>Stratoristrt</mark> repletas passim, esse Fluoribus Cry¬</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>stallinis, Saccharo candido</mark> flavo haud absimilibus, quorum</td><td class=o>flavo haud absimilibus <mark>-</mark> quorum</td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>certè formatio</mark> in fluido olim, &amp; quidem in subsidentia</td><td class=o>in fluido olim <mark>,</mark> &amp; quidem in subsidentia</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>22</td><td>Diluviali facta, per consequens <mark>minimè</mark> ad nostra Tempora</td><td class=o>Diluviali facta <mark>,</mark> per consequens <mark>minime</mark> ad nostra Tempora</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>referenda.</mark> Lucem foeneratur omnis <mark>Crystallisatio artifi-</mark></td><td class=o>Lucem foeneratur omnis <mark>Crystalliiatio</mark></td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>24</td><td>cialis, Salium Crystallisatorum <mark>cum Lapideis illis Crystal-</mark></td><td class=o>cialis <mark>,</mark> Salium Crystallisatorum</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>25</td><td>lis Naturalibus convenientia, &amp; discrepantia.</td><td class=o>lis Naturalibus convenientia <mark>,</mark> &amp; discrepantia.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>XVI.</td><td class=o>XVI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>Ipse Lapidum nostrorum Fissilium odor, affrictu Cornu</td><td class=o>Ipse Lapidum nostrorum Fissilium odor <mark>,</mark> affrictu Cornu</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>ustum redolens, non est consideratione <mark>nostrâ</mark> excludendus.</td><td class=o>ustum redolens <mark>,</mark> non est consideratione <mark>nostra</mark> excludendus.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>Desunt mihi hactenus Experimenta, cujusnam generis <mark>sint</mark></td><td class=o>Desunt mihi hactenus Experimenta <mark>,</mark> cujusnam generis <mark>sine</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>30</td><td>particulæ <mark>illæ</mark> odoriferæ, an Salia volatilia ex Animantium</td><td class=o>particulae <mark>illas</mark> odoriferae, an Salia volatilia ex Animantium</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td>Prosapia? Si hoc, conjectare licet, corporibus <mark>tot Homi-</mark></td><td class=o>Prosapia <mark>?</mark> Si hoc <mark>,</mark> conjectare licet <mark>,</mark> corporibus</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>32</td><td>num, Piscium, Crustaceorum, <mark>Testaceorum, Insectorum,</mark></td><td class=o>num <mark>,</mark> Piscium <mark>i</mark> Crustaceorum <mark>inde</mark></td><td class=s>71%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=17' target=_blank>scan 17</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>inde hactenus extractis, &amp; adhuc ibi latentibus, <mark>in</mark></td><td class=o>inde hactenus extractis <mark>,</mark> &amp; adhuc ibi latentibus</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>putri-laginem</mark> redactis, potuisse Salia <mark>Volatilia, eaque</mark></td><td class=o><mark>laginem</mark> redactis <mark>,</mark> potuisse Salia <mark>Lapides</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>oleosa,</mark> imprægnare materiam lutosam, <mark>mollem, in Lapides</mark></td><td class=o>impraegnare materiam lutosam <mark>, mollem,in</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>postea solidos concretam.</mark> Est hæc levis conjectura.</td><td class=o><mark>&#x27;</mark> Est haec levis conjectura.</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>5</td><td>XVII.</td><td class=o>XVII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Id fateor, solum me cruciat, quomodo <mark>potuerit ma-</mark></td><td class=o>Id fateor <mark>,</mark> solum me cruciat <mark>,</mark> quomodo <mark>ita secari,</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>xima hujus Sceleti Humani <mark>pars Orthographicè ita secari,</mark></td><td class=o>xima hujus Sceleti Humani</td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>8</td><td>ut non compareat ullibi, nec in una Tabula, <mark>neque</mark></td><td class=o>ut non compareat ullibi <mark>,</mark> nec in una Tabula <mark>,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>in altera, Caput</mark> posterius, nihil de Ossibus Sincipitis,</td><td class=o><mark>tera,Caput</mark> posterius <mark>,</mark> nihil de Ossibus Sincipitis</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Occipitis,</mark> Temporalibus, nihil de <mark>Osse</mark> Petroso. <mark>Fuêre forsan</mark></td><td class=o>Temporalibus <mark>,</mark> nihil de <mark>Oste</mark> Petroso <mark>. Fuere</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>medios</mark> inter Fissiles Lapides hujusmodi <mark>Ossa soluta, in</mark></td><td class=o>inter Fissiles Lapides hujusmodi</td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>fragmina</mark> collapsa, operariorum <mark>incuriâ</mark> rejecta. <mark>Et quid si suspicio</mark></td><td class=o>collapsa <mark>,</mark> operariorum <mark>incuria</mark> rejecta. <mark>, qui submersi</mark></td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>caderet in Carchariam <mark>quendam, qui submersi</mark></td><td class=o>caderet in Carchariam</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Hominis</mark> caput in ipso descensu ferratis <mark>suis</mark> dentibus resciderit?</td><td class=o>caput in ipso descensu serratis <mark>luis</mark> dentibus resciderit</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Hæc</mark> aliis <mark>me</mark> nasutioribus &amp; <mark>acutioribus lubens</mark></td><td class=o>aliis <mark>mc</mark> nasutioribus <mark>» ,</mark> &amp; <mark>enodanda</mark></td><td class=s>62%</td></tr>
+<tr class=afwijkend><td class=n>16</td><td><mark>linquo</mark> indaganda, <mark>&amp; enodanda;</mark></td><td class=o>indaganda</td><td class=s>53%</td></tr>
+<tr class=goed><td class=n>17</td><td>Properans <mark>ad</mark></td><td class=o>Properans</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>F I N E M.</mark></td><td class=o><mark>FINEM*</mark></td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=18' target=_blank>scan 18</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>oooooooooooooooooooooooooooooooo</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=goed><td class=n>1</td><td>ANNEXA.</td><td class=o>ANNEXA.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>2</td><td>HOMO ΘΕΟΣΚΟΠΟΣ.</td><td class=o></td><td class=s>geen</td></tr>
+<tr><td class=n>3</td><td>I.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>4</td><td><mark>IN</mark> Homine, Creaturarum Nobilissima simul <mark>&amp; mi-</mark></td><td class=o><mark>N</mark> Homine <mark>,</mark> Creaturarum Nobilissima simul <mark>«Semi¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>5</td><td>serrima, in nobis ipsis, adsunt Divinitatis <mark>extra</mark></td><td class=o>ferrima, in nobis ipsis, adsunt Divinitatis</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>nos <mark>existentis</mark> clarissima, &amp; perplura <mark>indicia, imò τεκμήρια.</mark></td><td class=o>nos <mark>existen tis</mark> clarissima <mark>,</mark> &amp; perplura <mark>imo t</mark></td><td class=s>80%</td></tr>
+<tr><td class=n>7</td><td>II.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Nobilitas</mark> elucet ex ipsa Creatione, hujusque Decre-</td><td class=o>elucet ex ipsa Creatione <mark>,</mark> hujusque Decre¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>9</td><td>to, &amp; Imagine Dei Gen. <mark>I.</mark> 26. Miseria ex Lapsu. <mark>Postre-</mark></td><td class=o>to <mark>,</mark> &amp; Imagine Dei Gen. <mark>1.</mark> 26. Miseria ex Lapsu.</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>ma in Ordine Creatura <mark>sit prima dignitate. Macrocosmo</mark></td><td class=o>ma in Ordine Creatura</td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>11</td><td>parato debebat <mark>comparere</mark> Microcosmus, Mensa parata ac-</td><td class=o>parato debebat <mark>comparcre</mark> Microcosmus <mark>,</mark> Mensa parata ac¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>cumbere Hospes, subditi Homagium <mark>præstare</mark> feudatario.</td><td class=o>cumbere Hospes <mark>,</mark> subditi Homagium <mark>prassiare</mark> feudatario«</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Debebant priùs</mark> Sol &amp; Sidera, suo quævis loco ac Tempo-</td><td class=o><mark>prius</mark> Sol &amp; Sidera <mark>,</mark> suo quaevis loco ac Tempo¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>re, lucere,</mark> Atmosphæra depurari, Respirationi Vegetabilium</td><td class=o><mark>re,lucere ,</mark> Atmosphaera depurari <mark>.</mark> Respirationi Vegetabilium</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>ac Animalium apta reddi: Aquæ dividi in <mark>superiores, Nu-</mark></td><td class=o>ac Animalium apta reddi <mark>:</mark> Aquae dividi in <mark>superiores,Nu¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>bes, &amp; inferiores, Maria, Lacus, Flumina; Terra vestiri</td><td class=o>bes <mark>,</mark> &amp; inferiores <mark>,</mark> Maria <mark>,</mark> Lacus <mark>,</mark> Flumina <mark>;</mark> Terra vestiri</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>Arboribus, Fruticibus, Herbis, ornari Floribus ac Fructi-</td><td class=o>Arboribus <mark>,</mark> Fruticibus <mark>,</mark> Herbis <mark>,</mark> ornari Floribus ac Fructi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>bus: Sisti omne Animantium Genus, &amp; tandem <mark>compare-</mark></td><td class=o>bus <mark>:</mark> Sisti omne Animantium Genus <mark>,</mark> &amp; tandem <mark>compate¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>re Homo, Dominus <mark>constitut</mark> Operum, <mark>quæ</mark> manus Dei <mark>parave-</mark></td><td class=o>re Homo, Dominus <mark>confiitui</mark> Operum, <mark>qua</mark> manus Dei <mark>par ave-</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>runt, <mark>cuncta</mark> ejus pedibus subdi, Greges &amp; <mark>Armenta universa.</mark></td><td class=o>runt <mark>, eunda</mark> ejus pedibus subdi <mark>,</mark> Greges &amp;</td><td class=s>76%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=19' target=_blank>scan 19</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>sa, etiam jumenta <mark>campestria;</mark> Volucres, <mark>quæ</mark> in <mark>Aëre, &amp; Pis-</mark></td><td class=o>fa &gt;etiam jumenta <mark>campefinaj</mark> Volucres, <mark>qua</mark> in <mark>Aere&gt;&amp; Piß</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>2</td><td>ces, qui in Mari (versantur) &amp; quicquid per Maris itinera</td><td class=o><mark>&#x27;</mark> ces, qui in Mari <mark>(</mark> versantur.) &amp; quicquid per Maris itinera</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>transit. <mark>Psal. VIII.</mark> 7. <mark>8. 9.</mark></td><td class=o>tranfit. <mark>Pial.VIII*7«8.</mark> 9»</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>4</td><td>III.</td><td class=o>III.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Redeat ad <mark>DEUM,</mark> qui fuit ante DEI. <mark>Sit Hominis</mark></td><td class=o>Redeat ad <mark>DEUVI</mark> &gt;qui fuit ante DEI <mark>. SitHominis</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>αὐτάρκεια</mark> in beneplacito <mark>DEI,</mark> omni Thesauro superior,</td><td class=o>in beneplacito <mark>D EI ,</mark> omni Thesauro superior,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td>omni gaudio major; Invicta hæc Virtus omni morbo,</td><td class=o>omni gaudio major <mark>i</mark> Invicta haec Virtus omni morbo <mark>,</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>8</td><td>calamitate omni, Morte ipsa.</td><td class=o>calamitate omni <mark>,</mark> Morte ipsa.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>9</td><td>IV. Est τὸ γνῶθι σεαυτὸν sive ἑαυτοσoφία palmaria post Theo-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>10</td><td>sophiam Scientia. Omnes <mark>aliæ</mark> Scientiæ doctos nos red-</td><td class=o>sophiam Scientia <mark>.</mark> Omnes <mark>alice</mark> Scientiae doctos nos red-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>dunt, hæc</mark> pios; <mark>securus</mark> nos ducit hic <mark>Naucleus</mark> per medios</td><td class=o><mark>dant,Eaec</mark> pios <mark>; securos</mark> nos ducit hic <mark>Nauclerus &#x27;</mark> per medios</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Passionum</mark> fluctus, inter Scyllam atque <mark>Charybdim.</mark></td><td class=o><mark>Pastionum</mark> fluctus, inter Scyllam atque <mark>Chary bdim.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>V. Mens Imago DEI. Sint nobis admirationi Intelle-</td><td class=o>V. Mens Imago DEI <mark>.</mark> Sint nobis admirationi Intelle¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>ctus Vires latipatentes, Cogitationum incredibilis veloci-</td><td class=o>ctus Vires latipatentes <mark>,</mark> Cogitationum incredibilis veloci¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>tas, Inventionum subtilitas, <mark>ditissimi</mark> Memoriæ Thesauri,</td><td class=o>tas <mark>,</mark> Inventionum subtilitas <mark>, ditistimi</mark> Memoriae Thesauri,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>Cupiditatum infinita mutabilitas, Voluntatis immensa pro-</td><td class=o>Cupiditatum infinita mutabilitas <mark>,</mark> Voluntatis immensa pro¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>funditas. Corporis <mark>Mechanico-Hydraulico-Pneumatici</mark></td><td class=o>funditas <mark>.</mark> Corporis <mark>Mechanico -Hydraulico -Pneumatici</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>infinitum artificium, mira partium cohæsio, Fluidarum so-</td><td class=o>infinitum artificium <mark>,</mark> mira partium cohaesio, Fluidarum fo-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>lidarumque proportio, <mark>mirè</mark> variantes motus. Unio <mark>tan-</mark></td><td class=o>lidarumque proportio <mark>, mire</mark> variantes motus <mark>.</mark> Unio <mark>tanr</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td>dem Corporis &amp; Mentis, Entium <mark>diversissimorum, omnem</mark></td><td class=o>dem Corporis &amp; Mentis <mark>,</mark> Entium <mark>diversistimorum,omnem</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>omnium Philosophorum superans captum.</td><td class=o>omnium Philosophorum superans captum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>VI. Est suo sensu Homo in Doctrina Physica Alpha <mark>&amp;</mark></td><td class=o>VI. Est suo sensu Homo in Doctrina Physica Alpha</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>Omega, primum, quia ejus est solus capax, postremum,</td><td class=o>Omega <mark>,</mark> primum <mark>,</mark> quia ejus est solus capax <mark>,</mark> postremum,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>quia compendium est universi, Mundorum visibilis &amp; in-</td><td class=o>quia compendium est universi <mark>,</mark> Mundorum visibilis &amp; in¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>visibilis, Corporei &amp; Spiritualis, vinculum; <mark>Primum, quia</mark></td><td class=o>visibilis <mark>,</mark> Corporei &amp; Spiritualis <mark>,</mark> vinculum <mark>; Primum,quia</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>seipsum</mark> prius cognoscit, <mark>quàm</mark> alia extra <mark>se,</mark> postremum, quia</td><td class=o><mark>seipfiim</mark> prius cognoscit <mark>, quam</mark> alia extra <mark>ie,</mark> postremum, quia</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>27</td><td>tunc demum se perfectius cognoscit, si prius Theosophiam</td><td class=o>tunc demum fe perfectius cognoscit <mark>,</mark> si prius Theosophiam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>studuerit, &amp; Cosmologiam: Primum, ut <mark>maturè</mark> admonea-</td><td class=o>studuerit <mark>,</mark> &amp; Cofmologiam <mark>:</mark> Primum <mark>,</mark> ut <mark>mature</mark> admonea¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>tur <mark>sui officii,</mark> postremum, ut in eo plenius confirmetur. Ita</td><td class=o>tur <mark>sm of&amp;cii ,</mark> postremum <mark>,</mark> ut in eo plenius confirmetur <mark>.</mark> Ita</td><td class=s>93%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=20' target=_blank>scan 20</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>se ipso Duce tendit ad DEUM, DEO Duce ad se-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td>ipsum.</td><td class=o>ipsum,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>VII.</td><td class=o>VII.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>De omnibus extra se licet dubitet <mark>Homo, de seipso</mark></td><td class=o>De omnibus &#x27;extra se licet dubitet</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>tamen dubitare nequit. <mark>Dubitat ergò est. Si est, qualis</mark></td><td class=o>tamen dubitare nequit <mark>.</mark></td><td class=s>60%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>est, à DEO est.</mark> Jam <mark>verò</mark> animum ipsum, Mentemque Ho-</td><td class=o>Jam <mark>vero</mark> animum ipsum, Mentemque Ho¬</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>7</td><td>minis, rationem, consilium, prudentiam, qui non Divina <mark>cu-</mark></td><td class=o>minis &gt;rationem <mark>,</mark> consilium &gt;prudentiam <mark>,</mark> qui non Divina</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>ra perfecta</mark> esse perspicit, is his ipsis rebus videtur mihi carere.</td><td class=o><mark>perseBa</mark> esse perspicit <mark>,</mark> is his ipsis rebus videtur mihi carere*</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Balbus</mark> Stoicus apud Ciceron. Lib. II. Nat. Deorum.</td><td class=o><mark>albus</mark> Stoicus apud Ciceron. Lib <mark>.</mark> II. Nat <mark>.</mark> Deorum,</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>10</td><td>VIII.</td><td class=o>VIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Dominium</mark> in Ideas nostras, numero <mark>innumeras, est u-</mark></td><td class=o>in Ideas nostras <mark>,</mark> numero <mark>innumeras,est li¬</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>12</td><td>num ex evidentissimis Criteriis: Earum <mark>præcisa</mark> proportio,</td><td class=o>num ex evidentifsimis Criteriis <mark>:</mark> Earum <mark>praecise</mark> proportio,</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>ordinatissima perfectio. Diversa coordinatio.</mark> Liber pro-</td><td class=o>Liber pro¬ <mark>Diverse coordinatio .</mark></td><td class=s>57%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>fundissimæ Eruditionis,</mark> quem ipsi <mark>Idiotæ</mark> legunt, <mark>versant, &amp;</mark></td><td class=o><mark>ordinatiifima perfectio . ,</mark> quem ipsi <mark>Idiot «</mark> legunt <mark>, versent ,</mark></td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>intelligunt. Præstò</mark> sunt illæ, &amp; <mark>discedunt</mark> pro <mark>lubitu</mark></td><td class=o><mark>Praesto</mark> sunt illae, &amp; <mark>diseedunt</mark> pro <mark>1ubi tu</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>meo. Nescio,</mark> quid sint, unde veniant, &amp; tamen parent</td><td class=o><mark>Neseio .</mark> quid sint <mark>,</mark> unde veniant <mark>,</mark> &amp; tamen parent</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>meæ</mark> voluntati, conjungenti, separanti. <mark>Has</mark> quæro, <mark>inve-</mark></td><td class=o><mark>me«</mark> voluntati <mark>,</mark> conjungenti <mark>,</mark> separanti <mark>.</mark> Quaero <mark>me in me ipso ,</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>nio, nescius ubi, vel quomodo. <mark>Quæro me in me ipso,</mark></td><td class=o>nio <mark>,</mark> nescius ubi <mark>,</mark> vel quomodo <mark>.</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>mei persæpe oblitus.</mark> Quæro <mark>amissa, &amp;</mark> protinus ea reperio.</td><td class=o>Quaero <mark>amisia,&amp;</mark> protinus ea reperio.</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>20</td><td>Transire jubeo coram Mente mea me ipsum, qualis <mark>fui in</mark></td><td class=o>Transire jubeo coram Mente mea me ipsum <mark>,</mark> qualis</td><td class=s>94%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>alia iSLtate, ad extremam</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>21</td><td>prima infantia, &amp; omni <mark>alia Ætate, ad extremam usque</mark></td><td class=o>prima infantia <mark>,</mark> &amp; omni</td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>22</td><td>Senectam, &amp; pareo mihi ipsi, Icones mihi sistens, quas <mark>non</mark></td><td class=o>Senectam <mark>,</mark> &amp; pareo mihi ipsi, Icones mihi sistens, quas <mark>noq</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>fabricavi. Transeunt Voluptates, quas gustavi, Calamita-</td><td class=o>fabricavi <mark>.</mark> Transeunt Voluptates <mark>,</mark> quas gustavi Calamita¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>tes, Morbi,</mark> quos fui <mark>perpessus,</mark> &amp; de novo, præterita licet,</td><td class=o><mark>tes,Morbi ,</mark> quos fui <mark>perpesliis,</mark> &amp; de novo <mark>,</mark> praeterita licet,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>25</td><td>me afficiunt.</td><td class=o>me afficiunt,</td><td class=s>100%</td></tr>
+<tr><td class=n>26</td><td>IX.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>27</td><td>Infiniti exhibet quidpiam Mens <mark>nostra, sed quoque</mark></td><td class=o>Infiniti exhibet quidpiam Mens</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>28</td><td>magnas imbecillitates: Infiniti capax, finita <mark>ipsa;</mark> Infinitarum</td><td class=o>magnas imbecillitates <mark>:</mark> Infiniti capax ,finita <mark>ipse;</mark> Infinitarum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>idearum <mark>promptuarium, præterita</mark> nectit futuris, <mark>nescia</mark> quo-</td><td class=o>idearum <mark>promptuariun \,prarterita</mark> nectit futuris <mark>, neseia</mark> quo¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>30</td><td>modo.</td><td class=o>modo,</td><td class=s>100%</td></tr>
+<tr><td class=n>31</td><td>X.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>32</td><td>Ingens nobilitati pondus addunt <mark>Idearum Universali-</mark></td><td class=o>Ingens nobilitati pondus addunt <mark>ras»</mark></td><td class=s>79%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=21' target=_blank>scan 21</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>tas, axiomatica, æternitas, immutabilitas, &amp; hisce colum-</td><td class=o>tas <mark>,</mark> axiomatica <mark>,</mark> aeternitas, immutabilitas <mark>,</mark> &amp; hisce1 colum¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>nis innixa Veritas.</td><td class=o>nis innixa Veritas.</td><td class=s>100%</td></tr>
+<tr><td class=n>3</td><td>XI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>4</td><td>Sed quot, quæso, laborat ægritudinibus, qua labe,</td><td class=o>Sed quot <mark>,</mark> quaeso, laborat aegritudinibus <mark>,</mark> qua labe*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>præstantissima Creatura?</mark> Quæ ne ipsam se novit, <mark>profundæ</mark></td><td class=o><mark>jpr«stantissima Creaturae :</mark> Quae ne ipsam se novit <mark>, profundar</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>ignorantiæ</mark> &amp; errorum Abysso immersa: Non sui unionem</td><td class=o><mark>ignoranti «</mark> &amp; errorum Abysso immersa :■Non sui unionem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td>cum Corpore, in quod dominium ipsi <mark>est</mark> eminens, &amp; ta-</td><td class=o>cum Corpore <mark>,</mark> in quod dominium ipsi <mark>esi:</mark> eminens <mark>,</mark> &amp; ta¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>men arctis limitibus clausum: Non proprias suas Cogitatio-</td><td class=o>men arctis limitibus clausum <mark>:</mark> Non proprias suas Cogitatio¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>nes, non Voluntatem, cujus instabilitati veluti fluctibus ex-</td><td class=o>nes <mark>,</mark> non Voluntatem <mark>,</mark> cujus instabilitati veluti fluctibus ex¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>ponitur.</td><td class=o>ponitur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>XII.</td><td class=o>XII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>Ipsa proin, finita, venia sit verbo, infinitas, ipsa In-</td><td class=o><mark>\</mark> Ipsa proin <mark>,</mark> finita <mark>,</mark> venia sit verbo <mark>,</mark> infinitas <mark>,</mark> ipsa In¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>tellectus Tenebræ, Voluntatis vagi motus, <mark>imò</mark> ipsi errores</td><td class=o>tellectus Tenebrae <mark>,</mark> Voluntatis vagi motus <mark>, imo</mark> ipsi errores</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td>nostri, corruptio nostra, dubitatio nostra, nos ducit ad</td><td class=o>nostri <mark>,</mark> corruptio nostra <mark>,</mark> dubitatio nostra <mark>,</mark> nos ducit ad</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>DEUM, Ens Intellectus <mark>eminentissimo</mark> gradu Infiniti, Vo-</td><td class=o>DEUM <mark>,</mark> Ens Intellectus <mark>eminentiflimo</mark> gradu Infiniti <mark>,</mark> Vo¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>luntatis <mark>optimæ</mark> &amp; <mark>sanctissimæ, Potentiæ Summæ.</mark></td><td class=o>luntatis <mark>optim «</mark> &amp; <mark>ianctissim« , Potenti « Summ«.</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>17</td><td>XIII.</td><td class=o>XIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Sunt, quod</mark> dixi, <mark>ipsæ Ideæ</mark> immutabiles, <mark>æternæ, com-</mark></td><td class=o><mark>Sunt,quod</mark> dixi <mark>, ipsie Ide«</mark> immutabiles <mark>, « tern«,com - :</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>19</td><td>munes basis omnis ratiocinii: Oraculum, quod <mark>consulimus,</mark></td><td class=o>munes basis omnis ratiocinii <mark>:</mark> Oraculum <mark>,</mark> quod <mark>confidimus,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td>cui contradicere nefas, Consiliarii, qui me jubent loqui,</td><td class=o>cui contradicere nefas <mark>,</mark> Consiliarii <mark>,</mark> qui me jubent loqui <mark>y</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>21</td><td>tacere, dubitare, affirmare, negare, judicare. <mark>Exemplo</mark></td><td class=o>tacere <mark>,</mark> dubitare <mark>,</mark> affirmare <mark>,</mark> negare <mark>,</mark> judicare <mark>. Exempla</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>sint Veritates <mark>Mathematicæ,</mark> de quibus non aliter judicat</td><td class=o>sint Veritates <mark>Mathematic « ,</mark> de quibus non aliter judicat</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>Scytha, <mark>quàm</mark> Christianus. Arctissimum &amp; necessarium So-</td><td class=o>Scytha <mark>, quam</mark> Christianus <mark>.</mark> Arctissimum &amp; necessarium So¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>cietatis <mark>humanæ</mark> vinculum. Manu <mark>hæc</mark> consideratio nos</td><td class=o>cietatis <mark>human «</mark> vinculum <mark>.</mark> Manu <mark>h«c</mark> consideratio nos</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>25</td><td>iterum ducit ad Rationem quandam unicam, infinitam, in-</td><td class=o>iterum ducit ad Rationem quandam unicam <mark>,</mark> infinitam <mark>,</mark> in¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>finitè</mark> veracem, <mark>infinitè</mark> perfectam. Qui Veritatis Sol om-</td><td class=o><mark>finite</mark> veracem <mark>, infinite</mark> perfectam <mark>.</mark> Qui Veritatis Sol om¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>27</td><td>nia collustrans, falsitatis nebulas dissipat, nunquam occi-</td><td class=o>nia collustrans <mark>,</mark> salsitatis nebulas dissipat <mark>,</mark> nunquam occi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>duus, <mark>omnipræsens,</mark> Doctor, Judex. Hoc <mark>δαεδούχω,</mark> verum</td><td class=o>duus <mark>, omnipr «sens ,</mark> Doctor <mark>,</mark> Judex <mark>.</mark> Hoc <mark>,</mark> verum</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>discernimus à</mark> falso, apparens <mark>à</mark> reali, vitia <mark>à</mark> virtutibus.</td><td class=o><mark>diicernimus a</mark> falso <mark>,</mark> apparens <mark>ä</mark> reali <mark>,</mark> vitia <mark>ä</mark> virtutibus.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>30</td><td>XIV.</td><td class=o>XIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>Huic firmissimo fundamento innituntur omnes Numero-</td><td class=o>Huic firmissimo fundamento innituntur omnes Numero¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>rum &amp; Magnitudinis proprietates, ut <mark>ne</mark> Scepticus qui-</td><td class=o>rum &amp; Magnitudinis proprietates <mark>-</mark> ut <mark>nc</mark> Scepticus qui¬</td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=22' target=_blank>scan 22</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>dem</mark> negare ausit, bis duo esse quatuor, Trianguli <mark>angulos</mark></td><td class=o>negare ausit <mark>,</mark> bis duo esse quatuor <mark>,</mark> Trianguli</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>æquivalere</mark> duobus rectis. Numeri nos ducunt ad</td><td class=o><mark>a?quivalere</mark> duobus rectis. Numeri nos ducunt ad</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>Unitates Unitates</mark> ad unum DEUM: Et ipsa nostra Mens <mark>unica,</mark></td><td class=o>ad unum DEUM <mark>:</mark> Et ipsa nostra Mens <mark>Unitates</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>licet tot</mark> contrariis agitata, &amp; veluti <mark>divisa, Passionibus ducit nos</mark></td><td class=o>contrariis agitata, &amp; veluti <mark>divisa,Pastionibus</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>ad</mark> unum illud &amp; summum Ens.</td><td class=o>unum illud &amp; summum Ens.</td><td class=s>95%</td></tr>
+<tr><td class=n>6</td><td>XV.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>7</td><td>Ab hoc Creatore <mark>&amp; Conservatore uno &amp; unico</mark></td><td class=o><mark>uno &amp; &amp; Conservatore</mark> Ab hoc Creatore</td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>unicè</mark> dependet Anima nostra, Voluntas nostra, hujusve</td><td class=o>dependet Anima nostra, Voluntas nostra <mark>,</mark> hujusve</td><td class=s>94%</td></tr>
+<tr class=afwijkend><td class=n>9</td><td><mark>mutationes,</mark> propensio ad bonum. <mark>τὸ esse, τὸ velle, τὸ agere; ὁ Θεὸς γὰρ ἐστιν ὁ ἐνεργῶν καὶ τὸ θέλειν</mark></td><td class=o><mark>ro velle To esse , tiones ,</mark> propensio ad bonum <mark>. to sy ^ yny , uiref A« v e</mark></td><td class=s>44%</td></tr>
+<tr class=geen><td class=n>10</td><td>καὶ τὸ ἐνεργεῖν, ὑπὲρ τῆς εὐδοκίας Philipp. II. 13.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>11</td><td>XVI.</td><td class=o>XVI.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>Liberam Voluntatem <mark>clinamen esse minimarum Ato-</mark></td><td class=o>Liberam Voluntatem <mark>est . si quX,</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>13</td><td>morum inter rectam lineam &amp; curvam, opinio <mark>est, si quæ,</mark></td><td class=o>morum inter rectam lineam &amp; curvam <mark>,</mark> opinio</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>absurdissima.</mark> Et distinguendæ <mark>probè sunt</mark> mutationes</td><td class=o>Et distinguendae <mark>probe siint</mark> mutationes</td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>corporum à</mark> mutationibus <mark>Animi. Illæ omnes, hæ ad</mark></td><td class=o><mark>porum ä</mark> mutationibus</td><td class=s>58%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>bonum, referendæ</mark> sunt ad DEUM.</td><td class=o><mark>referenda?</mark> sunt ad DEUM.</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>17</td><td>XVII.</td><td class=o>XVII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Animæ hujus</mark> Immortalitas fundatur &amp; Revelatione <mark>&amp;</mark></td><td class=o><mark>Anima?hujus</mark> Immortalitas fundatur &amp; Revelatione</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>Ratione. Lux luci non contrariatur. <mark>Accendit fax facem.</mark></td><td class=o>Ratione <mark>.</mark> Lux luci non contrariatur <mark>. &amp;</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Una</mark> Hominibus, altera Christianis viam &amp; ratiocinandi <mark>&amp;</mark></td><td class=o>Hominibus <mark>,</mark> altera Christianis viam &amp; ratiocinandi</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>vivendi monstrat.</mark> Et incumbit Adversario <mark>enervare non</mark></td><td class=o><mark>enervare</mark> Et incumbit Adversario</td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>duntaxat certitudinem, <mark>sed &amp; probabilitatem vitæ futuræ,</mark></td><td class=o>duntaxat certitudinem <mark>superat vires.</mark></td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>quod</mark> utrumque omnes Sceptici <mark>superat vires.</mark></td><td class=o>utrumque omnes Sceptici</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>24</td><td>XVIII.</td><td class=o>XVIII.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>Armata</mark> in lucem prodeunt <mark>Animantia, Homo iner-</mark></td><td class=o><mark>Animantia</mark> in lucem prodeunt <mark>Armata</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>mis,</mark> cui tamen ad nutum cedunt illorum arma. <mark>Nudus</mark></td><td class=o>cui tamen ad nutum cedunt illorum arma.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>27</td><td>Homo, sed omnibus <mark>sufficientissimè</mark> instructus, <mark>Intellectu</mark></td><td class=o>Homo <mark>,</mark> sed omnibus <mark>siisscienti/sime</mark> instructus <mark>, Intel</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>ad</mark> inveniendum, <mark>excogitandum, Manibus ad fabricandum;</mark></td><td class=o><mark>, Manibus , excogitandum</mark> inveniendum</td><td class=s>59%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>Animantia</mark> ipsa suis <mark>spolians</mark> armis, quomodo <mark>lubet canque &amp;</mark></td><td class=o>ipsa suis <mark>ipolians</mark> armis <mark>,</mark> quomodo</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>quando: Utens</mark> iis in propria horum viscera.</td><td class=o>iis in propria horum viscera.</td><td class=s>81%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=23' target=_blank>scan 23</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>XIX.</td><td class=o>XIX.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>Non est Homo <mark>ἀπαθής, sed Passionum</mark> clavum regat</td><td class=o>Non est Homo <mark>«trabst , sod Pastionum</mark> clavum regat</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>3</td><td>Ratio. Medios nos inter Angelos &amp; Bruta transformant</td><td class=o>Ratio <mark>.</mark> Medios nos inter Angelos &amp; Bruta transformant</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>bonæ</mark> in <mark>illos, vitiosæ</mark> in <mark>hæc, imò</mark> deprimunt infra ea.</td><td class=o><mark>bona?</mark> in <mark>dios , vitiosie</mark> in <mark>ha?c , imo</mark> deprimunt infra ea.</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>5</td><td>Non sint <mark>illæ</mark> mancipia, sed cives, ratio <mark>Rectrix, non</mark> Ty-</td><td class=o>Non sint <mark>illa?</mark> mancipia <mark>,</mark> sed cives <mark>,</mark> ratio <mark>Rcctrix,non</mark> Ty¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td>rannus, sed Dominus, <mark>imò</mark> Doctor &amp; Ductor.</td><td class=o>rannus <mark>,</mark> sed Dominus <mark>, imo</mark> Doctor &amp; Ductor.</td><td class=s>97%</td></tr>
+<tr><td class=n>7</td><td>XX.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>8</td><td>Exprimitur Imago DEI in ipsa Mentis Spiritualitate,</td><td class=o>Exprimitur Imago DEI in ipsa Mentis Spiritualitate <mark>l</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>9</td><td>Intellectu, Immortalitate, <mark>Voluntate, hujus dominio, Sim-</mark></td><td class=o>Intellectu <mark>,</mark> Immortalitate <mark>, Voluntate,hujus dominio,Sim¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>plicitate, Sapientia. Sed ectypon hoc <mark>infinitè</mark> distat ab ar-</td><td class=o>plicitate <mark>,</mark> Sapientia <mark>,</mark> Sed ectypon hoc <mark>infinite</mark> distat ab ar¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>chetypo.</td><td class=o>chetypo.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>XXI.</td><td class=o>XXI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>Qui structuram corporis <mark>attentè</mark> considerat, <mark>facilè</mark> per-</td><td class=o>Qui structuram corporis <mark>attente</mark> considerat <mark>, facile</mark> per¬</td><td class=s>96%</td></tr>
+<tr class=afwijkend><td class=n>14</td><td>spiciet, <mark>finxisse</mark> Deum Hominem, Gen. II. 7. <mark>Νυνὶ δὲ ὁ Θεὸς ἔθετο τὰ μέλη, ἓν ἕκαστον αὐτῶν ἐν τῷ</mark></td><td class=o>spiciet <mark>fßnxijse</mark> Deum Hominem, Gen. II. 7. <mark>Nu»l U » ©sof ifa ra</mark></td><td class=s>50%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>σώματι, καθὼς ἠθέλησεν. I. Cor.</mark> XII. <mark>18. Lege</mark> rotundam <mark>confessionem</mark> Jobi X. 8--12.</td><td class=o><mark>. I.Cor</mark> .XII.18« <mark>Tege</mark> rotundam <mark>confestionem</mark> Jobi X. 8- <mark>12.</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>16</td><td>XXII.</td><td class=o>XXII.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Finxit DEUS</mark> Hominem non ex Auro, Argento, Gem-</td><td class=o>Hominem non ex Auro <mark>,</mark> Argento <mark>,</mark> Gem¬</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>18</td><td>mis, sed Humo Gen. II. <mark>7. Quæ productio</mark> Creationis</td><td class=o>mis <mark>,</mark> sed Humo Gen. II.7. <mark>Qua?productio</mark> Creationis <mark>lecun-</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>secundæ</mark> titulo venit, &amp; argumento nobis est, <mark>esse χοϊκὸν,</mark></td><td class=o><mark>cunda?</mark> titulo venit <mark>,</mark> &amp; argumento nobis est <mark>, este zq?mv ,</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>20</td><td>I. Cor. XV. 47. Pulverem <mark>esse, &amp; in</mark> pulverem reversurum.</td><td class=o>I. Cor .XV. 47. Pulverem <mark>ese , &amp;Jn</mark> pulverem reversurum.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Gen. III.</mark> 19. 23. <mark>Job. XXXIII. 6. Quæ</mark> vel sola consideratio</td><td class=o><mark>Gen.III. I9-23» Job . XXXIII</mark> . 6. <mark>Qua?</mark> vel sola consideratio</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td>nobis inspirat <mark>Humilitatem, Amorem</mark> proximi, contemptum</td><td class=o>nobis inspirat <mark>Humilitatem,Amorem</mark> proximi <mark>,</mark> contemptum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>omnis fastus.</td><td class=o>omnis fastus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>XXIII.</td><td class=o>XXIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Quò</mark> profundius rimamur interiores Corporis Humani</td><td class=o><mark>Quo</mark> profundius rimamur interiores Corporis Humani</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>recessus,</mark> nexum partium, <mark>Musculorum</mark> cum <mark>Ossibus, Nervo-</mark></td><td class=o><mark>recestus,</mark> nexum partium <mark>, Musoulorum</mark> cum <mark>Ostibus,Nervo¬</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>27</td><td>rum, Vasorum cum Musculis, solidarum inter se, solidarum</td><td class=o>rum <mark>,</mark> Vasorum cum Musculis <mark>,</mark> solidarum inter se, solidarum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>cum fluidis, <mark>eò</mark> reddetur clarior notitia nostri, notitia Dei.</td><td class=o>cum fluidis <mark>, eo</mark> reddetur clarior notitia nostri <mark>,</mark> notitia Dei.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>XXIV.</td><td class=o>XXIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>Cutim considera innumeris poris perviam, &amp; tamen</td><td class=o>Cutim considera innumeris poris perviam <mark>,</mark> &amp; tamen</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>clausam: In Facie tenuiorem, in volis manuum, Plantis-</td><td class=o>clausam <mark>;</mark> In Facie tenuiorem <mark>,</mark> in volis manuum <mark>,</mark> Plantis-</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=24' target=_blank>scan 24</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>que Pedum <mark>crassiore,</mark> ubique <mark>Cuticulâ squamosâ</mark> tectam,</td><td class=o>que Pedum <mark>crassiorem,</mark> ubique <mark>Cuticula squamosa</mark> tectam,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td>extremis vasculis nervulisque reticulatam. Fateberis, <mark>DEUM</mark></td><td class=o>extremis vasculis nervulisque reticulatam .Fateberis <mark>, 1&gt;EUM</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>3</td><td>esse, qui dat super nos Nervos, induit nos Carne, obducit-</td><td class=o>esse» qui dat super nos Nervos <mark>,</mark> induit nos Carne <mark>,</mark> obducit-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>que nos <mark>cute. Ezech. XXXVII.</mark> 6. 8.</td><td class=o>que nos <mark>cutg. Ezech.XXXVII</mark> . 6. <mark>8.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>5</td><td>XXV.</td><td class=o>XXV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Sceleton <mark>aspice</mark> tum <mark>Osseum, tum</mark> Myologicum, vel &amp;</td><td class=o>Sceleton <mark>alpice</mark> tum <mark>Osseum,tum</mark> Myologicum <mark>,</mark> vel &amp;</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>Neurologiam.</mark> Exclamabis cum <mark>Jobo X.</mark> 11. Cute &amp; Carne</td><td class=o>Exclamabis cum <mark>JoboX .</mark> 11. Cute &amp; Carne</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>8</td><td>vestivisti me, <mark>Ossibus</mark> etiam &amp; Nervis me contexisti. For-</td><td class=o>vestivisti me <mark>, Ojsibus</mark> etiam &amp; Nervis me contexisti. For¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td>matum id agnosces non <mark>à</mark> Parentibus, <mark>sed à</mark> DEO. <mark>Robur</mark></td><td class=o>matum id agnosces non <mark>a</mark> Parentibus <mark>, led a</mark> DEO <mark>.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>meum ( sive</mark> Os ) non tibi occultatum est, quum <mark>in</mark> abstruso <mark>(</mark></td><td class=o>Os ) non tibi occultatum est <mark>,</mark> quum <mark>m</mark> abstruso</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>11</td><td>in tenebroso uteri carcere ) <mark>formarer, &amp;</mark> veluti opere Phry-</td><td class=o>(in tenebroso uteri carcere <mark>)formarer</mark> , <mark>str</mark> veluti opere Phry¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>gio effingerer in <mark>novissimis Terræ</mark> partibus. <mark>Psal.</mark> CXXXIX. 15.</td><td class=o>gio effingerer in <mark>novifiimis Terra</mark> partibus. <mark>Plal .</mark> CXXXIX . <mark>I 5.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>13</td><td>Solomonis, Physicorum sapientissimi, en effatum! <mark>Ecclef.</mark></td><td class=o>Solomonis <mark>,</mark> Physicorum sapientissimi <mark>,</mark> en effatum <mark>! Ecclesi</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>14</td><td>XI. 5. Quemadmodum ignoras, <mark>quæ</mark> via sit Spiritus, aut qua-</td><td class=o>XI. 5* Quemadmodum ignoras <mark>, qua</mark> via fit Spiritus <mark>,</mark> aut qua¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>15</td><td>lia Ossa in utero <mark>gravidæ,</mark> ita ignoras opus <mark>DEI,</mark> quo perficiet</td><td class=o>lia Offa in utero <mark>gravida y</mark> ita ignoras opus <mark>DEL</mark> quo perficiet</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>omnia. Columnas</mark> ecce &amp; firmas &amp; flexiles, quibus <mark>Ho-</mark></td><td class=o>ecce &amp; firmas &amp; flexiles, quibus <mark>Do¬</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>17</td><td>mo insistit, incedit, currit, saltat, in <mark>Æquilibrio</mark> semper</td><td class=o>mo insistit <mark>,</mark> incedit <mark>,</mark> currit <mark>,</mark> saltat <mark>,</mark> in <mark>iSLquilibrio</mark> semper</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td>manens! Costas arcuatas Respirationis adjutrices, Præcor-</td><td class=o>manens <mark>1</mark> Costas arcuatas Respirationis adjutrices <mark>,</mark> Praecor¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>diorum clypeos! Spinæ dorsalis conum truncatum flexilem</td><td class=o>diorum clypeos <mark>*]</mark> Spinae dorsalis conum truncatum flexilem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>simul, ac solidum! Cranii Galeam, Cerebri, <mark>imò</mark> Mentis</td><td class=o>simul <mark>,</mark> ac solidum <mark>!</mark> Cranii Galeam <mark>,</mark> Cerebri <mark>, imo</mark> Mentis</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>ipsius tutamen! Dentium <mark>Cuneos, Lapidesque molares!</mark></td><td class=o>ipsius tutamen <mark>!</mark> Dentium</td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>22</td><td>Ut taceam Ossa alia, quorum singula <mark>Structurâ suâ usibus</mark></td><td class=o>Ut taceam Ossa alia <mark>,</mark> quorum singula <mark>Structura sua usibur</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>exquisitissimè respondent.</mark></td><td class=o><mark>exquisitissime reipondent*XXVI.</mark></td><td class=s>85%</td></tr>
+<tr class=geen><td class=n>24</td><td>XXVI.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Expende</mark> Brachiorum Corpore <mark>pendentium, eorumque</mark></td><td class=o>Brachiorum Corpore <mark>pendentium,eorumque</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>26</td><td>flexilium, in Humerum, Cubitum, <mark>Carpum, Metacarpum,</mark></td><td class=o>flexilium <mark>,</mark> in Humerum <mark>,</mark> Cubitum <mark>, Carpum,Metacarpum,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>Digitos, divisorum, vectes! ut Musculorum <mark>adjutoriâ</mark> ope,</td><td class=o>Digitos <mark>,</mark> divisorum <mark>,</mark> vectes <mark>!</mark> ut Musculorum <mark>adjutoria</mark> ope,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>apprehendunt,</mark> trahunt, pellunt, discerpunt, sustollunt,</td><td class=o>trahunt <mark>,</mark> pellunt <mark>,</mark> discerpunt <mark>,</mark> sustollunt,</td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>Corpori Æquilibrium præbent.</mark> Videbis, non ex Corpore</td><td class=o>Videbis <mark>,</mark> non ex Corpore</td><td class=s>58%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>pronata esse</mark> Fungorum adinstar, sed Opus <mark>esse infinitæ</mark> il-</td><td class=o><mark>este</mark> Fungorum adinstar <mark>,</mark> sed Opus <mark>este infinita?</mark> il¬</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>31</td><td>lius <mark>Potentiæ; Quæ</mark> omnia condidit, movetque, Brachio</td><td class=o>lius <mark>Potentia ? ; Quar</mark> omnia condidit <mark>,</mark> movetque <mark>,</mark> Brachio</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>32</td><td>exerto, <mark>magno, potenti,</mark> Exod. VI. 6. XV. 16. Deut. IV. <mark>34.</mark></td><td class=o>exerto, <mark>magno&gt;potenti ,</mark> Exod <mark>.</mark> VI. 6. XV. 16. Deut <mark>.</mark> IV. <mark>Z4.</mark></td><td class=s>98%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12544_Scheuchzer_Homo_diluvii_testis_et_theoskopos_publicae_syzete_1726.pdf#page=25' target=_blank>scan 25</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>V.</mark> 15. <mark>Quæ</mark> &amp; <mark>instruet</mark> manus <mark>nostras</mark> ad pugnam, <mark>datque</mark></td><td class=o><mark>I</mark> 5. <mark>Qua?</mark> &amp; <mark>inflruit</mark> manus <mark>no Uras</mark> ad pugnam <mark>, dat</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>ut</mark> arcum <mark>Chalybeum</mark> Brachiis <mark>nostris</mark> confringamus. Ps. XVIII. <mark>35.</mark></td><td class=o>arcum <mark>Chakbeum</mark> Brachiis <mark>noflrts</mark> confringamus. Ps XVIII</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>3</td><td>XXVII.</td><td class=o>XXVII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>Ad Caput perge, <mark>Animæ</mark> sedem, <mark>summâ</mark> sede locatam,</td><td class=o>Ad Caput perge <mark>, Anima</mark> ?sedem <mark>, fiimma</mark> sede locatam,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>5</td><td>Sphæram infinita comprehendentem, Sensus omnis <mark>&amp; Motus,</mark></td><td class=o>Sphaeram infinita comprehendentem <mark>,</mark> Sensus omnis</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>6</td><td>sive Nervorum Fontem, Cerebri mollissimi Scutum:</td><td class=o>sive Nervorum Fontem <mark>,</mark> Cerebri mollissimi Scutum:</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>Faciem, pulcherrimam Hominis picturam, eamque, pro</td><td class=o>Faciem <mark>,</mark> pulcherrimam Hominis picturam <mark>,</mark> eamque <mark>,</mark> pro</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Passionum Animi diversitate, in momenta mutabilem.</td><td class=o>Passionum Animi diversitate <mark>-</mark> in momenta mutabilem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Excubitores</mark> Sensus externos, omnium, quæ extra nos</td><td class=o><mark>cubitores</mark> Sensus externos <mark>,</mark> omnium <mark>,</mark> quae extra nos</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>contingunt,</mark> Speculatores. Linguam saporis &amp; <mark>loquelæ</mark></td><td class=o><mark>,</mark> Speculatores <mark>.</mark> Linguam saporis &amp; <mark>loquela ?</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>præcipuum</mark> organum, nam loquitur ex palato <mark>nostro Job.</mark> XXXIII.</td><td class=o><mark>puum</mark> organum <mark>,</mark> nam loquitur ex palato <mark>notfrojob.</mark> XXXIII.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>2.</mark> Masticationis &amp; deglutitionis Instrumentum, hos ipsos</td><td class=o>Masticationis &amp; deglutitionis Instrumentum <mark>,</mark> hos ipsos</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>in</mark> fines venis, Nervis, Musculis, præditum, in omnes</td><td class=o>fines venis <mark>,</mark> Nervis <mark>,</mark> Musculis <mark>,</mark> praeditum <mark>,</mark> in omnes</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>partes</mark> mobile, movensque, cum <mark>appensâ</mark> ei <mark>artificiosissimâ</mark></td><td class=o>mobile <mark>,</mark> movensque <mark>,</mark> cum <mark>appensa</mark> ei <mark>artificiosissima</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>15</td><td>Trachea, cujus structura <mark>κατ&#x27; ἐξοχὴν</mark> Organica, Organi</td><td class=o>Trachea <mark>,</mark> cujus structura <mark>***</mark> Organica <mark>,</mark> Organi</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Pneumatici</mark> æmula, elongatione &amp; <mark>abbreviatone,</mark> angustatione,</td><td class=o><mark>matici</mark> aemula <mark>,</mark> elongatione &amp; <mark>abbrevatione ,</mark> angustatione,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>&amp;</mark> dilatatione, <mark>mirè</mark> variantes sonos, <mark>inimutabili</mark> prorsus</td><td class=o>dilatatione <mark>, mire</mark> variantes sonos <mark>, inimitabili</mark> prorsus</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>arte,</mark> profert. Et <mark>observabis</mark> Linguam tuam <mark>à</mark> malo, &amp; <mark>labia</mark></td><td class=o>profert <mark>.</mark> Et <mark>objervabis</mark> Linguam tuam <mark>a</mark> malo, &amp;</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>tua,</mark> ne dolum loquantur. Psal. XXXIV. 14. XXXIX. <mark>2. Καὶ ταῦτα μὲν δὴ ταῦτα.</mark></td><td class=o>ne dolum loquantur. Psal <mark>.</mark> XXXIV . <mark>14.</mark> XXXIX</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>20</td><td>XXVIII.</td><td class=o>XXVIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>A Capite non recede ante, <mark>quàm</mark> peculiari considera-</td><td class=o>A Capite non recede ante <mark>, quam</mark> peculiari considera¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>tioni subjeceris Cerebrum. Liber id est, in quo nihil,</td><td class=o>tioni subjeceris Cerebrum. Liber id est <mark>,</mark> in quo nihil</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>&amp;</mark> omnia, Scripta, innumeræ continentur <mark>Ideæ;</mark> quas <mark>ex</mark></td><td class=o>omnia <mark>,</mark> Scripta <mark>,</mark> innumerae continentur <mark>Ideaej</mark> quas</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>ditissimo</mark> hoc promptuario promes, &amp; recordes pro lubitu,</td><td class=o><mark>tissimo</mark> hoc promptuario promes <mark>,</mark> &amp; recordes pro lubitu.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>mutabis, compones, <mark>divides, addes,</mark> subtrahes. Licet</td><td class=o>mutabis <mark>,</mark> compones <mark>, divides,addes ,</mark> subtrahes <mark>.</mark> Licet</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>heic, in</mark> unici pedis area circulari, ab uno Terræ, <mark>imò</mark> Cœli</td><td class=o>unici pedis area circulari <mark>,</mark> ab uno Terrae, <mark>imb</mark> Coeli</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>ipsius,</mark> extremo ad aliud, <mark>&amp;, quod</mark> admirationem omnem superat,</td><td class=o>extremo ad aliud, <mark>&amp;,quod</mark> admirationem omnem superat,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>28</td><td>momento. Liber, cujus <mark>Folia, Paragraphi,</mark> Verba, Syllabæ,</td><td class=o>momento <mark>.</mark> Liber <mark>,</mark> cujus <mark>Folia,Paragraphi ,</mark> Verba <mark>,</mark> Syllabae,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>Literæ sunt Capillares, <mark>è</mark> quibus tenerrima</td><td class=o>Literae sunt Capillares <mark>, e</mark> quibus tenerrima</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>30</td><td>constat structura, Fibræ.</td><td class=o>constat structura <mark>,</mark> Fibrae.</td><td class=s>100%</td></tr>
+</table></section>
