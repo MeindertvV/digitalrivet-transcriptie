@@ -4,8 +4,30 @@
     <layout>digitiser's cover sheet: logo and URL at the top, bibliographic metadata in the centre, four language descriptions and four terms-of-use paragraphs below a rule, and a digitiser's logo at the foot</layout>
     <notes>Digitiser's cover sheet (e-rara / Visual Library), not part of the printed book; no book text is present.</notes>
   </page>
-  <page type="missing" n="2">
-    <warning type="missing_page">page 2 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="title" n="2" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one printed title page; a single centred column of title lines; an ornamental rule and imprint line at the foot; library stamps and handwriting in the margins</layout>
+    <main_text>
+      <l>Q. D. B. V.</l>
+      <l>THESIUM PHILO-</l>
+      <l>SOPHICARUM COL-</l>
+      <l>LECTIO III.</l>
+      <l>QUAM</l>
+      <l>SUB AUSPICIIS DIVINÆ MAJESTATIS</l>
+      <l>JUSSU MAGNIFICI PHILOSOPHO-</l>
+      <l>RUM ORDINIS</l>
+      <l>PRO SUMMIS IN PHILOSOPHIA HONORIBUS</l>
+      <l>rite capessendis</l>
+      <l>IN ACADEMIA PATRIA</l>
+      <l>Ad D. 30. Maij, Anni M D CC XXXVIII.</l>
+      <l>h. l. q. c.</l>
+      <l>PRÆSIDE</l>
+      <l>JOH. BALT. BURCARDO,</l>
+      <l>Philos. Pr. P.</l>
+      <l>defendendam suscepit</l>
+      <l>JOHANNES STEHELINUS, Mag. Cand.</l>
+      <l>BASILEÆ, Typis JOH. HENRICI DECKERI, Acad. Typogr.</l>
+    </main_text>
+    <notes>Ornamental printer's device (floral scrollwork) between the candidate's name and the imprint line. Library stamps at the foot ("UNIVERSITÄTS-BIBLIOTHEK BASEL" and "Kirchenbibliothek Basel") and handwritten shelf marks at the head are not transcribed.</notes>
   </page>
   <page type="title" n="3" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <layout>one page of centred dedication text; a short signature block at the lower right</layout>
@@ -37,10 +59,55 @@
     </main_text>
     <notes>Show-through from the reverse side is visible across the lower half of the leaf.</notes>
   </page>
-  <page type="missing" n="4">
-    <warning type="missing_page">page 4 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="ocr" n="4" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one column of text; ornamental headpiece and heading above; large woodcut initial at the start of the text; one column of text; signature and catchword at the foot</layout>
+    <bottom_margin>
+      <catchword>alii</catchword>
+      <signature>A 2</signature>
+    </bottom_margin>
+    <main_text>
+      <l n="1" type="heading" level="2" para="true">Thes. XXI.</l>
+      <l n="2">MActenus istud nos consecutos esse confi-</l>
+      <l n="3">dimus, ut nemo iturus sit inficias, An-</l>
+      <l n="4">i- mam in appetendo vel aversando moti-</l>
+      <l n="5">vis, ut vocant, perpetuo duci; sed nunc</l>
+      <l n="6">porro istud nobis conficiendum est, ut</l>
+      <l n="7">illos, qui hac de causa actionibus Mor-</l>
+      <l n="8">talium fatalem volunt inducere necessita-</l>
+      <l n="9">tem, oppido falli liquido demonstremus;</l>
+      <l n="10">atque eam ob rem operæ pretium nos facturos existima-mus,</l>
+      <l n="11">si in genuinam Necessitatis notionem, ejusque diversas species</l>
+      <l n="12">paullo accuratius ac diligentius inquisiverimus;</l>
+      <l n="13" type="heading" level="3" para="true">Thes. XXII.</l>
+      <l n="14" para="true">Omne quod exsistit vel <i>absolute</i> vel <i>hypothetice</i> est ne-</l>
+      <l n="15">cessarium; absolute necessarium illud dicitur, cujus op-</l>
+      <l n="16">positum contradictionem involvit, vel cujus oppositum est</l>
+      <l n="17">plane impossibile; Tales sunt Veritates Arithmeticæ atque</l>
+      <l n="18">Geometricæ, talis quoque est propositio ista: Deus</l>
+      <l n="19">exsistit. Quemadmodum enim per naturam numerorum fieri</l>
+      <l n="20">nequit, ut bis duo aliam summam, quam τῶν quatuor constituant,</l>
+      <l n="21">ita haud minus evidenter in Theologia naturali</l>
+      <l n="22">probatur, Deum non posse non exsistere, oppositum-que</l>
+      <l n="23">hujus Propositionis contradictionem necessario invol-</l>
+      <l n="24">vere.</l>
+      <l n="25" type="heading" level="3" para="true">Thes. XXIII.</l>
+      <l n="26" para="true">Fons autem atque principium hujus Necessitatis est</l>
+      <l n="27">unica determinandi ratio, quæ in necessariis possibilis de-</l>
+      <l n="28">prehenditur, &amp; quam Philosophi <i>Unicitatem Determinationis</i>
+      </l>
+      <l n="29">appellare solent; vocatur hæc necessitas alias <i>metaphy-</i>
+      </l>
+      <l n="30">
+        <i>sica</i>, quoniam Metaphysicorum est, rerum essentias, quæ necessariæ</l>
+      <l n="31">sunt ac æternæ, aliaque, quæ ex essentiis fluunt,</l>
+      <l n="32">sub examen vocare; dicitur etiam <i>Geometrica</i>, quoniam</l>
+      <l n="33">Attributa Corporum atque eorum Proprietates, quas Geo-</l>
+      <l n="34">metræ demonstrant, ex essentiis illorum deduci solent;</l>
+    </main_text>
+    <notes>Ornamental headpiece above the heading; the text is cut off at the bottom of the image.</notes>
   </page>
   <page type="text" lines="ocr" n="5" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="catchword_in_text">catchword taken out of the main text: licet,</warning>
     <layout>one page of text; notes in the left margin</layout>
     <page_number>4</page_number>
     <main_text>
@@ -79,7 +146,7 @@
       <l n="33">numero unicum &amp; a Causa prima necessario dependentem,</l>
       <l n="34">omnem Deo, quem finxerat esse Naturam ipsam seu ipsum</l>
       <l n="35">hoc Universum, in eligendo &amp; producendo ademit liberta-</l>
-      <l n="36">tem: Origo hujus erroris gravissimi, quoad quidem conjicere licet,</l>
+      <l n="36">tem: Origo hujus erroris gravissimi, quoad quidem conjicere</l>
     </main_text>
     <marginalia>
       <note side="left" at="profecto, quod pace" line_from="12" line_to="12">Vid. Cud-<br />Worth. sy-<br />stem. In-<br />tell. pag.<br />1194. &amp;<br />N. Mos-<br />hem.</note>
@@ -88,16 +155,239 @@
       <catchword>licet,</catchword>
     </bottom_margin>
   </page>
-  <page type="missing" n="6">
-    <warning type="missing_page">page 6 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="ocr" n="6" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="catchword_in_text">catchword taken out of the main text: dum</warning>
+    <layout>one column of text; notes in the right margin; catchword at the foot</layout>
+    <page_number>50</page_number>
+    <main_text>
+      <l n="1">licet, ex falsa, quam sibi formaverat iste Homo, possibilis</l>
+      <l n="2">notione est repetenda. Quum enim ille, nescio, quo pe-</l>
+      <l n="3">stilenti sidere afflatus, id solum diceret possibile, quod vel</l>
+      <l n="4">actu est, vel fuit, vel futurum est, ita deinde porro <i>Prop. XIV.</i>
+      </l>
+      <l n="5">statuit, præter Deum nullam dari aut concipi posse substan-</l>
+      <l n="6">tiam, omniaq; adeo, quæ existunt, <i>Prop. XV.</i> in Deo esse, &amp; ni-</l>
+      <l n="7">hil sine Deo, id est, unum idemq; cum Deo omnia esse, &amp; non-</l>
+      <l n="8">nisi diversas ipsius modificationes dicendas; Ex qua sententia</l>
+      <l n="9">cum porro deduxisset, Deum eadem Naturæ necessitate age-</l>
+      <l n="10">re, qua existit, factum est, ut tandem iste, de fatali omnium re-</l>
+      <l n="11">rum necessitate, perniciosus &amp; execrabilis error emanaverit;</l>
+      <l n="12">Hoc est, quod ipse in <i>Præfat. Partis IV. Ethices</i> disertis tra-</l>
+      <l n="13">dit verbis, quando in hunc modum verba facit: <i>Ostendimus</i>
+      </l>
+      <l n="14">
+        <i>in 1ma. partis appendice naturam propter finem non agere. Æter-</i>
+      </l>
+      <l n="15">
+        <i>num namque illud &amp; infinitum Ens, quod Deum seu naturam ap-</i>
+      </l>
+      <l n="16">
+        <i>pellamus, eadem qua existit, necessitate agit; Ex qua enim natura</i>
+      </l>
+      <l n="17">
+        <i>necessitate existit, ex eadem ipsum agere ostendimus. Prop.</i>
+      </l>
+      <l n="18">
+        <i>XVI. p. 1. Ratio igitur, seu causa, cur Deus seu natura agit, &amp;</i>
+      </l>
+      <l n="19">
+        <i>cur existit, una eademque est; Ut ergo nullius Finis causa exi-</i>
+      </l>
+      <l n="20">
+        <i>ftit, nullius etiam finis causa agit, sed ut existendi, sic &amp; agen-</i>
+      </l>
+      <l n="21">
+        <i>di principium vel finem habet nullum.</i> Digna autem sunt acu-</l>
+      <l n="22">tissimi Baylii verba, quæ istis Spinozæ Logographis oppo-</l>
+      <l n="23">nantur, ita autem ille alicubi de hac Spinozæ doctrina pro-</l>
+      <l n="24">nuntiat: <i>C'est aujourdhui un grand embarras pour les Spinozi-</i>
+      </l>
+      <l n="25">
+        <i>stes, que de voir, que selon leur Hypothese il a été aussi impossib-</i>
+      </l>
+      <l n="26">
+        <i>le de toute Eternité, que Spinoza par exemple ne mourut pas a</i>
+      </l>
+      <l n="27">
+        <i>la Haye, qu'il est impossible, que deux &amp; deux soient six. Ils</i>
+      </l>
+      <l n="28">
+        <i>sentent bien, que c'est une consequence necessaire de leur doctrine,</i>
+      </l>
+      <l n="29">
+        <i>&amp; une consequence, qui rebute, qui effarouche, qui souleve les</i>
+      </l>
+      <l n="30">
+        <i>esprits par l'absurdité, qu'elle renferme diametralement opposée</i>
+      </l>
+      <l n="31">
+        <i>au sens commun; Ils ne sont pas bien aises, que l'on sache,</i>
+      </l>
+      <l n="32">
+        <i>qu'ils renversent une maxime aussi universelle aussi evidente, que</i>
+      </l>
+      <l n="33">
+        <i>celleci: Tout ce, qui implique contradiction est impossible, &amp; tout</i>
+      </l>
+      <l n="34">
+        <i>ce, qui n'implique point contradiction, est possible.</i>
+      </l>
+      <l n="35" type="heading" level="3" para="true">Thes. XXVI.</l>
+      <l n="36" para="true">Stoicum vero Fatum, de quo &amp; hoc loco breviter agen-</l>
+    </main_text>
+    <bottom_margin>
+      <catchword>dum</catchword>
+    </bottom_margin>
+    <notes>Right margin notes: "Bayle Lexicon Spinoza. Not. P." beside "statuit, præter Deum"; "Kortbolt de tribus Impost. p. 183." beside "pellamus, eadem qua"; "Bayle Lexicon in Chrysippo Not. s." beside "tissimi Baylii verba".</notes>
   </page>
-  <page type="missing" n="7">
-    <warning type="missing_page">page 7 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="ocr" n="7" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="merged_lines">1 line(s) contain several printed lines merged together (longest 186 chars, median 56); line numbering is unreliable</warning>
+    <layout>one page of text; notes in the left margin; below the text a short note in smaller type</layout>
+    <page_number>6</page_number>
+    <main_text>
+      <l n="1">dum nobis esse censuimus, est ex eorum mente sempiterna</l>
+      <l n="2">quædam &amp; indeclinabilis series rerum &amp; catena, volvens se-</l>
+      <l n="3">metipsa sese, &amp; implicans per æternos consequentiae ordines,</l>
+      <l n="4">ex quibus apta connexaque est. Hoc <i>Chrysippus</i> docuit ter-</l>
+      <l n="5">tius ille Stoicorum Philosophorum, quem græce loquen-</l>
+      <l n="6">tem <i>A Gellius</i> inducit. Huic Fato non res solum istius mun-</l>
+      <l n="7">di, actionesque hominum, sed &amp; Deum ipsum subjecerunt,</l>
+      <l n="8">Eumq; adeo materiæ, propriisque decretis servire coegerunt,</l>
+      <l n="9">ut ne minimam rerum naturæ partem aliter atque nunc est,</l>
+      <l n="10">disponere, multo minus eorum, quæ constituta sunt, aliquid</l>
+      <l n="11">mutare posset. Hæc Seneca mens est, quando mortales, ut</l>
+      <l n="12">fortiter, quæcunque ipsis obveniunt, ferant, adhortaturus istis</l>
+      <l n="13">utitur argumentis: <i>Quid est boni Viri? præbere se Fato; Grande</i>
+      </l>
+      <l n="14">
+        <i>solatium est cum Universo rapi. Quicquid est, quod nos sic vivere jussit</i>
+      </l>
+      <l n="15">
+        <i>sic mori, eadem necessitate &amp; Deos alligat; irrevocabilis humana</i>
+      </l>
+      <l n="16">
+        <i>pariter ac divina cursus vehit; Ille ipse omnium Conditor ac Rector</i>
+      </l>
+      <l n="17">
+        <i>scripsit quidem Fata, sed sequitur, semper paret, semel jussit.</i> Non</l>
+      <l n="18">est autem hæc doctrina ita Stoicorum propria, ut soli &amp; primi</l>
+      <l n="19">fuerint, qui eam publice professi sunt. Ecquis enim nescit</l>
+      <l n="20">vetustissimam fuisse sententiam, Parcas ipsis diis leges ferre,</l>
+      <l n="21">aut ipsam Deorum potentiam nihil eorum tollere vel mu-</l>
+      <l n="22">tare posse, quæ Fati lege decreta &amp; constituta sunt; <i>Hesiodus</i>
+      </l>
+      <l n="23">sane Saturnum Fatorum arbitrio subjectum esse declarat, at-</l>
+      <l n="24">que <i>Homerus</i> Jovena inducit acerbe querentem, se Fatoru-</l>
+      <l n="25">m decretis prorsus impeditum, quo minus charissimum filium</l>
+      <l n="26">ingentem Sarpedonem a morte, immutabili Parcarum lege, a</l>
+      <l n="27">Patroclo illi inferenda liberare posset; qua quidem sententia</l>
+      <l n="28">quid vel perturbatius fingi queat, vel amentius, vel absonum</l>
+      <l n="29">magis &amp; disjunctum non videmus; quid est enim Dei no-</l>
+      <l n="30">men ac vocabulum retinere, si revera eo aut nihil significes,</l>
+      <l n="31">aut fortuitum materiæ motum innuas; In hanc certe ratio-</l>
+      <l n="32">nem egregium est illud <i>Balbi</i> Stoici, quod apud <i>Ciceronem</i> vi-</l>
+      <l n="33">dere</l>
+      <l n="34" type="foot" para="true" merged="true">A Gellius L. 6. C. 2. Εἱμαρμένην dicit esse Φυσικὴν συμπλοκὴν τῶν ὅλων ἐξ ἀϊδίου τῶν στερεῶν τοῖς στερεοῖς ἐπακολουθούντων καὶ μετὰ πολὺ μὲν ἐν ἀπεριφράστως ποιῆς τῆς τοιαύτης συμπλοκῆς.</l>
+    </main_text>
+    <notes>Marginal notes: "Seneca de Provid. C. V." beside "disponere, multo minus"; "Vid. Cud-Worth. T. I. p. 5." beside "fuerint, qui eam"; "Hesiod. Theogon. V. 463. &amp; seqq." beside "fane Saturnum Fatorum"; "Homerus Iliad. L. XV. V. 433. &amp; seqq." beside "decretis prorsus impeditum". The Greek in the foot note is partly uncertain; "Jovena" is printed as shown.</notes>
   </page>
-  <page type="missing" n="8">
-    <warning type="missing_page">page 8 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="ocr" n="8" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one page of text; margin note right; catchword at the foot</layout>
+    <page_number>7</page_number>
+    <bottom_margin>
+      <catchword>Thes.</catchword>
+    </bottom_margin>
+    <main_text>
+      <l n="1">dere est; <i>Non est igitur</i>, inquit, <i>natura Dei præpotens neque ex-cel-</i>
+      </l>
+      <l n="2">
+        <i>lens, siquidem ea subjecta est ei vel necessitati vel natura, qua</i>
+      </l>
+      <l n="3">
+        <i>cœlum maria terræque reguntur; nihil autem est præstantius Deo;</i>
+      </l>
+      <l n="4">
+        <i>ab eo igitur necesse est Mundum regi; Nulli igitur natura obe-</i>
+      </l>
+      <l n="5">
+        <i>diens aut subjectus Deus, omnem ergo regit ipse naturam.</i>
+      </l>
+      <l n="6" type="heading" level="3" para="true">Thes. XXVII.</l>
+      <l n="7" para="true">Sed longiores fortasse sumus in recensendis istis diver-</l>
+      <l n="8">sorum de fatali necessitate sententiis, quam necesse est, quis</l>
+      <l n="9">est enim, cui hæc omnia non perspicua sint atque plana?</l>
+      <l n="10">pergimus igitur ad cæteras necessitatis species, qua quidem</l>
+      <l n="11">in re nunc laxiore nobis sensu venit necessitatis notio; <i>Hypo-</i>
+      </l>
+      <l n="12">
+        <i>theticæ</i> autem istæ necessitatis species nuncupantur, quia non-</l>
+      <l n="13">nisi posita quadam conditione necessitatem involvunt; Ta-</l>
+      <l n="14">lis est <i>Necessitas Physica</i>, cujus oppositum repugnat naturali</l>
+      <l n="15">rerum consecutioni; hac ratione, necesse est, ut solida Auri</l>
+      <l n="16">massa submergatur Aqua, &amp; ei non innatet, sed hæc Necessi-</l>
+      <l n="17">tas non eadem est in ore omnium; <i>Spinoza</i> enim &amp; <i>Stratonici</i>
+      </l>
+      <l n="18">cum malesano ausu causam Mundi intelligentem esse nega-</l>
+      <l n="19">rent, <i>Physicam necessitatem</i> eandem cum <i>Metaphysica</i> sta-</l>
+      <l n="20">tuerunt; Contra ea si præsentem Mundi Existentiam &amp; leges,</l>
+      <l n="21">quibus dirigitur, aut absolute indifferentes dixeris, quæ <i>Car-</i>
+      </l>
+      <l n="22">
+        <i>tesianorum</i> sententia esse perhibetur, aut convenientissimas</l>
+      <l n="23">quidem præ cæteris, non tamen absolute necessarias, quæ</l>
+      <l n="24">
+        <i>Leibnitii</i> ac <i>Wolfii</i> mens est, multum differet Physica hæc ab</l>
+      <l n="25">absoluta necessitate. Atque hanc causam extitisse arbitra-</l>
+      <l n="26">mur, quamobrem Illust. <i>Leibnitius</i> naturale ab essentiali &amp;</l>
+      <l n="27">necessario diligenter distinxerit.</l>
+      <l n="28" type="heading" level="3" para="true">Thes. XXVIII.</l>
+      <l n="29" para="true">Succedat jam <i>Necessitas Moralis</i>, cujus oppositum in se ip-</l>
+      <l n="30">so non impossibile, sed tamen cum virtutibus &amp; proprieta-</l>
+      <l n="31">tibus causæ agentis non convenit; istiusmodi sunt omnia illa,</l>
+      <l n="32">quæ multum ab humanitate discrepant, ut si Vir Gravis &amp;</l>
+      <l n="33">amplos dignitatis gradus adeptus in Foro saltare aut Tibiis</l>
+      <l n="34">cantare sustineat; Est enim Viri Sapientis ordinem actionum</l>
+      <l n="35">adhibere, ut quemadmodum in oratione constanti, sic in vi-</l>
+      <l n="36">ta, omnia sint apta inter se &amp; convenientia.</l>
+    </main_text>
+    <marginalia>
+      <note side="right" at="cellens, siquidem ea" line_from="1" line_to="1">Cicero de nat. Deor. L. II.</note>
+    </marginalia>
+    <notes>In the first line the word printed as "celleus" is probably a misprint for "cellens"; the marginal note begins beside that line.</notes>
   </page>
-  <page type="missing" n="9">
-    <warning type="missing_page">page 9 was not transcribed: Sail: {"code": null, "message": "task failed during processing", "type": "server_error"}</warning>
+  <page type="text" lines="ocr" n="9" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one page of text; page number at the head; a heading above the text; a numbered list below the text; a printer's ornament at the foot</layout>
+    <page_number>8</page_number>
+    <main_text>
+      <l n="1" type="heading" level="2" para="true">Thes. XXIX.</l>
+      <l n="2" para="true">Cum primis vero hoc loco necesse est, ut discrimen,</l>
+      <l n="3">quod inter istas necessitatis species intercedit, diligenter ani-</l>
+      <l n="4">mo atque cogitatione complectamur. <i>Metaphysica</i> enim ne-</l>
+      <l n="5">cessitas Divinam non minus quam humanam adstringit po-</l>
+      <l n="6">tentiam; <i>Moralis</i> contra nihil subducit illi, sed Voluntatem</l>
+      <l n="7">per motiva ad convenientiora flectit. <i>Metaphysica</i> necessitas</l>
+      <l n="8">tollit electionem inter plura. <i>Moralis</i> optime cum illa consi-</l>
+      <l n="9">stit, certa tamen atque constanti ratione fertur ad optimum.</l>
+      <l n="10">
+        <i>Metaphysica</i> necessitas libertatem adimit omnem; <i>Moralis</i> eam</l>
+      <l n="11">confirmat atque sapienter dirigit; <i>Metaphysica</i> necessitatis</l>
+      <l n="12">Fons est principium Contradictionis; <i>Moralis</i> vero deduci-</l>
+      <l n="13">tur ex principio Rationis sufficientis. <i>Metaphysica</i> denique</l>
+      <l n="14">complectitur ipsas &amp; solas Rerum Essentias, <i>Moralis</i> autem</l>
+      <l n="15">ad existentiam atque actualem possibilium productionem</l>
+      <l n="16">referenda est.</l>
+      <l n="17" type="heading" level="3" para="true">A N N E X A.</l>
+      <l n="18" para="true">1. Philosophiæ ab idoneis harum rerum Æstimatoribus</l>
+      <l n="19">idem pretium statuitur, quod aliis vulgo, in Academiis, Scien-</l>
+      <l n="20">tiis humanis poni solet.</l>
+      <l n="21" para="true">2. Ad Religionem nemo est vi compellendus.</l>
+      <l n="22" para="true">3. Ostracismus Atheniensium a nobis non improbatur.</l>
+      <l n="23" para="true">4. Mundus hic, qui exsistit, est omnium possibilium op-</l>
+      <l n="24">tumus.</l>
+      <l n="25" para="true">5. Non recte sanxit Civitas Lacedæmoniorum, impune</l>
+      <l n="26">fore adolescentulis, si quasdam res ita aliis auferrent, ut in ipso</l>
+      <l n="27">furto non deprehenderentur.</l>
+    </main_text>
+    <notes>Printer's ornament (a basket of flowers flanked by palm fronds) centred below the text; show-through from the reverse side is visible but not transcribed.</notes>
   </page>
 </book>
