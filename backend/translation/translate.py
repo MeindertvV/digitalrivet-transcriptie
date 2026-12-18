@@ -57,7 +57,7 @@ from pathlib import Path
 import anthropic
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # backend/: common/ and the other stages
-from common import dubbel, llm, via_claude, via_gonka  # noqa: E402
+from common import dubbel, llm, via_claude, via_gonka, via_sail  # noqa: E402
 from common.env import saved_env  # noqa: E402
 from common.notice import notice_pages  # noqa: E402
 from common.paths import PROMPTS, refuse_foreign  # noqa: E402
@@ -149,8 +149,9 @@ def main():
     ap.add_argument("--retries", type=int, default=2, help="extra attempts for an unusable answer")
     ap.add_argument("--workers", type=int, default=4, help="parallel requests in sync mode")
     ap.add_argument("--batch", action="store_true", help="use the Message Batches API (50%% cheaper, slower)")
-    ap.add_argument("--via", choices=["api", "claude", "gonka"], default="gonka",
+    ap.add_argument("--via", choices=["api", "claude", "gonka", "sail"], default="gonka",
                     help="api: Haiku on the Anthropic API; claude: run on a Claude subscription through the Claude Code CLI (see via_claude.py); "
+                         "sail: DeepSeek V4.1 Flash in batch at Sail Research (owner, 18-12: \"alles via Deepseek sail\"; common/via_sail.py); "
                          "gonka (default): GLM on the Gonka network (see common/via_gonka.py)")
     ap.add_argument("--poll", type=int, default=60, help="seconds between batch status checks")
     ap.add_argument("--force", action="store_true", help="redo units that are already translated")
@@ -164,10 +165,12 @@ def main():
         refuse_foreign(args.book_dir)
     if not (args.list or args.relink or args.ook_dubbel) and (why := dubbel.not_to_translate(args.book_dir, args.lang)):
         sys.exit(f"niet vertalen, dubbel: {why}. Alleen de leeseditie wordt vertaald; anders --ook-dubbel.")
-    gonka = args.via == "gonka"
+    gonka, sail = args.via == "gonka", args.via == "sail"
     args.words = args.words or (250 if gonka else 1000)
-    args.model = args.model or ("zai-org/GLM-5.3-Flash" if gonka else llm.MODEL_HAIKU)
-    if not gonka and not llm.is_haiku(args.model):  # translations are always Haiku: Sonnet/Opus cost far too much
+    args.model = args.model or ("zai-org/GLM-5.3-Flash" if gonka else llm.MODEL_DEEPSEEK if sail else llm.MODEL_HAIKU)
+    if sail and args.model != llm.MODEL_DEEPSEEK:
+        sys.exit(f"translate.py --via sail: only {llm.MODEL_DEEPSEEK}, not {args.model}")
+    if not gonka and not sail and not llm.is_haiku(args.model):  # translations are always Haiku: Sonnet/Opus cost far too much
         sys.exit(f"translate.py: only Haiku translates (or GLM via Gonka), not {args.model}")
     args.effort = args.effort or ("low" if gonka else "medium")
 
@@ -196,6 +199,12 @@ def main():
         if args.batch:
             sys.exit("--batch needs the API; leave it out with --via claude.")
         args.workers = min(args.workers, 2)  # stay gentle with the subscription's limits
+        client = None
+    elif sail:
+        if args.batch:
+            sys.exit("--via sail is a batch already: leave --batch out.")
+        via_sail.key()  # stop now if there is no key
+        args.workers = max(args.workers, 64)  # every thread waits for its batch: many questions go together
         client = None
     elif gonka:
         if args.batch:
@@ -233,6 +242,8 @@ def main():
         sys.exit("Authentication failed: set ANTHROPIC_API_KEY to a valid key.")
     except via_claude.UsageLimit as e:
         sys.exit(f"{e}\nThe subscription's usage limit is reached: run again later to continue.")
+    except via_sail.NoCredit as e:
+        sys.exit(f"{e}\nThe Sail credit is spent: top it up and run again to continue.")
     except via_gonka.NoCredit as e:
         sys.exit(f"{e}\nThe Gonka credit is spent: top it up and run again to continue.")
     finally:

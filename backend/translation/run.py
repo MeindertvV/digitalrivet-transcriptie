@@ -23,7 +23,7 @@ from anthropic.types.message_create_params import MessageCreateParamsNonStreamin
 from anthropic.types.messages.batch_create_params import Request
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # backend/: common/ and the other stages
-from common import via_claude, via_gonka  # noqa: E402
+from common import via_claude, via_gonka, via_sail  # noqa: E402
 from common.llm import cost_of  # noqa: E402
 from common.units import Unit, balance, plain  # noqa: E402
 from translation.store import Store  # noqa: E402
@@ -72,6 +72,8 @@ def complete(client, args, system: str, text: str):
         return via_claude.ask(system, text, args.model, args.effort)
     if args.via == "gonka":
         return via_gonka.ask(system, text, args.model, args.effort)
+    if args.via == "sail":   # DeepSeek in batch at Sail: the questions of all threads go together (via_sail.ask)
+        return via_sail.ask(system, text, args.model, min(args.max_tokens, 16000))
     with client.messages.stream(**build_params(args, system, text)) as s:
         return s.get_final_message()
 
@@ -259,7 +261,7 @@ def run_sync(client, args, system, language, run: Run, todo: list[int]):
             if len(run.left(i)) > 1:
                 print(f"  {run.gid(i)}: translating its {len(run.left(i))} remaining units one by one")
                 split_up(client, args, system, language, run, i)
-        except (anthropic.AuthenticationError, via_claude.UsageLimit, via_gonka.NoCredit):
+        except (anthropic.AuthenticationError, via_claude.UsageLimit, via_gonka.NoCredit, via_sail.NoCredit):
             raise  # the same for every group: stop the run
         except (anthropic.APIStatusError, anthropic.APIConnectionError) as e:
             run.fail(i, f"API error: {e}")
