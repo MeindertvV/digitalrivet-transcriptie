@@ -1,0 +1,70 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W10468_Capito_Sub_Volphango_F_Capitone_subscriptas_conclusiones_ex__1519</h1>
+<p>1 scans met tekst, 1 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 42 regels vergeleken, gemiddelde overeenkomst 92%.</p>
+<div class=bar><i style='width:88.0952380952381%;background:var(--goed)' title='goed: 37'></i><i style='width:11.904761904761905%;background:var(--redelijk)' title='redelijk: 5'></i><i style='width:0.0%;background:var(--afwijkend)' title='afwijkend: 0'></i><i style='width:0.0%;background:var(--geen)' title='geen: 0'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 37</span><span style='color:var(--redelijk)'>redelijk: 5</span><span style='color:var(--afwijkend)'>afwijkend: 0</span><span style='color:var(--geen)'>geen: 0</span><span>OCR-regels zonder transcriptie: 0</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W10468_Capito_Sub_Volphango_F_Capitone_subscriptas_conclusiones_ex__1519.pdf#page=2' target=_blank>scan 2</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>SVB VOLPHANGO F. CA-</td><td class=o>SVB VOLPHANGO: <mark>;</mark> F- CA</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>PITONE, SVBSCRIPTAE</mark> CONCLVSIONES, EX EVAN-</td><td class=o>CONCLVSIONES, EX EVAN</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>GELICA</mark> SCRIPTVRA, <mark>&amp; ueteri utriusq; linguæ</mark> Theologia <mark>mutuatas, in</mark></td><td class=o><mark>celica</mark> fcriptura, <mark>&amp;ueteri utriufg;linguz</mark> Theologia <mark>mutuatas;,in</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td>Basiliensium <mark>gymnasio</mark> disputabit. <mark>M. Caspar</mark> Hedio.</td><td class=o>Bafilienfium <mark>gymnafto</mark> difputabit. <mark>M.Cafpar</mark> Hedio.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>i |</mark> Summa est constantia earum rerum, <mark>quæ proprie ad</mark> deum attinent.</td><td class=o>Summa eft conftantia earum rerum <mark>quz propriead</mark> deum attinent.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>ii | In his rebus, quæ partim sunt hominum, uariatio ex</mark> parte intercedit.</td><td class=o><mark>Inhisrebusqua partimfunthominum,uariatioex</mark> parte intercedit.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>iii |</mark> Rebus perpetuis in uniuersum <mark>religio uera præcipue</mark> nititur, <mark>uoluntarium uero</mark></td><td class=o><mark>i</mark> Rebus perpetuis in uniuerfum <mark>religioueraprecipue</mark> nititur, <mark>uoluntariumuero</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>eam uel adiuuare, uel</mark> etiam adornare <mark>non dissitemur.</mark></td><td class=o><mark>ueladiuuare,uel</mark> etiam adornare <mark>nondiffitemur.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>iiii | Ideo</mark> &amp; rationes <mark>ut uocant, Philosophorum,</mark> &amp; canones Pontificum, <mark>atq; conciliorũ,</mark></td><td class=o><mark>[deo</mark> &amp; rationes <mark>utuocant;Philofophorum,</mark> &amp; canones Pontificum, <mark>atg conciliorii,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>reginæ fidei pedissequas &amp; ministras</mark> affirmamus.</td><td class=o><mark>reginzfideipediffequas &amp;miniftras</mark> affirmamus.</td><td class=s>97%</td></tr>
+<tr><td class=n>11</td><td>v |</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Neq; sunt apex, aut scopus, ut quidam nugantur orthodoxæ</mark> religionis.</td><td class=o><mark>Neg, funtapex.aut fcopus;ut quidamnuganturorthodoxa</mark> religionis,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>vi |</mark> Nihil nisi <mark>creatura, eaq;</mark> per se semper <mark>mutationem sustinet.</mark></td><td class=o>Nihil nifi <mark>creatura;eaqs</mark> per fe femper <mark>mutationemfuftinet.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>vii | Nescitur</mark> etiam <mark>quorsum euadat, an</mark> ad <mark>Aquilonem, an ad</mark> Orientem, <mark>nisi a deo,</mark></td><td class=o><mark>INefcitur</mark> etiam <mark>quorfumeuadat;an</mark> ad <mark>Aquilonem,anad</mark> Orientem, <mark>nifiadeo;</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>qui</mark> solus <mark>prædestinat, id est præscius</mark> est futurarum.</td><td class=o>folus <mark>predeftinat;ideftprafcius</mark> eft futurarum.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>viii | Consequitur, Christum utpote deum uerum</mark> &amp; sempiternum, <mark>non esse prædestinatũ,</mark></td><td class=o><mark>Confequitur,Chriftum utpotedeumuerum</mark> &amp; fempiternum, <mark>noneffe predeftinatii,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td>neq; <mark>prædestinabilem.</mark></td><td class=o>neq <mark>przdeftinabilem.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>ix | Ex tempore tamen Christum cœpisse, non repugnat priscorum</mark> fidei.</td><td class=o><mark>ExtemporetamenChriftum coepiffe;nonrepugnatprifcorum</mark> fidei,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>x | Ideo nomen Iesu</mark> significare hominem <mark>assumptum, &amp; Christi appellationem</mark> diuinita-</td><td class=o><mark>Ideonomen lefu</mark> fignificare hominem <mark>affumptum,&amp;Chriftiappellationem</mark> diuinita</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>tem, non</mark> recipimus.</td><td class=o><mark>tem,non</mark> recipimus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>xi | Non prædestinatur inquam,</mark> Nam qui <mark>prædestinat omnia, prior</mark> omnibus, a quo</td><td class=o><mark>Nonprzdeftinaturinquam,</mark> Nam qui <mark>predeftinatomnia,prior</mark> omnibus; a quo</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>intelleges prædestinandum?</mark></td><td class=o><mark>telliges predeftinandum?</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>xii | Adde, quod</mark> nulla <mark>scriptura dicit</mark> Christum <mark>prædestinatum, sed</mark> ut <mark>id fieret opinio, an-</mark></td><td class=o><mark>Adde;quod</mark> nulla <mark>fcripturadicit</mark> Chriftum <mark>przdeftinatum.fed</mark> ut <mark>idfieretopinio;anz</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>sam dedit iniuria temporum,</mark> &amp; ueterum autorum <mark>intermicies.</mark></td><td class=o>&amp; ueterum autorum <mark>internicies.</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>xiii | Præterea, prædestinationis abdita mentis aciem creatæ nimium exuperant.</mark></td><td class=o><mark>Praterca;predeftinationis abditamentis acier creatz nimiumexuperant,</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>xiiii | Aristoteles, Boetius, &amp; eorum sectatores, longa</mark> tractatione nihil inuenerunt solidum</td><td class=o><mark>Arnftoteles,Boetius, &amp;eorum fectatoreslong;</mark> tractatione nihil inuenerunt folidum</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>27</td><td>aut firmum de <mark>prouidentia dei.</mark></td><td class=o>aut firmum de <mark>prouidentiadei;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>xv | Superstitiosæ</mark> arbitramur <mark>ignorantiæ, sibi aliquid sumere ultra</mark> Paulum &amp; ueteres</td><td class=o><mark>Superftitiofz</mark> arbitramur <mark>ignorantiz, fibialiquidfumereultra</mark> Paulum &amp; ueteres</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>de prædestinationis</mark> abysso.</td><td class=o><mark>predeflinationis</mark> abyffo,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>xvi |</mark> Nihil profecto <mark>intelligimus, quam</mark> quod deus <mark>libere, &amp;</mark> iuxta suam, id <mark>est nobis</mark></td><td class=o>Nihil profecto <mark>intelligimus,quam</mark> quod deus <mark>libere,&amp;</mark> iuxta fuam, id <mark>eftnobis</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>inca-pacem uoluntatem, prædestinat aut uitæ, aut morti.</mark></td><td class=o><mark>pacem uoluntatem,przdeftinatautuitr,autmorti,</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>xvii |</mark> Qui nullius est <mark>debitor, neq; lege, neq; prece, neq; ceremoniis, neq; factis cogit, ut</mark></td><td class=o><mark>xvi</mark> Qui nullius eft <mark>debitornegilege;neg: prece;neq; ceremoniis,negi fa&amp;tis cogif,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>det æternam</mark> uitam.</td><td class=o><mark>eternam</mark> uitam,</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>xviii |</mark> Itaq; lex <mark>quamlibet bona hæredem Christi facere nequit.</mark></td><td class=o>Itaq; lex <mark>quamlibetbona heredem Chriftifacerenequit.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>35</td><td>xix <mark>|</mark> Nam omnis lex etiam noua iram <mark>operatur, eaq;</mark> sublata, simul <mark>transgressionis</mark> eius</td><td class=o>xix Nam omnis lex etiam noua iram <mark>operatur,eaq</mark> fublata, fimul <mark>tranfgreffio</mark> eius</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>36</td><td><mark>summouetur.</mark></td><td class=o><mark>mouetur,</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>37</td><td><mark>xx | Verum una</mark> lex <mark>fidei momentũ habet</mark> ad <mark>iustificationẽ, deinde ad hæreditatẽ mundi.</mark></td><td class=o><mark>Verumunà</mark> lex <mark>fideimomentihabet</mark> ad <mark>iuftificationé, deindead hareditatémundi:</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>38</td><td><mark>xxi | Dubitamus an</mark> naturali lege obuenerit.</td><td class=o><mark>Dubitamusan</mark> naturali lege obuenerit.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>39</td><td>xxii <mark>|</mark> Neq; <mark>Abraham, neq; ullus</mark> ante <mark>Moysen, aut extra legem, per naturalem</mark> nactus <mark>esse</mark></td><td class=o>xxii Neq <mark>Abrabam.tiéqiullus</mark> ante <mark>Moyfen;aut extralegern;pernaturalem</mark> nactus</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>40</td><td><mark>uidetur</mark> promissionem.</td><td class=o><mark>detur</mark> promiffionem,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>41</td><td><mark>xxiii | Omnis lex aggrauat, quia, ut dictum est, iram</mark> perficit <mark>etiam lex</mark> fidei.</td><td class=o><mark>Omnislex aggrauat;quiautdi&amp;um eft,iram</mark> perficit <mark>etiamlex</mark> fidei.</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>42</td><td><mark>xxiiii |</mark> Obedientia uero Christianismi in libertatem asserit, <mark>&amp; adoptionem filiorum.</mark></td><td class=o><mark>xxiii</mark> Obedientia uero Chriftianifmi in libertatem afferit;</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>43</td><td>ANNO <mark>M. D. XIX.</mark></td><td class=o>ANNO</td><td class=s>62%</td></tr>
+</table></section>
