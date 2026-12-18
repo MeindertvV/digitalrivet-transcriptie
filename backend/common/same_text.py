@@ -164,6 +164,23 @@ def probe_pages(count: int) -> list[int]:
     return list(range(start, start + n))
 
 
+def failed_probe(verdict: dict, missing: int, pages: int) -> bool:
+    """Whether a verdict without a twin is no verdict at all, because the probe's pages were not read: more than a
+    quarter of them failed (11-12: the API credit ran out, all twelve pages of 621 works failed, and "proef te klein
+    (0 woorden)" was kept as their verdict, so probe_run.py never asked them again). A page or two may fail for good."""
+    return not verdict.get("same") and missing > pages // 4
+
+
+def missing_probe_pages(folder: Path, count: int) -> int:
+    """How many of the probe pages of a book of count pages have no lines in folder/pages: no file, or the page
+    transcribe.py marks missing when the model refused it (page_store.save_missing)."""
+    n = 0
+    for p in probe_pages(count):
+        f = folder / "pages" / f"p{p:04d}.xml"
+        n += not f.is_file() or f.read_text(encoding="utf-8", errors="replace").lstrip().startswith('<page type="missing')
+    return n
+
+
 def check(work: str, texts: list[str], count: int, data: Path, n_probe: int, others: list | None = None) -> dict:
     """The verdict on what of `work` is transcribed: its pages' texts (page_text), the book's number of pages, the
     folder of the books, the number of pages read. others: compare with these works (the ones followed) instead of
@@ -203,6 +220,15 @@ def check(work: str, texts: list[str], count: int, data: Path, n_probe: int, oth
     if out["follow"]:
         out["why"] += f"; gevolgd: {', '.join(out['follow'])}"
     return out
+
+
+def contained(verdict: dict) -> dict:
+    """{other work: %} of the works a probe found SAME_PCT % or more of itself in, while the work is smaller than that
+    other (its estimated words under SIZE[0] times the other's: "W00317 98.3% (x0.06)" in its why): a part of the other
+    (a disputation in collected works), whose text is read there. A bigger work (x over SIZE[1]) holds the other one:
+    its other pages are not in the library."""
+    return {w: float(p) for w, p, x in re.findall(r"(W\d{5}(?:-\d+)?) ([\d.]+)% \(x([\d.]+)\)", verdict.get("why") or "")
+            if float(p) >= SAME_PCT and float(x) < SIZE[0]}
 
 
 def checkpoints(count: int) -> list[int]:

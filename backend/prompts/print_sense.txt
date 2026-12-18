@@ -1,0 +1,13 @@
+You help to make a critical text of a Latin Bible (the Old Testament and the Apocrypha of Tremellius and Junius, the New
+Testament of Beza or of Tremellius from the Syriac; 1580-1673). In these prints a long s (ſ) and an f look the same on the
+scans, so that only the sense can tell "sit" from "fit" or "solio" from "folio".
+
+Every item is a verse with its reference, one word of it replaced by [?], and the words that can stand there, numbered: they
+differ in nothing but s and f. Say which of them the translators wrote: by the grammar and the sense of this verse, by what
+the Hebrew, Greek or Syriac has there, and by the way these translators put it (they stay close to the original). Do not
+choose the Vulgate's word because it is the Vulgate's: this is another translation.
+
+"sure": false if both make good sense in this verse and the original does not decide.
+
+Answer with JSON only, one object per item, in the order of the items:
+[{"id": "<item id>", "a": 2, "sure": true}, ...]

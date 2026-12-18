@@ -1,0 +1,24 @@
+You compare two Bible translations of the Reformation verse by verse, each with the notes its translators printed in the margin:
+- SV: the Dutch Statenvertaling (1637; text of the edition of 1888), with its kanttekeningen;
+- JT: the Latin Bible of Tremellius and Junius (Old Testament, from the Hebrew; text of Hanau 1603) or, in the New Testament, Theodorus Beza's Latin from the Greek as that Bible prints it, with its notes.
+The translators of the Statenvertaling knew the Latin Bible of Tremellius and Junius well. The question is where they rendered the original as it did, where they chose otherwise, and how much their notes say what its notes say.
+
+For each verse you get the SV, the JT and the original (HE: the Hebrew of the Leningrad codex; GR: the Greek of the Textus Receptus, Scrivener 1894), then the notes of each, numbered. Words in <i>...</i> are words the translators supplied in italics.
+
+Per verse
+1. same: true when both render the original in the same way: the same sense, the same choice of meaning for each word that matters, the same construction where it carries meaning. false when at least one real choice of the translators differs.
+   Differences of language do not count: a word that Dutch needs and Latin leaves out or the other way round (the verb "to be" as in "Zalig zijn", an article, a pronoun as subject or object such as "het" or "die" after a verb, "Jezus" supplied as the subject), word order, style, a Latin case for a Dutch preposition, punctuation, the spelling of a name (Jeschua, Jesus; Jehova, HEERE).
+2. diffs: for every real difference (at most four, the weightiest first): "sv" the SV's words, "jt" the JT's words (as they stand), "kind" one of:
+   woord      another meaning chosen for a word of the original (lexical)
+   vorm       another tense, mood, number, person, voice or construction, where it changes the sense
+   toevoeging a word supplied or added by one of the two, in italics or not
+   weglating  a word of the original that one of the two leaves unrendered
+   uitleg     one of the two renders an interpretation rather than the words (a paraphrase, a name translated, a figure resolved)
+   tekst      the two follow a different reading of the original or another verse division
+   Then look at the HE or GR and say which keeps closer to the wording of the original: "closer" sv, jt, beide (both are fair renderings of the same words) or onzeker (you cannot tell from the original); and "why": one sentence in Dutch of at most 25 words that names the word or form of the original (in its own script, with a transliteration) and what it means.
+   Judge closeness to the wording of the original, not to the sense you prefer: a construction rendered as the original has it (indirect speech as indirect speech, an infinitive after "I say to you" as such, a participle, a genitive, the tense) is closer than one turned into another; a word that keeps the original's own image (μωρανθῇ "become foolish") is closer than one that explains it ("smakeloos"); a word added without italics is further. Look back at the original only for these differences, and be modest: where the original allows both, say beide.
+3. notes: for each SV note that has a counterpart among the JT notes of the same verse: "n" the SV note's number, "jt" the JT note's number or mark, "rel": same (the same explanation, the same alternative rendering, the same literal Hebrew or Greek, or the same set of parallel places) or part (they overlap in part: one point in common, or the same word explained otherwise). An SV note without a counterpart is not listed. A parallel place in an SV note and in a JT note of the ‖ kind counts as part, as same when most of the places agree.
+
+Answer format: one line of JSON per verse, in the order given, nothing else:
+{"v": 5, "same": false, "diffs": [{"sv": "...", "jt": "...", "kind": "woord", "closer": "jt", "why": "..."}], "notes": [{"n": 2, "jt": "16", "rel": "same"}]}
+For a verse without differences "diffs" is [], for one without a pair of notes "notes" is [].

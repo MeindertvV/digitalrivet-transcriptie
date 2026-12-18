@@ -7,6 +7,7 @@ reads the same pages with several models side by side (compare/compare.html); re
 diagrams.txt again with a better model.
 """
 
+import base64
 import html
 import json
 import subprocess
@@ -20,7 +21,7 @@ from anthropic.types.message_create_params import MessageCreateParamsNonStreamin
 from anthropic.types.messages.batch_create_params import Request
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # backend/: common/ and the other stages
-from common import via_claude  # noqa: E402
+from common import via_claude, via_sail  # noqa: E402
 from transcription.answer import join_parts  # noqa: E402
 from transcription.api_requests import call_sync, page_requests, prompt_sha  # noqa: E402
 from transcription.page_store import tag  # noqa: E402
@@ -152,6 +153,96 @@ def run_batch(client, args, book, prompt, out, pages, model):
         if state:
             time.sleep(args.poll)
     state_file.unlink(missing_ok=True)
+
+
+SAIL_ROUNDS = 3   # a page Sail failed on ("task failed during processing", 4 of 14 on 18-12) is sent again, twice
+SAIL_SLICE = 40   # pages a batch: their images (~0.5-1 MB each as base64) are built and sent together
+
+
+def run_sail(client, args, book, prompt, out, pages, model):
+    """--via sail: the pages as batches to DeepSeek at Sail Research (common/via_sail.py), collected now or on a later
+    run (batches_sail.json), stored like Haiku's (out.save). The requests are the same as Haiku's (page_requests: one
+    image a page, or one a part, the parts of a page in one batch), sent in Sail's shape. A page Sail failed on goes
+    again, up to SAIL_ROUNDS in all. `client` is not used."""
+    state_file = out.root / "batches_sail.json"
+    state = json.loads(state_file.read_text()) if state_file.exists() else []
+    wanted = set(pages)
+    state = [b for b in state if args.force or any(not out.transcribed(n) and n in wanted for n in b["pages"])]
+    sha = prompt_sha(prompt)
+
+    def send(todo):
+        for i in range(0, len(todo), SAIL_SLICE):   # in slices: a work's images never all in memory at once
+            send_slice(todo[i:i + SAIL_SLICE])
+
+    def send_slice(todo):
+        groups = []
+        for n in todo:
+            reqs = page_requests(args, book, prompt, n, model)
+            group = []
+            for k, (params, _) in enumerate(reqs, 1):
+                content = params["messages"][0]["content"]
+                image = base64.b64decode(content[0]["source"]["data"])
+                group.append({"custom_id": tag(n) if len(reqs) == 1 else f"{tag(n)}-{k}",
+                              "params": via_sail.params(prompt, [image], content[1]["text"], model, args.max_tokens, sha)})
+            groups.append(group)
+        for bid, requests in via_sail.submit(groups, out.root.name[:60]):
+            ids = [r["custom_id"] for r in requests]
+            state.append({"id": bid, "model": model, "pages": sorted({int(c[1:5]) for c in ids}), "requests": ids,
+                          "prompts": {"*": sha}})
+            state_file.write_text(json.dumps(state, indent=2))
+
+    pending = {n for b in state for n in b["pages"]}
+    todo = [n for n in pages if n not in pending]
+    for round_ in range(1, SAIL_ROUNDS + 1):
+        if todo:
+            send(todo)
+        failed = collect_sail(args, out, state, state_file)
+        todo = [n for n in failed if n in wanted and not out.transcribed(n)]
+        if not todo:
+            break
+        if round_ < SAIL_ROUNDS:
+            print(f"Sail: {len(todo)} pagina('s) mislukt, opnieuw aangeboden (ronde {round_ + 1} van {SAIL_ROUNDS})")
+    state_file.unlink(missing_ok=True)
+
+
+def collect_sail(args, out, state, state_file) -> list[int]:
+    """Wait for the batches of state and store their pages; the pages that failed (to send again)."""
+    failed = []
+    while state:
+        for b in list(state):
+            info = via_sail.status(b["id"])
+            c = info.get("request_counts") or {}
+            if info.get("status") not in ("completed", "failed", "expired", "cancelled"):
+                print(f"Sail-batch {b['id']}: {info.get('status')}, {c.get('completed', 0)} klaar van {c.get('total', '?')}")
+                continue
+            # Sail may keep results only a short while after they were fetched: first the whole answer on disk
+            keep = out.root / "sail" / f"{b['id']}.json"
+            keep.parent.mkdir(exist_ok=True)
+            keep.write_text(json.dumps(info), encoding="utf-8")
+            got = {custom: (msg, err) for custom, msg, err in via_sail.results(info)}
+            asked = b.get("requests") or list(got)
+            by_page: dict[int, list[str]] = {}
+            for custom in asked:
+                by_page.setdefault(int(custom[1:5]), []).append(custom)
+            for n, customs in sorted(by_page.items()):
+                if out.transcribed(n) and not args.force:
+                    continue
+                rs = [got.get(cu, (None, "no answer")) for cu in sorted(customs)]
+                bad = next((err for msg, err in rs if err), None)
+                if bad is None:
+                    msgs = [msg for msg, _ in rs]
+                    msg = msgs[0] if len(msgs) == 1 else join_parts(msgs, b["model"])
+                    out.save(n, msg, b["model"], batch=True, prompt=b.get("prompts", {}).get("*"))
+                else:
+                    out.fail(n, f"Sail: {bad}")
+                    failed.append(n)
+            if info.get("status") != "completed":
+                print(f"Sail-batch {b['id']}: {info.get('status')}")
+            state.remove(b)
+            state_file.write_text(json.dumps(state, indent=2))
+        if state:
+            time.sleep(args.poll)
+    return failed
 
 
 def run_compare(client, args, book, prompt, out, pages):

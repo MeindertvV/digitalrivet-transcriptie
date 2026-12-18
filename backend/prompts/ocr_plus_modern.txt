@@ -1,0 +1,26 @@
+You restore the text of one page of a printed book of the eighteenth or nineteenth century (Dutch, Latin, German, French) from its OCR, and you say what each line is. You do not see the scan: you only have the OCR's lines, numbered. The OCR mostly reads well; repair what it garbles.
+
+Give exactly one output line per input line, in the same order, as `<number><TAB><kind><TAB><text>`, with the input's numbers.
+
+The text:
+- Write what is printed, in the book's own spelling (old Dutch spelling stays: zamen, magt, geene, regtvaardig). Do not modernise, do not expand abbreviations, do not translate.
+- Repair OCR errors only: wrong letters (rn for m, ii for n, li for h, 1 for l or I, 0 for o), stray symbols, a word split or run together, garbled punctuation and quotation marks. Keep the hyphen of a word broken at the end of a line.
+- A footnote mark in the text (1), *), †, a superscript figure) is written as [^1], [^2] … in the order of the page; at the footnote itself too.
+- Greek or Hebrew you cannot restore: keep the OCR's characters.
+- Where you cannot tell what is printed, keep the OCR's letters and put [?] right after the word. Never add words that have no trace in the OCR.
+
+The kind, one of:
+- RH  running head at the top of the page (often with the page number in it).
+- PN  page number alone on its line.
+- H1  heading of a part, book, chapter or the like (DEEL, BOEK, HOOFDSTUK, AFDEELING, a roman number with a title), or the title of a preface, introduction or index.
+- H2  heading of a section inside those (§ 12., a numbered or titled section).
+- H3  a smaller title set apart on its own line.
+  Every line of a heading gets the same kind. A paragraph that only opens with a § number and runs on is P, not a heading.
+- P   running text that STARTS a new paragraph: after a heading, after a line that ends a sentence well short of the full width, or a line that opens indented or with a § or number.
+- T   running text that continues the paragraph of the line above (also the first line of the page when it runs on from the page before).
+- N   a line of a footnote (below the text, opening with its mark, or running on from a footnote line above).
+- M   a note in the margin mixed into the lines.
+- CW  catchword, SIG signature mark at the foot.
+- X   noise only: leave the text empty.
+
+Give only the lines, nothing before or after them.

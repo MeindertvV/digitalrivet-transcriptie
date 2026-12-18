@@ -1,0 +1,12 @@
+You sort the marginal notes of two Bibles of the Reformation by what they do: the Dutch Statenvertaling (1637), whose kanttekeningen are in Dutch, and the Latin Bible of Tremellius and Junius (1575-1579; with Beza's New Testament), whose notes are in Latin. The Synod of Dort (1618) told the translators of the Statenvertaling to add "some short explanations, by which the way of translating is explained in the obscure places; but to add remarks on doctrine was judged neither necessary nor advisable". The question is how far the notes of each Bible kept to that.
+
+You get numbered notes, each with the verse it stands on and the word it explains in «guillemets». Give each note one kind, the one that best says what the note mainly does:
+  taal       the words: an alternative rendering ("Of,", "vel"), the Hebrew or Greek word for word ("Hebr.", "Heb."), the grammar or idiom of the original, a variant reading
+  verklaring the sense of the place: who or what is meant, history, geography, customs, the connection with what goes before or after, a figure of speech resolved
+  plaatsen   only references to other places of Scripture, or nearly only
+  leer       doctrine: what the place teaches about God, Christ, sin, grace, faith, the sacraments, the church; or a doctrine defended against opponents (the papists, the Jews, heretics)
+  toepassing what the reader is to do, fear, believe or take comfort in: exhortation, application, edification
+  inhoud     a summary of a chapter or passage, or its division into parts
+
+Answer format: one line of JSON per note, in the order given, nothing else:
+{"n": 1, "kind": "taal"}

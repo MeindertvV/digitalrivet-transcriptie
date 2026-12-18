@@ -41,6 +41,7 @@ sys.path.insert(0, str(HERE.parent))
 from common.paths import DATA, refuse_foreign  # noqa: E402
 from contents import headings, printed_contents as register, toc_context  # noqa: E402
 from contents import index_toc  # noqa: E402
+from contents import numbering, read_headings  # noqa: E402
 from common.works import id_of, text_of  # noqa: E402
 from common.bookfile import EDIT_FILE, load  # noqa: E402
 from common.paths import PILOT  # noqa: E402
@@ -50,7 +51,7 @@ OUT_NAME = "structure.json"
 # The version of how a book's contents are chosen and made. Raise it in the commit that changes what make() gives
 # for a book: every structure.json then no longer holds and is made anew (by the build as it goes, or by
 # structure.py --all). A change to the code that leaves the lists as they are leaves this number alone.
-STRUCTURE_VERSION = 3   # 2: a letter-spaced label that ran into its letter-spaced number is a bare label (P37); 3: the entries of an earlier part of a printed list stay in that part (P35)
+STRUCTURE_VERSION = 8   # 2: a letter-spaced label that ran into its letter-spaced number is a bare label (P37); 3: the entries of an earlier part of a printed list stay in that part (P35); 4: the count of Haiku's outline put right (numbering.fill); 5: a series split over two levels put on one level (numbering.relevel); 6: a heading Haiku put into another entry gets its own (numbering.split); 7: a numbered entry put on the line of its heading (numbering.realign); 8: letter-spaced numbers and THEMA read, a numbered heading the transcription left out read on the scans (koppen_gelezen.json, numbering.from_scans)
 # how far a contents list from each source can be trusted, as a judgement until backend/eval/ has measured it
 CONFIDENCE = {"review": "high", "context": "medium", "haiku": "medium", "index": "medium", "register": "medium", "heads+headings": "medium",
               "heads": "medium", "headings": "low", "": "none"}
@@ -471,7 +472,9 @@ OUTLINES = {}   # per book being built: the outline that passed, so the marks it
 
 def haiku_outline(root, edited: dict | None = None) -> tuple[list[dict], str]:
     """The first outline by Haiku that headings.doubt does not find worse than what the book had, and
-    its source. With none, the book keeps the contents made without it, and its marks in the text."""
+    its source. With none, the book keeps the contents made without it, and its marks in the text.
+    Its count is put right (numbering.fill): a numbered heading Haiku left out (CAP. XLV between XLIV and
+    XLVI) that stands in the text is added, at every level; a title keeps its printed form."""
     if id(root) not in OUTLINES:
         OUTLINES[id(root)] = [], ""
         for source, read in (("context", toc_context.toc), ("haiku", headings.toc)):
@@ -480,7 +483,8 @@ def haiku_outline(root, edited: dict | None = None) -> tuple[list[dict], str]:
                 plan, before = plain_plan(root, edited)
                 why = headings.doubt(outline, root, len(plan), before)
                 if not why:
-                    OUTLINES[id(root)] = outline, source
+                    OUTLINES[id(root)] = numbering.fill(outline, numbering.pages_of(root),
+                                                        read_headings.read(root)), source
                     break
                 print(f"  contents by {source} set aside: {why}")
     return OUTLINES[id(root)]
@@ -502,9 +506,12 @@ def sources(root, work: str | None = None) -> list[tuple[str, list[tuple[int, in
     if reviewed:
         out.append(("review", reviewed[0]))
     at = {(int(pg.get("n")), l.get("n")): k for pg in root.iter("page") for k, l in enumerate(headings.lines_of(pg))}
+    pages = None
     for source, read in (("context", toc_context.toc), ("haiku", headings.toc)):
         outline = read(root)
         if outline:
+            pages = pages or numbering.pages_of(root)
+            outline = numbering.fill(outline, pages, read_headings.read(root))
             out.append((source, [(e["scan"], at.get((e["scan"], str(e["line"]))), e["level"], e["title"]) for e in outline]))
     out += [(source, entries) for entries, source in plain_sources(root)]
     return out
@@ -642,6 +649,7 @@ def inputs(book_dir: Path, work: str) -> str:
     folder = book_dir.parent if book_dir.name == "ocr_layer" else book_dir
     h = hashlib.sha1()
     for f in [book_dir / "book.xml", folder / toc_context.OUT_NAME, folder / headings.OUT_NAME, folder / index_toc.OUT_NAME,
+              folder / read_headings.OUT_NAME,
               PILOT / work / "structuur.json", PILOT / work / EDIT_FILE]:
         h.update(f.name.encode() + b"\0" + (hashlib.sha1(f.read_bytes()).digest() if f.is_file() else b""))
     h.update(f"version {STRUCTURE_VERSION}".encode())

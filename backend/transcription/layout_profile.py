@@ -8,8 +8,8 @@ plus the standard, the extra modules and that note.
 
 The standards (prompts/layout/<name>.txt, first line "# description"):
   gewoon, twee_kolommen, drie_kolommen, parallel, kanttekeningen, regels, tabel, beeld,
-  grieks_hebreeuws. Any but gewoon also gets _common.txt: notes anchored on the sentence they
-  stand beside (at="first words"), pictures as <figure>, Greek and Hebrew marked when illegible.
+  grieks_hebreeuws. Any but gewoon also gets _common.txt: notes anchored on the line they
+  stand beside (line="first words"), pictures as <figure>, Greek and Hebrew marked when illegible.
 Two printed pages on one scan need no standard: parts.py cuts those.
 
   python transcription/layout_profile.py W00339_Aretius_... [W...]          # choose and save

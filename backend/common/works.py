@@ -7,6 +7,7 @@ PDF's own OCR text, ocr_layer/book.xml.
 
 The places that cut the volume off an id (work[:6]) do so on purpose or not; they keep doing it (parking list P25).
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -20,6 +21,20 @@ def outside_library(eid: str) -> bool:
     """Whether a work or edition lies outside the library of 1550-1750: the Opera Calvini (W99001) and the reference
     works (W99002 and on, reference_works/catalog.py). The statistics, the dashboard and the register leave them out."""
     return eid.startswith("W99")
+
+
+def site_catalogue(works_json: Path) -> dict:
+    """The site's catalogue (data/works.json) with every work: the start page loads works.json at once and the Latin
+    works of PRDL outside the library's filter, kept apart in works-rest.json beside it, only when asked (owner, 16-12:
+    "Eerst opsplitsen"; sitebuild/build_frontpage.py first_shown). Here they stand in "works" again, in works.json's
+    fields. Without works-rest.json (a site built before 16-12): works.json as it is."""
+    d = json.loads(works_json.read_text(encoding="utf-8"))
+    rest = works_json.with_name("works-rest.json")
+    if rest.is_file():
+        r = json.loads(rest.read_text(encoding="utf-8"))
+        at = [r["fields"].index(f) for f in d["fields"]]
+        d["works"] = d["works"] + [[row[i] for i in at] for row in r["works"]]
+    return d
 
 
 def id_of(work, whole: bool = False) -> str:

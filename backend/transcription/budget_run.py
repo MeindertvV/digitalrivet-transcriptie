@@ -1,4 +1,4 @@
-"""Transcribe with Haiku batches until a dollar budget is used up.
+"""Transcribe with Haiku batches until a dollar budget is used up (or with DeepSeek at Sail: --via sail).
 
 Phase 1: the pages audit.py lists as missing (pilot, gaps, page-1, failed) in works already begun.
 Phase 2: whole untranscribed works (no data/<work>/book.json), in random order.
@@ -15,6 +15,7 @@ The number of works at a time can be changed while running, in logs/budget_run_<
 
   python transcription/budget_run.py --budget 100 --parallel 8 [--dry-run]
   python transcription/budget_run.py --budget 5 --special --no-phase1 [--works W00339,W07119]
+  python transcription/budget_run.py --budget 15 --via sail --parallel 6     # DeepSeek in batch at Sail (owner, 18-12)
 """
 
 import argparse
@@ -43,6 +44,9 @@ TRANSCRIBE = BACKEND / "transcription" / "transcribe.py"
 AUDIT = BACKEND / "transcription" / "audit.py"
 SPECIAL = dubbel.SPECIAL   # works with a layout of their own, kept in git: the live one, as the gate reads it
 RESERVE = 0.0015       # $ held back per page while a work runs (measured mean is $0.0007)
+RESERVE_SAIL = 0.0004  # the same at Sail (measured mean $0.00016 on 18-12; a page in parts costs more)
+# what a run's log says when the credit is spent: Anthropic's words, and Sail's refusal (via_sail.submit) of payment
+NO_CREDIT = ("credit balance", "billing", "sail refused the batch (402", "insufficient", "out of credit")
 FRESH_SECONDS = 1800   # skip PDFs written in the last half hour: the downloader may still be on them
 OUT_OF_CREDIT = threading.Event()   # set when the API refuses for lack of credit: start nothing new
 
@@ -132,8 +136,9 @@ def raw_spend(work: str, since: float) -> float:
     return total
 
 
-def run(work: str, pages: str | None, log_dir: Path, profile: bool = False) -> tuple[float, int]:
-    cmd = [sys.executable, str(TRANSCRIBE), str(PDF_DIR / f"{work}.pdf"), "--batch", "--poll", "120"]
+def run(work: str, pages: str | None, log_dir: Path, profile: bool = False, via: str = "api") -> tuple[float, int]:
+    cmd = [sys.executable, str(TRANSCRIBE), str(PDF_DIR / f"{work}.pdf")]
+    cmd += ["--via", "sail", "--poll", "60"] if via == "sail" else ["--batch", "--poll", "120"]
     if profile:
         cmd.append("--profile")
     if pages:
@@ -143,7 +148,7 @@ def run(work: str, pages: str | None, log_dir: Path, profile: bool = False) -> t
         rc = subprocess.run(cmd, stdout=fh, stderr=subprocess.STDOUT, cwd=BACKEND,
                             env={**os.environ, "PYTHONIOENCODING": "utf-8"}).returncode
     text = (log_dir / f"{work}.log").read_text(encoding="utf-8", errors="ignore").lower()
-    if "credit balance" in text or "billing" in text:
+    if any(w in text for w in NO_CREDIT):
         OUT_OF_CREDIT.set()
     return raw_spend(work, start), rc
 
@@ -161,8 +166,13 @@ def main() -> None:
     ap.add_argument("--special", action="store_true",
                     help="the works of special_layout.tsv, each with its layout standard (transcribe.py --profile)")
     ap.add_argument("--only", "--works", dest="works", help="with --special: only these work ids, comma-separated")
+    ap.add_argument("--via", choices=["api", "sail"], default="api",
+                    help="sail: DeepSeek V4.1 Flash in batch at Sail Research (transcribe.py --via sail), not with --special")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
+    if args.via == "sail" and args.special:
+        sys.exit("--via sail leest niet met --profile: de bijzondere opmaak blijft bij Haiku")
+    reserve = RESERVE_SAIL if args.via == "sail" else RESERVE
     refuse_foreign(DATA)
     dubbel._state()   # read the gate now: a broken list of decisions stops here, before any work is started
 
@@ -206,14 +216,14 @@ def main() -> None:
                 nxt = None
             while nxt and len(running) < parallel():
                 work, pages, n = nxt
-                cost = n * RESERVE
+                cost = n * reserve
                 if spent + held + cost > args.budget:
                     if not running:   # even alone it does not fit: try a smaller work
                         nxt = next(queue, None)
                         continue
                     break
                 held += cost
-                running[pool.submit(run, work, pages, log_dir, args.special)] = (work, n, cost)
+                running[pool.submit(run, work, pages, log_dir, args.special, args.via)] = (work, n, cost)
                 print(f"start {work} ({n} p, held ${cost:.2f}; spent ${spent:.2f}, held ${held:.2f})", flush=True)
                 nxt = next(queue, None)
             if not running:

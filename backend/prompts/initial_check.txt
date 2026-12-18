@@ -1,0 +1,23 @@
+You see a piece of a scanned page of an early modern book: the start of a section or a paragraph.
+
+Such a start often has a large initial: one capital letter two to six lines high, often inside a decorated woodcut
+square (with leaves, figures or hatching around it), standing to the left of the first lines of text. The rest of the
+first word follows it, often in capitals ("T" in the woodcut, then "ABVLAM nuper in Polonia").
+
+A transcription of this page gives the first word, and may have missed the initial: then its word lacks the first
+letter. Read the first word of the text as it is printed here, its initial included.
+
+- An initial need not be decorated: a plain capital two or three lines high, with the rest of the word beside its
+  top ("S" over two lines, then "Chola mathematica"), is an initial too, and its letter belongs to the word
+  ("Schola"). Look at the left edge of the first lines for it before you answer.
+- Read the letter in the initial by its shape, not by what would make sense. In a decorated square the letter is the
+  large shape in the middle; the ornament around it is no letter.
+- Write the word as one word in ordinary letters, the initial as a capital and the rest as printed: "Tabulam" for a
+  woodcut T and "ABVLAM" (V for u as the print has it is fine: "TABVLAM").
+- Do not correct the spelling of the print and do not add or drop any other letter.
+- When there is no initial and the word is printed as the transcription has it, give that word.
+- "sure" is false when the letter cannot be made out (damaged, cut off, too dark), or the start of the text is not in
+  the picture.
+
+Answer with JSON only:
+{"word": "<the first word as printed>", "initial": "<the letter of the initial, or empty when there is none>", "sure": true}

@@ -31,13 +31,12 @@ pages (pNNNN.xml) stay as the model answered. For the books made before: transcr
 Tested in tests/test_latin_words.py.
 """
 import html
-import itertools
 import re
 import xml.etree.ElementTree as ET
 from collections import Counter
 
 from common.bookfile import letters as fold, line_markup
-from common.lexicon import known, norm
+from common.lexicon import known, long_s_word, norm  # noqa: F401  (long_s_word: also for the tests, as before)
 
 LATIN_SHARE = 0.6         # a page is Latin when this share of its words of 3 letters or more is known
 LATIN_MIN_WORDS = 5       # fewer words than this: too few to tell, no long s there
@@ -113,25 +112,6 @@ def _soft_hyphens(l) -> int:
 
 
 # ------------------------------------------------------------------ 3: long s
-
-def long_s_word(word: str, s: str = "s") -> str | None:
-    """word with the f that stands for a long s written s (s is "s" or "ſ"), or None: when word is known, has no such
-    f, or more than one way makes a word."""
-    if known(word):
-        return None
-    spots = [i for i, ch in enumerate(word[:-1]) if ch == "f"]
-    if not spots or len(spots) > 4:
-        return None
-    for k in range(1, len(spots) + 1):
-        hits = []
-        for comb in itertools.combinations(spots, k):
-            v = "".join(s if i in comb else ch for i, ch in enumerate(word))
-            if known(v):
-                hits.append(v)
-        if hits:
-            return hits[0] if len(hits) == 1 else None
-    return None
-
 
 def _is_latin(lines) -> bool:
     words = [w for l in lines for w in WORD.findall(_text(l)) if len(w) >= 3]

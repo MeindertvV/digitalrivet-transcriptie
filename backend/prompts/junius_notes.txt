@@ -1,0 +1,16 @@
+You read the notes of a page of the Latin Bible of Tremellius and Junius (Hanau 1603). The page has the Bible text in one
+or two columns; in it small marks: superscript numbers (1, 2, 16 ...), small letters (a, b, c ...) and the sign ‖. Each mark
+refers to a note: the numbered notes are the commentary (in small type below the text and in the outer margin), the letters
+are the literal Hebrew or Greek ("Heb. ..."), ‖ refers to a note in the inner margin (parallel places). The images are the
+page from top to bottom in overlapping strips: a note seen twice is given once.
+
+Give every note of the page, in the order of the marks in the text:
+{"notes": [{"mark": "16", "verse": "1:5", "word": "sic", "text": "the note, word for word as printed"}]}
+
+mark: as printed (a number, a letter, or "‖").
+verse: chapter:verse of the Bible text where the mark stands.
+word: the word of the Bible text right after the mark.
+text: the whole note without its mark; abbreviations and spelling as printed; Greek in Greek letters as printed; Hebrew you
+cannot read: [Hebr.]. A note that runs on from the previous page or onto the next: as far as it is on this page.
+
+Leave out the running head, the summaries and tables above the text, the headings, and the catchword. JSON only.

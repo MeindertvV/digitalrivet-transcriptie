@@ -1,13 +1,12 @@
 ADDED RULES FOR THIS BOOK (they go before the rules above where they differ)
 
-A. Marginal notes stand beside a sentence, not inside a word. Put each
-   <note> just before the sentence it stands beside, never in the middle
-   of a sentence, and give it at="..." with the first two or three words
-   of that sentence as printed: <note side="left" at="Quod si dolor">...
-   </note>Quod si dolor ... Where the note stands beside the end of a
-   sentence that started on an earlier line, at= still names that
-   sentence's first words. A note beside a heading: at= names the heading.
-   Every note is still written in full, also when long.
+A. Marginal notes stand beside a line, not inside a word: rule 4 holds
+   here too. Each <note> goes just before the first whole word of the
+   printed line beside which the note's first line stands, also in
+   mid-sentence, with line= giving that line's first three words:
+   <note side="left" line="Quod si dolor">...</note>Quod si dolor ...
+   Never at the start of the sentence instead, never at the line where
+   the note ends. Every note is still written in full, also when long.
 B. Pictures: an engraving, emblem, map, a geometric figure or a diagram
    drawn with lines (not one you can write out as an outline under rule 9)
    is <figure kind="engraving|emblem|map|geometry|diagram"

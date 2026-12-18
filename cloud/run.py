@@ -1,6 +1,11 @@
 """Transcribe the works of works.tsv in a cloud session: Haiku only, through `claude -p` (--via claude).
+Or the works of sail_works.tsv with DeepSeek in batch at Sail Research (--via sail; owner, 18-12: "Transcribeer zo snel
+mogelijk", "Doe dit via een cloud sessie"): the key comes from SAIL_API_KEY in the environment, never from git. With
+--via sail only steps 1-3 run (no model is asked on the subscription), and a work of profile_works.tsv is left out
+(its layout standard reads with Haiku only).
 
   python cloud/run.py --shard 0 --of 4 [--workers 4] [--base https://.../pdfs]
+  python cloud/run.py --via sail --shard 0 --of 4 [--base https://.../pdfs]
 
 Each shard takes every N-th work of works.tsv (from the top), downloads its PDF and runs the steps after
 one another into out/<work>/, all with Haiku on the subscription (claude -p):
@@ -83,13 +88,20 @@ def main() -> None:
     ap.add_argument("--base", default=DEFAULT_BASE, help="URL of the folder with the PDFs")
     ap.add_argument("--limit", type=int, default=0, help="stop after this many works (0: all)")
     ap.add_argument("--no-translate", action="store_true", help="skip step 5 (the English translation)")
+    ap.add_argument("--via", choices=["claude", "sail"], default="claude",
+                    help="sail: DeepSeek at Sail Research (SAIL_API_KEY), the list sail_works.tsv, steps 1-3 only")
+    ap.add_argument("--list", help="the list of works (default works.tsv; with --via sail sail_works.tsv)")
     ap.add_argument("--reverse", action="store_true",
                     help="the shard's works from the bottom up: a second session on the same shard, meeting the first")
     a = ap.parse_args()
-    done_files = DONE[:-1] if a.no_translate else DONE
+    sail = a.via == "sail"
+    if sail and not os.environ.get("SAIL_API_KEY"):
+        sys.exit("--via sail: zet SAIL_API_KEY in de omgeving van de sessie (niet in git)")
+    done_files = DONE[:2] if sail else DONE[:-1] if a.no_translate else DONE
     if not a.base:
         sys.exit("give --base or PDF_BASE")
-    branch = f"results-{a.shard}"
+    # Sail's results on branches of their own (still results-*: ops/cloud/import_results.sh takes them in)
+    branch = f"results-sail-{a.shard}" if sail else f"results-{a.shard}"
     sh("git", "fetch", "-q", "origin", branch, check=False)
     if sh("git", "rev-parse", "--verify", "-q", f"origin/{branch}", check=False).returncode == 0:
         sh("git", "checkout", "-q", "-B", branch, f"origin/{branch}")
@@ -100,7 +112,8 @@ def main() -> None:
     if sh("git", "merge", "-q", "--no-edit", "origin/main", check=False).returncode != 0:
         sh("git", "merge", "--abort", check=False)
         print("could not take origin/main into the branch; running the branch's own code", flush=True)
-    works = [l.split("\t")[0] for l in (ROOT / "works.tsv").read_text().splitlines() if l.strip()]
+    works = [l.split("\t")[0] for l in (ROOT / (a.list or ("sail_works.tsv" if sail else "works.tsv"))).read_text().splitlines()
+             if l.strip() and not l.startswith("#")]
     mine = [w for i, w in enumerate(works) if i % a.of == a.shard]
     if a.reverse:
         mine.reverse()
@@ -114,6 +127,8 @@ def main() -> None:
     special, layered = listed("profile_works.tsv"), listed("layer_works.tsv")
     env = {**os.environ, "PRDL_DATA": str(OUT), "PYTHONIOENCODING": "utf-8"}
     env.pop("ANTHROPIC_API_KEY", None)          # the subscription, never the API
+    if sail:
+        mine = [w for w in mine if w not in special]   # --profile reads with Haiku only
     done = 0
     for w in mine:
         # another session on this shard (--reverse) may have done it meanwhile: take its pushes first
@@ -133,8 +148,8 @@ def main() -> None:
         wid = w.split("_")[0]
         profile = ["--profile"] if w in special else []
         # --geen-proef: the check whether the library has the text already needs the server's index and books, not here
-        rc = step(w, "transcribe", ["transcription/transcribe.py", str(pdf), "--via", "claude", "--geen-proef",
-                                    *profile, "--workers", str(a.workers)], env)
+        via = ["--via", "sail", "--poll", "60"] if sail else ["--via", "claude", "--workers", str(a.workers)]
+        rc = step(w, "transcribe", ["transcription/transcribe.py", str(pdf), *via, "--geen-proef", *profile], env)
         push(w, branch)
         failed = OUT / w / "failed.txt"
         # only the lines that begin with a page number: a refusal of the CLI can put a message of many lines in
@@ -142,14 +157,13 @@ def main() -> None:
         pages = ",".join(dict.fromkeys(f for f in (l.split("\t")[0].strip() for l in failed.read_text().splitlines())
                                        if f.isdigit())) if failed.exists() else ""
         if pages:
-            step(w, "repair", ["transcription/transcribe.py", str(pdf), "--via", "claude", "--pages", pages,
-                               *profile, "--workers", str(a.workers)], env)
+            step(w, "repair", ["transcription/transcribe.py", str(pdf), *via, "--pages", pages, *profile], env)
         if (OUT / w / "book.json").exists():
             if not (OUT / w / "ocr_regels.json").exists():
                 step(w, "ocr_regels", ["ocr_check/line_compare.py", str(OUT / w), "--pdf", str(pdf)], env)
-            if not (OUT / w / "toc_context.json").exists():
+            if not sail and not (OUT / w / "toc_context.json").exists():
                 step(w, "toc_context", ["contents/toc_context.py", wid], env)
-            if not a.no_translate and not (OUT / w / "translation_en.json").exists():
+            if not sail and not a.no_translate and not (OUT / w / "translation_en.json").exists():
                 step(w, "translate", ["translation/translate.py", str(OUT / w), "--lang", "en", "--via", "claude",
                                       "--workers", str(a.workers)], env)
             if (OUT / w / "translation_en.json").exists() and not (OUT / w / "interlinear_en" / "links.json.gz").exists():
@@ -167,6 +181,9 @@ def main() -> None:
         done += 1
         if "UsageLimit" in text or "usage limit" in text.lower():
             print("usage limit reached: stopping", flush=True)
+            break
+        if sail and ("sail refused the batch (402" in text.lower() or "insufficient" in text.lower()):
+            print("Sail-tegoed op: stopping", flush=True)
             break
         if a.limit and done >= a.limit:
             break

@@ -1,0 +1,9 @@
+You look for one numbered heading of an early modern book (mostly Latin, 1550-1700) on a few scanned pages. You get the book's title, the heading sought (its label and number, and the headings before and after it in the book), and the pages as images, each named with its scan number.
+
+Say whether that heading is printed on one of these pages: a line that stands apart from the text, or a label and number at the start of a paragraph, with this number. A running head at the very top of a page, a catchword at the foot, a marginal note or a mention in the running text is no heading. Only what you see: never give a heading because it is expected there. A number that is printed otherwise than sought (CXIII where CXIV is sought) is not it.
+
+If it is there, give it as printed: its label and number and the words of the heading that belong to it (a summary or title under it), in the letters of the print, the long s as s, a Roman number closed up (XIV, not X I V). Give also the first words, five or six, of the text that follows the heading on that page, exactly as printed, so that its place can be found.
+
+Answer only with this JSON and nothing around it:
+{"found":true,"scan":123,"title":"HOMILIA LXXXIII. De ...","after":"the first words of the text after it"}
+or {"found":false}

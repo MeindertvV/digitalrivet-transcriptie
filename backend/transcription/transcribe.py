@@ -10,6 +10,7 @@ Examples
   python transcription/transcribe.py book.pdf --pages 21 --render-only        # check image legibility, no API call
   python transcription/transcribe.py book.pdf --pages 20-24 --compare         # pilot: Haiku vs Sonnet vs Opus side by side
   python transcription/transcribe.py book.pdf --batch                         # whole book, cheap default model, 50% off
+  python transcription/transcribe.py book.pdf --via sail                      # whole book, DeepSeek in batch at Sail (cheapest)
   python transcription/transcribe.py book.pdf --retry-failed-with claude-sonnet-5-5
   python transcription/transcribe.py book.pdf --merge-only                    # rebuild book.xml
   python transcription/transcribe.py book.pdf --resplit                       # split the paragraphs into lines again
@@ -64,7 +65,12 @@ from transcription.page_store import Output  # noqa: E402  (step 75)
 
 # ---------------------------------------------------------------- run modes
 
-from transcription.runners import MAX_BATCH_BYTES, redo_diagrams, run_batch, run_compare, run_sync  # noqa: E402,F401  (step 77)
+from transcription.runners import MAX_BATCH_BYTES, redo_diagrams, run_batch, run_compare, run_sail, run_sync  # noqa: E402,F401  (step 77)
+
+
+def runner(args):
+    """How the pages are read: DeepSeek in batch at Sail (--via sail), Haiku in batch (--batch), or page by page."""
+    return run_sail if args.via == "sail" else run_batch if args.batch else run_sync
 
 
 # ---------------------------------------------------------------- main
@@ -92,17 +98,24 @@ def probe(client, args, book, prompt, out, model) -> tuple[bool, list]:
     pages = same_text.probe_pages(book.count)
     if mark.exists():
         v = json.loads(mark.read_text(encoding="utf-8"))
-        return bool(v.get("same")), v.get("follow", [])
+        # no verdict: the pages failed, or they were read since elsewhere (the desk's workers) and are judged now
+        blank = v.get("woorden") == 0 or same_text.failed_probe(v, sum(not out.transcribed(n) for n in pages), len(pages))
+        if v.get("same") or not blank:
+            return bool(v.get("same")), v.get("follow", [])
     if not pages:
         return False, []
     todo = [n for n in pages if not out.transcribed(n)]
     if todo:
         print(f"Proef: eerst {len(todo)} pagina's ({pages[0]}-{pages[-1]}), dan de vergelijking met de bibliotheek")
-        (run_batch if args.batch else run_sync)(client, args, book, prompt, out, todo, model)
+        runner(args)(client, args, book, prompt, out, todo, model)
     work = dubbel.work_id(args.source.stem) or args.source.stem
     v = same_text.check(work, _texts(out, pages), book.count, args.out, len(pages))
     if v["why"].startswith("geen index"):   # without the index: ask again next time (the pages are there)
         print(f"Proef: {v['why']}")
+        return False, []
+    missing = sum(not out.transcribed(n) for n in pages)
+    if same_text.failed_probe(v, missing, len(pages)):   # the model refused the pages (11-12: no credit): ask again
+        print(f"Proef: {missing} van de {len(pages)} pagina's mislukt: geen oordeel, de volgende keer opnieuw")
         return False, []
     return _stop(out, work, v), v["follow"]
 
@@ -113,7 +126,7 @@ def watched(client, args, book, prompt, out, pages, model, follow) -> bool:
     de transcriptie verderkomt blijven controleren"). True when it stopped: SAME_PCT % in one of them. A work under
     FOLLOW % is no longer followed; with none left the rest is read in one go."""
     work = dubbel.work_id(args.source.stem) or args.source.stem
-    run = run_batch if args.batch else run_sync
+    run = runner(args)
     left = sorted(pages)
     for cut in same_text.checkpoints(book.count):
         piece = [n for n in left if n <= cut]
@@ -141,14 +154,14 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("source", type=Path, help="PDF file with an OCR text layer")
     ap.add_argument("--pages", help="e.g. 1-10,45 (default: all)")
-    ap.add_argument("--model", default=llm.MODEL_HAIKU)
+    ap.add_argument("--model", help=f"default {llm.MODEL_HAIKU}; with --via sail {llm.MODEL_DEEPSEEK}")
     ap.add_argument("--effort", default="low", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--prompt", type=Path, default=DEFAULT_PROMPT,
                     help="transcription instructions (paragraphs, split into lines by ocr_split.py)")
     ap.add_argument("--out", type=Path, default=DATA, help="output root (a subfolder per book)")
     ap.add_argument("--dpi", type=int, default=300)
     ap.add_argument("--max-px", type=int, default=2576, help="long edge of the image sent to the model (its limit; more is scaled down)")
-    ap.add_argument("--max-tokens", type=int, default=16000)
+    ap.add_argument("--max-tokens", type=int, help="default 16000; with --via sail 4000 (a page that loops stops there)")
     ap.add_argument("--profile", action="store_true",
                     help="read with the work's layout standard (layout_profile.py: chosen from a sample of pages, saved as layout_profile.json)")
     ap.add_argument("--whole-pages", action="store_true", help="never read a hard page in parts (see parts.py)")
@@ -156,8 +169,9 @@ def main():
                     help="a plano of two columns in small print: each column in N pieces, cut in the ink (parts.grid)")
     ap.add_argument("--workers", type=int, help="parallel requests in sync mode (default 4; 2 with --via claude)")
     ap.add_argument("--batch", action="store_true", help="use the Message Batches API (50%% cheaper, slower)")
-    ap.add_argument("--via", choices=["api", "claude"], default="api",
-                    help="claude: run on a Claude subscription through the Claude Code CLI (see via_claude.py)")
+    ap.add_argument("--via", choices=["api", "claude", "sail"], default="api",
+                    help="claude: run on a Claude subscription through the Claude Code CLI (see via_claude.py); "
+                         "sail: DeepSeek V4.1 Flash in batch at Sail Research (common/via_sail.py), no thinking")
     ap.add_argument("--poll", type=int, default=60, help="seconds between batch status checks")
     ap.add_argument("--force", action="store_true", help="redo pages that are already transcribed")
     ap.add_argument("--compare", action="store_true", help="pilot: run the pages on several models side by side")
@@ -183,6 +197,13 @@ def main():
     ap.add_argument("--geen-proef", action="store_true",
                     help="no probe of a new transcription: do not first ask whether the library has its text (same_text.py)")
     args = ap.parse_args()
+    if args.via == "sail":
+        if args.compare or args.profile or args.redo_diagrams or args.retry_failed_with:
+            sys.exit("--via sail: alleen gewoon transcriberen, zonder --compare, --profile, --redo-diagrams of --retry-failed-with")
+        args.model = args.model or llm.MODEL_DEEPSEEK
+        args.max_tokens = args.max_tokens or 4000
+    args.model = args.model or llm.MODEL_HAIKU
+    args.max_tokens = args.max_tokens or 16000
     args.workers = workers_for(args.via, args.workers)
     refuse_foreign(args.out)
 
@@ -231,6 +252,8 @@ def main():
         if args.batch or args.compare:
             sys.exit("--batch and --compare need the API; leave them out with --via claude.")
         key = key or "subscription"  # not used: via_claude.py strips the key from the CLI's environment
+    if args.via == "sail":
+        key = "sail"   # not used: common/via_sail.py has its own key (keys/SailKey.txt)
     if not key and not os.environ.get("ANTHROPIC_AUTH_TOKEN"):
         sys.exit("ANTHROPIC_API_KEY is not set in this terminal. After `setx`, open a NEW terminal "
                  "(setx does not change the current one), or for this terminal only run:\n"
@@ -247,7 +270,7 @@ def main():
         prompt = profile.prompt_for(prof)
         print(f"Layout standard: {prof['standard']}{' + ' + '+'.join(prof['modules']) if prof.get('modules') else ''}"
               f" (prompt {prompt_sha(prompt)}; from scans {prof.get('sample')})")
-    client = llm.client(workspace, max_retries=5)
+    client = None if args.via == "sail" else llm.client(workspace, max_retries=5)
     model = args.model
     # a new transcription of the whole book first reads a probe and asks whether the library has the text already
     wants_probe = args.alleen_proef or not (args.compare or args.retry_failed_with or args.redo_diagrams or args.force
@@ -281,15 +304,14 @@ def main():
             print("Nothing to do: all selected pages are already transcribed.")
         else:
             print(f"Retrying {len(pages)} failed page(s)" if args.retry_failed_with else
-                  f"Transcribing {len(pages)} page(s) with {model}, effort {args.effort}"
-                  f"{', batch' if args.batch else ''}")
+                  f"Transcribing {len(pages)} page(s) with {model}, "
+                  f"{'in batch at Sail, no thinking' if args.via == 'sail' else f'effort {args.effort}'}"
+                  f"{', batch' if args.batch and args.via != 'sail' else ''}")
             if follow:
                 print(f"Gevolgd: {', '.join(follow)}; opnieuw vergeleken op een kwart, de helft en driekwart")
                 stopped = watched(client, args, book, prompt, out, pages, model, follow)
-            elif args.batch:
-                run_batch(client, args, book, prompt, out, pages, model)
             else:
-                run_sync(client, args, book, prompt, out, pages, model)
+                runner(args)(client, args, book, prompt, out, pages, model)
     except anthropic.AuthenticationError:
         sys.exit("Authentication failed: set ANTHROPIC_API_KEY to a valid key.")
     except anthropic.BadRequestError as e:

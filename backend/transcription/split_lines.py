@@ -148,11 +148,54 @@ def sentence_start(chars, pos: int) -> int:
     return 0
 
 
+def word_start(chars, pos: int) -> int:
+    """The start of the word at position pos (a bracket or stop before its letters included); if
+    letters of that word stand before pos, pos is in the second half of a word broken over two
+    lines ("at-" / "que in hoc"), and the start of the next word is taken, on the same line."""
+    k = pos
+    while k > 0 and chars[k - 1][0] != " ":
+        k -= 1
+    if not any(norm(c) for c, _ in chars[k:pos]):
+        return k
+    e = pos
+    while e < len(chars) and chars[e][0] != " ":
+        e += 1
+    return e + 1 if e + 1 < len(chars) else pos
+
+
+def find_words(texts, key: str, b: int, near: int | None = None) -> tuple[int, int] | None:
+    """(block, letter) where the letters of key stand: in block b, the place nearest to letter
+    `near` (None: the first), else the first in the nearest block that has them. Words longer than
+    twelve letters that are not found are looked for by their first twelve: the model's words may
+    differ a little at the end. None if key is too short to tell or found nowhere."""
+    if len(key) < 4:
+        return None
+    for bb in sorted(range(len(texts)), key=lambda x: abs(x - b)):
+        for k in (key, key[:12]) if len(key) > 12 else (key,):
+            hits, h = [], texts[bb][0].find(k)
+            while h >= 0:
+                hits.append(h)
+                h = texts[bb][0].find(k, h + 1) if near is not None and bb == b else -1
+            if hits:
+                return bb, min(hits, key=lambda h: abs(h - near)) if near is not None and bb == b else hits[0]
+    return None
+
+
 def anchor_notes(blocks) -> None:
-    """Every marginal note to the start of the sentence it stands beside. A note with at="first
-    words" (prompts/layout/_common.txt, rule A) goes where those words start, in its own block or
-    else the nearest block that has them; a note without goes back from where the model put it
-    (often in mid-sentence) to the start of that sentence. Changes blocks in place."""
+    """Every marginal note to the place it stands beside.
+
+    A note with line="first words" of the printed line beside which it begins
+    (prompts/early_modern_latin_paragraphs.txt, rule 4) goes to the start of that line, also in
+    mid-sentence: where those words stand in its own block nearest to where the model put it, else
+    in the nearest block that has them; after the half of a broken word that opens the line. Words
+    not found leave it where the model put it, which the prompt asks to be the start of the line.
+    line= is then taken off: the page names a note's line by line_from.
+
+    Older answers: a note with at="first words" of a sentence (the layout standards before 18-12)
+    goes to the start of that sentence, in its own block or else the nearest block that has them;
+    a note with neither goes back from where the model put it (often in mid-sentence) to the start
+    of that sentence. Every note keeps or gets at= with the first words where it now stands, for a
+    view with the notes after the text. Changes blocks in place."""
     texts = []
     for chars, _ in blocks:
         t, at = [], []
@@ -164,19 +207,16 @@ def anchor_notes(blocks) -> None:
     moves = []
     for b, (chars, notes) in enumerate(blocks):
         for i, (pos, note) in enumerate(notes):
-            key = norm(note.get("at") or "")
-            dest = None
-            if len(key) >= 4:
-                for bb in sorted(range(len(blocks)), key=lambda x: abs(x - b)):
-                    hit = texts[bb][0].find(key)
-                    if hit < 0 and len(key) > 12:   # the model's words may differ a little at the end
-                        hit = texts[bb][0].find(key[:12])
-                    if hit >= 0:
-                        dest = (bb, sentence_start(blocks[bb][0], texts[bb][1][hit]) if hit else 0)
-                        break
-            if dest is None:
-                dest = (b, sentence_start(chars, pos))
-            if not note.get("at"):   # name the sentence, for a view with the notes after the text
+            line = note.attrib.pop("line", None)
+            if line is not None:
+                near = sum(1 for c in texts[b][1] if c < pos)   # the letter the note stands before
+                hit = find_words(texts, norm(line), b, near)
+                dest = (hit[0], word_start(blocks[hit[0]][0], texts[hit[0]][1][hit[1]])) if hit else (b, pos)
+            else:
+                hit = find_words(texts, norm(note.get("at") or ""), b)
+                dest = ((hit[0], sentence_start(blocks[hit[0]][0], texts[hit[0]][1][hit[1]]) if hit[1] else 0)
+                        if hit else (b, sentence_start(chars, pos)))
+            if not note.get("at"):   # name the place, for a view with the notes after the text
                 words = "".join(c for c, _ in blocks[dest[0]][0][dest[1]:dest[1] + 60]).split()[:3]
                 if words:
                     note.set("at", " ".join(words))

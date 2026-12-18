@@ -29,6 +29,26 @@ A second session on shards that already run (owner, 1-12: more of the weekly cre
 with `--reverse`. It works each shard from the bottom up and pushes to the same `results-<shard>`; before every work
 it takes the other session's pushes, so the two meet in the middle and stop there.
 
+## DeepSeek at Sail (owner, 18-12: "Transcribeer zo snel mogelijk", "Doe dit via een cloud sessie")
+
+The works of `sail_works.tsv` (plain works without a transcription, the smallest first) are read by DeepSeek V4.1
+Flash in batch at Sail Research, not by Haiku: `transcribe.py --via sail` (`backend/common/via_sail.py`). This is the
+one exception to "Haiku only" above, on the owner's word. The key is `SAIL_API_KEY` in the environment of the session;
+it is never written to a file or to git. Without it the run stops at once.
+
+```bash
+pip install -r requirements.txt
+python cloud/run.py --via sail --shard 0 --of 4 --base "$PDF_BASE"
+```
+
+It pushes each work to the branch `results-sail-<shard>`, which the server takes in every hour. Only steps 1-3 run (transcription, the failed pages once more, the OCR line check); no model is asked on the
+subscription, so no contents and no translation. A work of `profile_works.tsv` is left out. Sail fails many requests
+("task failed during processing"): `run_sail` sends such a page again, up to three rounds; a page that stays failed
+is in `failed.txt` and goes again in step 2. Most of the time is waiting for Sail, so more shards (other sessions,
+`--shard i --of N`) make it faster; each work's pages go as batches of 40. The run stops when Sail refuses for lack of
+credit (402): report how many works and pages were done, and the cost (the sum of `cost_usd` in `out/*/raw/*.json`).
+Check first with `--limit 1` that a work comes through (book.json in out/<work>/, "ok" pages in its transcribe.log).
+
 ## OCR layers (a second, separate job)
 
 `cloud/ocr.py` makes Tesseract OCR layers (no model, no credit) for the works of `ocr_works.tsv`: invisible text

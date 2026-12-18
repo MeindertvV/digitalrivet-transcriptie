@@ -19,6 +19,10 @@ Translation (not_to_translate):
 
 Transcription stopped (common/same_text.py, owner 9-12): a work whose probe showed its text is another's
 (enrich/transcriptie_gestopt.csv) is held as well; duplicates/twins.py merges it into that work.
+The pages of a probe alone (a proef.json and no more than its pages) are no transcription begun.
+A part of a transcribed whole (owner, 15-12: "leg deel van vast en niet transcriberen"): a work with a deel_van decision
+whose probe found SAME_PCT % of itself in the other work, which is bigger and transcribed (same_text.contained), is held:
+its text is read in the whole, to which the site links it. Both stay in the library.
 
 Decisions (PRDL/dubbelen_besluiten.csv, written by duplicates/screen.py): verschillend, deel_van and bundel close a
 pair; zelfde_scan, zelfde_druk and andere_druk keep it (one of the two is enough); verkeerde_scan holds that work until
@@ -29,6 +33,7 @@ book.json is never held for transcription: its repairs go on.
 import csv
 import functools
 import io
+import json
 import os
 import time
 from collections import defaultdict
@@ -118,7 +123,7 @@ def _state() -> dict:
     # for its twins it counts as done
     started = {w for w, f in folders.items() if w not in done and (
         (f / "partial").exists() or (f / "batches.json").exists() or next(f.glob("raw/p*.json"), None)
-        or next(f.glob("pages/*.xml"), None))}   # submitted batches count: paid for, results still to come
+        or next(f.glob("pages/*.xml"), None)) and not _probe_only(f)}   # submitted batches count: paid for
     pdfs = {}
     for n in (os.listdir(PDF_DIR) if PDF_DIR.exists() else []):
         if n.endswith(".pdf") and (w := work_id(n)):
@@ -143,7 +148,7 @@ def _state() -> dict:
     st = dict(folders=folders, done=done | started, started=started, open=set(pdfs) - done - started, pdfs=pdfs,
               translated=translated, tr_done=tr_done, tr_begun=tr_begun, special=special, source="", edges=defaultdict(set), pages={},
               strong=defaultdict(set), wrong=set(), reading_named=set(), same=defaultdict(set), le={}, closed=set(),
-              unscanned=set())
+              unscanned=set(), parts={})
     last = {}   # the last decision for a pair replaces the earlier ones
     for r in decisions():
         a, b = (r.get("werk") or "").strip(), (r.get("ander") or "").strip()
@@ -162,6 +167,9 @@ def _state() -> dict:
         pair = tuple(sorted((a, b)))
         if kind in CLOSING:
             st["closed"].add(pair)
+            if kind == "deel_van":
+                st["parts"].setdefault(a, set()).add(b)
+                st["parts"].setdefault(b, set()).add(a)
         elif kind in SAME:
             st["edges"][a].add(b)
             st["edges"][b].add(a)
@@ -218,6 +226,20 @@ def _state() -> dict:
     st["can_start"] = st["done"] | {w for w in st["open"] - st["wrong"] if not _step0(w, st)}
     st["hold"] = _groups(st)   # without candidates: the decisions alone (and the list of step 0, in held)
     return st
+
+
+def _probe_only(folder: Path) -> bool:
+    """Whether the pages read of a work are only those of its probe (transcribe.py --alleen-proef: a proef.json, no more
+    pages than it names, no batches): that is no transcription begun. The probe run of 11-12 read 12 pages of some 650
+    works; counted as begun, the gate held none of them (a twin done, a part, a stopped work) and they held their twins."""
+    if not (folder / "proef.json").is_file() or (folder / "partial").exists() or (folder / "batches.json").exists():
+        return False
+    try:   # its number of pages, as the probe wrote it (no import of same_text: numpy only when it is asked)
+        n = int(json.loads((folder / "proef.json").read_text(encoding="utf-8")).get("proef") or 0)
+    except (ValueError, OSError):
+        return False
+    read = {p.name[1:5] for p in folder.glob("pages/p*.xml")} | {p.name[1:5] for p in folder.glob("raw/p*.json")}
+    return len(read) <= n
 
 
 def _num(w: str) -> tuple[int, int]:
@@ -335,9 +357,40 @@ def held(name: str | Path) -> str | None:
     if (twin := same_text.stopped().get(w)):
         return (f"{w}: dezelfde tekst als {twin}; de transcriptie stopte na de proef (enrich/{same_text.STOPS.name}), "
                 f"het werk wordt samengevoegd met {twin}")
+    if (whole := _whole_of(w, st)):
+        return (f"{w}: deel van {whole} (besluit), dat al getranscribeerd is: de proef vond de tekst daar; "
+                f"het werk wordt daar gelezen")
     if (r := st["hold"].get(w)):
         return f"{w}: {r}; zie enrich/{CANDIDATES.name} en een besluit in tools/dubbelen_server.py"
     return _step0(w, st)
+
+
+def _whole_of(w: str, st: dict) -> str | None:
+    """The transcribed work a deel_van decision pairs w with and in which w's probe found its text (same_text.contained),
+    or None."""
+    others = st["parts"].get(w, set()) & (st["done"] - st["started"])
+    f = st["folders"].get(w)
+    if not others or not f or not (f / "proef.json").is_file():
+        return None
+    from common import same_text
+    try:
+        found = same_text.contained(json.loads((f / "proef.json").read_text(encoding="utf-8")))
+    except ValueError:
+        return None
+    return next((o for o in sorted(others) if o in found), None)
+
+
+def copy_of_done(name: str | Path) -> list[str]:
+    """The transcribed works a decision calls the same book as this one (zelfde scan, zelfde druk, andere druk; as a
+    chain), when this one has no transcription of its own and none begun: it will not be read itself, so its scan
+    may go black and white (pdf_zw; owner, 11-12: "Ja, ook zwart-wit"). [] otherwise; a twin without a decision
+    does not count."""
+    w = work_id(name)
+    st = _state()
+    if not w or w in st["done"] or not st["same"].get(w):
+        return []
+    group = next(g for g in _components(set(st["same"]), st["same"]) if w in g)
+    return sorted(group & st["done"] - st["started"])
 
 
 def reading_edition(w: str) -> str | None:

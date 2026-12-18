@@ -21,6 +21,17 @@ from transcription import split_lines, parts  # noqa: E402
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".bmp", ".gif", ".webp"}
 
 
+def whiten(pix, box):
+    """Blank a rectangle of a pixmap, in its page's coordinates. Not pix.set_rect: that goes pixel by pixel in Python,
+    7 to 10 seconds for half a page, where the rendering takes half a second (measured 10-12-2026)."""
+    import numpy as np
+    r = box & pix.irect
+    if r.is_empty:
+        return
+    rows = np.frombuffer(pix.samples_mv, dtype=np.uint8).reshape(pix.height, pix.stride)
+    rows[r.y0 - pix.y:r.y1 - pix.y, (r.x0 - pix.x) * pix.n:(r.x1 - pix.x) * pix.n] = 255
+
+
 class Book:
     """Uniform access to the pages of a PDF or a folder of images."""
 
@@ -110,6 +121,5 @@ class Book:
             zoom = min(dpi / 72, max_px / max(clip.width, clip.height))
             pix = self.doc[n - 1].get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), clip=clip, alpha=False)
             for x0, y0, x1, y1 in part.blank:   # a clipped pixmap keeps the page's coordinates
-                box = pymupdf.IRect(int(x0 * zoom), int(y0 * zoom), int(x1 * zoom) + 1, int(y1 * zoom) + 1) & pix.irect
-                pix.set_rect(box, (255, 255, 255))
+                whiten(pix, pymupdf.IRect(int(x0 * zoom), int(y0 * zoom), int(x1 * zoom) + 1, int(y1 * zoom) + 1))
             return pix.tobytes("jpeg", jpg_quality=90)

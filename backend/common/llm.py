@@ -9,9 +9,11 @@ translate.py. MODEL_HAIKU is the one name of the model that translates and trans
 from common.paths import AGY  # noqa: F401  (the agy command, for agy_command)
 
 MODEL_HAIKU = "claude-haiku-5-5"
+MODEL_GLM = "zai-org/GLM-5.3-Flash"   # on Gonka (common/via_gonka.py): translate.py's default, and OCR+ (ocr/ocr_plus.py)
 # Only for the second reading of the Opera's scan check, of what Haiku left undecided (owner, 25-11:
-# opera_calvini/check_haiku.py second), and for correcting the works of CORRECT_SONNET (below). Nothing translates or
-# transcribes with it.
+# opera_calvini/check_haiku.py second), for the places of the Bible of Tremellius and Junius that Haiku's two looks left
+# open (owner, 10-12: "dan met Sonnet"; bible_text/junius_prints.py second), and for correcting the works of CORRECT_SONNET
+# (below). Nothing translates or transcribes with it.
 MODEL_SONNET = "claude-sonnet-5-5"
 
 # The route of transcription/correct.py: a transcription corrected page by page beside its scan, the model giving only
@@ -21,14 +23,23 @@ CORRECT_SONNET = {
     "W05886": "owner, 1-12: Piscator, Volumen thesium, page by page with Sonnet, all pages",
 }
 
+# The second model that transcribes (owner, 18-12: "Ja, inbouwen"): DeepSeek V4.1 Flash 1214 at Sail Research, in batch
+# on the Flex tier (common/via_sail.py, transcribe.py --via sail). On the test of /data/prdl/testset/work/vision_bench
+# it read a whole book better than Haiku (98,1 against 96,3); in the pipeline, with its long prompt, 10 pages of Ames
+# scored 96,4 against Haiku's 95,8 at $0.048 a book of 300 pages against $0.10. Its batch price is the price: no batch
+# half on top (NO_BATCH_HALF); input read again from Sail's cache costs nothing.
+MODEL_DEEPSEEK = "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+
 # $ per million tokens (input, output). Cache writes cost 1.25x input, cache reads 0.1x (CACHE_READ: other shares).
 PRICES = {
+    MODEL_DEEPSEEK: (0.05, 0.15),
     MODEL_HAIKU: (0.10, 0.50),
     MODEL_SONNET: (2.00, 10.00),
     "claude-opus-5-5": (4.00, 20.00),
     "claude-fable-5-1": (10.00, 50.00),
 }
-CACHE_READ = {MODEL_SONNET: 0.05}   # $0.10 a million on Sonnet 5.5
+CACHE_READ = {MODEL_SONNET: 0.05, MODEL_DEEPSEEK: 0.0}   # $0.10 a million on Sonnet 5.5; free at Sail
+NO_BATCH_HALF = {MODEL_DEEPSEEK}
 
 
 def cost_of(model: str, usage, batch: bool) -> float:
@@ -38,7 +49,7 @@ def cost_of(model: str, usage, batch: bool) -> float:
                + get("cache_creation_input_tokens") * p_in * 1.25
                + get("cache_read_input_tokens") * p_in * CACHE_READ.get(model, 0.1)
                + get("output_tokens") * p_out) / 1e6
-    return dollars / 2 if batch else dollars
+    return dollars / 2 if batch and model not in NO_BATCH_HALF else dollars
 
 
 def is_haiku(model: str) -> bool:

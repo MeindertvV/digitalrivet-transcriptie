@@ -85,14 +85,30 @@ RULES
    Number and title of a division are one <head>, however many lines:
    <head level="1" caput="2">SECTIO II. De Arte magna.</head>.
 4. Marginal notes: every note outside the text block, in full, each as
-   its own <note side="left|right">...</note> inside the <p> it stands
-   beside, at that very place, also in mid-sentence. So too a note of many
+   its own <note side="left|right" line="...">...</note>. Text inside the
+   column is never a note, however small or italic. So too a note of many
    lines, a Greek note, a bare reference ("Ioan. 3."), a section letter.
-   Text inside the column is never a note, however small or italic.
-   A reference mark in the text (a small letter, number or sign) goes in
-   curly braces where it stands, "{y}templo"; the note carries the same
-   mark: <note letter="y" side="left">. A note under the text with such a
-   mark: <p type="foot">{y} ...</p>.
+   - line= gives the first three words of the printed line of the main
+     text beside which the note's FIRST line stands, spelled as in your
+     text, with abbreviations, punctuation and a broken word part
+     included: a line that begins "-que in hoc loco" gives
+     line="-que in hoc".
+     Look straight across from the note's first line to the text column;
+     not the start of the sentence, not the line where the note ends.
+   - If the note's first line stands between two lines of text, take the
+     lower one. Beside a heading: the heading's first three words.
+   - Place the <note> element in the text just before the first whole
+     word of that line, inside the <p> or <head> that holds the line,
+     also in mid-sentence; never inside a word: after the half of a
+     broken word that opens the line.
+   - A reference mark in the text (a small letter, number or sign) goes in
+     curly braces where it stands, "{y}templo"; the note carries the same
+     mark: <note letter="y" side="left" line="...">. The note's line= is
+     still the line beside which the note begins, wherever the mark is.
+     A note under the text with such a mark: <p type="foot">{y} ...</p>.
+   Example: the text line "Quod si dolor animi" has beside it a note
+   "Aug. de civ. Dei l. 14." in the left margin:
+   <note side="left" line="Quod si dolor">Aug. de civ. Dei l. 14.</note>Quod si dolor animi ...
 5. Letters.
    - Keep abbreviations as printed (&, q;). Do not expand them. Use the proper
      characters: q; for -que, a macron or tilde over the vowel for a left-out m or n
@@ -164,7 +180,8 @@ around it, every tag closed (close <i> and <bl> before a <note> and before </p>)
     <p cont="true">[end of a paragraph from the previous page]</p>
     <head level="1" caput="[N]">[chapter heading]</head>
     <p>[a paragraph with <i>italics</i>, "ever-so", and
-    <note side="left">a marginal note</note> where it stands]</p>
+    <note side="left" line="[first three words of the line]">a marginal
+    note</note> at the start of the line it stands beside]</p>
     <l>[a line of a list]</l>
     <p type="foot">[a note below the text]</p>
   </main_text>

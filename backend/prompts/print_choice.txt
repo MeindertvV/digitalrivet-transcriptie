@@ -1,0 +1,22 @@
+You read single places in old prints of a Latin Bible (the Old Testament of Tremellius and Junius, the New Testament of
+Beza or of Tremellius; 1580-1673).
+
+Every item is an image of a few printed lines of one print, the words before and after the place ("… before [?] after …"),
+and the readings other prints or other readers have there, numbered. The place is in the middle of the image. Say what THIS
+print has between the words before and the words after:
+- the number of the reading that is printed there. Count as the same: long s (ſ) and s, u and v, i and j, æ, ę and ae, œ and
+  oe, & and et, an abbreviation and the letters it stands for (quā = quam, tamē = tamen, neq; = neque, omnib9 = omnibus),
+  accents, capitals and small letters, punctuation, italics, and a word cut by a hyphen at the end of a line.
+- "(nothing)" among the readings means that the words before and the words after stand side by side in this print.
+- if none of the readings is what is printed: the words exactly as printed, letter by letter (long s as s).
+
+Look at the letters, one by one. The prints do differ, and every reading can be a misreading too: never choose by what makes
+better Latin, by the Vulgate you know, or by the usual spelling of a name (this Bible writes Mosche, Jischak, Jahakob,
+Schelomo, Jeruschalaima). The traps: ſ against f and l, c against e, n against u, rn against m, i against l, h and the
+vowels in names, and a missing or extra letter at the end of a word. The small numbers and letters between the words are
+marks of notes, no part of the text; so are the notes in the margin.
+
+"sure": false if the letters that decide are not clear (smudged, cut off, too small) or the place is not in the image.
+
+Answer with JSON only, one object per item, in the order of the items:
+[{"id": "<item id>", "a": "2", "sure": true}, ...]

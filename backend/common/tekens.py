@@ -30,6 +30,17 @@ WHEN = {   # where the character stands for the rule to hold; {c} is the charact
     "voor_vers": r"{c}(?=(?:\s|<[^>]*>)*(?:ff?|ſ|s)?\.?(?:\s|<[^>]*>)*\.?(?:\s|<[^>]*>)*(?:\d|ult\b))",
 }
 KEPT = ("bewaard", "nakijken")
+# A Roman number letter-spaced as the transcription had it ("X L I I I.", "C C."), written closed up when it is surely
+# one number (owner, 15-12: "romeinse cijfers altijd aan elkaar weergeven (als je zeker bent dat het 1 getal is)"):
+# capitals I V X L C one space apart that make a number, with no single letter of a word printed letter-spaced before
+# or after them ("E L I S.", "T X V.", "L V D."); a stop is the printer's and stays ("M. D. X L V I I." -> "M. D.
+# XLVII.", "M. C C C. L X X X I I" -> "M. CCC. LXXXII"). Not in the table: it is no character but a pattern.
+SPACED_ROMAN = re.compile(r"(?<![^\s>(\[.,;:|])((?:[IVXLC] ){1,7}[IVXLC])(?=[\s.,;:)\]<|]|$)")
+ROMAN = re.compile(r"^(C{0,4})(XC|XL|L?X{0,4})(IX|IV|V?I{0,4})$")
+# "E L I S", "T. X V"; not "M. D." nor "C C C." of a year, nor an abbreviation as "l. 3." or "p."
+LETTER_BEFORE = re.compile(r"(?:^|[\s>(])(?:[A-Za-z]|[ABE-HJKN-UW-Z]\.)\s+$")
+LETTER_AFTER = re.compile(r"\s+[A-Za-z](?=$|[\s.,;:|<])")                          # "L V D.", "C I S:"
+SPACED = "romeins met spaties"
 # scripts that are text of the library (polyglots, orientalists, a German or Dutch preface): never unknown
 SCRIPTS = ("LATIN", "GREEK", "HEBREW", "ARABIC", "SYRIAC", "ARMENIAN", "SAMARITAN", "ETHIOPIC", "CYRILLIC")
 
@@ -59,14 +70,36 @@ def known() -> frozenset:
 
 
 def apply(text: str) -> tuple[str, Counter]:
-    """The text with every rule of the table done, and how often each character was written otherwise."""
+    """The text with every rule of the table done, and how often each character was written otherwise; and every
+    Roman number letter-spaced closed up (SPACED_ROMAN), counted as SPACED."""
     done = Counter()
     for c, rule, new in _rules():
         if c in text:
             text, n = rule.subn(new, text)
             if n:
                 done[c] += n
+    text, n = closed_up(text)
+    if n:
+        done[SPACED] += n
     return text, done
+
+
+def closed_up(text: str) -> tuple[str, int]:
+    """The text with every Roman number letter-spaced that is surely one number closed up, and how many."""
+    n = 0
+
+    def close(m):
+        nonlocal n
+        joined = m.group(1).replace(" ", "")
+        if not ROMAN.match(joined) or LETTER_BEFORE.search(text[max(0, m.start() - 8):m.start()]) \
+                or LETTER_AFTER.match(text, m.end()):
+            return m.group(0)
+        n += 1
+        return joined
+
+    if " " not in text:
+        return text, 0
+    return SPACED_ROMAN.sub(close, text), n
 
 
 def ascii_letter(c: str) -> bool:
