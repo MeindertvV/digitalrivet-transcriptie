@@ -41,6 +41,34 @@ OUT = ROOT / "out"
 PDFS = Path(os.environ.get("PDF_CACHE", "/tmp/pdfs"))
 DEFAULT_BASE = os.environ.get("PDF_BASE", "")
 DONE = ("book.json", "ocr_regels.json", "toc_context.json", "translation_en.json")   # a work with all of these is skipped
+WAIT = 600          # --follow: seconds between two looks at main for new works
+WAIT_MAX = 48 * 3600   # --follow: stop after this long without a new work
+
+
+def spent(cache: dict) -> float:
+    """The dollars the works in out/ cost (the sum of cost_usd in out/*/raw/*.json). A work is counted once and kept
+    in cache: take a work out of cache after it is read, so the next count has all of it."""
+    import json
+    total = 0.0
+    for d in OUT.iterdir() if OUT.exists() else ():
+        if d.name in cache:
+            total += cache[d.name]
+            continue
+        c = 0.0
+        for f in (d / "raw").glob("*.json"):
+            try:
+                c += float(json.loads(f.read_text()).get("cost_usd") or 0)
+            except (ValueError, OSError, AttributeError):
+                pass
+        cache[d.name] = c
+        total += c
+    return total
+
+
+def shard_of(work: str, of: int) -> int:
+    """--follow: the shard of a work by its name, so a list that grows and shrinks keeps each work in one shard."""
+    import hashlib
+    return int(hashlib.md5(work.encode()).hexdigest(), 16) % of
 
 
 def sh(*cmd, check=True):
@@ -134,6 +162,13 @@ def main() -> None:
     ap.add_argument("--list", help="the list of works (default works.tsv; with --via sail sail_works.tsv)")
     ap.add_argument("--reverse", action="store_true",
                     help="the shard's works from the bottom up: a second session on the same shard, meeting the first")
+    ap.add_argument("--budget", type=float, default=0,
+                    help="dollars for this shard: no new work is begun once out/*/raw/*.json cost this much (0: none)")
+    ap.add_argument("--follow", action="store_true",
+                    help="when the list is done, take main again every 10 minutes for new works (the server adds "
+                         "them as their scans come in); the works are shared out by name, not by place")
+    ap.add_argument("--tag", default="",
+                    help="the results go to the branch results-<tag>-<shard> (default: results-sail-<shard>)")
     a = ap.parse_args()
     sail = a.via == "sail"
     if sys.version_info < (3, 14):   # backend/ is the server's code, written for its Python (3.14); 3.13 fails on it
@@ -145,7 +180,8 @@ def main() -> None:
     if not a.base:
         sys.exit("give --base or PDF_BASE")
     # Sail's results on branches of their own (still results-*: ops/cloud/import_results.sh takes them in)
-    branch = f"results-sail-{a.shard}" if sail else f"results-{a.shard}"
+    branch = (f"results-{a.tag}-{a.shard}" if a.tag else
+              f"results-sail-{a.shard}" if sail else f"results-{a.shard}")
     sh("git", "fetch", "-q", "origin", branch, check=False)
     if sh("git", "rev-parse", "--verify", "-q", f"origin/{branch}", check=False).returncode == 0:
         sh("git", "checkout", "-q", "-B", branch, f"origin/{branch}")
@@ -156,11 +192,6 @@ def main() -> None:
     if sh("git", "merge", "-q", "--no-edit", "origin/main", check=False).returncode != 0:
         sh("git", "merge", "--abort", check=False)
         print("could not take origin/main into the branch; running the branch's own code", flush=True)
-    works = [l.split("\t")[0] for l in (ROOT / (a.list or ("sail_works.tsv" if sail else "works.tsv"))).read_text().splitlines()
-             if l.strip() and not l.startswith("#")]
-    mine = [w for i, w in enumerate(works) if i % a.of == a.shard]
-    if a.reverse:
-        mine.reverse()
     PDFS.mkdir(parents=True, exist_ok=True)
     # layout_profile.py (--profile) looks for the PDF in frontend/pdfs (common/paths.PDF_DIR)
     link = ROOT / "frontend" / "pdfs"
@@ -168,11 +199,23 @@ def main() -> None:
         link.parent.mkdir(exist_ok=True)
         link.unlink(missing_ok=True)
         link.symlink_to(PDFS.resolve())
-    special, layered = listed("profile_works.tsv"), listed("layer_works.tsv")
+    special, layered = set(), set()
+
+    def read_mine() -> list[str]:
+        """This shard's works of the list (read again with --follow, after main was taken in)."""
+        nonlocal special, layered
+        special, layered = listed("profile_works.tsv"), listed("layer_works.tsv")
+        works = [l.split("\t")[0] for l in (ROOT / (a.list or ("sail_works.tsv" if sail else "works.tsv"))).read_text().splitlines()
+                 if l.strip() and not l.startswith("#")]
+        mine = [w for i, w in enumerate(works) if (shard_of(w, a.of) if a.follow else i % a.of) == a.shard]
+        if a.reverse:
+            mine.reverse()
+        if sail:
+            mine = [w for w in mine if w not in special]   # --profile reads with Haiku only
+        return mine
+
     env = {**os.environ, "PRDL_DATA": str(OUT), "PYTHONIOENCODING": "utf-8"}
     env.pop("ANTHROPIC_API_KEY", None)          # the subscription, never the API
-    if sail:
-        mine = [w for w in mine if w not in special]   # --profile reads with Haiku only
     ocr_pool = ProcessPoolExecutor(os.cpu_count() or 2) if sail else None
 
     def prepare(w: str) -> str:
@@ -196,11 +239,23 @@ def main() -> None:
     ready: dict[str, object] = {}
     claude_off = False                     # the subscription's usage limit was reached: Sail goes on without steps 4-5
     done = 0
-    for i, w in enumerate(mine):
+    cost: dict = {}                        # --budget: the dollars per work in out/
+    tried: set = set()                     # --follow: a work begun once is not begun again in a later round
+    idle_since, stop = time.time(), False
+    while not stop:
+      mine = [w for w in read_mine() if w not in tried]
+      begun = False
+      for i, w in enumerate(mine):
         # another session on this shard (--reverse) may have done it meanwhile: take its pushes first
         sh("git", "pull", "-q", "--no-rebase", "--no-edit", "origin", branch, check=False)
         if all((OUT / w / f).exists() for f in done_files):
             continue
+        if a.budget and (s := spent(cost)) >= a.budget:
+            print(f"budget reached: ${s:.2f} of ${a.budget:.2f}; stopping", flush=True)
+            stop = True
+            break
+        tried.add(w)
+        begun = True
         pdf = PDFS / f"{w}.pdf"
         t0 = time.time()
         fut = ready.pop(w, None) or ahead.submit(prepare, w)
@@ -245,19 +300,40 @@ def main() -> None:
         print(f"{time.strftime('%H:%M:%S')} {w} rc={rc} book.json={ok} "
               f"en={(OUT / w / 'translation_en.json').exists()} {(time.time()-t0)/60:.1f} min", flush=True)
         push(w, branch, own_layer)
+        cost.pop(w, None)                  # counted again, whole, before the next work
         done += 1
         if "UsageLimit" in text or "usage limit" in text.lower():
             if not sail:
                 print("usage limit reached: stopping", flush=True)
+                stop = True
                 break
             if not claude_off:
                 print("usage limit of the subscription reached: Sail goes on, without contents and translation", flush=True)
             claude_off = True
         if sail and any(x in text.lower() for x in ("sail refused the batch (402", "insufficient", "sail credit is spent")):
             print("Sail-tegoed op: stopping", flush=True)
+            stop = True
             break
         if a.limit and done >= a.limit:
+            stop = True
             break
+      if stop or not a.follow:
+          break
+      if begun:
+          idle_since = time.time()         # main may have more already: look at once
+      elif time.time() - idle_since > WAIT_MAX:
+          print(f"no new works for {WAIT_MAX // 3600} h: stopping", flush=True)
+          break
+      else:
+          print(f"{time.strftime('%H:%M:%S')} waiting for new works on main ({len(tried)} begun, "
+                f"${spent(cost):.2f} spent)", flush=True)
+          time.sleep(WAIT)
+      sh("git", "fetch", "-q", "origin", "main", check=False)
+      if sh("git", "merge", "-q", "--no-edit", "origin/main", check=False).returncode != 0:
+          sh("git", "merge", "--abort", check=False)
+          print("could not take origin/main into the branch; the list stays as it was", flush=True)
+    if a.budget:
+        print(f"spent: ${spent(cost):.2f} of ${a.budget:.2f} ({done} works this run)", flush=True)
 
 
 if __name__ == "__main__":
