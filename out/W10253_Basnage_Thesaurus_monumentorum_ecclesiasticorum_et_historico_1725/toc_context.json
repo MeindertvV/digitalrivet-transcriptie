@@ -1,0 +1,6928 @@
+{
+ "work": "W10253_Basnage_Thesaurus_monumentorum_ecclesiasticorum_et_historico_1725",
+ "made": "2026-12-19T00:17:44",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+ "prompt": "655260ce46aa8978",
+ "candidates": 2343,
+ "cost_usd": 0.00613,
+ "dropped": [
+  "title 'Excerpta ex libro S. Hippolyti de theologia et incarnatione contra Beronem et Helicem haereticos. Caput I' kept on the number of \"EXCE- XS. HIP- DE TH- INCAR Κ Ε Φ. α'. ΤΟΥ ΑΓΙΟΥ ΙΠΠΟΛΥΤΟΥ- ERPTA LIBRO POLYTI EOLOGIA ET NATIONE. CAP. I. SANCTI HIPPOLYTI, Episcopi Portus Romani & Martyris Veritatis, ex\"",
+  "title 'Caput II. Graece' moved from \"Τῷ αὐτῷ, εἰς τὸ αὐτὸ λόγυ. Κ Ε Φ. β'.\" to 'SANCTI HIPPOLYTI, Episcopi'",
+  "title 'Caput III. Graece' moved from \"ΚΕΦ. γ'.\" to 'SANCTI HIPPOLYTI, Episcopi'",
+  "title 'Caput V. Graece' moved from 'Κ Ε Φ. έ.' to 'Factus igitur est Deus universorum non mu-'",
+  "title 'Sancti Gregorii Nysseni expositio fidei' is not in 'Τοῦ ἐν ἁγίοις πατρὸς ἡμῶν ΓΡΗΓΟ- ΡΙΟΥ, Ἐπισκόπου Νυσσαείας Πεντὰ, Θαυματουργοῦ, ἔκθεσις τῆς πίστεως, ὡς δι᾽ ἀποκαλύψεως ὡφθῇ τῷ Μακαρίῳ τῷ Ἰωάννῃ Εὐαγγελιστοῦ, μιαπνύοντος τῆς Θεομήτορος τῆς παρθένου Μαρίας ἰσχύν.': to the scan",
+  "title 'Caput II. Graece' moved from \"Κ Ε Φ. β'.\" to 'Si quis dixerit, carnem Christi esse confub-'",
+  "title 'Caput III. Graece' moved from \"Κ Ε Φ. γ'.\" to 'tæ cujuspiam, perfectum hominem assumpsis-'",
+  "title 'Titi episcopi contra Manichaeos. Argumentum primi libri' moved from 'ΤΙΤΟΥ ΕΠΙΣΚΟΠΟΥ κατὰ ΜΑΝΙΧΑΙΩΝ. Τῆς πρώτης τοῦ πρώτου λόγου.' to 'TITI, EPISCOPI BOSTRENSIS (a), adversus MANICHÆOS. IV.'",
+  "title 'Argumentum secundi libri' moved from 'Τῆς πρώτης τοῦ δευτέρου λόγου.' to 'Argumentum primi libri.'",
+  "title 'Argumentum tertii libri' moved from 'Τῆς πρώτης τοῦ τρίτου λόγου.' to 'Argumentum primi libri.'",
+  "title 'Argumentum quarti libri' moved from 'Τῆς πρώτης τοῦ τετάρτου λόγου.' to 'Argumentum primi libri.'",
+  "title 'Titi episcopi contra Manichaeos liber I. Graece' moved from 'ΤΙΤΟΥ ΕΠΙΣΚΟΠΟΥ Τ. κατὰ ΜΑΝΙΧΑΙΩΝ ΛΟΓΟΣ Α.' to 'TITI, EPISCOPI BOSTRENSIS (a), adversus MANICHÆOS. IV.'",
+  "title 'I. De Domino cogitare debemus, ut delectemur' is not in 'I.': to the scan",
+  "title 'II. De passione Christi, ut sustineamus pro' is not in 'II.': to the scan",
+  "title 'III. De hora transitus, ut simus parati' is not in 'III.': to the scan",
+  "title 'IV. De die judicii, ut rationem reddamus' is not in 'IV.': to the scan",
+  "title 'V. De Inferno, ut timeamus terribile' is not in 'V.': to the scan",
+  "title 'VI. De vita aeterna, ut desideremus' is not in 'VI.': to the scan",
+  "title 'Chrysostomi ad Caesarium. Graece' moved from 'Τῦ Χρυσοστόμυ πρὸς Καισάριον' to 'Chrysostomi ad Cæsarium.'",
+  "order: {'ids': [195.5], 'level': 3, 'title': 'Caput II. Graece'}",
+  "order: {'ids': [195.5], 'level': 3, 'title': 'Caput III. Graece'}",
+  "order: {'ids': [199.5], 'level': 3, 'title': 'Caput V. Graece'}",
+  "order: {'ids': [262.5], 'level': 3, 'title': 'Caput II. Graece'}",
+  "order: {'ids': [365.5], 'level': 3, 'title': 'Argumentum quarti libri'}",
+  "order: {'ids': [355.5], 'level': 2, 'title': 'Titi episcopi contra Manichaeos liber I. Graece'}",
+  "order: {'ids': [365.5], 'level': 3, 'title': 'Argumentum primi libri'}",
+  "'Sancti Gregorii Nysseni expositio fidei' not on scans 122-122",
+  "'I. De Domino cogitare debemus, ut delectemur' found on scan 264",
+  "'II. De passione Christi, ut sustineamus pro' not on scans 264-264",
+  "'III. De hora transitus, ut simus parati' found on scan 264",
+  "'IV. De die judicii, ut rationem reddamus' not on scans 264-264",
+  "'V. De Inferno, ut timeamus terribile' found on scan 264",
+  "'VI. De vita aeterna, ut desideremus' found on scan 264",
+  "'Caput V. De Ecclesiae ritibus' not on scans 48-53",
+  "'Caput VI. De poenitentia variisque ejus ritibus' not on scans 56-61",
+  "'Caput I. De eo quod S. Gallus fratrem Magnoaldum B. Columbano praesentavit' found on scan 751",
+  "'Caput I. De laude virginum' found on scan 810",
+  "'Caput II. De octo principalibus vitiis' found on scan 851"
+ ],
+ "toc": [
+  {
+   "scan": 5,
+   "line": 0,
+   "lines": [
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Thesaurus monumentorum ecclesiasticorum et historicorum, sive Henrici Canisii lectiones antiquae, variis opusculis, observationibus et notis auctae, VII partibus, IV voluminibus"
+  },
+  {
+   "scan": 7,
+   "line": 0,
+   "lines": [
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Volumen primum"
+  },
+  {
+   "scan": 9,
+   "line": 1,
+   "lines": [
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Dedicatio ad Gulielmum, archiepiscopum Cantuariensem"
+  },
+  {
+   "scan": 10,
+   "line": 0,
+   "lines": [
+    [
+     10,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Dedicatio"
+  },
+  {
+   "scan": 12,
+   "line": 1,
+   "lines": [
+    [
+     12,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Dedicatio"
+  },
+  {
+   "scan": 13,
+   "line": 1,
+   "lines": [
+    [
+     13,
+     1
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     13,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii in Monumenta ecclesiastica et historica, sive antiquas lectiones Canisii, praefatio generalis"
+  },
+  {
+   "scan": 15,
+   "line": 1,
+   "lines": [
+    [
+     15,
+     1
+    ],
+    [
+     15,
+     2
+    ],
+    [
+     15,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Caput I. Observationes ad haeresin Manichaeorum ex Serapione, Didymo, Tito Bostrensi et Zacharia hic editis"
+  },
+  {
+   "scan": 23,
+   "line": 1,
+   "lines": [
+    [
+     23,
+     1
+    ],
+    [
+     23,
+     2
+    ],
+    [
+     23,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Caput II. Observationes criticae circa historiam et dogmata Nestorianorum, ad Leontium Byzantinum, Nicephorum, Damascenum, Theodorum Abucaram etc."
+  },
+  {
+   "scan": 35,
+   "line": 6,
+   "lines": [
+    [
+     35,
+     6
+    ],
+    [
+     35,
+     7
+    ],
+    [
+     35,
+     8
+    ],
+    [
+     35,
+     9
+    ],
+    [
+     35,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Caput III. Variae Eutychianorum sectae, earumque sententiae elucidatae, ad illustrandum Leontium Byzantinum, Damascenum, Anonymum etc."
+  },
+  {
+   "scan": 48,
+   "line": 7,
+   "lines": [
+    [
+     48,
+     7
+    ],
+    [
+     48,
+     8
+    ],
+    [
+     48,
+     9
+    ],
+    [
+     48,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Caput IV. Varia circa regimen Ecclesiae, titulos Episcoporum, Patriarchas etc."
+  },
+  {
+   "scan": 48,
+   "line": 62,
+   "lines": [
+    [
+     48,
+     62
+    ],
+    [
+     48,
+     63
+    ],
+    [
+     48,
+     64
+    ]
+   ],
+   "level": 2,
+   "title": "Caput IV. Titulos Episcoporum, Patriarchas complectens adnotata"
+  },
+  {
+   "scan": 56,
+   "line": 1,
+   "lines": [
+    [
+     56,
+     1
+    ],
+    [
+     56,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Caput V. De Ecclesiae ritibus. De immersione et forma baptismi"
+  },
+  {
+   "scan": 56,
+   "line": 53,
+   "lines": [
+    [
+     56,
+     53
+    ],
+    [
+     56,
+     54
+    ]
+   ],
+   "level": 2,
+   "title": "Caput V. De ritibus"
+  },
+  {
+   "scan": 71,
+   "line": 1,
+   "lines": [
+    [
+     71,
+     1
+    ],
+    [
+     71,
+     2
+    ],
+    [
+     71,
+     3
+    ],
+    [
+     71,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Caput VI. De poenitentia variisque ejus ritibus octavum nonumque saeculum spectantibus, ad poenitentiale Halitgarii, Isidori etc."
+  },
+  {
+   "scan": 85,
+   "line": 1,
+   "lines": [
+    [
+     85,
+     1
+    ],
+    [
+     85,
+     2
+    ],
+    [
+     85,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Caput VII. De Eucharistia variisque eam celebrandi ritibus"
+  },
+  {
+   "scan": 94,
+   "line": 1,
+   "lines": [
+    [
+     94,
+     1
+    ],
+    [
+     94,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Index capitum praefationis"
+  },
+  {
+   "scan": 94,
+   "line": 3,
+   "lines": [
+    [
+     94,
+     3
+    ],
+    [
+     94,
+     4
+    ],
+    [
+     94,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Caput I. Observationes ad haeresin Manichaeorum ex Serapione, Didymo, Tito Bostrensi et Zacharia hic editis"
+  },
+  {
+   "scan": 94,
+   "line": 6,
+   "lines": [
+    [
+     94,
+     6
+    ],
+    [
+     94,
+     7
+    ],
+    [
+     94,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Caput II. Observationes criticae circa historiam et dogmata Nestorianorum, ad Leontium Byzantinum, Nicephorum, Damascenum, Theodorum Abucaram etc."
+  },
+  {
+   "scan": 94,
+   "line": 11,
+   "lines": [
+    [
+     94,
+     11
+    ],
+    [
+     94,
+     12
+    ],
+    [
+     94,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Caput III. Variae Eutychianorum sectae, earumque sententiae elucidatae, ad illustrandum Leontium Byzantinum, Damascenum, Anonymum etc."
+  },
+  {
+   "scan": 94,
+   "line": 16,
+   "lines": [
+    [
+     94,
+     16
+    ],
+    [
+     94,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Caput IV. Varia circa regimen Ecclesiae, titulos Episcoporum"
+  },
+  {
+   "scan": 94,
+   "line": 21,
+   "lines": [
+    [
+     94,
+     21
+    ],
+    [
+     94,
+     22
+    ],
+    [
+     94,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Caput V. De Ecclesiae ritibus. De immersione et forma baptismali"
+  },
+  {
+   "scan": 94,
+   "line": 30,
+   "lines": [
+    [
+     94,
+     30
+    ],
+    [
+     94,
+     31
+    ],
+    [
+     94,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VI. De poenitentia variisque ejus ritibus octavum nonumque saeculum spectantibus, ad poenitentiale Halitgarii, Isidori etc."
+  },
+  {
+   "scan": 94,
+   "line": 34,
+   "lines": [
+    [
+     94,
+     34
+    ],
+    [
+     94,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VII. De Eucharistia variisque eam celebrandi ritibus"
+  },
+  {
+   "scan": 95,
+   "line": 1,
+   "lines": [
+    [
+     95,
+     1
+    ],
+    [
+     95,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii breve elogium"
+  },
+  {
+   "scan": 97,
+   "line": 0,
+   "lines": [
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ],
+    [
+     97,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Excerpta ex libro S. Hippolyti martyris et episcopi Portuensis, de theologia et incarnatione, contra Beronem et Helicem haereticos, Graece et Latine, interprete Francisco Turriano"
+  },
+  {
+   "scan": 98,
+   "line": 1,
+   "lines": [
+    [
+     98,
+     1
+    ],
+    [
+     98,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Lectori Canisius"
+  },
+  {
+   "scan": 99,
+   "line": 1,
+   "lines": [
+    [
+     99,
+     1
+    ],
+    [
+     99,
+     2
+    ],
+    [
+     99,
+     3
+    ],
+    [
+     99,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversiones de vita, morte et scriptis Hippolyti"
+  },
+  {
+   "scan": 108,
+   "line": 28,
+   "lines": [
+    [
+     108,
+     28
+    ]
+   ],
+   "level": 2,
+   "title": "Laterculus continens indicem operum Hippolyti"
+  },
+  {
+   "scan": 109,
+   "line": 1,
+   "lines": [
+    [
+     109,
+     1
+    ],
+    [
+     109,
+     2
+    ],
+    [
+     109,
+     3
+    ],
+    [
+     109,
+     4
+    ],
+    [
+     109,
+     5
+    ],
+    [
+     109,
+     6
+    ],
+    [
+     109,
+     43
+    ],
+    [
+     109,
+     44
+    ],
+    [
+     109,
+     45
+    ],
+    [
+     109,
+     46
+    ],
+    [
+     109,
+     47
+    ],
+    [
+     109,
+     48
+    ]
+   ],
+   "level": 2,
+   "title": "Excerpta ex libro S. Hippolyti de theologia et incarnatione contra Beronem et Helicem haereticos. Caput I"
+  },
+  {
+   "scan": 110,
+   "line": 30,
+   "lines": [
+    [
+     110,
+     30
+    ],
+    [
+     110,
+     31
+    ],
+    [
+     110,
+     32
+    ],
+    [
+     110,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "Caput II. Ejusdem ex eodem libro vel sermone"
+  },
+  {
+   "scan": 111,
+   "line": 21,
+   "lines": [
+    [
+     111,
+     21
+    ],
+    [
+     111,
+     22
+    ],
+    [
+     111,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Caput III"
+  },
+  {
+   "scan": 112,
+   "line": 7,
+   "lines": [
+    [
+     112,
+     7
+    ],
+    [
+     112,
+     8
+    ],
+    [
+     112,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Caput IV"
+  },
+  {
+   "scan": 112,
+   "line": 27,
+   "lines": [
+    [
+     112,
+     27
+    ],
+    [
+     112,
+     28
+    ],
+    [
+     112,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Caput V"
+  },
+  {
+   "scan": 113,
+   "line": 8,
+   "lines": [
+    [
+     113,
+     8
+    ],
+    [
+     113,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VI"
+  },
+  {
+   "scan": 113,
+   "line": 33,
+   "lines": [
+    [
+     113,
+     33
+    ],
+    [
+     113,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VII"
+  },
+  {
+   "scan": 113,
+   "line": 43,
+   "lines": [
+    [
+     113,
+     43
+    ],
+    [
+     113,
+     44
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VIII"
+  },
+  {
+   "scan": 114,
+   "line": 40,
+   "lines": [
+    [
+     114,
+     40
+    ],
+    [
+     114,
+     41
+    ],
+    [
+     114,
+     42
+    ],
+    [
+     114,
+     57
+    ],
+    [
+     114,
+     91
+    ],
+    [
+     114,
+     93
+    ]
+   ],
+   "level": 2,
+   "title": "Syllogismi de suppositis divinitus sapientibus"
+  },
+  {
+   "scan": 116,
+   "line": 1,
+   "lines": [
+    [
+     116,
+     1
+    ],
+    [
+     116,
+     2
+    ],
+    [
+     116,
+     3
+    ],
+    [
+     116,
+     4
+    ],
+    [
+     116,
+     5
+    ],
+    [
+     116,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Sancti Gregorii Thaumaturgi, episcopi Neocaesareae, duodecim capita de fide et anathematismi cum explicatione"
+  },
+  {
+   "scan": 116,
+   "line": 7,
+   "lines": [
+    [
+     116,
+     7
+    ],
+    [
+     116,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Canisii praefatio in anathematismos S. Gregorii Thaumaturgi"
+  },
+  {
+   "scan": 117,
+   "line": 11,
+   "lines": [
+    [
+     117,
+     11
+    ],
+    [
+     117,
+     12
+    ],
+    [
+     117,
+     13
+    ],
+    [
+     117,
+     14
+    ],
+    [
+     117,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "Gerardi Vossii observatio in S. Gregorii Thaumaturgi expositionem fidei"
+  },
+  {
+   "scan": 119,
+   "line": 6,
+   "lines": [
+    [
+     119,
+     6
+    ],
+    [
+     119,
+     7
+    ],
+    [
+     119,
+     8
+    ],
+    [
+     119,
+     9
+    ],
+    [
+     119,
+     10
+    ],
+    [
+     119,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Ejusdem observatio in duodecim capita de fide totidemque anathematismos et interpretationes M. Gregorii Thaumaturgi"
+  },
+  {
+   "scan": 120,
+   "line": 7,
+   "lines": [
+    [
+     120,
+     7
+    ],
+    [
+     120,
+     8
+    ],
+    [
+     120,
+     9
+    ],
+    [
+     120,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversiones in Gregorium et ejus anathematismos"
+  },
+  {
+   "scan": 124,
+   "line": 5,
+   "lines": [
+    [
+     124,
+     5
+    ],
+    [
+     124,
+     6
+    ],
+    [
+     124,
+     7
+    ],
+    [
+     124,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Caput II. Explicatio"
+  },
+  {
+   "scan": 124,
+   "line": 17,
+   "lines": [
+    [
+     124,
+     17
+    ],
+    [
+     124,
+     18
+    ],
+    [
+     124,
+     19
+    ],
+    [
+     124,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Caput III. Explicatio"
+  },
+  {
+   "scan": 124,
+   "line": 19,
+   "lines": [
+    [
+     124,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Caput III. Graece"
+  },
+  {
+   "scan": 125,
+   "line": 1,
+   "lines": [
+    [
+     125,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Caput IV"
+  },
+  {
+   "scan": 125,
+   "line": 26,
+   "lines": [
+    [
+     125,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Caput V"
+  },
+  {
+   "scan": 126,
+   "line": 1,
+   "lines": [
+    [
+     126,
+     1
+    ],
+    [
+     126,
+     2
+    ],
+    [
+     126,
+     3
+    ],
+    [
+     126,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VI. Explicatio"
+  },
+  {
+   "scan": 126,
+   "line": 12,
+   "lines": [
+    [
+     126,
+     12
+    ],
+    [
+     126,
+     13
+    ],
+    [
+     126,
+     14
+    ],
+    [
+     126,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VII. Explicatio"
+  },
+  {
+   "scan": 126,
+   "line": 22,
+   "lines": [
+    [
+     126,
+     22
+    ],
+    [
+     126,
+     23
+    ],
+    [
+     126,
+     24
+    ],
+    [
+     126,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VIII. Explicatio"
+  },
+  {
+   "scan": 127,
+   "line": 1,
+   "lines": [
+    [
+     127,
+     1
+    ],
+    [
+     127,
+     2
+    ],
+    [
+     127,
+     3
+    ],
+    [
+     127,
+     4
+    ],
+    [
+     127,
+     9
+    ],
+    [
+     127,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Caput IX. Explicatio"
+  },
+  {
+   "scan": 127,
+   "line": 17,
+   "lines": [
+    [
+     127,
+     17
+    ],
+    [
+     127,
+     18
+    ],
+    [
+     127,
+     19
+    ],
+    [
+     127,
+     20
+    ],
+    [
+     127,
+     24
+    ],
+    [
+     127,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Caput X. Explicatio"
+  },
+  {
+   "scan": 127,
+   "line": 34,
+   "lines": [
+    [
+     127,
+     34
+    ],
+    [
+     127,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XI"
+  },
+  {
+   "scan": 128,
+   "line": 1,
+   "lines": [
+    [
+     128,
+     1
+    ],
+    [
+     128,
+     2
+    ],
+    [
+     128,
+     3
+    ],
+    [
+     128,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XI. Explicatio"
+  },
+  {
+   "scan": 128,
+   "line": 22,
+   "lines": [
+    [
+     128,
+     22
+    ],
+    [
+     128,
+     23
+    ],
+    [
+     128,
+     24
+    ],
+    [
+     128,
+     26
+    ],
+    [
+     128,
+     54
+    ],
+    [
+     128,
+     67
+    ],
+    [
+     128,
+     71
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XII. Explicatio"
+  },
+  {
+   "scan": 131,
+   "line": 1,
+   "lines": [
+    [
+     131,
+     1
+    ],
+    [
+     131,
+     2
+    ],
+    [
+     131,
+     3
+    ],
+    [
+     131,
+     4
+    ],
+    [
+     131,
+     5
+    ],
+    [
+     131,
+     6
+    ],
+    [
+     131,
+     7
+    ],
+    [
+     131,
+     8
+    ],
+    [
+     131,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Beati Serapionis, episcopi Thmueos, adversus Manichaeos liber, Graece primum in lucem editus, cum interpretatione Francisci Turriani"
+  },
+  {
+   "scan": 132,
+   "line": 16,
+   "lines": [
+    [
+     132,
+     16
+    ],
+    [
+     132,
+     17
+    ],
+    [
+     132,
+     18
+    ],
+    [
+     132,
+     19
+    ],
+    [
+     132,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversiones circa Serapionem et haeresim Manichaeorum"
+  },
+  {
+   "scan": 139,
+   "line": 1,
+   "lines": [
+    [
+     139,
+     1
+    ],
+    [
+     139,
+     2
+    ],
+    [
+     139,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Serapionis, episcopi Thmueos, adversus Manichaeos liber"
+  },
+  {
+   "scan": 152,
+   "line": 1,
+   "lines": [
+    [
+     152,
+     1
+    ],
+    [
+     152,
+     2
+    ],
+    [
+     152,
+     3
+    ],
+    [
+     152,
+     4
+    ],
+    [
+     152,
+     5
+    ],
+    [
+     152,
+     6
+    ],
+    [
+     152,
+     7
+    ],
+    [
+     152,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Titi Bostrensis episcopi libri tres, una cum argumento libri quarti adversus Manichaeos, Graece primum in lucem editi, cum interpretatione Francisci Turriani"
+  },
+  {
+   "scan": 152,
+   "line": 26,
+   "lines": [
+    [
+     152,
+     26
+    ],
+    [
+     152,
+     27
+    ],
+    [
+     152,
+     28
+    ],
+    [
+     152,
+     29
+    ],
+    [
+     152,
+     30
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversiones de Tito Bostrensi episcopo ejusque scriptis et opinionibus"
+  },
+  {
+   "scan": 155,
+   "line": 0,
+   "lines": [
+    [
+     155,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Titi episcopi contra Manichaeos. Argumentum primi libri"
+  },
+  {
+   "scan": 155,
+   "line": 40,
+   "lines": [
+    [
+     155,
+     40
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum secundi libri"
+  },
+  {
+   "scan": 155,
+   "line": 40,
+   "lines": [
+    [
+     155,
+     40
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum tertii libri"
+  },
+  {
+   "scan": 155,
+   "line": 45,
+   "lines": [
+    [
+     155,
+     45
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum secundi libri"
+  },
+  {
+   "scan": 155,
+   "line": 58,
+   "lines": [
+    [
+     155,
+     58
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum tertii libri"
+  },
+  {
+   "scan": 155,
+   "line": 67,
+   "lines": [
+    [
+     155,
+     67
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum quarti libri"
+  },
+  {
+   "scan": 155,
+   "line": 77,
+   "lines": [
+    [
+     155,
+     77
+    ],
+    [
+     155,
+     78
+    ]
+   ],
+   "level": 2,
+   "title": "Titi, episcopi Bostrensis, contra Manichaeos liber I"
+  },
+  {
+   "scan": 190,
+   "line": 1,
+   "lines": [
+    [
+     190,
+     1
+    ],
+    [
+     190,
+     2
+    ],
+    [
+     190,
+     3
+    ],
+    [
+     190,
+     4
+    ],
+    [
+     190,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Titi, episcopi Bostrensis, adversus Manichaeos liber secundus"
+  },
+  {
+   "scan": 231,
+   "line": 20,
+   "lines": [
+    [
+     231,
+     20
+    ],
+    [
+     231,
+     21
+    ],
+    [
+     231,
+     56
+    ],
+    [
+     231,
+     57
+    ],
+    [
+     231,
+     58
+    ]
+   ],
+   "level": 2,
+   "title": "Praefatio in tertium librum Titi Bostrensis contra Manichaeos"
+  },
+  {
+   "scan": 235,
+   "line": 1,
+   "lines": [
+    [
+     235,
+     1
+    ],
+    [
+     235,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Titi, episcopi Bostrensis, contra Manichaeos liber tertius"
+  },
+  {
+   "scan": 259,
+   "line": 1,
+   "lines": [
+    [
+     259,
+     1
+    ],
+    [
+     259,
+     2
+    ],
+    [
+     259,
+     3
+    ],
+    [
+     259,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Sancti Oresii abbatis de sex cogitationibus sanctorum libellus"
+  },
+  {
+   "scan": 259,
+   "line": 5,
+   "lines": [
+    [
+     259,
+     5
+    ],
+    [
+     259,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius ad lectorem"
+  },
+  {
+   "scan": 260,
+   "line": 1,
+   "lines": [
+    [
+     260,
+     1
+    ],
+    [
+     260,
+     2
+    ],
+    [
+     260,
+     3
+    ],
+    [
+     260,
+     4
+    ],
+    [
+     260,
+     5
+    ],
+    [
+     260,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversiones de veteribus, qui Oresii, Oresiesis et Orientii nomina praetulerunt"
+  },
+  {
+   "scan": 264,
+   "line": 1,
+   "lines": [
+    [
+     264,
+     1
+    ],
+    [
+     264,
+     2
+    ],
+    [
+     264,
+     3
+    ],
+    [
+     264,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Sanctioris abbatis de sex cogitationibus sanctorum libellus"
+  },
+  {
+   "scan": 264,
+   "line": 5,
+   "lines": [
+    [
+     264,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "I. De Domino cogitare debemus, ut delectemur in illo sperare"
+  },
+  {
+   "scan": 264,
+   "line": 17,
+   "lines": [
+    [
+     264,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "III. De hora transitus, ut simus parati"
+  },
+  {
+   "scan": 264,
+   "line": 31,
+   "lines": [
+    [
+     264,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "V. De Inferno, ut timeamus terribile"
+  },
+  {
+   "scan": 264,
+   "line": 35,
+   "lines": [
+    [
+     264,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "VI. De Vita aeterna, ut desideremus"
+  },
+  {
+   "scan": 265,
+   "line": 1,
+   "lines": [
+    [
+     265,
+     1
+    ],
+    [
+     265,
+     2
+    ],
+    [
+     265,
+     3
+    ],
+    [
+     265,
+     4
+    ],
+    [
+     265,
+     5
+    ],
+    [
+     265,
+     6
+    ],
+    [
+     265,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "S. Basilii Magni rationes syllogisticae contra Arianos, quod Filius in divinis sit Deus, interprete Francisco Turriano"
+  },
+  {
+   "scan": 267,
+   "line": 42,
+   "lines": [
+    [
+     267,
+     42
+    ],
+    [
+     267,
+     43
+    ],
+    [
+     267,
+     44
+    ],
+    [
+     267,
+     45
+    ]
+   ],
+   "level": 2,
+   "title": "Ejusdem S. Basilii contra Eunomium, quod ingenitum non substantiam, sed hyparchin, id est existentiam declarat"
+  },
+  {
+   "scan": 268,
+   "line": 1,
+   "lines": [
+    [
+     268,
+     1
+    ],
+    [
+     268,
+     2
+    ],
+    [
+     268,
+     3
+    ],
+    [
+     268,
+     4
+    ],
+    [
+     268,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Eunomii confessio fidei, apologia et scholion, seu disputatio cum Orthodoxo"
+  },
+  {
+   "scan": 268,
+   "line": 6,
+   "lines": [
+    [
+     268,
+     6
+    ],
+    [
+     268,
+     7
+    ],
+    [
+     268,
+     8
+    ],
+    [
+     268,
+     9
+    ],
+    [
+     268,
+     10
+    ],
+    [
+     268,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversiones circa Eunomium et ejus scripta"
+  },
+  {
+   "scan": 274,
+   "line": 1,
+   "lines": [
+    [
+     274,
+     1
+    ],
+    [
+     274,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Eunomii confessio fidei, interprete Henrico Valesio"
+  },
+  {
+   "scan": 277,
+   "line": 6,
+   "lines": [
+    [
+     277,
+     6
+    ],
+    [
+     277,
+     7
+    ],
+    [
+     277,
+     46
+    ],
+    [
+     277,
+     47
+    ],
+    [
+     277,
+     48
+    ]
+   ],
+   "level": 2,
+   "title": "Eunomii apologia, homilia, interprete Mariano. Prologus"
+  },
+  {
+   "scan": 280,
+   "line": 1,
+   "lines": [
+    [
+     280,
+     1
+    ],
+    [
+     280,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Eunomii confessio fidei, apologiae suae calci subjecta"
+  },
+  {
+   "scan": 281,
+   "line": 1,
+   "lines": [
+    [
+     281,
+     1
+    ],
+    [
+     281,
+     2
+    ],
+    [
+     281,
+     3
+    ],
+    [
+     281,
+     4
+    ],
+    [
+     281,
+     5
+    ],
+    [
+     281,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Scholion Eunomii et disputatio Orthodoxi contra eum, interprete Francisco Turriano"
+  },
+  {
+   "scan": 284,
+   "line": 1,
+   "lines": [
+    [
+     284,
+     1
+    ],
+    [
+     284,
+     2
+    ],
+    [
+     284,
+     3
+    ],
+    [
+     284,
+     4
+    ],
+    [
+     284,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Expositio sanctorum Patrum nostrorum Magni Basilii et Gregorii Theologi de sancta et orthodoxa fide"
+  },
+  {
+   "scan": 286,
+   "line": 1,
+   "lines": [
+    [
+     286,
+     1
+    ],
+    [
+     286,
+     2
+    ],
+    [
+     286,
+     3
+    ],
+    [
+     286,
+     4
+    ],
+    [
+     286,
+     5
+    ],
+    [
+     286,
+     6
+    ],
+    [
+     286,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola S. Gregorii Nysseni contra Apollinarium, ad Theophilum Alexandrinum archiepiscopum, interprete Francisco Turriano"
+  },
+  {
+   "scan": 286,
+   "line": 8,
+   "lines": [
+    [
+     286,
+     8
+    ],
+    [
+     286,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius lectori"
+  },
+  {
+   "scan": 286,
+   "line": 16,
+   "lines": [
+    [
+     286,
+     16
+    ],
+    [
+     286,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversio in S. Gregorii Nysseni epistolam"
+  },
+  {
+   "scan": 287,
+   "line": 18,
+   "lines": [
+    [
+     287,
+     18
+    ],
+    [
+     287,
+     19
+    ],
+    [
+     287,
+     20
+    ],
+    [
+     287,
+     21
+    ],
+    [
+     287,
+     22
+    ]
+   ],
+   "level": 2,
+   "title": "Gregorii Nysseni epistola ad Theophilum, archiepiscopum Alexandrinum, de incarnatione, contra Apollinarium"
+  },
+  {
+   "scan": 293,
+   "line": 1,
+   "lines": [
+    [
+     293,
+     1
+    ],
+    [
+     293,
+     2
+    ],
+    [
+     293,
+     3
+    ],
+    [
+     293,
+     4
+    ],
+    [
+     293,
+     5
+    ],
+    [
+     293,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Didymi Alexandrini liber contra Manichaeos, Graece et Latine, interprete Francisco Turriano"
+  },
+  {
+   "scan": 293,
+   "line": 7,
+   "lines": [
+    [
+     293,
+     7
+    ],
+    [
+     293,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "S. Hieronymus, liber de viris illustribus"
+  },
+  {
+   "scan": 293,
+   "line": 20,
+   "lines": [
+    [
+     293,
+     20
+    ],
+    [
+     293,
+     21
+    ],
+    [
+     293,
+     22
+    ],
+    [
+     293,
+     23
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversiones in Didymum et ejus opera"
+  },
+  {
+   "scan": 300,
+   "line": 1,
+   "lines": [
+    [
+     300,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Didymi Alexandrini liber contra Manichaeos"
+  },
+  {
+   "scan": 313,
+   "line": 1,
+   "lines": [
+    [
+     313,
+     1
+    ],
+    [
+     313,
+     2
+    ],
+    [
+     313,
+     3
+    ],
+    [
+     313,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "D. Joannis Chrysostomi, archiepiscopi Constantinopolitani, brevis interpretatio in S. Evangelium secundum Joannem"
+  },
+  {
+   "scan": 313,
+   "line": 5,
+   "lines": [
+    [
+     313,
+     5
+    ],
+    [
+     313,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Lectori Stewartius"
+  },
+  {
+   "scan": 314,
+   "line": 1,
+   "lines": [
+    [
+     314,
+     1
+    ],
+    [
+     314,
+     2
+    ],
+    [
+     314,
+     3
+    ],
+    [
+     314,
+     4
+    ],
+    [
+     314,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversio in hunc commentarium, qui male tribuitur Chrysostomo"
+  },
+  {
+   "scan": 314,
+   "line": 22,
+   "lines": [
+    [
+     314,
+     22
+    ],
+    [
+     314,
+     23
+    ],
+    [
+     314,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "D. Joannis Chrysostomi, archiepiscopi Constantinopolitani, brevis interpretatio in S. Evangelium secundum Joannem"
+  },
+  {
+   "scan": 322,
+   "line": 1,
+   "lines": [
+    [
+     322,
+     1
+    ],
+    [
+     322,
+     2
+    ],
+    [
+     322,
+     3
+    ],
+    [
+     322,
+     4
+    ],
+    [
+     322,
+     5
+    ],
+    [
+     322,
+     6
+    ],
+    [
+     322,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "In epistolam Joannis Chrysostomi ad Caesarium monachum animadversio historica Jacobi Basnagii, cum notis et observationibus criticis Scipionis Maffei"
+  },
+  {
+   "scan": 326,
+   "line": 14,
+   "lines": [
+    [
+     326,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Chrysostomi ad Caesarium. Graece"
+  },
+  {
+   "scan": 326,
+   "line": 14,
+   "lines": [
+    [
+     326,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Chrysostomi ad Caesarium. Latine"
+  },
+  {
+   "scan": 326,
+   "line": 39,
+   "lines": [
+    [
+     326,
+     39
+    ]
+   ],
+   "level": 2,
+   "title": "Del Gryfollomo a Cefario"
+  },
+  {
+   "scan": 327,
+   "line": 1,
+   "lines": [
+    [
+     327,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "In Chrysostomi epistolam"
+  },
+  {
+   "scan": 329,
+   "line": 1,
+   "lines": [
+    [
+     329,
+     1
+    ],
+    [
+     329,
+     2
+    ],
+    [
+     329,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola S. Joannis Chrysostomi ad Caesarium, multo emendatior ex codice manuscripto"
+  },
+  {
+   "scan": 334,
+   "line": 1,
+   "lines": [
+    [
+     334,
+     1
+    ],
+    [
+     334,
+     2
+    ],
+    [
+     334,
+     3
+    ],
+    [
+     334,
+     4
+    ],
+    [
+     334,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii in Basilii Seleuciensis demonstrationem adversus Judaeos animadversio"
+  },
+  {
+   "scan": 335,
+   "line": 1,
+   "lines": [
+    [
+     335,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Schema"
+  },
+  {
+   "scan": 336,
+   "line": 1,
+   "lines": [
+    [
+     336,
+     1
+    ],
+    [
+     336,
+     2
+    ],
+    [
+     336,
+     3
+    ],
+    [
+     336,
+     4
+    ],
+    [
+     336,
+     5
+    ],
+    [
+     336,
+     6
+    ],
+    [
+     336,
+     7
+    ],
+    [
+     336,
+     48
+    ],
+    [
+     336,
+     49
+    ],
+    [
+     336,
+     50
+    ],
+    [
+     336,
+     51
+    ],
+    [
+     336,
+     52
+    ]
+   ],
+   "level": 2,
+   "title": "Basilii Seleuciensis demonstratio adversus Judaeos de adventu Christi, interprete Francisco Turriano"
+  },
+  {
+   "scan": 348,
+   "line": 1,
+   "lines": [
+    [
+     348,
+     1
+    ],
+    [
+     348,
+     2
+    ],
+    [
+     348,
+     3
+    ],
+    [
+     348,
+     4
+    ],
+    [
+     348,
+     5
+    ],
+    [
+     348,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Tironis Prosperi Aquitani chronicon integrum, ab Adamo ad Romam captam a Genserico Wandalorum rege"
+  },
+  {
+   "scan": 348,
+   "line": 7,
+   "lines": [
+    [
+     348,
+     7
+    ],
+    [
+     348,
+     8
+    ],
+    [
+     348,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Canisii praefatio prima in Prosperi Aquitani chronicon"
+  },
+  {
+   "scan": 350,
+   "line": 1,
+   "lines": [
+    [
+     350,
+     1
+    ],
+    [
+     350,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Canisii praefatio altera in Prosperum"
+  },
+  {
+   "scan": 351,
+   "line": 1,
+   "lines": [
+    [
+     351,
+     1
+    ],
+    [
+     351,
+     2
+    ],
+    [
+     351,
+     3
+    ],
+    [
+     351,
+     4
+    ],
+    [
+     351,
+     5
+    ],
+    [
+     351,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii in Prosperi chronicon animadversiones, in quibus sex Prosperos fuisse atque de variis chronicis disseritur"
+  },
+  {
+   "scan": 360,
+   "line": 1,
+   "lines": [
+    [
+     360,
+     1
+    ],
+    [
+     360,
+     2
+    ],
+    [
+     360,
+     3
+    ],
+    [
+     360,
+     4
+    ],
+    [
+     360,
+     5
+    ],
+    [
+     360,
+     6
+    ],
+    [
+     360,
+     7
+    ],
+    [
+     360,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Viri clarissimi Tironis Prosperi Aquitani chronicon integrum, ab Adamo ad Romam captam a Genserico Wandalorum rege, in duas partes tributum"
+  },
+  {
+   "scan": 360,
+   "line": 9,
+   "lines": [
+    [
+     360,
+     9
+    ],
+    [
+     360,
+     10
+    ],
+    [
+     360,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Prima pars ab ortu rerum ad mortem Valentis, cum annotatione consulum"
+  },
+  {
+   "scan": 391,
+   "line": 1,
+   "lines": [
+    [
+     391,
+     1
+    ],
+    [
+     391,
+     2
+    ],
+    [
+     391,
+     3
+    ],
+    [
+     391,
+     4
+    ],
+    [
+     391,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Prosperi Aquitanici chronicorum pars altera ex Canisio"
+  },
+  {
+   "scan": 402,
+   "line": 1,
+   "lines": [
+    [
+     402,
+     1
+    ],
+    [
+     402,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Chronicon Tironis Prosperi ex manuscripto Augustano. Sec. V. Anno 460"
+  },
+  {
+   "scan": 409,
+   "line": 1,
+   "lines": [
+    [
+     409,
+     1
+    ],
+    [
+     409,
+     2
+    ],
+    [
+     409,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Prosperi chronicon imperiale, sive Pithoeanum"
+  },
+  {
+   "scan": 413,
+   "line": 29,
+   "lines": [
+    [
+     413,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Valentinianus et Martianus"
+  },
+  {
+   "scan": 415,
+   "line": 0,
+   "lines": [
+    [
+     415,
+     0
+    ],
+    [
+     415,
+     0
+    ],
+    [
+     415,
+     0
+    ],
+    [
+     415,
+     0
+    ],
+    [
+     415,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Victoris, episcopi Tununensis, chronicon continuans ubi Prosper desinit"
+  },
+  {
+   "scan": 416,
+   "line": 1,
+   "lines": [
+    [
+     416,
+     1
+    ],
+    [
+     416,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Testimonia de Victore"
+  },
+  {
+   "scan": 417,
+   "line": 1,
+   "lines": [
+    [
+     417,
+     1
+    ],
+    [
+     417,
+     2
+    ],
+    [
+     417,
+     3
+    ],
+    [
+     417,
+     4
+    ],
+    [
+     417,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Victoris, episcopi Tununensis, chronicon continuans ubi Prosper desinit"
+  },
+  {
+   "scan": 431,
+   "line": 0,
+   "lines": [
+    [
+     431,
+     0
+    ],
+    [
+     431,
+     0
+    ],
+    [
+     431,
+     0
+    ],
+    [
+     431,
+     0
+    ],
+    [
+     431,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Joannis, abbatis Biclariensis, chronicon continuans ubi Victor desinit"
+  },
+  {
+   "scan": 432,
+   "line": 1,
+   "lines": [
+    [
+     432,
+     1
+    ],
+    [
+     432,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Testimonia de Joanne abbate Biclariensi"
+  },
+  {
+   "scan": 433,
+   "line": 1,
+   "lines": [
+    [
+     433,
+     1
+    ],
+    [
+     433,
+     2
+    ],
+    [
+     433,
+     3
+    ],
+    [
+     433,
+     4
+    ],
+    [
+     433,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Joannis, abbatis Biclariensis, chronicon continuans ubi Victor desinit"
+  },
+  {
+   "scan": 438,
+   "line": 1,
+   "lines": [
+    [
+     438,
+     1
+    ],
+    [
+     438,
+     2
+    ],
+    [
+     438,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Valentiniani III constitutio in gratiam Leonis Magni pro primatu Sedis Romanae"
+  },
+  {
+   "scan": 439,
+   "line": 0,
+   "lines": [
+    [
+     439,
+     0
+    ],
+    [
+     439,
+     0
+    ],
+    [
+     439,
+     0
+    ],
+    [
+     439,
+     0
+    ],
+    [
+     439,
+     0
+    ],
+    [
+     439,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Fausti, Rhegiensis episcopi, epistolae ex membranis manuscriptis celeberrimi monasterii S. Galli"
+  },
+  {
+   "scan": 440,
+   "line": 1,
+   "lines": [
+    [
+     440,
+     1
+    ],
+    [
+     440,
+     2
+    ],
+    [
+     440,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius ad lectorem"
+  },
+  {
+   "scan": 441,
+   "line": 1,
+   "lines": [
+    [
+     441,
+     1
+    ],
+    [
+     441,
+     2
+    ],
+    [
+     441,
+     3
+    ],
+    [
+     441,
+     4
+    ],
+    [
+     441,
+     5
+    ],
+    [
+     441,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversiones criticae de sancto Fausto Rhegiensi"
+  },
+  {
+   "scan": 446,
+   "line": 5,
+   "lines": [
+    [
+     446,
+     5
+    ],
+    [
+     446,
+     6
+    ],
+    [
+     446,
+     7
+    ],
+    [
+     446,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit admonitio sancti Fausti, ex manuscripto S. Galli edita a Canisio"
+  },
+  {
+   "scan": 448,
+   "line": 1,
+   "lines": [
+    [
+     448,
+     1
+    ],
+    [
+     448,
+     2
+    ],
+    [
+     448,
+     3
+    ],
+    [
+     448,
+     4
+    ],
+    [
+     448,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Fausti ad Lucidum Praedestinatianum epistola"
+  },
+  {
+   "scan": 450,
+   "line": 1,
+   "lines": [
+    [
+     450,
+     1
+    ],
+    [
+     450,
+     2
+    ],
+    [
+     450,
+     3
+    ],
+    [
+     450,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Exemplar epistolae Lucidi presbyteri, a Fausto compositae"
+  },
+  {
+   "scan": 451,
+   "line": 20,
+   "lines": [
+    [
+     451,
+     20
+    ],
+    [
+     451,
+     21
+    ],
+    [
+     451,
+     22
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola V. Fausti ad Ruricium"
+  },
+  {
+   "scan": 452,
+   "line": 25,
+   "lines": [
+    [
+     452,
+     25
+    ],
+    [
+     452,
+     26
+    ],
+    [
+     452,
+     27
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola VI. Fausti ad Ruricium"
+  },
+  {
+   "scan": 454,
+   "line": 1,
+   "lines": [
+    [
+     454,
+     1
+    ],
+    [
+     454,
+     2
+    ],
+    [
+     454,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola VII. Fausti ad Ruricium"
+  },
+  {
+   "scan": 454,
+   "line": 38,
+   "lines": [
+    [
+     454,
+     38
+    ],
+    [
+     454,
+     39
+    ],
+    [
+     454,
+     40
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola VIII. Fausti ad Ruricium"
+  },
+  {
+   "scan": 455,
+   "line": 1,
+   "lines": [
+    [
+     455,
+     1
+    ],
+    [
+     455,
+     2
+    ],
+    [
+     455,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola IX. Fausti ad Ruricium"
+  },
+  {
+   "scan": 455,
+   "line": 25,
+   "lines": [
+    [
+     455,
+     25
+    ],
+    [
+     455,
+     26
+    ],
+    [
+     455,
+     27
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola X. Fausti ad Ruricium"
+  },
+  {
+   "scan": 455,
+   "line": 38,
+   "lines": [
+    [
+     455,
+     38
+    ],
+    [
+     455,
+     39
+    ],
+    [
+     455,
+     40
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola XI. Fausti ad Ruricium"
+  },
+  {
+   "scan": 456,
+   "line": 9,
+   "lines": [
+    [
+     456,
+     9
+    ],
+    [
+     456,
+     10
+    ],
+    [
+     456,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola XII. Turentii ad Ruricium"
+  },
+  {
+   "scan": 456,
+   "line": 48,
+   "lines": [
+    [
+     456,
+     48
+    ],
+    [
+     456,
+     49
+    ],
+    [
+     456,
+     50
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola XIII. Sedati ad Ruricium"
+  },
+  {
+   "scan": 457,
+   "line": 11,
+   "lines": [
+    [
+     457,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola XIV. Eufrasii ad Ruricium"
+  },
+  {
+   "scan": 457,
+   "line": 22,
+   "lines": [
+    [
+     457,
+     22
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola XV. Eufrasii ad Ruricium"
+  },
+  {
+   "scan": 457,
+   "line": 32,
+   "lines": [
+    [
+     457,
+     32
+    ],
+    [
+     457,
+     33
+    ],
+    [
+     457,
+     34
+    ]
+   ],
+   "level": 2,
+   "title": "Canisii annotatio in sequentem epistolam Fausti, quae est decima sexta"
+  },
+  {
+   "scan": 458,
+   "line": 1,
+   "lines": [
+    [
+     458,
+     1
+    ],
+    [
+     458,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit epistola sancti Fausti XVI"
+  },
+  {
+   "scan": 462,
+   "line": 1,
+   "lines": [
+    [
+     462,
+     1
+    ],
+    [
+     462,
+     2
+    ],
+    [
+     462,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola XVII. Fausti ad Paulinum"
+  },
+  {
+   "scan": 462,
+   "line": 4,
+   "lines": [
+    [
+     462,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Notae Canisii"
+  },
+  {
+   "scan": 462,
+   "line": 9,
+   "lines": [
+    [
+     462,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Variae lectiones"
+  },
+  {
+   "scan": 462,
+   "line": 22,
+   "lines": [
+    [
+     462,
+     22
+    ],
+    [
+     462,
+     23
+    ],
+    [
+     462,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola XVIII. Caesarii ad Ruricium"
+  },
+  {
+   "scan": 463,
+   "line": 1,
+   "lines": [
+    [
+     463,
+     1
+    ],
+    [
+     463,
+     2
+    ],
+    [
+     463,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola XIX. Sedati ad Ruricium"
+  },
+  {
+   "scan": 463,
+   "line": 43,
+   "lines": [
+    [
+     463,
+     43
+    ],
+    [
+     463,
+     44
+    ]
+   ],
+   "level": 2,
+   "title": "Canisii notae in epistolam XIX"
+  },
+  {
+   "scan": 465,
+   "line": 0,
+   "lines": [
+    [
+     465,
+     0
+    ],
+    [
+     465,
+     0
+    ],
+    [
+     465,
+     0
+    ],
+    [
+     465,
+     0
+    ],
+    [
+     465,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Ruricii Lemoviceni episcopi epistolarum libri duo"
+  },
+  {
+   "scan": 466,
+   "line": 1,
+   "lines": [
+    [
+     466,
+     1
+    ],
+    [
+     466,
+     2
+    ],
+    [
+     466,
+     3
+    ],
+    [
+     466,
+     4
+    ],
+    [
+     466,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Ex Venantii Fortunati libro IV carminum V. Epitaphium Ruriciorum episcoporum civitatis Lemovicinae"
+  },
+  {
+   "scan": 467,
+   "line": 1,
+   "lines": [
+    [
+     467,
+     1
+    ],
+    [
+     467,
+     2
+    ],
+    [
+     467,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii in Ruricium observatio"
+  },
+  {
+   "scan": 469,
+   "line": 1,
+   "lines": [
+    [
+     469,
+     1
+    ],
+    [
+     469,
+     2
+    ],
+    [
+     469,
+     3
+    ],
+    [
+     469,
+     4
+    ],
+    [
+     469,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit domini Ruricii episcopi epistolarum liber primus"
+  },
+  {
+   "scan": 477,
+   "line": 1,
+   "lines": [
+    [
+     477,
+     1
+    ],
+    [
+     477,
+     2
+    ],
+    [
+     477,
+     3
+    ],
+    [
+     477,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit liber secundus Ruricii episcopi epistolarum"
+  },
+  {
+   "scan": 504,
+   "line": 1,
+   "lines": [
+    [
+     504,
+     1
+    ],
+    [
+     504,
+     2
+    ],
+    [
+     504,
+     3
+    ],
+    [
+     504,
+     4
+    ],
+    [
+     504,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola Eugippii abbatis in vitam S. Severini ad Paschasium diaconum"
+  },
+  {
+   "scan": 504,
+   "line": 6,
+   "lines": [
+    [
+     504,
+     6
+    ],
+    [
+     504,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Lectori Canisius"
+  },
+  {
+   "scan": 507,
+   "line": 1,
+   "lines": [
+    [
+     507,
+     1
+    ],
+    [
+     507,
+     2
+    ],
+    [
+     507,
+     3
+    ],
+    [
+     507,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola Eugippii presbyteri ad Paschasium de sancto Severino monacho"
+  },
+  {
+   "scan": 509,
+   "line": 0,
+   "lines": [
+    [
+     509,
+     0
+    ],
+    [
+     509,
+     0
+    ],
+    [
+     509,
+     0
+    ],
+    [
+     509,
+     0
+    ],
+    [
+     509,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Cogitosus de S. Brigida virgine Scotica, quae sub Justino seniore imperatore anno Domini XXI obiit"
+  },
+  {
+   "scan": 510,
+   "line": 1,
+   "lines": [
+    [
+     510,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Martyrologium Romanum I. Februarii"
+  },
+  {
+   "scan": 511,
+   "line": 1,
+   "lines": [
+    [
+     511,
+     1
+    ],
+    [
+     511,
+     2
+    ],
+    [
+     511,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversio de Cogitoso"
+  },
+  {
+   "scan": 512,
+   "line": 1,
+   "lines": [
+    [
+     512,
+     1
+    ],
+    [
+     512,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit prologus Cogitosi de S. Brigida"
+  },
+  {
+   "scan": 512,
+   "line": 42,
+   "lines": [
+    [
+     512,
+     42
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit vita S. Brigidae"
+  },
+  {
+   "scan": 521,
+   "line": 0,
+   "lines": [
+    [
+     521,
+     0
+    ],
+    [
+     521,
+     0
+    ],
+    [
+     521,
+     0
+    ],
+    [
+     521,
+     0
+    ],
+    [
+     521,
+     0
+    ],
+    [
+     521,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Zachariae Mitylenensis episcopi syntagma adversus Manichaeos, ex manuscripto in lucem editum, interprete Francisco Turriano"
+  },
+  {
+   "scan": 522,
+   "line": 1,
+   "lines": [
+    [
+     522,
+     1
+    ],
+    [
+     522,
+     2
+    ],
+    [
+     522,
+     3
+    ],
+    [
+     522,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "De Zacharia episcopo Mitylenensi, ex epitome Bibliothecae Gesneri"
+  },
+  {
+   "scan": 523,
+   "line": 8,
+   "lines": [
+    [
+     523,
+     8
+    ],
+    [
+     523,
+     9
+    ],
+    [
+     523,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii animadversio de Zacharia Scholastico"
+  },
+  {
+   "scan": 524,
+   "line": 1,
+   "lines": [
+    [
+     524,
+     1
+    ],
+    [
+     524,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Disputatio contra ea, quae de duobus principiis a Manichaeo quodam scripta et projecta in viam publicam reperta sunt, Justiniano imperatore"
+  },
+  {
+   "scan": 525,
+   "line": 0,
+   "lines": [
+    [
+     525,
+     0
+    ],
+    [
+     525,
+     0
+    ],
+    [
+     525,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Anastasii, patriarchae Antiocheni, orationes quinque"
+  },
+  {
+   "scan": 525,
+   "line": 0,
+   "lines": [
+    [
+     525,
+     0
+    ],
+    [
+     525,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Anastasii Sinaitae orationes duae"
+  },
+  {
+   "scan": 525,
+   "line": 0,
+   "lines": [
+    [
+     525,
+     0
+    ],
+    [
+     525,
+     0
+    ],
+    [
+     525,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Henrico Canisio Noviomago, SS. canonum professore Ingolstadii"
+  },
+  {
+   "scan": 526,
+   "line": 1,
+   "lines": [
+    [
+     526,
+     1
+    ],
+    [
+     526,
+     2
+    ],
+    [
+     526,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "De sancto Anastasio Sinaita, Canisius"
+  },
+  {
+   "scan": 526,
+   "line": 24,
+   "lines": [
+    [
+     526,
+     24
+    ],
+    [
+     526,
+     25
+    ],
+    [
+     526,
+     26
+    ],
+    [
+     526,
+     27
+    ]
+   ],
+   "level": 2,
+   "title": "Ejusdem Anastasii oratio de sacra Eucharistia et de non judicando deque oblivione injuriarum"
+  },
+  {
+   "scan": 527,
+   "line": 8,
+   "lines": [
+    [
+     527,
+     8
+    ],
+    [
+     527,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "II. Oratio in sextum Psalmum"
+  },
+  {
+   "scan": 527,
+   "line": 14,
+   "lines": [
+    [
+     527,
+     14
+    ],
+    [
+     527,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "III. Libri Anastasii nondum editi"
+  },
+  {
+   "scan": 528,
+   "line": 1,
+   "lines": [
+    [
+     528,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Oratio de transfiguratione Domini"
+  },
+  {
+   "scan": 529,
+   "line": 1,
+   "lines": [
+    [
+     529,
+     1
+    ],
+    [
+     529,
+     2
+    ],
+    [
+     529,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii observatio de duplici Anastasio, Antiocheno et Sinaita"
+  },
+  {
+   "scan": 532,
+   "line": 1,
+   "lines": [
+    [
+     532,
+     1
+    ],
+    [
+     532,
+     2
+    ],
+    [
+     532,
+     3
+    ],
+    [
+     532,
+     4
+    ],
+    [
+     532,
+     5
+    ],
+    [
+     532,
+     6
+    ],
+    [
+     532,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Sancti Anastasii, patriarchae Antiocheni, de nostris rectis dogmatibus veritatis, oratio I. De S. Trinitate"
+  },
+  {
+   "scan": 543,
+   "line": 28,
+   "lines": [
+    [
+     543,
+     28
+    ],
+    [
+     543,
+     29
+    ],
+    [
+     543,
+     30
+    ]
+   ],
+   "level": 2,
+   "title": "Ejusdem Anastasii oratio secunda de incircumscripto"
+  },
+  {
+   "scan": 546,
+   "line": 5,
+   "lines": [
+    [
+     546,
+     5
+    ],
+    [
+     546,
+     6
+    ],
+    [
+     546,
+     7
+    ],
+    [
+     546,
+     8
+    ],
+    [
+     546,
+     9
+    ],
+    [
+     546,
+     10
+    ],
+    [
+     546,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Anastasii, patriarchae Antiocheni, de divina oeconomia, id est incarnatione, oratio III"
+  },
+  {
+   "scan": 553,
+   "line": 21,
+   "lines": [
+    [
+     553,
+     21
+    ],
+    [
+     553,
+     22
+    ],
+    [
+     553,
+     23
+    ],
+    [
+     553,
+     24
+    ],
+    [
+     553,
+     25
+    ],
+    [
+     553,
+     26
+    ],
+    [
+     553,
+     27
+    ]
+   ],
+   "level": 2,
+   "title": "Anastasii Antiocheni de passione et impassibilitate Christi, oratio IV"
+  },
+  {
+   "scan": 558,
+   "line": 1,
+   "lines": [
+    [
+     558,
+     1
+    ],
+    [
+     558,
+     2
+    ],
+    [
+     558,
+     3
+    ],
+    [
+     558,
+     4
+    ],
+    [
+     558,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Anastasii Antiocheni de resurrectione Christi, oratio V"
+  },
+  {
+   "scan": 561,
+   "line": 1,
+   "lines": [
+    [
+     561,
+     1
+    ],
+    [
+     561,
+     2
+    ],
+    [
+     561,
+     3
+    ],
+    [
+     561,
+     4
+    ],
+    [
+     561,
+     5
+    ],
+    [
+     561,
+     6
+    ],
+    [
+     561,
+     7
+    ],
+    [
+     561,
+     8
+    ],
+    [
+     561,
+     40
+    ],
+    [
+     561,
+     41
+    ],
+    [
+     561,
+     42
+    ],
+    [
+     561,
+     43
+    ],
+    [
+     561,
+     44
+    ],
+    [
+     561,
+     45
+    ],
+    [
+     561,
+     46
+    ]
+   ],
+   "level": 2,
+   "title": "Anastasii Sinaitae oratio de sacra Synaxi et de non judicando deque oblivione injuriarum"
+  },
+  {
+   "scan": 576,
+   "line": 28,
+   "lines": [
+    [
+     576,
+     28
+    ],
+    [
+     576,
+     29
+    ],
+    [
+     576,
+     30
+    ],
+    [
+     576,
+     31
+    ],
+    [
+     576,
+     32
+    ],
+    [
+     576,
+     33
+    ],
+    [
+     576,
+     34
+    ],
+    [
+     576,
+     35
+    ],
+    [
+     576,
+     43
+    ],
+    [
+     576,
+     67
+    ],
+    [
+     576,
+     68
+    ],
+    [
+     576,
+     69
+    ],
+    [
+     576,
+     70
+    ],
+    [
+     576,
+     71
+    ],
+    [
+     576,
+     72
+    ],
+    [
+     576,
+     73
+    ]
+   ],
+   "level": 2,
+   "title": "Oratio S. patris Anastasii monachi in sextum Psalmum"
+  },
+  {
+   "scan": 598,
+   "line": 25,
+   "lines": [
+    [
+     598,
+     25
+    ],
+    [
+     598,
+     26
+    ],
+    [
+     598,
+     27
+    ],
+    [
+     598,
+     29
+    ],
+    [
+     598,
+     30
+    ],
+    [
+     598,
+     58
+    ],
+    [
+     598,
+     59
+    ],
+    [
+     598,
+     60
+    ],
+    [
+     598,
+     61
+    ],
+    [
+     598,
+     62
+    ],
+    [
+     598,
+     63
+    ],
+    [
+     598,
+     64
+    ]
+   ],
+   "level": 2,
+   "title": "Ejusdem Anastasii Sinaitae homilia dicta in sextum Psalmum"
+  },
+  {
+   "scan": 616,
+   "line": 0,
+   "lines": [
+    [
+     616,
+     0
+    ],
+    [
+     616,
+     0
+    ],
+    [
+     616,
+     0
+    ],
+    [
+     616,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola Evantii abbatis contra eos, qui sanguinem animalium immundum esse judicant"
+  },
+  {
+   "scan": 616,
+   "line": 0,
+   "lines": [
+    [
+     616,
+     0
+    ],
+    [
+     616,
+     0
+    ],
+    [
+     616,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius ad lectorem"
+  },
+  {
+   "scan": 617,
+   "line": 1,
+   "lines": [
+    [
+     617,
+     1
+    ],
+    [
+     617,
+     2
+    ],
+    [
+     617,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii de Evantio observatio"
+  },
+  {
+   "scan": 618,
+   "line": 1,
+   "lines": [
+    [
+     618,
+     1
+    ],
+    [
+     618,
+     2
+    ],
+    [
+     618,
+     3
+    ],
+    [
+     618,
+     4
+    ],
+    [
+     618,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit epistola Evantii abbatis contra eos, qui sanguinem animalium immundum esse judicant et carnem mundam esse dicunt"
+  },
+  {
+   "scan": 621,
+   "line": 0,
+   "lines": [
+    [
+     621,
+     0
+    ],
+    [
+     621,
+     0
+    ],
+    [
+     621,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Leontii Byzantini monachi libri tres contra Eutychianos et Nestorianos"
+  },
+  {
+   "scan": 621,
+   "line": 0,
+   "lines": [
+    [
+     621,
+     0
+    ],
+    [
+     621,
+     0
+    ],
+    [
+     621,
+     0
+    ],
+    [
+     621,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Ejusdem Leontii solutiones argumentationum Severi"
+  },
+  {
+   "scan": 621,
+   "line": 0,
+   "lines": [
+    [
+     621,
+     0
+    ],
+    [
+     621,
+     0
+    ],
+    [
+     621,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Ejusdem Leontii dubitationes hypotheticae et definientes contra eos, qui negant"
+  },
+  {
+   "scan": 621,
+   "line": 0,
+   "lines": [
+    [
+     621,
+     0
+    ],
+    [
+     621,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Interprete Francisco Turriano"
+  },
+  {
+   "scan": 623,
+   "line": 1,
+   "lines": [
+    [
+     623,
+     1
+    ],
+    [
+     623,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius ad lectorem"
+  },
+  {
+   "scan": 624,
+   "line": 23,
+   "lines": [
+    [
+     624,
+     23
+    ],
+    [
+     624,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "Canisii annotatio in praecedens fragmentum"
+  },
+  {
+   "scan": 625,
+   "line": 1,
+   "lines": [
+    [
+     625,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius de Leontio"
+  },
+  {
+   "scan": 627,
+   "line": 24,
+   "lines": [
+    [
+     627,
+     24
+    ],
+    [
+     627,
+     25
+    ],
+    [
+     627,
+     26
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii in Leontium observationes"
+  },
+  {
+   "scan": 631,
+   "line": 1,
+   "lines": [
+    [
+     631,
+     1
+    ],
+    [
+     631,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Leontii Byzantini monachi prologus"
+  },
+  {
+   "scan": 633,
+   "line": 1,
+   "lines": [
+    [
+     633,
+     1
+    ],
+    [
+     633,
+     2
+    ],
+    [
+     633,
+     3
+    ],
+    [
+     633,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Leontii confutatio utriusque fictionis inter se contrariae, Nestorii et Eutychis, circa divinitatem Christi et humanitatem"
+  },
+  {
+   "scan": 655,
+   "line": 13,
+   "lines": [
+    [
+     655,
+     13
+    ],
+    [
+     655,
+     14
+    ],
+    [
+     655,
+     15
+    ],
+    [
+     655,
+     16
+    ],
+    [
+     655,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Leontii Byzantini liber secundus, qui continet dialogum adversus eos, qui ex nostris se adjunxerunt ad corruptam sententiam Aphthartodocetarum"
+  },
+  {
+   "scan": 666,
+   "line": 28,
+   "lines": [
+    [
+     666,
+     28
+    ],
+    [
+     666,
+     29
+    ],
+    [
+     666,
+     30
+    ],
+    [
+     666,
+     31
+    ]
+   ],
+   "level": 2,
+   "title": "Ejusdem Leontii contra Aphthartodocetas prooemium auctoritatum"
+  },
+  {
+   "scan": 671,
+   "line": 1,
+   "lines": [
+    [
+     671,
+     1
+    ],
+    [
+     671,
+     2
+    ],
+    [
+     671,
+     3
+    ],
+    [
+     671,
+     4
+    ],
+    [
+     671,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Leontii Byzantini liber tertius. De Nestorianorum impietate secreto tradita principio et de ejus parentibus triumphus"
+  },
+  {
+   "scan": 693,
+   "line": 0,
+   "lines": [
+    [
+     693,
+     0
+    ],
+    [
+     693,
+     0
+    ],
+    [
+     693,
+     0
+    ],
+    [
+     693,
+     0
+    ],
+    [
+     693,
+     0
+    ],
+    [
+     693,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Leontii Byzantini liber adversus eos, qui proferunt nobis quaedam Apollinarii falso inscripta nomine sanctorum Patrum, interprete Francisco Turriano"
+  },
+  {
+   "scan": 694,
+   "line": 1,
+   "lines": [
+    [
+     694,
+     1
+    ],
+    [
+     694,
+     2
+    ],
+    [
+     694,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius ad lectorem"
+  },
+  {
+   "scan": 696,
+   "line": 1,
+   "lines": [
+    [
+     696,
+     1
+    ],
+    [
+     696,
+     2
+    ],
+    [
+     696,
+     3
+    ],
+    [
+     696,
+     4
+    ],
+    [
+     696,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Leontii Byzantini liber in eos, qui proferunt nobis quaedam Apollinarii falso inscripta nomine sanctorum Patrum"
+  },
+  {
+   "scan": 707,
+   "line": 0,
+   "lines": [
+    [
+     707,
+     0
+    ],
+    [
+     707,
+     0
+    ],
+    [
+     707,
+     0
+    ],
+    [
+     707,
+     0
+    ],
+    [
+     707,
+     0
+    ],
+    [
+     707,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Leontii Byzantini liber qui inscribitur solutiones argumentationum Severi, interprete Francisco Turriano"
+  },
+  {
+   "scan": 709,
+   "line": 1,
+   "lines": [
+    [
+     709,
+     1
+    ],
+    [
+     709,
+     2
+    ],
+    [
+     709,
+     3
+    ],
+    [
+     709,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Leontii Byzantini liber cui titulus solutiones argumentationum Severi"
+  },
+  {
+   "scan": 720,
+   "line": 0,
+   "lines": [
+    [
+     720,
+     0
+    ],
+    [
+     720,
+     0
+    ],
+    [
+     720,
+     0
+    ],
+    [
+     720,
+     0
+    ],
+    [
+     720,
+     0
+    ],
+    [
+     720,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Leontii Byzantini liber cui titulus dubitationes hypotheticae et definientes contra eos, qui negant, interprete Francisco Turriano"
+  },
+  {
+   "scan": 721,
+   "line": 1,
+   "lines": [
+    [
+     721,
+     1
+    ],
+    [
+     721,
+     2
+    ],
+    [
+     721,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Ejusdem Leontii dubitationes hypotheticae et definientes contra eos, qui negant"
+  },
+  {
+   "scan": 727,
+   "line": 0,
+   "lines": [
+    [
+     727,
+     0
+    ],
+    [
+     727,
+     0
+    ],
+    [
+     727,
+     0
+    ],
+    [
+     727,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Epistolae Desiderii episcopi Cadurceni"
+  },
+  {
+   "scan": 727,
+   "line": 0,
+   "lines": [
+    [
+     727,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "A Canisio"
+  },
+  {
+   "scan": 728,
+   "line": 1,
+   "lines": [
+    [
+     728,
+     1
+    ],
+    [
+     728,
+     2
+    ],
+    [
+     728,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius ad lectorem"
+  },
+  {
+   "scan": 728,
+   "line": 17,
+   "lines": [
+    [
+     728,
+     17
+    ],
+    [
+     728,
+     18
+    ],
+    [
+     728,
+     19
+    ],
+    [
+     728,
+     20
+    ],
+    [
+     728,
+     21
+    ],
+    [
+     728,
+     22
+    ],
+    [
+     728,
+     23
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii observationes de vita Desiderii episcopi ejusque ordinatore Severo Sulpitio et epistolis quae hic eduntur"
+  },
+  {
+   "scan": 732,
+   "line": 1,
+   "lines": [
+    [
+     732,
+     1
+    ],
+    [
+     732,
+     2
+    ],
+    [
+     732,
+     3
+    ],
+    [
+     732,
+     4
+    ],
+    [
+     732,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Incipiunt epistolae domni Desiderii episcopi Cadurceni ad diversos porrectae"
+  },
+  {
+   "scan": 732,
+   "line": 6,
+   "lines": [
+    [
+     732,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Ad Salustium episcopum"
+  },
+  {
+   "scan": 732,
+   "line": 31,
+   "lines": [
+    [
+     732,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Epistola domni Desiderii ad Grimoaldum"
+  },
+  {
+   "scan": 733,
+   "line": 1,
+   "lines": [
+    [
+     733,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Epistola domni Desiderii ad domnum Sigebertum regem"
+  },
+  {
+   "scan": 733,
+   "line": 29,
+   "lines": [
+    [
+     733,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Epistola domni Desiderii episcopi ad domnum Dagobertum regem"
+  },
+  {
+   "scan": 734,
+   "line": 1,
+   "lines": [
+    [
+     734,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Epistola domni Desiderii ad Grimoaldum praepositum palatii"
+  },
+  {
+   "scan": 734,
+   "line": 9,
+   "lines": [
+    [
+     734,
+     9
+    ],
+    [
+     734,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "VII. Epistola domni Desiderii ad Medoaldum Trevericae urbis episcopum"
+  },
+  {
+   "scan": 734,
+   "line": 19,
+   "lines": [
+    [
+     734,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "VIII. Epistola domni Desiderii ad Chodulfum"
+  },
+  {
+   "scan": 735,
+   "line": 7,
+   "lines": [
+    [
+     735,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Epistola domni Desiderii ad Abbonem"
+  },
+  {
+   "scan": 735,
+   "line": 30,
+   "lines": [
+    [
+     735,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Epistola domni Desiderii ad dominum Dadonem episcopum"
+  },
+  {
+   "scan": 735,
+   "line": 48,
+   "lines": [
+    [
+     735,
+     48
+    ]
+   ],
+   "level": 3,
+   "title": "Epistola domni Desiderii ad domnum Paulum episcopum"
+  },
+  {
+   "scan": 736,
+   "line": 11,
+   "lines": [
+    [
+     736,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "XII. Epistola domni Desiderii ad domnum Sulpitium"
+  },
+  {
+   "scan": 736,
+   "line": 25,
+   "lines": [
+    [
+     736,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "XIII. Epistula domni Desiderii ad domnum Caesarium"
+  },
+  {
+   "scan": 736,
+   "line": 43,
+   "lines": [
+    [
+     736,
+     43
+    ]
+   ],
+   "level": 3,
+   "title": "XIV. Epistula domni Desiderii ad quandam sanctimonialem"
+  },
+  {
+   "scan": 737,
+   "line": 23,
+   "lines": [
+    [
+     737,
+     23
+    ],
+    [
+     737,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Epistola domni Desiderii ad Felicem Narbonae urbis episcopum"
+  },
+  {
+   "scan": 739,
+   "line": 0,
+   "lines": [
+    [
+     739,
+     0
+    ],
+    [
+     739,
+     0
+    ],
+    [
+     739,
+     0
+    ],
+    [
+     739,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Ad Desiderium episcopum Cadurcenum epistolae"
+  },
+  {
+   "scan": 739,
+   "line": 0,
+   "lines": [
+    [
+     739,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola Sulpitii ad Verum"
+  },
+  {
+   "scan": 740,
+   "line": 1,
+   "lines": [
+    [
+     740,
+     1
+    ],
+    [
+     740,
+     2
+    ],
+    [
+     740,
+     3
+    ],
+    [
+     740,
+     4
+    ],
+    [
+     740,
+     5
+    ],
+    [
+     740,
+     6
+    ],
+    [
+     740,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Incipiunt epistolae diversorum pontificum ad domnum Desiderium datae. Nunc epistola domini Sulpitii ad domnum Desiderium"
+  },
+  {
+   "scan": 740,
+   "line": 30,
+   "lines": [
+    [
+     740,
+     30
+    ],
+    [
+     740,
+     31
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola Bertigisli abbatis ad domnum Desiderium, cum adhuc laicus in palatio degeret"
+  },
+  {
+   "scan": 741,
+   "line": 11,
+   "lines": [
+    [
+     741,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola Aujulfi episcopi ad domnum Desiderium"
+  },
+  {
+   "scan": 741,
+   "line": 23,
+   "lines": [
+    [
+     741,
+     23
+    ],
+    [
+     741,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "Epistola Constantii et Dadonis episcoporum ad domnum Desiderium"
+  },
+  {
+   "scan": 744,
+   "line": 5,
+   "lines": [
+    [
+     744,
+     5
+    ],
+    [
+     744,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "XIII. Abbo ad Desiderium"
+  },
+  {
+   "scan": 744,
+   "line": 24,
+   "lines": [
+    [
+     744,
+     24
+    ],
+    [
+     744,
+     25
+    ]
+   ],
+   "level": 2,
+   "title": "XIV. Chenulfus ad Desiderium"
+  },
+  {
+   "scan": 744,
+   "line": 31,
+   "lines": [
+    [
+     744,
+     31
+    ]
+   ],
+   "level": 2,
+   "title": "XV. Constantinus ad Desiderium"
+  },
+  {
+   "scan": 744,
+   "line": 47,
+   "lines": [
+    [
+     744,
+     47
+    ]
+   ],
+   "level": 2,
+   "title": "XVI. Verus ad Desiderium"
+  },
+  {
+   "scan": 745,
+   "line": 1,
+   "lines": [
+    [
+     745,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Siggybertus rex ad Desiderium"
+  },
+  {
+   "scan": 745,
+   "line": 17,
+   "lines": [
+    [
+     745,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Palladius episcopus ad Desiderium"
+  },
+  {
+   "scan": 745,
+   "line": 37,
+   "lines": [
+    [
+     745,
+     37
+    ],
+    [
+     745,
+     38
+    ]
+   ],
+   "level": 2,
+   "title": "Verus ad Desiderium"
+  },
+  {
+   "scan": 747,
+   "line": 0,
+   "lines": [
+    [
+     747,
+     0
+    ],
+    [
+     747,
+     0
+    ],
+    [
+     747,
+     0
+    ],
+    [
+     747,
+     0
+    ],
+    [
+     747,
+     0
+    ],
+    [
+     747,
+     0
+    ],
+    [
+     747,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "S. Magni auctore Theodoro, S. Magni discipulo, monacho ad S. Gallum, Campedonensi abbate primo"
+  },
+  {
+   "scan": 748,
+   "line": 1,
+   "lines": [
+    [
+     748,
+     1
+    ],
+    [
+     748,
+     2
+    ],
+    [
+     748,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius ad lectorem"
+  },
+  {
+   "scan": 751,
+   "line": 1,
+   "lines": [
+    [
+     751,
+     1
+    ],
+    [
+     751,
+     2
+    ],
+    [
+     751,
+     3
+    ],
+    [
+     751,
+     4
+    ],
+    [
+     751,
+     5
+    ],
+    [
+     751,
+     6
+    ],
+    [
+     751,
+     7
+    ],
+    [
+     751,
+     8
+    ],
+    [
+     751,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Theodorus monachus et abbas primus Campedonensis de vita S. Magni. Caput I"
+  },
+  {
+   "scan": 751,
+   "line": 7,
+   "lines": [
+    [
+     751,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Caput I. De eo quod S. Gallus fratrem Magnoaldum B. Columbano repraesentavit"
+  },
+  {
+   "scan": 751,
+   "line": 25,
+   "lines": [
+    [
+     751,
+     25
+    ],
+    [
+     751,
+     26
+    ],
+    [
+     751,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Caput II. De eo quod S. Columbanus fratrem Magnoaldum in piscatione probavit"
+  },
+  {
+   "scan": 752,
+   "line": 6,
+   "lines": [
+    [
+     752,
+     6
+    ],
+    [
+     752,
+     7
+    ],
+    [
+     752,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Caput III. De eo quod S. Columbanus Magnoaldo habitum monasticum tradidit et propter miraculum factum nomen syncopando Magnum vocavit"
+  },
+  {
+   "scan": 752,
+   "line": 43,
+   "lines": [
+    [
+     752,
+     43
+    ],
+    [
+     752,
+     44
+    ],
+    [
+     752,
+     45
+    ]
+   ],
+   "level": 3,
+   "title": "Caput IV. De eo quod Ursus ad praeceptum sancti Magni poma custodivit"
+  },
+  {
+   "scan": 753,
+   "line": 12,
+   "lines": [
+    [
+     753,
+     12
+    ],
+    [
+     753,
+     13
+    ],
+    [
+     753,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Caput V. De eo quod aves jussu S. Magni ad capiendum substituterint"
+  },
+  {
+   "scan": 753,
+   "line": 33,
+   "lines": [
+    [
+     753,
+     33
+    ],
+    [
+     753,
+     34
+    ],
+    [
+     753,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VI. De peregrinatione sanctorum Columbani, Galli et Magni, et quod ad locum Turicinum pervenerunt"
+  },
+  {
+   "scan": 755,
+   "line": 1,
+   "lines": [
+    [
+     755,
+     1
+    ],
+    [
+     755,
+     2
+    ],
+    [
+     755,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VII. De profectione sancti Columbani in Italiam et quod Magnoaldus relictus est in Alemannia in solatium sancti Galli et a populo terrae Magnus vocatus est"
+  },
+  {
+   "scan": 755,
+   "line": 46,
+   "lines": [
+    [
+     755,
+     46
+    ],
+    [
+     755,
+     47
+    ],
+    [
+     755,
+     48
+    ]
+   ],
+   "level": 3,
+   "title": "Caput VIII. De eo quod sanctus Gallus cooperante beato Magno in eremo cellam construxit"
+  },
+  {
+   "scan": 756,
+   "line": 15,
+   "lines": [
+    [
+     756,
+     15
+    ],
+    [
+     756,
+     16
+    ],
+    [
+     756,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Caput IX. De eo quod sanctus Gallus filiam ducis Gunzonis a daemonio liberavit et beatus Magnus aurum et argentum oblatum pauperibus erogavit"
+  },
+  {
+   "scan": 757,
+   "line": 9,
+   "lines": [
+    [
+     757,
+     9
+    ],
+    [
+     757,
+     10
+    ],
+    [
+     757,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Caput X. De eo quod beatus Magnus a Joanne episcopo Constantiensi diaconus est ordinatus"
+  },
+  {
+   "scan": 757,
+   "line": 34,
+   "lines": [
+    [
+     757,
+     34
+    ],
+    [
+     757,
+     35
+    ],
+    [
+     757,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XI. De constructione monasterii per sanctos Gallum et Magnum et de sancto Othmaro"
+  },
+  {
+   "scan": 757,
+   "line": 43,
+   "lines": [
+    [
+     757,
+     43
+    ],
+    [
+     757,
+     44
+    ],
+    [
+     757,
+     45
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XII. De transitu sancti Columbani et baculo ejusdem, quem sanctus Magnus de Italia portavit, beato Gallo in signum absolutionis"
+  },
+  {
+   "scan": 758,
+   "line": 26,
+   "lines": [
+    [
+     758,
+     26
+    ],
+    [
+     758,
+     27
+    ],
+    [
+     758,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XIII. De obitu sancti Galli et quod beatus Magnus ad ejus exequias Joannem episcopum Constantiensem vocavit"
+  },
+  {
+   "scan": 758,
+   "line": 49,
+   "lines": [
+    [
+     758,
+     49
+    ],
+    [
+     758,
+     50
+    ],
+    [
+     758,
+     51
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XIV. De fractura sepulchri S. Galli et quod beatus Magnus flagellatus, vulneratus et despoliatis est derelictus"
+  },
+  {
+   "scan": 759,
+   "line": 8,
+   "lines": [
+    [
+     759,
+     8
+    ],
+    [
+     759,
+     9
+    ],
+    [
+     759,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XV. De eo quod Boso episcopus Constantiensis B. Magno vestimenta et alimoniam dedit"
+  },
+  {
+   "scan": 759,
+   "line": 20,
+   "lines": [
+    [
+     759,
+     20
+    ],
+    [
+     759,
+     21
+    ],
+    [
+     759,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XVI. De eo quod Boso episcopus beato Otmaro monasterium sancti Galli commisit et sanctus Magnus cum Theodoro, duce itineris Tozzone presbytero, ad lacum Brigantium venit"
+  },
+  {
+   "scan": 760,
+   "line": 4,
+   "lines": [
+    [
+     760,
+     4
+    ],
+    [
+     760,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XVII. De caeco, quem sanctus Magnus apud Brigantiam illuminavit"
+  },
+  {
+   "scan": 760,
+   "line": 17,
+   "lines": [
+    [
+     760,
+     17
+    ],
+    [
+     760,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XVIII. De boa, quam sanctus Magnus apud Campedonam interfecit"
+  },
+  {
+   "scan": 761,
+   "line": 1,
+   "lines": [
+    [
+     761,
+     1
+    ],
+    [
+     761,
+     2
+    ],
+    [
+     761,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XIX. De eo quod beatus Magnoaldus non plus Magnoaldus, sed Magnus est vocatus"
+  },
+  {
+   "scan": 761,
+   "line": 31,
+   "lines": [
+    [
+     761,
+     31
+    ],
+    [
+     761,
+     32
+    ],
+    [
+     761,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XX. De clamore daemonum et expulsione eorundem per S. Magnum"
+  },
+  {
+   "scan": 762,
+   "line": 8,
+   "lines": [
+    [
+     762,
+     8
+    ],
+    [
+     762,
+     9
+    ],
+    [
+     762,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXI. De eo quod B. Magnus reliquit Theodorum in Campidona et ipse profectus est ad locum qui Fauces vocatur"
+  },
+  {
+   "scan": 763,
+   "line": 1,
+   "lines": [
+    [
+     763,
+     1
+    ],
+    [
+     763,
+     2
+    ],
+    [
+     763,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXII. De eo quod beatus Magnus in loco qui dicitur Caput equi draconem interfecit"
+  },
+  {
+   "scan": 763,
+   "line": 36,
+   "lines": [
+    [
+     763,
+     36
+    ],
+    [
+     763,
+     37
+    ],
+    [
+     763,
+     38
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXIII. De ecclesia quam beatus Magnus construxit et Wichterpus episcopus Augustensis dedicavit"
+  },
+  {
+   "scan": 764,
+   "line": 8,
+   "lines": [
+    [
+     764,
+     8
+    ],
+    [
+     764,
+     9
+    ],
+    [
+     764,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXIV. De eo quod beatus Magnus de loco qui dicitur Fauces daemones expulit et oratorium construxit, quod Wictherpus episcopus Augustensis dedicavit"
+  },
+  {
+   "scan": 764,
+   "line": 43,
+   "lines": [
+    [
+     764,
+     43
+    ],
+    [
+     764,
+     44
+    ],
+    [
+     764,
+     45
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXV. De eo quod Pippinus rex per interventum Witherpi episcopi Augustensis monasterium beati Magni, quod dicitur ad Fauces, donis regalibus dotavit"
+  },
+  {
+   "scan": 765,
+   "line": 42,
+   "lines": [
+    [
+     765,
+     42
+    ],
+    [
+     765,
+     43
+    ],
+    [
+     765,
+     44
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXVI. De eo quod Wictherpus et Theodorus coronam splendidam in nubibus fulgentem super caput sancti Magni descendentem viderunt"
+  },
+  {
+   "scan": 766,
+   "line": 34,
+   "lines": [
+    [
+     766,
+     34
+    ],
+    [
+     766,
+     35
+    ],
+    [
+     766,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXVII. De eo quod beatus Magnus factus presbyter in monte Suilinc urso monstrante venas ferri invenit"
+  },
+  {
+   "scan": 767,
+   "line": 27,
+   "lines": [
+    [
+     767,
+     27
+    ],
+    [
+     767,
+     28
+    ],
+    [
+     767,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXVIII. De ultima infirmitate beati Magni et ejus obitu et exequiis ac sarcofago mirifice procurato"
+  },
+  {
+   "scan": 768,
+   "line": 9,
+   "lines": [
+    [
+     768,
+     9
+    ],
+    [
+     768,
+     10
+    ],
+    [
+     768,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXIX. Protestatio Theodori monachi quod fideliter scripserit vitam B. Magni"
+  },
+  {
+   "scan": 768,
+   "line": 21,
+   "lines": [
+    [
+     768,
+     21
+    ],
+    [
+     768,
+     22
+    ],
+    [
+     768,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXX. De eo quod Tozzo episcopus coenobium S. Magni in necessariis semper adjuvit"
+  },
+  {
+   "scan": 768,
+   "line": 32,
+   "lines": [
+    [
+     768,
+     32
+    ],
+    [
+     768,
+     33
+    ],
+    [
+     768,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXXI. De eo quod post obitum Pippini regis Theodorus ad S. Otmarum venit eique omnia quae de B. Magno acciderant narravit"
+  },
+  {
+   "scan": 769,
+   "line": 4,
+   "lines": [
+    [
+     769,
+     4
+    ],
+    [
+     769,
+     5
+    ],
+    [
+     769,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXXII. De eo quod Karolus rex per Simpertum episcopum Augustensem monasterium S. Magni et alia destructa reparavit"
+  },
+  {
+   "scan": 769,
+   "line": 22,
+   "lines": [
+    [
+     769,
+     22
+    ],
+    [
+     769,
+     23
+    ],
+    [
+     769,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Caput XXXIII. De translatione corporis beati Magni per Lantonem episcopum Augustensem"
+  },
+  {
+   "scan": 770,
+   "line": 0,
+   "lines": [
+    [
+     770,
+     0
+    ],
+    [
+     770,
+     0
+    ],
+    [
+     770,
+     0
+    ],
+    [
+     770,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Sancti Adamanni Scoti libri tres de sancto Columba Scoto, presbytero et confessore"
+  },
+  {
+   "scan": 770,
+   "line": 0,
+   "lines": [
+    [
+     770,
+     0
+    ],
+    [
+     770,
+     0
+    ],
+    [
+     770,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii observatio in Adamannum"
+  },
+  {
+   "scan": 772,
+   "line": 1,
+   "lines": [
+    [
+     772,
+     1
+    ],
+    [
+     772,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Martyrologium Romanum IX. Junii. In Scotia S. Columbani presbyteri et confessoris"
+  },
+  {
+   "scan": 774,
+   "line": 1,
+   "lines": [
+    [
+     774,
+     1
+    ],
+    [
+     774,
+     2
+    ],
+    [
+     774,
+     3
+    ],
+    [
+     774,
+     4
+    ],
+    [
+     774,
+     5
+    ],
+    [
+     774,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "V. Idus Junias celebratur depositio sancti Columbae presbyteri et confessoris. Incipit prima praefatio apologique Adomnani abbatis sancti scriptoris"
+  },
+  {
+   "scan": 774,
+   "line": 25,
+   "lines": [
+    [
+     774,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Incipit praefatio secunda"
+  },
+  {
+   "scan": 776,
+   "line": 1,
+   "lines": [
+    [
+     776,
+     1
+    ],
+    [
+     776,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit liber primus de propheticis revelationibus"
+  },
+  {
+   "scan": 785,
+   "line": 5,
+   "lines": [
+    [
+     785,
+     5
+    ],
+    [
+     785,
+     6
+    ],
+    [
+     785,
+     7
+    ],
+    [
+     785,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit liber secundus de virtutum miraculis"
+  },
+  {
+   "scan": 795,
+   "line": 1,
+   "lines": [
+    [
+     795,
+     1
+    ],
+    [
+     795,
+     2
+    ],
+    [
+     795,
+     3
+    ],
+    [
+     795,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit liber tertius de angelicis apparitionibus et de transitu S. Columbae"
+  },
+  {
+   "scan": 805,
+   "line": 0,
+   "lines": [
+    [
+     805,
+     0
+    ],
+    [
+     805,
+     0
+    ],
+    [
+     805,
+     0
+    ],
+    [
+     805,
+     0
+    ],
+    [
+     805,
+     0
+    ],
+    [
+     805,
+     0
+    ],
+    [
+     805,
+     0
+    ],
+    [
+     805,
+     0
+    ],
+    [
+     805,
+     0
+    ],
+    [
+     805,
+     0
+    ],
+    [
+     805,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Sancti Althelmi Schireburnensis apud occidentales Saxones episcopi libri duo carmini descripti, primus de laude virginum, alter de octo principalibus vitiis"
+  },
+  {
+   "scan": 806,
+   "line": 1,
+   "lines": [
+    [
+     806,
+     1
+    ],
+    [
+     806,
+     2
+    ],
+    [
+     806,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius ad lectorem"
+  },
+  {
+   "scan": 808,
+   "line": 1,
+   "lines": [
+    [
+     808,
+     1
+    ],
+    [
+     808,
+     2
+    ],
+    [
+     808,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii de Althelmo observatio"
+  },
+  {
+   "scan": 809,
+   "line": 1,
+   "lines": [
+    [
+     809,
+     1
+    ],
+    [
+     809,
+     2
+    ],
+    [
+     809,
+     3
+    ],
+    [
+     809,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "S. Althelmi praefatio ad Maximam abbatissam"
+  },
+  {
+   "scan": 810,
+   "line": 1,
+   "lines": [
+    [
+     810,
+     1
+    ],
+    [
+     810,
+     2
+    ],
+    [
+     810,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Incipit liber Althelmi de laude virginum"
+  },
+  {
+   "scan": 810,
+   "line": 3,
+   "lines": [
+    [
+     810,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "De laude virginum"
+  },
+  {
+   "scan": 851,
+   "line": 1,
+   "lines": [
+    [
+     851,
+     1
+    ],
+    [
+     851,
+     2
+    ],
+    [
+     851,
+     3
+    ],
+    [
+     851,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Althaelmi episcopi incipit de octo principalibus vitiis"
+  },
+  {
+   "scan": 851,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "De octo principalibus vitiis"
+  },
+  {
+   "scan": 859,
+   "line": 1,
+   "lines": [
+    [
+     859,
+     1
+    ],
+    [
+     859,
+     2
+    ],
+    [
+     859,
+     3
+    ],
+    [
+     859,
+     4
+    ],
+    [
+     859,
+     5
+    ],
+    [
+     859,
+     6
+    ],
+    [
+     859,
+     7
+    ],
+    [
+     859,
+     8
+    ],
+    [
+     859,
+     9
+    ],
+    [
+     859,
+     10
+    ],
+    [
+     859,
+     11
+    ],
+    [
+     859,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Appendix. DD. Capperonnerii professoris regii animadversiones in Anastasii versionem Latinam fragmentorum Hippolyti Thebani contra Felicem et Beronem, deinde in Fabricii Holsati versionem Latinam apologetici Eunomii"
+  },
+  {
+   "scan": 859,
+   "line": 13,
+   "lines": [
+    [
+     859,
+     13
+    ],
+    [
+     859,
+     14
+    ],
+    [
+     859,
+     15
+    ],
+    [
+     859,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii in eas animadversiones observatio"
+  },
+  {
+   "scan": 860,
+   "line": 1,
+   "lines": [
+    [
+     860,
+     1
+    ],
+    [
+     860,
+     2
+    ],
+    [
+     860,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Animadversiones in Anastasii versionem Latinam Hippolyti"
+  },
+  {
+   "scan": 863,
+   "line": 1,
+   "lines": [
+    [
+     863,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "DD. Capperonnerii notae manuscriptae ad Eunomii apologiam, quam Latine vertit Jacobus Fabricius Holstatus"
+  },
+  {
+   "scan": 865,
+   "line": 0,
+   "lines": [
+    [
+     865,
+     0
+    ],
+    [
+     865,
+     0
+    ],
+    [
+     865,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Appendix II tractatuum trium ad tomum I spectantium"
+  },
+  {
+   "scan": 865,
+   "line": 0,
+   "lines": [
+    [
+     865,
+     0
+    ],
+    [
+     865,
+     0
+    ],
+    [
+     865,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Carmen monostichon beati Columbani abbatis, ex codice manuscripto Frisingensi a Canisio"
+  },
+  {
+   "scan": 866,
+   "line": 1,
+   "lines": [
+    [
+     866,
+     1
+    ],
+    [
+     866,
+     2
+    ],
+    [
+     866,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Canisius ad lectorem"
+  },
+  {
+   "scan": 868,
+   "line": 1,
+   "lines": [
+    [
+     868,
+     1
+    ],
+    [
+     868,
+     2
+    ],
+    [
+     868,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii de Columbano observatio"
+  },
+  {
+   "scan": 871,
+   "line": 1,
+   "lines": [
+    [
+     871,
+     1
+    ],
+    [
+     871,
+     2
+    ],
+    [
+     871,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Monostichon carmen beati Columbani"
+  },
+  {
+   "scan": 875,
+   "line": 1,
+   "lines": [
+    [
+     875,
+     1
+    ],
+    [
+     875,
+     2
+    ],
+    [
+     875,
+     3
+    ],
+    [
+     875,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "S. Columbani abbatis epistola, in qua detestatur avaritiam. Columbanus Hybernus Hunaldo discipulo"
+  },
+  {
+   "scan": 877,
+   "line": 0,
+   "lines": [
+    [
+     877,
+     0
+    ],
+    [
+     877,
+     0
+    ],
+    [
+     877,
+     0
+    ],
+    [
+     877,
+     0
+    ],
+    [
+     877,
+     0
+    ],
+    [
+     877,
+     0
+    ],
+    [
+     877,
+     0
+    ],
+    [
+     877,
+     0
+    ],
+    [
+     877,
+     0
+    ],
+    [
+     877,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Sermo S. Galli confessoris dictus Constantiae in templo S. Stephani in consecratione Joannis episcopi Constantiensis"
+  },
+  {
+   "scan": 879,
+   "line": 1,
+   "lines": [
+    [
+     879,
+     1
+    ],
+    [
+     879,
+     2
+    ],
+    [
+     879,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii de S. Gallo observatio"
+  },
+  {
+   "scan": 881,
+   "line": 1,
+   "lines": [
+    [
+     881,
+     1
+    ],
+    [
+     881,
+     2
+    ],
+    [
+     881,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Sermo sancti Galli confessoris Domini habitus Constantiae"
+  },
+  {
+   "scan": 889,
+   "line": 1,
+   "lines": [
+    [
+     889,
+     1
+    ],
+    [
+     889,
+     2
+    ],
+    [
+     889,
+     3
+    ],
+    [
+     889,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Fragmentum Leontii episcopi Cypri contra Hebraeos"
+  },
+  {
+   "scan": 889,
+   "line": 5,
+   "lines": [
+    [
+     889,
+     5
+    ],
+    [
+     889,
+     6
+    ],
+    [
+     889,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Jacobi Basnagii de Leontio observatio"
+  },
+  {
+   "scan": 891,
+   "line": 1,
+   "lines": [
+    [
+     891,
+     1
+    ],
+    [
+     891,
+     2
+    ],
+    [
+     891,
+     3
+    ],
+    [
+     891,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Fragmentum Leontii episcopi Cypri contra Hebraeos"
+  }
+ ],
+ "book": "A large collection of early Christian and medieval texts, chiefly Greek and Latin, edited with prefaces, notes and critical observations by Henricus Canisius and Jacobus Basnage, arranged in seven parts and four volumes; this sheet covers the first volume, with Basnage's general preface and observations, followed by a long series of individual works and fragments.",
+ "series": [
+  {
+   "label": "Volumen",
+   "first": "Primum",
+   "last": "Quartum",
+   "count": 4,
+   "level": 1,
+   "found": 2
+  },
+  {
+   "label": "Pars",
+   "first": "I",
+   "last": "VII",
+   "count": 7,
+   "level": 1,
+   "found": 2
+  },
+  {
+   "label": "Caput",
+   "first": "I",
+   "last": "VII",
+   "count": 40,
+   "level": 2,
+   "found": 216
+  },
+  {
+   "label": "Liber",
+   "first": "I",
+   "last": "III",
+   "count": 5,
+   "level": 2,
+   "found": 216
+  },
+  {
+   "label": "Epistola",
+   "first": "I",
+   "last": "XIX",
+   "count": 19,
+   "level": 2,
+   "found": 216
+  },
+  {
+   "label": "Oratio",
+   "first": "I",
+   "last": "V",
+   "count": 5,
+   "level": 2,
+   "found": 216
+  }
+ ],
+ "taste": 6,
+ "doubt": "2 of 7 of series 'Pars'",
+ "input": 67156,
+ "output": 13176
+}
