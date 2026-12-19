@@ -56,6 +56,29 @@ is in `failed.txt` and goes again in step 2. Most of the time is waiting for Sai
 credit (402): report how many works and pages were done, and the cost (the sum of `cost_usd` in `out/*/raw/*.json`).
 Check first with `--limit 1` that a work comes through (book.json in out/<work>/, "ok" pages in its transcribe.log).
 
+### The round of $100 without translation (owner, 19-12: "Start een pijplijn ronde, zonder vertaling, voor 100 dollar")
+
+The works of `ronde_works.tsv`: plain works without a transcription on the server, ranked by the influence of their
+author. The server keeps that list up to date (its `testset/work/ronde100/lus.py`): as room comes free on its disk it
+fetches the next scans from the libraries and pushes the longer list to main. So a shard does not stop when its works
+are done: with `--follow` it takes main again every ten minutes and goes on with the new ones.
+
+```bash
+python cloud/run.py --via sail --no-translate --follow --budget 10 --tag ronde --shard 0 --of 10 --list ronde_works.tsv --base "$PDF_BASE"
+```
+
+- `--no-translate`: no English translation, and so no interlinear links (the owner's word for this round). The
+  OCR layer, the transcription, the failed pages again, the OCR line check and the contents run as above.
+- `--budget 10`: ten shards of $10. A shard begins no new work once the works on its branch cost $10 (the sum of
+  `cost_usd` in `out/*/raw/*.json`; a restart counts what the branch already has).
+- `--follow`: the works are shared out by name, so a list that grows keeps each work in one shard. It stops at its
+  budget, when Sail refuses for lack of credit (402), or after 48 hours without a new work. "waiting for new works on
+  main" in the log is normal: the server is fetching scans, or waiting for room on its disk.
+- `--tag ronde`: the results go to `results-ronde-<shard>`, which the server takes in every hour.
+
+Check first with `--limit 1` that a work comes through. Report the works and pages done, the dollars spent (the last
+"spent:" line, or the sum of `cost_usd`), the pages left in `failed.txt`, and why it stopped.
+
 ## OCR layers (a second, separate job)
 
 `cloud/ocr.py` makes Tesseract OCR layers (no model, no credit) for the works of `ocr_works.tsv`: invisible text
