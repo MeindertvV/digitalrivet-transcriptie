@@ -1,15 +1,15 @@
 {
   "page": 963,
-  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-  "requested_model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "model": "subscription/claude-haiku-5-5",
+  "requested_model": "claude-haiku-5-5",
   "prompt_sha256": "3a82dc1f51516d4d",
-  "stop_reason": "max_tokens",
-  "batch": true,
+  "stop_reason": "end_turn",
+  "batch": false,
   "usage": {
-    "input_tokens": 2467,
-    "output_tokens": 5259,
-    "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 6144
+    "input_tokens": 4,
+    "output_tokens": 31101,
+    "cache_creation_input_tokens": 10959,
+    "cache_read_input_tokens": 8782
   },
-  "cost_usd": 0.00091
+  "cost_usd": 0.0
 }
