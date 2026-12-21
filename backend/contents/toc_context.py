@@ -72,6 +72,9 @@ EMPTY = 0.5                 # share of a book's scans without an entry from whic
 EMPTY_MIN = 100             # scans from which that says something
 VIA = "claude"              # "claude": the command line, on the subscription; "api": the API key (--via api); "sail": DeepSeek in batch (--via sail)
 SAIL_TOKENS = 64000         # of an answer via Sail
+LOOP_TEMPERATURES = (0.6, 1.0)   # asked again with, after an answer via Sail that went round in a loop (asked_sail)
+LOOP_NOTE = ("An earlier answer to this went on repeating one item of a list until it was cut off. Give every series "
+             "and every entry once, and close the JSON.")
 MAX_TOKENS = 128000         # of an answer via the API (streamed): the thickest books of the 9 November run gave over 100,000
 LIMITED = threading.Event()   # the subscription's limit was reached: every later question fails at once
 LINE_NUMBER = re.compile(r"^(\d+) l\d+ ")
@@ -245,15 +248,29 @@ def asked_api(system: str, content: list[dict], path: Path) -> dict:
 
 def asked_sail(system: str, content: list[dict], path: Path) -> dict:
     """ask() via Sail (owner, 18-12: "alles via Deepseek sail"): DeepSeek in batch, kept at path like an answer of the
-    command line. An answer cut off is not kept (it would not parse)."""
+    command line. An answer cut off is not kept (it would not parse). One cut off because it went round in a loop
+    (via_sail.looping; Raey and Capito, 21-12: one series until 64,000 tokens, the same again at temperature 0) is
+    asked again with a temperature and LOOP_NOTE, at most len(LOOP_TEMPERATURES) times; the loops' cost counts in."""
     t0 = dt.datetime.now()
     r = via_sail.ask(system, content, MODEL, SAIL_TOKENS)
     body = "".join(b.text for b in r.content if b.type == "text")
+    cost, tokens_in, tokens_out, loops = 0.0, 0, 0, 0
+    for temperature in LOOP_TEMPERATURES:
+        if r.stop_reason != "max_tokens" or not via_sail.looping(body):
+            break
+        cost += cost_of(MODEL, r.usage, True)
+        tokens_in += r.usage.input_tokens + r.usage.cache_read_input_tokens
+        tokens_out += r.usage.output_tokens
+        loops += 1
+        r = via_sail.ask(system, content + [{"type": "text", "text": LOOP_NOTE}], MODEL, SAIL_TOKENS, temperature=temperature)
+        body = "".join(b.text for b in r.content if b.type == "text")
     if r.stop_reason == "max_tokens" or "{" not in body:
-        raise RuntimeError(f"sail: answer {r.stop_reason}, {r.usage.output_tokens} tokens: {body[-200:]!r}")
-    kept = {"answer": json.loads(body[body.index("{"):body.rindex("}") + 1]), "cost": cost_of(MODEL, r.usage, True),
-            "input": r.usage.input_tokens + r.usage.cache_read_input_tokens, "output": r.usage.output_tokens,
-            "seconds": (dt.datetime.now() - t0).seconds, "via": "sail"}
+        raise RuntimeError(f"sail: answer {r.stop_reason}, {r.usage.output_tokens} tokens"
+                           f"{f' (after {loops} loop(s))' if loops else ''}: {body[-200:]!r}")
+    kept = {"answer": json.loads(body[body.index("{"):body.rindex("}") + 1]), "cost": cost + cost_of(MODEL, r.usage, True),
+            "input": tokens_in + r.usage.input_tokens + r.usage.cache_read_input_tokens,
+            "output": tokens_out + r.usage.output_tokens, "seconds": (dt.datetime.now() - t0).seconds, "via": "sail",
+            **({"loops": loops} if loops else {})}
     path.write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
     return kept
 
