@@ -81,15 +81,16 @@ def _call(method: str, path: str, body=None, timeout: int = 600):
 
 
 def params(system: str, images: list[bytes], text: str, model: str = MODEL, max_tokens: int = 4000,
-           cache_key: str | None = None) -> dict:
+           cache_key: str | None = None, temperature: float = 0) -> dict:
     """One Responses API request: the prompt as instructions, the JPEG images and the request text as the user's turn.
     No reasoning: on the transcription test thinking made DeepSeek worse, slower and dearer. cache_key (the prompt's
-    sha) asks Sail to keep the prompt in its cache, where reading it again costs nothing."""
+    sha) asks Sail to keep the prompt in its cache, where reading it again costs nothing. Temperature 0, unless a
+    question is asked again after an answer that went round in a loop (looping())."""
     content = [{"type": "input_image", "image_url": "data:image/jpeg;base64," + base64.b64encode(img).decode()}
                for img in images]
     content.append({"type": "input_text", "text": text})
     return {"model": model, "service_tier": "flex", "instructions": system, "max_output_tokens": max_tokens,
-            "temperature": 0, "reasoning": {"effort": "none"}, "input": [{"role": "user", "content": content}],
+            "temperature": temperature, "reasoning": {"effort": "none"}, "input": [{"role": "user", "content": content}],
             **({"prompt_cache_key": cache_key} if cache_key else {})}
 
 
@@ -158,7 +159,8 @@ def results(batch: dict) -> list[tuple[str, object, str | None]]:
     return out
 
 
-def params_content(system: str, content, model: str = MODEL, max_tokens: int = 8000, cache_key: str | None = None) -> dict:
+def params_content(system: str, content, model: str = MODEL, max_tokens: int = 8000, cache_key: str | None = None,
+                   temperature: float = 0) -> dict:
     """params() for content as the Messages API has it: a text, or blocks of text and base64 images."""
     if isinstance(content, str):
         content = [{"type": "text", "text": content}]
@@ -169,9 +171,21 @@ def params_content(system: str, content, model: str = MODEL, max_tokens: int = 8
             parts.append({"type": "input_image", "image_url": f"data:{src.get('media_type', 'image/jpeg')};base64,{src['data']}"})
         elif b.get("type") == "text":
             parts.append({"type": "input_text", "text": b["text"]})
-    p = params(system, [], "", model, max_tokens, cache_key)
+    p = params(system, [], "", model, max_tokens, cache_key, temperature)
     p["input"] = [{"role": "user", "content": parts}]
     return p
+
+
+def looping(text: str, times: int = 8, longest: int = 400, least: int = 200) -> bool:
+    """Whether text ends in one piece said over and over, at least times in a row (and over at least least
+    characters): at temperature 0 DeepSeek sometimes goes round like that until it is cut off, and gives the same loop
+    when asked the same again (contents/toc_context.py, Raey and Capito, 21-12: one series until 64,000 tokens)."""
+    for p in range(1, longest + 1):
+        span = max(p * times, least)
+        s = text[-span:]
+        if len(s) == span and s[p:] == s[:-p]:
+            return True
+    return False
 
 
 class _Batcher:
@@ -234,11 +248,12 @@ class _Batcher:
 _batcher = _Batcher()
 
 
-def ask(system: str, content, model: str = MODEL, max_tokens: int = 8000, timeout: int = 4 * 3600, tries: int = 3):
+def ask(system: str, content, model: str = MODEL, max_tokens: int = 8000, timeout: int = 4 * 3600, tries: int = 3,
+        temperature: float = 0):
     """One question, answered through a batch (see _Batcher): an object shaped like an API Message. A request Sail
     failed on ("task failed during processing") is asked again, up to tries in all; NoCredit at once."""
     import hashlib
-    p = params_content(system, content, model, max_tokens, hashlib.sha256(system.encode()).hexdigest()[:16])
+    p = params_content(system, content, model, max_tokens, hashlib.sha256(system.encode()).hexdigest()[:16], temperature)
     for k in range(tries):
         try:
             return _batcher.ask(p).result(timeout=timeout)
