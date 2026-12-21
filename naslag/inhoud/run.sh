@@ -17,5 +17,5 @@ python3 -I "$HERE/lines.py" pages lines.json
 python3 -I "$HERE/vlines.py" scan.pdf vlines.json
 python3 -I "$HERE/cands.py" lines.json vlines.json cands.json "$OFF" scan.pdf
 python3 -I "$HERE/classify.py" cands.json kinds.json
-python3 -I "$HERE/build.py" kinds.json "$HERE/$WORK.ovr.json" toc.json > outline.txt
+python3 -I "$HERE/build.py" kinds.json "$HERE/$WORK.json" toc.json > outline.txt
 tail -1 outline.txt

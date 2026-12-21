@@ -10,6 +10,8 @@ def kind(x):
     if x["caps"] > 0.7 and abs(lg - rg) < 40 and lg > 30 and len(t) > 4: return "caps"
     if rg <= 15 and lg >= 60 and x["vis"] <= 2: return "right"
     if abs(lg - rg) < 40 and lg > 60: return "center"
+    if x["vis"] == 2 and x.get("lgL", 0) >= 60 and x.get("rgL", 99) <= 15 and (x.get("italL") or 0) >= 0.7:
+        return "runin"
     if not alone1: return "-wrapped"
     if ht < 10.5 and it < 0.5: return "-small"
     if t.rstrip()[-1:] in ":;,": return "-leadin"

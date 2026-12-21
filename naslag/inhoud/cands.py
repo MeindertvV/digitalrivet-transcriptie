@@ -48,6 +48,10 @@ for i, L in enumerate(lines):
                    above=(grp[0][1] - prev[3]) if prev else None, below=(after[1] - grp[-1][3]) if after else None,
                    vt=" | ".join(v[5] for v in grp), nexth=after[4] if after else None, nextt=after[5][:40] if after else None)
         rec["ital"], rec["sl"] = SL.slant(doc, L["p"] + OFF, [w for v in grp for w in v[6]])
+        if bk == 2:   # its last line on its own, set apart: a heading the sentence runs into
+            last = grp[-1]
+            rec.update(lgL=round(last[0] - lm), rgL=round(rm - last[2]), vtL=last[5],
+                       italL=SL.slant(doc, L["p"] + OFF, last[6])[0])
     out.append(rec)
 json.dump(out, open(sys.argv[3], "w"), ensure_ascii=False)
 print(len(out), sum(1 for x in out if x["h"]), sum(1 for x in out if "lg" in x))
