@@ -99,3 +99,41 @@ Traceback (most recent call last):
   File "/home/user/digitalrivet-transcriptie/backend/common/via_sail.py", line 126, in status
     raise RuntimeError(f"Sail: batch {batch_id} ({st}): {str(r)[:300]}")
 RuntimeError: Sail: batch batch_01a29028-d002-716a-8fbc-4604f3e0ed41 (404): {"error":{"message":"response \"resp_01a29028-d501-716b-a1b3-ed8a2f820b9b\" has expired and its result is no longer available; see https://docs.sailresearch.com/idempotency#expiration","type":"not_found_error","param":null,"code":"result_expired","response_id":"resp_01a29028-d501-716b-a1b3-ed8a2f820
+W12543_Scheuchzer_Physica_sacra_iconibus_aeneis_illustrata_1731.pdf: 3264 pages -> /home/user/digitalrivet-transcriptie/out/W12543_Scheuchzer_Physica_sacra_iconibus_aeneis_illustrata_1731
+Transcribing 3264 page(s) with deepseek-ai/DeepSeek-V4.1-Flash-1214, in batch at Sail, no thinking
+Sail: batch batch_01a29908-7e58-7ab0-abf9-af6ef2545593 met 61 verzoek(en)
+Sail: batch batch_01a29908-ce55-70bb-aa90-d407e20620ff met 63 verzoek(en)
+Sail: batch batch_01a29909-1355-797a-9fb9-6b1aa73e4382 met 54 verzoek(en)
+Sail: batch batch_01a29909-5c00-7c38-a4ed-9f5eebffe612 met 58 verzoek(en)
+Sail: batch batch_01a29909-be4c-73ba-848e-4ca6d2b87b0b met 56 verzoek(en)
+Sail: batch batch_01a2990a-1f77-75bf-8898-893b1e46f801 met 49 verzoek(en)
+Sail: batch batch_01a2990a-669d-7db9-98af-b680ee197bc7 met 54 verzoek(en)
+Sail: batch batch_01a2990a-a8f6-7ac0-9529-fdc13191a0e1 met 57 verzoek(en)
+Sail: batch batch_01a2990a-ed6c-74e3-92d2-983275508c82 met 54 verzoek(en)
+Sail: batch batch_01a2990b-3dbd-7317-a17e-64e9f168c5a6 met 62 verzoek(en)
+Sail: batch batch_01a2990b-8337-7f5c-aa11-6474bc878734 met 63 verzoek(en)
+Sail: batch batch_01a2990b-d300-7348-9dfc-92a868fe0823 met 59 verzoek(en)
+Sail: batch batch_01a2990c-1ee7-761f-91f7-35332a6336e8 met 58 verzoek(en)
+Sail: batch batch_01a2990c-7861-768d-b083-f0628474ff43 met 63 verzoek(en)
+Sail: batch batch_01a2990c-cab5-7398-b328-86daedbe485f met 62 verzoek(en)
+Sail: batch batch_01a2990d-0ed7-7d2b-bd8c-ca1e013e5735 met 56 verzoek(en)
+Sail: batch batch_01a2990d-5359-79e2-b429-e0bcee25ed9b met 63 verzoek(en)
+Sail: batch batch_01a2990d-a236-7e0e-8282-3fb3cc834494 met 61 verzoek(en)
+Sail: batch batch_01a2990d-f8cd-7ec2-a2a1-0118af8d2eaf met 63 verzoek(en)
+Sail: batch batch_01a2990e-4370-744a-a2d9-410893795af4 met 61 verzoek(en)
+Sail: batch batch_01a2990e-91d7-790e-9f2c-3b0f092b393e met 59 verzoek(en)
+Spent this run: $0.00
+Traceback (most recent call last):
+  File "/home/user/digitalrivet-transcriptie/backend/transcription/transcribe.py", line 338, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/digitalrivet-transcriptie/backend/transcription/transcribe.py", line 314, in main
+    runner(args)(client, args, book, prompt, out, pages, model)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/digitalrivet-transcriptie/backend/transcription/runners.py", line 199, in run_sail
+    failed = collect_sail(args, out, state, state_file)
+  File "/home/user/digitalrivet-transcriptie/backend/transcription/runners.py", line 213, in collect_sail
+    info = via_sail.status(b["id"])
+  File "/home/user/digitalrivet-transcriptie/backend/common/via_sail.py", line 126, in status
+    raise RuntimeError(f"Sail: batch {batch_id} ({st}): {str(r)[:300]}")
+RuntimeError: Sail: batch batch_01a298ec-616a-7af6-b431-d7b8948b1f6f (404): {"error":{"message":"response \"resp_01a298ec-6358-7af7-85d5-d9983291321d\" has expired and its result is no longer available; see https://docs.sailresearch.com/idempotency#expiration","type":"not_found_error","param":null,"code":"result_expired","response_id":"resp_01a298ec-6358-7af7-85d5-d99832913
