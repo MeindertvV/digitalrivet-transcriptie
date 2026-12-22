@@ -14,7 +14,8 @@ them.
 text, above that line); "runin" [[page, line]] (of those, the ones that are the end of that line's sentence);
 "caps" {printed: title}; "series" [[page, line, printed]] (a heading of a series whose line runs on into a list);
 "split" {"p.n": [[title, level, line?], …]} (one printed line with two headings; the second at the line below);
-"skip_before" (the page the text begins: the lines before it are no headings); "enum_levels" {"§": 2, "upper": 3, …}
+"skip_before" (the page the text begins: the lines before it are no headings); "end" (the page where the headings
+stop being read: a register in two columns, which these tools do not read well); "enum_levels" {"§": 2, "upper": 3, …}
 (the level of a heading by its number: § 1., A., a., I., 1.; where the number, not the type, says the level);
 "levels" {"p.n": level, 0 to leave out}; "titles" {"p.n": title}.
 A chapter's line is its large heading on its page, or else the line of that page with its title.
@@ -38,6 +39,7 @@ TITLES = CFG.get("titles", {})
 ENUM_LEVELS = CFG.get("enum_levels", {})
 MISSED = {"%d.%d" % (p, n) for p, n, _ in MISSING}     # a level given there is the missing heading's, not its line's
 SKIP = CFG.get("skip_before", 0)
+END = CFG.get("end")
 ENUM = re.compile(r"^(§\s*\d+|[IVX]+|[A-Z]|[a-z]|\d+e?)\.\s")
 norm = lambda s: re.sub(r"[^a-zà-ÿ]", "", s.lower())
 
@@ -63,7 +65,7 @@ for x in kinds:
     k = x["kind"]; key = "%d.%d" % (x["p"], x["n"])
     if x["t"] in CAPS: k = "caps"
     if (k.startswith("-") and (key not in LEVELS or key in MISSED)) or k == "chapter": continue
-    if x["p"] < SKIP: continue
+    if x["p"] < SKIP or (END and x["p"] >= END): continue
     t = x["t"].strip()
     if k == "runin": t = tail(t, x["vtL"]); k = "right"
     if k == "side" and key not in LEVELS:

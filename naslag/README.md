@@ -61,18 +61,7 @@ size, OCR boxes taller than its letters, headings centred in roman): with a `<wo
 titles and levels; the two others are the preface (a chapter of `inhoud` too) and a heading that fills the whole
 line (a `levels` entry).
 
-## Checked: nothing to redo
-
-The contents on the site of these agree with their print, entry for entry (title, page, level); `inhoud/<work>.json`
-rebuilds them, for a check after a change on the server:
-
-- `bavinck-gd-1` (owner, 22-12: as a trial): 54 of 54.
-- `bavinck-gd-2` (owner, 22-12: "Bavinck GD deel 2"): 22 of 22. Its INHOUD has only the chapters and the §§, and the
-  scan sets no other line apart (every centred line of its 570 pages is one of the 22); § 27 (86 pages) and § 28 (72)
-  are parted only by numbered paragraphs without a title, as all of Bavinck's §§ in this edition. `missing.py`: no
-  heading lacking in the text.
-
-1. `naslag/inhoud/run.sh <work> <dir>`. Without `inhoud/<work>.json` it stops after three drafts in `<dir>`:
+1. `naslag/inhoud/run.sh <work> <dir>`. Without `inhoud/<work>.json` it stops after four drafts in `<dir>`:
    - `inhoud.txt`: the printed INHOUD read from the scan (`inhoud.py`): `[title, page]`, and `[…, page, "group"]` for
      a centred line above the entries ("HOOFDSTUK II. PRINCIPIUM EXTERNUM"). The OCR's errors in the titles
      ("PRINcIPLUIL EXTERNTYAl") are to be put right on the scan, and a page of the print can be another page on the
@@ -83,6 +72,7 @@ rebuilds them, for a check after a change on the server:
      lines that are in the text after all. Look at each on the scan.
    - `kinds.json`: each candidate with its kind (`classify.py`): `chapter`, `caps`, `right`, `center`, `side`,
      `runin`, or rejected (`-wrapped`, `-small`, `-leadin`, `-roman`, `-nomatch`).
+   - `pages.json`: printed pages the site lacks (`pages.py`), below.
 2. Write `inhoud/<work>.json`: at least `inhoud` (the chapters, with the site's page); `missing` from the checked
    drafts; `enum_levels` where the numbering says the level (§, A., a.); `caps` for titles in capitals.
 3. Run it again: `outline.txt` shows the contents with levels and kinds. Read the book where the levels are not
@@ -95,3 +85,25 @@ What the print of another book may do that these tools do not know: headings in 
 text, or in small capitals at the start of a paragraph; a heading that fills the whole line in roman (only its
 number tells it); running heads with the chapter's title (`missing.py` leaves out a line that comes back on three
 pages or more, but `cands.py` does not look at them).
+
+## Checked: titles and levels right, some pages not
+
+Bavinck, *Gereformeerde dogmatiek* (1895–1901), deel 1 to 4 (owner, 22-12: "Bavinck GD deel 2", "Deel 3 en 4
+controleren"): the contents on the site have the headings of the print, with their titles and levels, and no more:
+deel 1 54 of 54, deel 2 22 of 22, deel 3 15 of 15, deel 4 13 of 13 in the text (its "Breedere inhoudsopgave" and
+registers, from p. 530, are as printed too, checked on the scan: the tools do not read a register's two columns).
+`missing.py` finds no heading lacking in their text, and every centred line of the scans is one of these headings:
+the §§ of this edition are parted only by numbered paragraphs without a title (§ 27 of deel 2 runs 86 pages).
+`inhoud/bavinck-gd-<n>.json` rebuilds them, for a check after a change on the server. Nothing to redo in the
+contents, but 13 of their entries have a page one too low, for the reason below.
+
+## Pages the site lacks
+
+`missing-pages.json` (`pages.py`): printed pages that are not on the site. `meta.json`'s `naslag.scan.at` has the pages
+before and after them, not them; their text is on the site's page before, so the reader gives that page's number, and
+the scan beside the text is the wrong one. In Bavinck's *Gereformeerde dogmatiek* they are the first page of a chapter
+(it has no page number at its head; deel 1 p. 140, deel 2 p. 386, deel 3 pp. 187 and 425, deel 4 pp. 193 and 353),
+and in deel 4 five more (pp. 18, 29, 226, 499, 572). So "Hoofdstuk VII. Over Christus" and § 40 are on p. 187 of the
+print and "bl. 186" on the site, and so on: 13 entries of the contents, listed per page in `contents`. For each page
+the file gives the scan that holds it and the line of the site's page before where it begins (`begins_at`); split
+there, the page and its scan are right again, and the contents with them. Kersten deel 1 and 2 lack none.
