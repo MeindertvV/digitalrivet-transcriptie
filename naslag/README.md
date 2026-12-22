@@ -99,11 +99,29 @@ contents, but 13 of their entries have a page one too low, for the reason below.
 
 ## Pages the site lacks
 
-`missing-pages.json` (`pages.py`): printed pages that are not on the site. `meta.json`'s `naslag.scan.at` has the pages
-before and after them, not them; their text is on the site's page before, so the reader gives that page's number, and
-the scan beside the text is the wrong one. In Bavinck's *Gereformeerde dogmatiek* they are the first page of a chapter
-(it has no page number at its head; deel 1 p. 140, deel 2 p. 386, deel 3 pp. 187 and 425, deel 4 pp. 193 and 353),
-and in deel 4 five more (pp. 18, 29, 226, 499, 572). So "Hoofdstuk VII. Over Christus" and § 40 are on p. 187 of the
-print and "bl. 186" on the site, and so on: 13 entries of the contents, listed per page in `contents`. For each page
-the file gives the scan that holds it and the line of the site's page before where it begins (`begins_at`); split
-there, the page and its scan are right again, and the contents with them. Kersten deel 1 and 2 lack none.
+`missing-pages.json`: printed pages that are not on the site, in all works whose scan has a page list (owner, 22-12:
+"Alle werken controleren"). `meta.json`'s `naslag.scan.at` has the pages before and after them, not them, and the
+scan has them; the reader then gives the text on them the number of the page before, and shows the wrong scan beside
+it. How: `inhoud/survey.py` finds them from the works' `meta.json` alone (of the site's 3,396 volumes, the 593 from
+Internet Archive, Delpher, the Neo-Calvinism Research Institute, Project Gutenberg, Wikisource and the Bayerische
+Staatsbibliothek, and five of each other source, whose texts come without a scan: 111 have a page list, and in 38
+of them it lacks pages that the scan has); `inhoud/lacking.sh <work> <dir>` fetches
+what `inhoud/pages.py` needs and runs it, which reads each page on the scan and looks for its text on the site. In
+37 works, 409 pages are lacking:
+
+| kind | pages | what it is |
+|---|---|---|
+| on the page before | 79 in 13 works | the Bavinck case: a chapter's first page, without a page number at its head; its text is on the site's page before, from `begins_at` on. Split there, page, scan and contents are right again: 93 entries of the contents have a page too low, listed in `contents` (Kuyper's *E voto* 40, *De leer der verbonden* 19, Bavinck GD 13, *Encyclopaedie* deel 2 7, *Revisie der revisie-legende* 6, …) |
+| not on the site | 91 in 4 works | text the site does not have: Kuyper, *Encyclopaedie der heilige godgeleerdheid* deel 2, pp. 511–591 (and p. 510 and the top of p. 592: the site's "p. 510" is p. 592; it lacks the end of § 51 and §§ 52–64, see `note`); Kuyper, *E voto* pp. 357–362 (Zondag XIII, hoofdstuk IV); Scholten, *De leer der Hervormde Kerk* deel 2 pp. 182, 499, 544; Heppe, *Dogmatik* p. 109. These are to be read again from the scan. |
+| contents or register | 103 in 9 works | the printed table of contents (A. A. Hodge, Miller, Alexander, Schweizer) or register (Scholten, most of its pp. 647–729; Hodge, *Constitutional History* pp. 512–515), which the site leaves out or has only in part |
+| elsewhere | 4 in 3 works | endnotes, which the site puts under the page that refers to them; nothing to do |
+| blank | 132 in 21 works | an empty page, a plate, or a title page whose title the site has as the heading of the text after it (Warfield's essays: a title page and an empty page before each); nothing to do |
+
+`at_slips` (6 small works of Bavinck, articles in parts in a periodical): 12 entries of `at` with a scan out of order,
+mostly one the PDF does not have (*De navolging van Christus* p. 203 on scan 103 of 37); the right scan is the one
+between the scans of the pages around it (p. 203 on scan 14, checked on the scan). In these works the site's page
+numbers jump (pp. 43–47, 90–95, 184–193): those are the periodical's, and right.
+
+Some pages `survey.py` gives are not looked at: where the scan has fewer pages than the print between two pages
+(a leaf lacking in the scan, or the print skipping numbers: Schweizer, Warfield's *Lord of Glory*), which is no fault
+of the site's. Kersten deel 1 and 2 lack none.

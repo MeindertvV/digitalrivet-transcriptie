@@ -1,25 +1,582 @@
 {
 "made": "2026-12-22",
-"how": "Printed pages the site lacks (naslag/inhoud/pages.py): meta.json's naslag.scan.at has the pages before and after them, not them, and their text is on the site's page before. page: the printed page; scan: the scan that holds it (1-based, as in at); begins_at: the line of the site's page before where it begins (that line holds its first words; a page can begin in the middle of a sentence); contents: the entries of the site's contents on it, [anchor, title, bl. now, bl. in print].",
+"how": "Printed pages the site lacks (naslag/inhoud: survey.py finds the works, lacking.sh and pages.py check them on the scan): meta.json's naslag.scan.at has the pages before and after them, not them, and as many scans between as pages. page: the printed page; scan: the scan that holds it (1-based, as in at); kind: 'on the page before' (its text is on that page of the site, from begins_at on: split there, the page, its scan and its contents are right), 'elsewhere' (the site has the text on another page, mostly endnotes, which it puts under the page that refers to them), 'contents or register' (a page of the printed table of contents or of a register, which the site leaves out or has in part), 'not on the site' (text the site does not have), 'blank' (no text to speak of: an empty page, a plate, or a title page whose title the site has as the heading of the text after it); first_words: the scan's first line; contents: the entries of the site's contents on it, [anchor, title, bl. now, bl. in print]. at_slips: [page, scan in at, the right scan]: a scan out of order in at, mostly one the PDF does not have (the first page of the next part of an article, which has no page number at its head); the right scan is the one between the scans of the pages around it, checked on the scan for two of them. note: what was checked by hand.",
 "works": {
-"bavinck-gd-1": [
-{"page": 140, "scan": 150, "begins_at": "p139.14", "first_words": "DEEL", "contents": [["h13", "HOOFDSTUK I. Principia in het algemeen.", "bl. 139", "bl. 140"], ["h14", "§ 6. Beteekenis der principia.", "bl. 139", "bl. 140"]]}
-],
-"bavinck-gd-2": [
-{"page": 386, "scan": 392, "begins_at": "p385.4", "first_words": "HOOFDSTUK V.", "contents": [["h16", "HOOFDSTUK V. Over de wereld in haar oorspronkelĳken staat.", "bl. 385", "bl. 386"], ["h17", "§ 29. De Schepping.", "bl. 385", "bl. 386"]]}
-],
-"bavinck-gd-3": [
-{"page": 187, "scan": 193, "begins_at": "p186.6", "first_words": "HOOFDSTUK VII.", "contents": [["h7", "Hoofdstuk VII. Over Christus.", "bl. 186", "bl. 187"], ["h8", "§ 40. Het verbond der genade.", "bl. 186", "bl. 187"]]},
-{"page": 425, "scan": 431, "begins_at": "p424.12", "first_words": "HOOFDSTUK VIII.", "contents": [["h11", "Hoofdstuk VIII. Over de weldaden des Verbonds.", "bl. 424", "bl. 425"], ["h12", "§ 43. De Heilsorde.", "bl. 424", "bl. 425"]]}
-],
-"bavinck-gd-4": [
-{"page": 18, "scan": 24, "begins_at": "p17.13", "first_words": "verkorenen, die alleen Gode bekend zijn, en onderscheidt daa", "contents": []},
-{"page": 29, "scan": 35, "begins_at": "p28.8", "first_words": "wijze versierde en voltooide, deel II 295, en onder Israel a", "contents": []},
-{"page": 193, "scan": 199, "begins_at": "p192.2", "first_words": "HOOFDSTUK X.", "contents": [["h5", "Hoofdstuk X. Over de Middelen der Genade.", "bl. 192", "bl. 193"], ["h6", "§ 50. Het Woord.", "bl. 192", "bl. 193"]]},
-{"page": 226, "scan": 232, "begins_at": "p225.11", "first_words": "invisibilis gratiae visibilis forma, Lombardus, Sent. 1V 1. ", "contents": []},
-{"page": 353, "scan": 359, "begins_at": "p352.12", "first_words": "HOOFDSTUK XI.", "contents": [["h10", "Hoofdstuk XI. Over de Laatste Dingen.", "bl. 352", "bl. 353"], ["h11", "§ 54. De tusschentoestand.", "bl. 352", "bl. 353"]]},
-{"page": 499, "scan": 505, "begins_at": "p498.11", "first_words": "nietigd of eens geheel en al hersteld -Worden. e. Voor het l", "contents": []},
-{"page": 572, "scan": 578, "begins_at": "p571.44", "first_words": "D.", "contents": [["h59", "D.", "bl. 571", "bl. 572"]]}
+"aahodge-confession-1": {
+"lacking": [
+{"page": 5, "scan": 11, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 6, "scan": 12, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 7, "scan": 13, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 8, "scan": 14, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 9, "scan": 15, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 10, "scan": 16, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 11, "scan": 17, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 12, "scan": 18, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 13, "scan": 19, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 14, "scan": 20, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 15, "scan": 21, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 16, "scan": 22, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 17, "scan": 23, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 18, "scan": 24, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []}
 ]
+},
+"aahodge-outlines-1": {
+"lacking": [
+{"page": 11, "scan": 15, "kind": "contents or register", "begins_at": null, "first_words": "OOKTEI^^TS.", "contents": []},
+{"page": 12, "scan": 16, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 13, "scan": 17, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 14, "scan": 18, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []}
+]
+},
+"aahodge-popular-lectures-1": {
+"lacking": [
+{"page": 5, "scan": 11, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 6, "scan": 12, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 7, "scan": 13, "kind": "contents or register", "begins_at": null, "first_words": "CONTEXTS.", "contents": []},
+{"page": 8, "scan": 14, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"alexander-canon-1": {
+"lacking": [
+{"page": 126, "scan": 134, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 127, "scan": 135, "kind": "blank", "begins_at": null, "first_words": "PART", "contents": []},
+{"page": 128, "scan": 136, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 389, "scan": 397, "kind": "blank", "begins_at": null, "first_words": "NOTES.", "contents": []},
+{"page": 390, "scan": 398, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"alexander-log-college-1": {
+"lacking": [
+{"page": 7, "scan": 13, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 8, "scan": 14, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []}
+]
+},
+"bavinck-christelijk-geloof-1": {
+"at_slips": [[90, 47, 5], [184, 99, 11]]
+},
+"bavinck-gd-1": {
+"lacking": [
+{"page": 140, "scan": 150, "kind": "on the page before", "begins_at": "p139.14", "first_words": "DEEL", "contents": [["h13", "HOOFDSTUK I. Principia in het algemeen.", "bl. 139", "bl. 140"], ["h14", "§ 6. Beteekenis der principia.", "bl. 139", "bl. 140"]]}
+]
+},
+"bavinck-gd-2": {
+"lacking": [
+{"page": 386, "scan": 392, "kind": "on the page before", "begins_at": "p385.4", "first_words": "HOOFDSTUK V.", "contents": [["h16", "HOOFDSTUK V. Over de wereld in haar oorspronkelĳken staat.", "bl. 385", "bl. 386"], ["h17", "§ 29. De Schepping.", "bl. 385", "bl. 386"]]}
+]
+},
+"bavinck-gd-3": {
+"lacking": [
+{"page": 187, "scan": 193, "kind": "on the page before", "begins_at": "p186.6", "first_words": "HOOFDSTUK VII.", "contents": [["h7", "Hoofdstuk VII. Over Christus.", "bl. 186", "bl. 187"], ["h8", "§ 40. Het verbond der genade.", "bl. 186", "bl. 187"]]},
+{"page": 425, "scan": 431, "kind": "on the page before", "begins_at": "p424.12", "first_words": "HOOFDSTUK VIII.", "contents": [["h11", "Hoofdstuk VIII. Over de weldaden des Verbonds.", "bl. 424", "bl. 425"], ["h12", "§ 43. De Heilsorde.", "bl. 424", "bl. 425"]]}
+]
+},
+"bavinck-gd-4": {
+"lacking": [
+{"page": 18, "scan": 24, "kind": "on the page before", "begins_at": "p17.13", "first_words": "verkorenen, die alleen Gode bekend zijn, en onderscheidt daa", "contents": []},
+{"page": 29, "scan": 35, "kind": "on the page before", "begins_at": "p28.8", "first_words": "wijze versierde en voltooide, deel II 295, en onder Israel a", "contents": []},
+{"page": 193, "scan": 199, "kind": "on the page before", "begins_at": "p192.2", "first_words": "HOOFDSTUK X.", "contents": [["h5", "Hoofdstuk X. Over de Middelen der Genade.", "bl. 192", "bl. 193"], ["h6", "§ 50. Het Woord.", "bl. 192", "bl. 193"]]},
+{"page": 226, "scan": 232, "kind": "on the page before", "begins_at": "p225.11", "first_words": "invisibilis gratiae visibilis forma, Lombardus, Sent. 1V 1. ", "contents": []},
+{"page": 353, "scan": 359, "kind": "on the page before", "begins_at": "p352.12", "first_words": "HOOFDSTUK XI.", "contents": [["h10", "Hoofdstuk XI. Over de Laatste Dingen.", "bl. 352", "bl. 353"], ["h11", "§ 54. De tusschentoestand.", "bl. 352", "bl. 353"]]},
+{"page": 499, "scan": 505, "kind": "on the page before", "begins_at": "p498.11", "first_words": "nietigd of eens geheel en al hersteld -Worden. e. Voor het l", "contents": []},
+{"page": 572, "scan": 578, "kind": "on the page before", "begins_at": "p571.44", "first_words": "D.", "contents": [["h59", "D.", "bl. 571", "bl. 572"]]}
+]
+},
+"bavinck-geweten-1": {
+"at_slips": [[49, 23, 12]]
+},
+"bavinck-huishouding-gods-1": {
+"at_slips": [[274, 36, 5]]
+},
+"bavinck-magnalia-1": {
+"lacking": [
+{"page": 5, "scan": 16, "kind": "blank", "begins_at": null, "first_words": "MAGNALIA", "contents": []},
+{"page": 6, "scan": 17, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"bavinck-navolging-christus-1885-1": {
+"at_slips": [[203, 103, 14], [321, 132, 25]]
+},
+"bavinck-openbaring-1": {
+"lacking": [
+{"page": 273, "scan": 284, "kind": "elsewhere", "begins_at": null, "elsewhere": "p5", "first_words": "AANTEEKEN1NGEN.", "contents": []}
+]
+},
+"bavinck-rijk-gods-1": {
+"at_slips": [[224, 40, 9], [271, 56, 20], [305, 54, 27], [306, 55, 28], [353, 75, 37]]
+},
+"bavinck-schepping-1": {
+"lacking": [
+{"page": 6, "scan": 10, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"bavinck-wetenschap-1": {
+"lacking": [
+{"page": 53, "scan": 57, "kind": "blank", "begins_at": null, "first_words": "AANTEEKENINGEN.", "contents": []},
+{"page": 54, "scan": 58, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"bavinck-wetenschappelijke-roeping-1": {
+"at_slips": [[97, 10, 7]]
+},
+"bavinck-zwingli-1": {
+"lacking": [
+{"page": 180, "scan": 186, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"heppe-dogmatik-1": {
+"lacking": [
+{"page": 109, "scan": 121, "kind": "not on the site", "begins_at": null, "first_words": "De decretis Dei . (Belegstellen .)", "contents": []}
+]
+},
+"hodge-constitutional-history-2": {
+"lacking": [
+{"page": 512, "scan": 518, "kind": "contents or register", "begins_at": null, "first_words": "Presbyteries.", "contents": []},
+{"page": 513, "scan": 519, "kind": "contents or register", "begins_at": null, "first_words": "Presbyteries.", "contents": []},
+{"page": 514, "scan": 520, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 515, "scan": 521, "kind": "contents or register", "begins_at": null, "first_words": "Presbyteries.", "contents": []}
+]
+},
+"hodge-essays-reviews-1": {
+"lacking": [
+{"page": 128, "scan": 138, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 472, "scan": 482, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 512, "scan": 522, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 612, "scan": 622, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"hodge-romans-1": {
+"lacking": [
+{"page": 463, "scan": 469, "kind": "on the page before", "begins_at": "p462.15", "first_words": "ROMANS IX. 1—5.", "contents": [["h113", "ANALYSIS.", "bl. 462", "bl. 463"], ["h114", "COMMENTARY.", "bl. 462", "bl. 463"]]}
+]
+},
+"kuyper-e-voto-1": {
+"lacking": [
+{"page": 18, "scan": 28, "kind": "on the page before", "begins_at": "p17.11", "first_words": "HET EERSTE DEEL.", "contents": [["h8", "Van des menschen ellende", "bl. 17", "bl. 18"], ["h9", "Eerste hoofdstuk.", "bl. 17", "bl. 18"]]},
+{"page": 37, "scan": 47, "kind": "on the page before", "begins_at": "p36.15", "first_words": "ZüNDAGSAFDEELIJvCt. III.", "contents": [["h13", "Eerste hoofdstuk.", "bl. 36", "bl. 37"]]},
+{"page": 44, "scan": 54, "kind": "on the page before", "begins_at": "p43.15", "first_words": "ZOKD. III. HOOFDSTUK II.", "contents": [["h14", "Tweede hoofdstuk.", "bl. 43", "bl. 44"]]},
+{"page": 57, "scan": 67, "kind": "on the page before", "begins_at": "p56.20", "first_words": "ZONDAGSAFDEELINC. IV.", "contents": [["h16", "Zondagsafdeeling IV", "bl. 56", "bl. 57"], ["h17", "Eerste hoofdstuk.", "bl. 56", "bl. 57"]]},
+{"page": 79, "scan": 89, "kind": "on the page before", "begins_at": "p78.7", "first_words": ";", "contents": [["h21", "Van des menschen verlossinge", "bl. 78", "bl. 79"], ["h22", "Eerste hoofdstuk.", "bl. 78", "bl. 79"]]},
+{"page": 86, "scan": 96, "kind": "on the page before", "begins_at": "p85.18", "first_words": "ZOND. V. HOOFDSTUK II.", "contents": [["h23", "Tweede hoofdstuk.", "bl. 85", "bl. 86"]]},
+{"page": 98, "scan": 108, "kind": "on the page before", "begins_at": "p97.15", "first_words": "ZONDAGSAFDEELINCt vi.", "contents": [["h25", "Zondagsafdeeling VI", "bl. 97", "bl. 98"], ["h26", "Eerste hoofdstuk.", "bl. 97", "bl. 98"]]},
+{"page": 118, "scan": 128, "kind": "on the page before", "begins_at": "p117.6", "first_words": "ZONDACtSAFDEELING VII.", "contents": [["h29", "Zondagsafdeeling VII.", "bl. 117", "bl. 118"], ["h30", "Eerste hoofdstuk.", "bl. 117", "bl. 118"]]},
+{"page": 125, "scan": 135, "kind": "on the page before", "begins_at": "p124.19", "first_words": "ZOND. VIL HOOFDSTUK II.", "contents": [["h31", "Tweede hoofdstuk.", "bl. 124", "bl. 125"]]},
+{"page": 144, "scan": 154, "kind": "on the page before", "begins_at": "p143.16", "first_words": "ZONDAGSAFDEELING YIII.", "contents": [["h34", "Zondagsafdeeling VIII.", "bl. 143", "bl. 144"], ["h35", "Eerste hoofdstuk.", "bl. 143", "bl. 144"]]},
+{"page": 183, "scan": 193, "kind": "on the page before", "begins_at": "p182.10", "first_words": "ZONDAGSAFÜEELINCt IX.", "contents": [["h42", "Eerste hoofdstuk.", "bl. 182", "bl. 183"]]},
+{"page": 210, "scan": 220, "kind": "on the page before", "begins_at": "p209.12", "first_words": ";", "contents": [["h47", "Eerste hoofdstuk.", "bl. 209", "bl. 210"]]},
+{"page": 238, "scan": 248, "kind": "on the page before", "begins_at": "p237.23", "first_words": "ZOND. X. HOOFDSTUK V,", "contents": [["h51", "Vijfde hoofdstuk.", "bl. 237", "bl. 238"]]},
+{"page": 252, "scan": 262, "kind": "on the page before", "begins_at": "p251.9", "first_words": "ZONDACtSAFDEELING XI.", "contents": [["h53", "Zondagsafdeeling XI.", "bl. 251", "bl. 252"], ["h54", "Eerste hoofdstuk.", "bl. 251", "bl. 252"]]},
+{"page": 278, "scan": 288, "kind": "on the page before", "begins_at": "p277.6", "first_words": "ZONDACtSAFDEELING XII.", "contents": [["h58", "Zondagsafdeeling XII.", "bl. 277", "bl. 278"], ["h59", "Eerste hoofdstuk.", "bl. 277", "bl. 278"]]},
+{"page": 306, "scan": 316, "kind": "on the page before", "begins_at": "p305.9", "first_words": "ZOND. XII. HOOFDSTUK V.", "contents": [["h63", "Vijfde Hoofdstuk.", "bl. 305", "bl. 306"]]},
+{"page": 337, "scan": 347, "kind": "on the page before", "begins_at": "p336.5", "first_words": "ZONDAGSAFDEELING XIII.", "contents": [["h68", "Zondagsafdeeling XIII.", "bl. 336", "bl. 337"], ["h69", "Eerste hoofdstuk.", "bl. 336", "bl. 337"]]},
+{"page": 344, "scan": 354, "kind": "on the page before", "begins_at": "p343.14", "first_words": "^*4", "contents": [["h70", "Tweede hoofdstuk.", "bl. 343", "bl. 344"]]},
+{"page": 350, "scan": 360, "kind": "on the page before", "begins_at": "p349.10", "first_words": "ZOND. XIII. HOOFDSTUK III.", "contents": [["h71", "Derde hoofdstuk.", "bl. 349", "bl. 350"]]},
+{"page": 357, "scan": 367, "kind": "not on the site", "begins_at": null, "first_words": "ZOND. XIII. HOOFDSTUK IV.", "contents": []},
+{"page": 358, "scan": 368, "kind": "not on the site", "begins_at": null, "first_words": "ZOND. XIII. HOOFDSTUK IV.", "contents": []},
+{"page": 359, "scan": 369, "kind": "not on the site", "begins_at": null, "first_words": "ZOND. XIII. HOOFDSTUK IV.", "contents": []},
+{"page": 360, "scan": 370, "kind": "not on the site", "begins_at": null, "first_words": "ZOND. XIII. HOOFDSTUK IV.", "contents": []},
+{"page": 361, "scan": 371, "kind": "not on the site", "begins_at": null, "first_words": "ZOND. XIII. HOOFDSTUK IV.", "contents": []},
+{"page": 362, "scan": 372, "kind": "not on the site", "begins_at": null, "first_words": "ZOND. XIII. HOOFDSTUK IV.", "contents": []},
+{"page": 363, "scan": 373, "kind": "on the page before", "begins_at": "p356.3", "first_words": "ZONDAGSAFDEELINCt XIV.", "contents": [["h72", "Zondagsafdeeling XIV.", "bl. 356", "bl. 363"], ["h73", "Eerste hoofdstuk.", "bl. 356", "bl. 363"]]},
+{"page": 388, "scan": 398, "kind": "on the page before", "begins_at": "p387.9", "first_words": "ZONDACtSAFDEELINCt XV.", "contents": [["h78", "Eerste hoofdstuk.", "bl. 387", "bl. 388"]]},
+{"page": 407, "scan": 417, "kind": "on the page before", "begins_at": "p406.21", "first_words": "ZOND. XV. HOOFDSTUK IV.", "contents": []},
+{"page": 411, "scan": 421, "kind": "on the page before", "begins_at": "p410.6", "first_words": "ZOND. XV. HOOFDSTUK V.", "contents": [["h82", "Vijfde hoofdstuk.", "bl. 410", "bl. 411"]]},
+{"page": 417, "scan": 427, "kind": "on the page before", "begins_at": "p416.18", "first_words": "ZOND. XV. HOOFDSTUK VI.", "contents": [["h83", "Zesde hoofdstuk.", "bl. 416", "bl. 417"]]},
+{"page": 424, "scan": 434, "kind": "on the page before", "begins_at": "p423.5", "first_words": "ZONDAGSAFDEELING XVI.", "contents": [["h84", "Zondagsafdeeling XVI.", "bl. 423", "bl. 424"], ["h85", "Eerste hoofdstuk.", "bl. 423", "bl. 424"]]},
+{"page": 431, "scan": 441, "kind": "on the page before", "begins_at": "p430.17", "first_words": "ZOND. XVI. HOOFDSTUK II.", "contents": [["h86", "Tweede hoofdstuk.", "bl. 430", "bl. 431"]]},
+{"page": 469, "scan": 479, "kind": "on the page before", "begins_at": "p468.11", "first_words": ";", "contents": [["h92", "Zondagsafdeeling XVII.", "bl. 468", "bl. 469"], ["h93", "Eerste hoofdstuk.", "bl. 468", "bl. 469"]]},
+{"page": 482, "scan": 492, "kind": "on the page before", "begins_at": "p481.10", "first_words": "ZOND. XYII. HOOFDSTUK III.", "contents": [["h95", "Derde hoofdstuk.", "bl. 481", "bl. 482"]]},
+{"page": 488, "scan": 498, "kind": "on the page before", "begins_at": "p487.14", "first_words": "ZOND. XVII. HOOFDSTUK IV.", "contents": [["h96", "Vierde hoofdstuk.", "bl. 487", "bl. 488"]]}
+]
+},
+"kuyper-encyclopaedie-2-1": {
+"note": "The site's p. 510 is the print's p. 592 from line 14 on (the heading of § 65); the print's p. 510 to p. 592 line 13 (the end of § 51, and §§ 52-64) are not on the site: 82 pages of text to be read again from the scan (scans 524-606), and with them the contents' §§ 52-64; its \"§ 65. Inleiding\" (bl. 510) is on p. 592. Checked on the scan.",
+"lacking": [
+{"page": 39, "scan": 53, "kind": "on the page before", "begins_at": "p38.6", "first_words": "Afd. I. Hfst. I. § 7. DE GEESTELIJKE WETENSCHAPPEX. 39", "contents": [["h8", "§ 7. De geestelijke wetenschappen .", "bl. 38", "bl. 39"]]},
+{"page": 66, "scan": 80, "kind": "on the page before", "begins_at": "p65.10", "first_words": "Ö6", "contents": [["h11", "§ 10. De Wijsheid.", "bl. 65", "bl. 66"]]},
+{"page": 142, "scan": 156, "kind": "on the page before", "begins_at": "p141.9", "first_words": "Afd. I. Hfst. IV. § l8. DE VIJF FACULTEITEN.", "contents": [["h19", "§ 18. De vijf faculteiten.", "bl. 141", "bl. 142"]]},
+{"page": 179, "scan": 193, "kind": "on the page before", "begins_at": "p178.9", "first_words": "TWEEDE AFDEELIXG.", "contents": []},
+{"page": 253, "scan": 267, "kind": "on the page before", "begins_at": "p252.10", "first_words": "Afd. 2. Hfst. I. § 27. DE VERBASTKRIXCrEX DER THEOLOGIE ENZ.", "contents": [["h28", "§ 27. De verbasteringen der Theologie, als „Godskennisse\" .", "bl. 252", "bl. 253"]]},
+{"page": 260, "scan": 274, "kind": "on the page before", "begins_at": "p259.15", "first_words": "26o", "contents": [["h29", "§ 28. De vervalschingen van het begrip der Theologie .", "bl. 259", "bl. 260"]]},
+{"page": 302, "scan": 316, "kind": "on the page before", "begins_at": "p301.13", "first_words": "302 Afd. 2. Hfst. II. § 33. UITEENLOOPENDE VOORSTELLINGEN EN", "contents": [["h34", "§ 33. Uiteenloopende voorstellingen omtrent de werking van dit principium .", "bl. 301", "bl. 302"]]},
+{"page": 335, "scan": 349, "kind": "on the page before", "begins_at": "p334.7", "first_words": "Afd. 2. Hfst. II. § 36. KAN HET PRINXIPIUM XATURALE EXZ. 33;", "contents": [["h37", "§ 36. Kan het principium naturale het principium speciale voor zijn vierschaar dagen?", "bl. 334", "bl. 335"]]},
+{"page": 511, "scan": 525, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. II. § 51. TESTIMONIUM SPIRITUS SANCTI 51 ï", "contents": []},
+{"page": 512, "scan": 526, "kind": "not on the site", "begins_at": null, "first_words": "512 Afd. 2. Hfst. II. § 51. TESTIMONIUM SPIRITUS SANCTI.", "contents": []},
+{"page": 513, "scan": 527, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. II. § 51. TESTIMONIUM SPIRITUS SAN'CTI. 513", "contents": []},
+{"page": 514, "scan": 528, "kind": "not on the site", "begins_at": null, "first_words": "514 Afd. 2. Hfst. II. § 51. TESTIMONIUM SPIRITUS SAXCTI.", "contents": []},
+{"page": 515, "scan": 529, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IL § 51. TESTIMONIUM SPIRITUS SANCTI. 515", "contents": []},
+{"page": 516, "scan": 530, "kind": "not on the site", "begins_at": null, "first_words": "5l6 Afd. 2. Hfst. IL § 51. TESTIMONIUM SPIRITUS SANCTI.", "contents": []},
+{"page": 517, "scan": 531, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. 11. § 51. TESTIMONIUM SPIRITUS SANXTI. 517", "contents": []},
+{"page": 518, "scan": 532, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 52. WAT DE AARD", "contents": []},
+{"page": 519, "scan": 533, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. ^ 52. VAX HET PRINXIPIUM EISCHT. 519", "contents": []},
+{"page": 520, "scan": 534, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 52. WAT DE AARD", "contents": []},
+{"page": 521, "scan": 535, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. ;^ .52. VAN HET 1'RIXCIPIUM EISCIIT. 52", "contents": []},
+{"page": 522, "scan": 536, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 52. WAT DE AARD", "contents": []},
+{"page": 523, "scan": 537, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 52. VAN HET PRINCIPIUM EISCHT. 523", "contents": []},
+{"page": 524, "scan": 538, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 52. WAT DE AARD ENZ.", "contents": []},
+{"page": 525, "scan": 539, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 53. HET PRINCIPIUM THEOLOGIAE ENZ. 525", "contents": []},
+{"page": 526, "scan": 540, "kind": "not on the site", "begins_at": null, "first_words": "520 Afd. 2. Hfst. IIL § 53. HET PRINCIPIUM THEOLOGIAE", "contents": []},
+{"page": 527, "scan": 541, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § y:,. IX WERKING.", "contents": []},
+{"page": 528, "scan": 542, "kind": "not on the site", "begins_at": null, "first_words": "; ;", "contents": []},
+{"page": 529, "scan": 543, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 53. IN werkixct.", "contents": []},
+{"page": 530, "scan": 544, "kind": "not on the site", "begins_at": null, "first_words": "530 Afd. 2. Hfst. III. § 53. HET PRINXIPIUM THEOLOGIAE", "contents": []},
+{"page": 531, "scan": 545, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 53. IN WERKING.", "contents": []},
+{"page": 532, "scan": 546, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 54. VERBAND MET DE", "contents": []},
+{"page": 533, "scan": 547, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 54. GEESTELIJKE REALITEIT.", "contents": []},
+{"page": 534, "scan": 548, "kind": "not on the site", "begins_at": null, "first_words": "Afd- -• Hfst. III. § 54. VERBAND MET DE", "contents": []},
+{"page": 535, "scan": 549, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. ITfst. III. § 54. GEESTELIJKE REALITEIT.", "contents": []},
+{"page": 536, "scan": 550, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 54. VERBAND MET DE ENZ.", "contents": []},
+{"page": 537, "scan": 551, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 55. SPIRITUS SANCTUS DOCTOR.", "contents": []},
+{"page": 538, "scan": 552, "kind": "not on the site", "begins_at": null, "first_words": "538 Afd. 2. Hfst. IIL § 55. spiritus sanctus doctor.", "contents": []},
+{"page": 539, "scan": 553, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 55. SPIRITUS SANCTUS DOCTOR. 539", "contents": []},
+{"page": 540, "scan": 554, "kind": "not on the site", "begins_at": null, "first_words": "540 Afd. 2. Hfst. III. § 55. SPIRITUS SANCTTJS DOCTOR.", "contents": []},
+{"page": 541, "scan": 555, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Ilfst. III. § 55. SPIRITUS SANCTUS DOCTOR.", "contents": []},
+{"page": 542, "scan": 556, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 56. DE KERK EN HET AMBT.", "contents": []},
+{"page": 543, "scan": 557, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 56. DE KERK EN HET AMBT.", "contents": []},
+{"page": 544, "scan": 558, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. II. § 56. DE KERK EN HET AMBT.", "contents": []},
+{"page": 545, "scan": 559, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 56. DE KERK EN HET AMBT.", "contents": []},
+{"page": 546, "scan": 560, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 56. DE KERK EN HET AMBT.", "contents": []},
+{"page": 547, "scan": 561, "kind": "not on the site", "begins_at": null, "first_words": ";", "contents": []},
+{"page": 548, "scan": 562, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 57. DE VRIJHEID DER", "contents": []},
+{"page": 549, "scan": 563, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2 Hfst. III § 57. WETENSCILVPPELIJKE THEOLOGIE. 549", "contents": []},
+{"page": 550, "scan": 564, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. III. § 57. DE VRIJHEID DER", "contents": []},
+{"page": 551, "scan": 565, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. II. § 50. WETENSCHAPPELIJKE THEOLOGIE. 551", "contents": []},
+{"page": 552, "scan": 566, "kind": "not on the site", "begins_at": null, "first_words": ";", "contents": []},
+{"page": 553, "scan": 567, "kind": "not on the site", "begins_at": null, "first_words": "Aid. 2. Hfst. III. § 57. WETENSCHAPPELIJKE THEOLOGIE. 553", "contents": []},
+{"page": 554, "scan": 568, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 58. DEEL VAN EEN ORGANISME.", "contents": []},
+{"page": 555, "scan": 569, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 58. df:el van een organisme.", "contents": []},
+{"page": 556, "scan": 570, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 58. deel van een organisme.", "contents": []},
+{"page": 557, "scan": 571, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. VI. § 59. ZELFSTANDIG ORGAAN.", "contents": []},
+{"page": 558, "scan": 572, "kind": "not on the site", "begins_at": null, "first_words": ";", "contents": []},
+{"page": 559, "scan": 573, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 60. DE BEGRENZING ENZ.", "contents": []},
+{"page": 560, "scan": 574, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 60. DE BEGRENZING", "contents": []},
+{"page": 561, "scan": 575, "kind": "not on the site", "begins_at": null, "first_words": ";", "contents": []},
+{"page": 562, "scan": 576, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 60. DE BEGRENZING", "contents": []},
+{"page": 563, "scan": 577, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 60. DER THEOLOGIE.", "contents": []},
+{"page": 564, "scan": 578, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hf^t. IV. S 60. DE BEGRENZING", "contents": []},
+{"page": 565, "scan": 579, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 60. DER THEOLOGIE.", "contents": []},
+{"page": 566, "scan": 580, "kind": "not on the site", "begins_at": null, "first_words": ";", "contents": []},
+{"page": 567, "scan": 581, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 60. DER THEOLOGIE.", "contents": []},
+{"page": 568, "scan": 582, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 60. de begrenzing", "contents": []},
+{"page": 569, "scan": 583, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 60. DER THEOLOGIE.", "contents": []},
+{"page": 570, "scan": 584, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst IV. § 6i, zelfbepaling van het", "contents": []},
+{"page": 571, "scan": 585, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 6l. ORGANISME DER THEOLOGIE. 57 I", "contents": []},
+{"page": 572, "scan": 586, "kind": "not on the site", "begins_at": null, "first_words": ",5.72", "contents": []},
+{"page": 573, "scan": 587, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 62. DER PROPAEDRUSK.", "contents": []},
+{"page": 574, "scan": 588, "kind": "not on the site", "begins_at": null, "first_words": ";", "contents": []},
+{"page": 575, "scan": 589, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 62. DER PROPAEDEUSE.", "contents": []},
+{"page": 576, "scan": 590, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 62. organische aansluiting", "contents": []},
+{"page": 577, "scan": 591, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 62. DER PROPAEDEUSE.", "contents": []},
+{"page": 578, "scan": 592, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 62. ORGANISCHE AANSLUITING", "contents": []},
+{"page": 579, "scan": 593, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 63. ORGANISCHE AANSLUITING ENZ. 579", "contents": []},
+{"page": 580, "scan": 594, "kind": "not on the site", "begins_at": null, "first_words": "580 Afd. 2. Hfst. IV. § 63. ORGANISCHE AANSLUITING", "contents": []},
+{"page": 581, "scan": 595, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 63. AAN DE GEESTELIJKE REALITEIT. 58 1", "contents": []},
+{"page": 582, "scan": 596, "kind": "not on the site", "begins_at": null, "first_words": "5S2 Afd. 2. Hfst. IV. § 64. HET ORGANISME DER THEOLOGIE", "contents": []},
+{"page": 583, "scan": 597, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § Ó4. IX zrjx deelex.", "contents": []},
+{"page": 584, "scan": 598, "kind": "not on the site", "begins_at": null, "first_words": "584 Afd. I. Hfst. IV. § 64. HET ORGANISME DER THEOLOGIE", "contents": []},
+{"page": 585, "scan": 599, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 64. IX ZIJN DEELEN.", "contents": []},
+{"page": 586, "scan": 600, "kind": "not on the site", "begins_at": null, "first_words": "586 Afd. 2. Hfst. IV. § 64. HET ORGANISME DER THEOLOGIE", "contents": []},
+{"page": 587, "scan": 601, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 64. IN ZIJN DEELEN.", "contents": []},
+{"page": 588, "scan": 602, "kind": "not on the site", "begins_at": null, "first_words": ")88 Afd. 2. Hfst. IV. § 64. HET ORGANISME DER THEOLOGIE", "contents": []},
+{"page": 589, "scan": 603, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. ij 64. IN' ZIJN DEELEN.", "contents": []},
+{"page": 590, "scan": 604, "kind": "not on the site", "begins_at": null, "first_words": "590 Afd. 2. Hfst. IV. § 64. HET ORGANISME DER THEOLOGIE", "contents": []},
+{"page": 591, "scan": 605, "kind": "not on the site", "begins_at": null, "first_words": "Afd. 2. Hfst. IV. § 64. IN ZIJN DEELEN.", "contents": []},
+{"page": 592, "scan": 606, "kind": "elsewhere", "begins_at": null, "elsewhere": "p510", "first_words": "Afd. I. Hfst. V. § 65. INLEIDING.", "contents": []}
+]
+},
+"kuyper-ex-ungue-1": {
+"lacking": [
+{"page": 62, "scan": 64, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 63, "scan": 65, "kind": "on the page before", "begins_at": "p61.10", "first_words": "B IJ", "contents": [["h24", "BIJLAGE. De Eenvoudigheid Gods.", "bl. 61", "bl. 63"]]}
+]
+},
+"kuyper-leidsche-professoren-1": {
+"lacking": [
+{"page": 15, "scan": 19, "kind": "on the page before", "begins_at": "p14.12", "first_words": "HET", "contents": [["h4", "1. De definitieve stemme.", "bl. 14", "bl. 15"]]},
+{"page": 32, "scan": 36, "kind": "on the page before", "begins_at": "p31.14", "first_words": "m.", "contents": [["h9", "III. Historische toelichting.", "bl. 31", "bl. 32"], ["h10", "1. Vroeger tobben", "bl. 31", "bl. 32"]]}
+]
+},
+"kuyper-modernisme-1": {
+"lacking": [
+{"page": 56, "scan": 58, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"kuyper-revisie-legende-1": {
+"lacking": [
+{"page": 44, "scan": 46, "kind": "on the page before", "begins_at": "p43.11", "first_words": "EERSTE", "contents": [["h8", "Anticritiek op Dr. Van Toorenenbergens tweeden aanval", "bl. 43", "bl. 44"], ["h9", "§ 1. De inwilliging der Dordtsche Synode door Hollands Staten.", "bl. 43", "bl. 44"]]},
+{"page": 56, "scan": 58, "kind": "on the page before", "begins_at": "p55.14", "first_words": "TWEEDE", "contents": [["h17", "Referaat over de belijdenis", "bl. 55", "bl. 56"]]},
+{"page": 69, "scan": 71, "kind": "blank", "begins_at": null, "first_words": "DE REVISIE-LEGENDE.", "contents": []},
+{"page": 70, "scan": 72, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 71, "scan": 73, "kind": "on the page before", "begins_at": "p68.23", "first_words": "DE REVISIE NAAR IRENISCH EN ORTHODOXISTISCH BEDOELEN.", "contents": [["h18", "I. De Revisie naar irenisch en orthodoxistisch bedoelen.", "bl. 68", "bl. 71"]]},
+{"page": 77, "scan": 79, "kind": "on the page before", "begins_at": "p76.18", "first_words": "GEREFORMEERD PROGRAM VAN REVISIE.", "contents": [["h19", "II. Gereformeerd program van revisie.", "bl. 76", "bl. 77"]]},
+{"page": 113, "scan": 115, "kind": "on the page before", "begins_at": "p112.12", "first_words": "GEREFORMEERD VERZET TEGEN ARMINIAANSCHE 9T0UTIGHEDEN.", "contents": [["h24", "VII. Gereformeerd verzet tegen Arminiaansche stoutigheden.", "bl. 112", "bl. 113"]]}
+]
+},
+"kuyper-schriftcritiek-1": {
+"lacking": [
+{"page": 51, "scan": 55, "kind": "blank", "begins_at": null, "first_words": "AANTEEKENINGEN,", "contents": []},
+{"page": 52, "scan": 56, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 53, "scan": 57, "kind": "on the page before", "begins_at": "p50.20", "first_words": ";", "contents": [["h4", "Aanteekeningen.", "bl. 50", "bl. 53"]]}
+]
+},
+"kuyper-verbonden-1": {
+"lacking": [
+{"page": 10, "scan": 22, "kind": "on the page before", "begins_at": "p9.9", "first_words": "HET VERBONDSBESTAAN IN ZIJN", "contents": [["h2", "II. Het verbondsbestaan in zijn waarachtigheid", "bl. 9", "bl. 10"]]},
+{"page": 18, "scan": 30, "kind": "on the page before", "begins_at": "p17.6", "first_words": "HOE HET VERBONDSWEZEN VOORTVLOEIT", "contents": [["h3", "III. Hoe het verbondswezen voortvloeit uit het eigen wezen Gods", "bl. 17", "bl. 18"]]},
+{"page": 27, "scan": 39, "kind": "on the page before", "begins_at": "p26.3", "first_words": "HET VERBONDSMYSTERIE EN HET MYSTERIE", "contents": [["h4", "IV. Het verbondsmysterie en het mysterie der heilige Drievuldigheid", "bl. 26", "bl. 27"]]},
+{"page": 37, "scan": 49, "kind": "on the page before", "begins_at": "p36.2", "first_words": "HET VERBONDSLEVEN EN GODS RAAD.", "contents": [["h5", "V. Het verbondsleven en Gods Raad", "bl. 36", "bl. 37"]]},
+{"page": 47, "scan": 59, "kind": "on the page before", "begins_at": "p46.3", "first_words": "DE VERBONDSSLUITING EN GODS", "contents": [["h6", "VI. De verbondssluiting en Gods barmhartigheid", "bl. 46", "bl. 47"]]},
+{"page": 55, "scan": 67, "kind": "blank", "begins_at": null, "first_words": "DE LEER DER VERBONDEN.", "contents": []},
+{"page": 56, "scan": 68, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 57, "scan": 69, "kind": "on the page before", "begins_at": "p54.8", "first_words": "DE LEER DER VERBONDEN.", "contents": [["h7", "I. Gods werk in alle werk des menschen", "bl. 54", "bl. 57"]]},
+{"page": 67, "scan": 79, "kind": "on the page before", "begins_at": "p66.9", "first_words": ";", "contents": [["h8", "II. Jehovah de Verbondsgod", "bl. 66", "bl. 67"]]},
+{"page": 76, "scan": 88, "kind": "on the page before", "begins_at": "p75.9", "first_words": "HET VERBOND EN DE GESLACHTEN.", "contents": [["h9", "III. Het Verbond en de geslachten", "bl. 75", "bl. 76"]]},
+{"page": 85, "scan": 97, "kind": "on the page before", "begins_at": "p84.6", "first_words": "EEN VERBOND TEGEN DOOD EN DUIVEL.", "contents": [["h10", "IV. Een Verbond tegen dood en duivel", "bl. 84", "bl. 85"]]},
+{"page": 95, "scan": 107, "kind": "on the page before", "begins_at": "p94.5", "first_words": "HET VERBONDSHOOFD.", "contents": [["h11", "V. Het verbondshoofd", "bl. 94", "bl. 95"]]},
+{"page": 104, "scan": 116, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 105, "scan": 117, "kind": "blank", "begins_at": null, "first_words": "DE LEER DER VERBONDEN.", "contents": []},
+{"page": 106, "scan": 118, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 107, "scan": 119, "kind": "on the page before", "begins_at": "p103.12", "first_words": "DE LEER DER VERBONDEN.", "contents": []},
+{"page": 117, "scan": 129, "kind": "on the page before", "begins_at": "p116.2", "first_words": "EERST BIJ SINAÏ OF REEDS IN HET PARADIJS?", "contents": [["h13", "II. Eerst bij Sinaï of reeds in het Paradijs?", "bl. 116", "bl. 117"]]},
+{"page": 127, "scan": 139, "kind": "on the page before", "begins_at": "p126.2", "first_words": "DE FUNDAMENTEN BEDREIGD.", "contents": [["h14", "III. De fundamenten bedreigd", "bl. 126", "bl. 127"]]},
+{"page": 135, "scan": 147, "kind": "on the page before", "begins_at": "p134.6", "first_words": "ISRAËL OF HEEL ONS GESLACHT?", "contents": [["h15", "IV. Israël of heel ons geslacht?", "bl. 134", "bl. 135"]]},
+{"page": 145, "scan": 157, "kind": "on the page before", "begins_at": "p144.4", "first_words": ",", "contents": [["h16", "V. Sporen in het Paradijsverhaal", "bl. 144", "bl. 145"]]},
+{"page": 154, "scan": 166, "kind": "on the page before", "begins_at": "p153.3", "first_words": "DE BONDSBREUKE.", "contents": [["h17", "VI. De bondsbreuke", "bl. 153", "bl. 154"]]},
+{"page": 164, "scan": 176, "kind": "on the page before", "begins_at": "p163.7", "first_words": "OUD EN NIEUW TESTAMENT.", "contents": [["h18", "VII. Oud en Nieuw Testament", "bl. 163", "bl. 164"]]},
+{"page": 174, "scan": 186, "kind": "on the page before", "begins_at": "p173.4", "first_words": "HET WERKVERBOND OP HOREB.", "contents": [["h19", "VIII. Het Werkverbond op Horeb", "bl. 173", "bl. 174"]]},
+{"page": 183, "scan": 195, "kind": "on the page before", "begins_at": "p182.4", "first_words": "HOSEA'S GODSPRAAK.", "contents": [["h20", "IX. Hosea's Godspraak", "bl. 182", "bl. 183"]]},
+{"page": 193, "scan": 205, "kind": "on the page before", "begins_at": "p192.4", "first_words": "ADAM EN CHRISTUS.", "contents": [["h21", "X. Adam en Christus", "bl. 192", "bl. 193"]]}
+]
+},
+"kuyper-verflauwing-1": {
+"lacking": [
+{"page": 53, "scan": 55, "kind": "on the page before", "begins_at": "p52.12", "first_words": "ANNALEN.", "contents": [["h4", "Annalen", "bl. 52", "bl. 53"]]},
+{"page": 62, "scan": 64, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 63, "scan": 65, "kind": "blank", "begins_at": null, "first_words": "AANTEEKENINGEN.", "contents": []},
+{"page": 64, "scan": 66, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 65, "scan": 67, "kind": "elsewhere", "begins_at": null, "elsewhere": "p6", "first_words": "AANTEEKENINGEN.", "contents": []},
+{"page": 95, "scan": 97, "kind": "elsewhere", "begins_at": null, "elsewhere": "p94", "first_words": ";", "contents": []}
+]
+},
+"miller-ruling-elder-1": {
+"lacking": [
+{"page": 7, "scan": 13, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 8, "scan": 14, "kind": "contents or register", "begins_at": null, "first_words": "VIU", "contents": []},
+{"page": 9, "scan": 15, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []},
+{"page": 10, "scan": 16, "kind": "contents or register", "begins_at": null, "first_words": "CONTENTS.", "contents": []}
+]
+},
+"scholten-leer-hervormde-kerk-2": {
+"lacking": [
+{"page": 182, "scan": 200, "kind": "not on the site", "begins_at": null, "first_words": "DE BELIJDENIS VAN GODS VOLSTREKTE OPPERHEERSCHAPPIJ,", "contents": []},
+{"page": 499, "scan": 519, "kind": "not on the site", "begins_at": null, "first_words": "bekeering des zondaars, door de krachtige werking", "contents": []},
+{"page": 544, "scan": 564, "kind": "not on the site", "begins_at": null, "first_words": "gedacht worden buiten alle oorzakelijk verband met", "contents": []},
+{"page": 647, "scan": 667, "kind": "blank", "begins_at": null, "first_words": "REGISTER.", "contents": []},
+{"page": 648, "scan": 668, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 649, "scan": 669, "kind": "contents or register", "begins_at": null, "first_words": "REGISTER.", "contents": []},
+{"page": 650, "scan": 670, "kind": "contents or register", "begins_at": null, "first_words": "Afgoderij.", "contents": []},
+{"page": 651, "scan": 671, "kind": "contents or register", "begins_at": null, "first_words": "A M E S I U S.", "contents": []},
+{"page": 653, "scan": 673, "kind": "contents or register", "begins_at": null, "first_words": "Proiestantsclie , zoowel", "contents": []},
+{"page": 654, "scan": 674, "kind": "contents or register", "begins_at": null, "first_words": "monstrauten. I. 56, 57, 64. — der Eagelsche Kerk,", "contents": []},
+{"page": 655, "scan": 675, "kind": "contents or register", "begins_at": null, "first_words": "Autoriteit. Autoriteitsgeloof der Roomsche Kerk. I. 118—125.", "contents": []},
+{"page": 656, "scan": 676, "kind": "contents or register", "begins_at": null, "first_words": "viering, volgens de Geref. eerdienst. II. 4M. Het", "contents": []},
+{"page": 657, "scan": 677, "kind": "contents or register", "begins_at": null, "first_words": "de Geref. Kerk. II. 11. Remonstrautscli — . I, 56,", "contents": []},
+{"page": 659, "scan": 679, "kind": "contents or register", "begins_at": null, "first_words": "overdrijving der Wederdoopers en Doopsgezinden. II.", "contents": []},
+{"page": 660, "scan": 680, "kind": "contents or register", "begins_at": null, "first_words": "B R a K. E II,", "contents": []},
+{"page": 661, "scan": 681, "kind": "contents or register", "begins_at": null, "first_words": "bestemd, om eens te dienen als een Canon van", "contents": []},
+{"page": 662, "scan": 682, "kind": "contents or register", "begins_at": null, "first_words": "geestes. I. 165. Het — het groote opvoedingsmiddel", "contents": []},
+{"page": 663, "scan": 683, "kind": "contents or register", "begins_at": null, "first_words": "de aaawijzing der Schrift. I. 260. Het geloof aan", "contents": []},
+{"page": 665, "scan": 685, "kind": "contents or register", "begins_at": null, "first_words": "tologie. II. 373. Logoshegrip. Ebioaitische , Socini-", "contents": []},
+{"page": 666, "scan": 686, "kind": "contents or register", "begins_at": null, "first_words": "(yide", "contents": []},
+{"page": 667, "scan": 687, "kind": "contents or register", "begins_at": null, "first_words": "Dogmatiek.", "contents": []},
+{"page": 669, "scan": 689, "kind": "contents or register", "begins_at": null, "first_words": "DUiFuuis.", "contents": []},
+{"page": 670, "scan": 690, "kind": "contents or register", "begins_at": null, "first_words": "Enthusiasten.", "contents": []},
+{"page": 671, "scan": 691, "kind": "contents or register", "begins_at": null, "first_words": "671 F.", "contents": []},
+{"page": 672, "scan": 692, "kind": "contents or register", "begins_at": null, "first_words": "vastgesteld door de Synode in 1854. I. 46, 47, 48.", "contents": []},
+{"page": 673, "scan": 693, "kind": "contents or register", "begins_at": null, "first_words": "voorstelling. II, 225. De kerkelijke Godgeleerdheid", "contents": []},
+{"page": 674, "scan": 694, "kind": "contents or register", "begins_at": null, "first_words": "door God zelveu , bij dea meusch verwekt en in", "contents": []},
+{"page": 675, "scan": 695, "kind": "contents or register", "begins_at": null, "first_words": "De vrucht vaa het geloof. II. 82, 83, 84. Het ge-", "contents": []},
+{"page": 677, "scan": 697, "kind": "contents or register", "begins_at": null, "first_words": "wustheid van hunne verkiezing en toekomstige zalig-", "contents": []},
+{"page": 681, "scan": 701, "kind": "contents or register", "begins_at": null, "first_words": "God behoort, niet alléén abstract, d, i. enkel als", "contents": []},
+{"page": 684, "scan": 704, "kind": "contents or register", "begins_at": null, "first_words": "28. De natuur en de geschiedenis eene leerschool", "contents": []},
+{"page": 685, "scan": 705, "kind": "contents or register", "begins_at": null, "first_words": "Giioxius.", "contents": []},
+{"page": 686, "scan": 706, "kind": "contents or register", "begins_at": null, "first_words": "Hervormd. — Kerk. 1. 419. Ue hoofdzaak, welke de Hervorm-", "contents": []},
+{"page": 687, "scan": 707, "kind": "contents or register", "begins_at": null, "first_words": "HBSYCHius.", "contents": []},
+{"page": 688, "scan": 708, "kind": "contents or register", "begins_at": null, "first_words": "HOORNBEECK. (JoL). 1- 72, 296, 378, uüot. 11. 15, 357,", "contents": []},
+{"page": 689, "scan": 709, "kind": "contents or register", "begins_at": null, "first_words": "ISMAÜL.", "contents": []},
+{"page": 690, "scan": 710, "kind": "contents or register", "begins_at": null, "first_words": "geesles zonder val; Hij zondigde niet, Hij was", "contents": []},
+{"page": 691, "scan": 711, "kind": "contents or register", "begins_at": null, "first_words": "joZüA.", "contents": []},
+{"page": 692, "scan": 712, "kind": "contents or register", "begins_at": null, "first_words": "vormer is in de eerste pha.^s (heoh^/isc/t,. II. 14?, 150,", "contents": []},
+{"page": 693, "scan": 713, "kind": "contents or register", "begins_at": null, "first_words": "der Protestanten eeue overdrijving. IL 284—288.", "contents": []},
+{"page": 694, "scan": 714, "kind": "contents or register", "begins_at": null, "first_words": "Koningen.", "contents": []},
+{"page": 695, "scan": 715, "kind": "contents or register", "begins_at": null, "first_words": "L E o", "contents": []},
+{"page": 697, "scan": 717, "kind": "contents or register", "begins_at": null, "first_words": "de schepping, uit kracht van den Goddelijkeu wil,", "contents": []},
+{"page": 698, "scan": 718, "kind": "contents or register", "begins_at": null, "first_words": "thropologisch. II. Ii9, 150, 151, 152. Aalhropolo-", "contents": []},
+{"page": 699, "scan": 719, "kind": "contents or register", "begins_at": null, "first_words": "1 i 468, uoot ; 532 , noot 1.", "contents": []},
+{"page": 700, "scan": 720, "kind": "contents or register", "begins_at": null, "first_words": "dau 111 de Roomsclie kerkleer. I. 818, 320. Uitue-", "contents": []},
+{"page": 701, "scan": 721, "kind": "contents or register", "begins_at": null, "first_words": "M", "contents": []},
+{"page": 702, "scan": 722, "kind": "contents or register", "begins_at": null, "first_words": "N 1 T z s c H.", "contents": []},
+{"page": 703, "scan": 723, "kind": "contents or register", "begins_at": null, "first_words": "Oneindigheid.", "contents": []},
+{"page": 704, "scan": 724, "kind": "contents or register", "begins_at": null, "first_words": "207, uoot '2; 214, 220, 247, 371, noot 1; 39G,", "contents": []},
+{"page": 705, "scan": 725, "kind": "contents or register", "begins_at": null, "first_words": "reprobatie behoort niet tot het bijzonder karakter", "contents": []},
+{"page": 707, "scan": 727, "kind": "contents or register", "begins_at": null, "first_words": "en vei'gelding , wat \\2l\\x \\icï eeuwige verderf ? II. 110,", "contents": []},
+{"page": 708, "scan": 728, "kind": "contents or register", "begins_at": null, "first_words": "130. Het Felagianisme door de Christ. Kerk veroor-", "contents": []},
+{"page": 709, "scan": 729, "kind": "contents or register", "begins_at": null, "first_words": "Praedestinatie. I. GO , 61, 64, 65.11.13, 14, 20, 21, 22,", "contents": []},
+{"page": 710, "scan": 730, "kind": "contents or register", "begins_at": null, "first_words": "verloren gaan. 11. 567, 568, 569^ 8°. dat met haar", "contents": []},
+{"page": 712, "scan": 732, "kind": "contents or register", "begins_at": null, "first_words": "Quakers. I. 50. II. 307, 607, 627—632.", "contents": []},
+{"page": 713, "scan": 733, "kind": "contents or register", "begins_at": null, "first_words": "van Calvijn en Zwingli. I, 336, 337, 338,", "contents": []},
+{"page": 715, "scan": 735, "kind": "contents or register", "begins_at": null, "first_words": "beschouwd", "contents": []},
+{"page": 717, "scan": 737, "kind": "contents or register", "begins_at": null, "first_words": "REUss.", "contents": []},
+{"page": 718, "scan": 738, "kind": "contents or register", "begins_at": null, "first_words": "SABELLIUS. I. 81. II. 210, 212, 213, 245, noot.", "contents": []},
+{"page": 719, "scan": 739, "kind": "contents or register", "begins_at": null, "first_words": "ScheppiiKj. Eens zal in het gansch heelal de redelijke en ze", "contents": []},
+{"page": 720, "scan": 740, "kind": "contents or register", "begins_at": null, "first_words": "zelve moeten Schrift en Gods Woord, de religieuse", "contents": []},
+{"page": 721, "scan": 741, "kind": "contents or register", "begins_at": null, "first_words": "anlhropologisch onderzoek. II. SSl— 560, Schuld", "contents": []},
+{"page": 722, "scan": 742, "kind": "contents or register", "begins_at": null, "first_words": "dwalingeü van Rome. II. 182. Sociniaansche besirij-", "contents": []},
+{"page": 723, "scan": 743, "kind": "contents or register", "begins_at": null, "first_words": "Stöicijn", "contents": []},
+{"page": 724, "scan": 744, "kind": "contents or register", "begins_at": null, "first_words": "1610. l. 17. Eerste natioii. — te Parijs, 1559. I.", "contents": []},
+{"page": 725, "scan": 745, "kind": "contents or register", "begins_at": null, "first_words": "THEODOTUS.", "contents": []},
+{"page": 726, "scan": 746, "kind": "contents or register", "begins_at": null, "first_words": "Trente. Kerkvergadering te —. 1. 78, 79. II. 153, 154, 155,", "contents": []},
+{"page": 727, "scan": 747, "kind": "contents or register", "begins_at": null, "first_words": "y^erhond. Het O. V. de Godsdieast vaii liet uiterlijk gezag,", "contents": []},
+{"page": 728, "scan": 748, "kind": "contents or register", "begins_at": null, "first_words": "raut over de leer der verkiezing. II. 614, 015.", "contents": []},
+{"page": 729, "scan": 749, "kind": "contents or register", "begins_at": null, "first_words": "Confessie. II. 426. De Apologie der Augsb, Couf.", "contents": []}
+]
+},
+"schweizer-glaubenslehre-1": {
+"lacking": [
+{"page": 493, "scan": 510, "kind": "contents or register", "begins_at": null, "first_words": "Inhalt", "contents": []}
+]
+},
+"schweizer-glaubenslehre-2": {
+"lacking": [
+{"page": 749, "scan": 757, "kind": "contents or register", "begins_at": null, "first_words": "Inhalt des zweiten", "contents": []},
+{"page": 750, "scan": 758, "kind": "contents or register", "begins_at": null, "first_words": "750 —", "contents": []},
+{"page": 751, "scan": 759, "kind": "contents or register", "begins_at": null, "first_words": "k", "contents": []},
+{"page": 752, "scan": 760, "kind": "contents or register", "begins_at": null, "first_words": "_", "contents": []},
+{"page": 753, "scan": 761, "kind": "contents or register", "begins_at": null, "first_words": "—_", "contents": []},
+{"page": 754, "scan": 762, "kind": "contents or register", "begins_at": null, "first_words": "—_", "contents": []}
+]
+},
+"warfield-biblical-doctrines-1": {
+"lacking": [
+{"page": 68, "scan": 78, "kind": "blank", "begins_at": null, "first_words": ">", "contents": []},
+{"page": 69, "scan": 79, "kind": "blank", "begins_at": null, "first_words": "IT", "contents": []},
+{"page": 70, "scan": 80, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 98, "scan": 108, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 99, "scan": 109, "kind": "blank", "begins_at": null, "first_words": "Pete Shi", "contents": []},
+{"page": 100, "scan": 110, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 130, "scan": 140, "kind": "blank", "begins_at": null, "first_words": "by A | AL ha p. NA ah ea o/h 8 wis cP A non", "contents": []},
+{"page": 131, "scan": 141, "kind": "blank", "begins_at": null, "first_words": "THE", "contents": []},
+{"page": 132, "scan": 142, "kind": "blank", "begins_at": null, "first_words": ";", "contents": []},
+{"page": 173, "scan": 183, "kind": "blank", "begins_at": null, "first_words": "THE", "contents": []},
+{"page": 174, "scan": 184, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 210, "scan": 220, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 211, "scan": 221, "kind": "blank", "begins_at": null, "first_words": "“GOD", "contents": []},
+{"page": 212, "scan": 222, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 232, "scan": 242, "kind": "blank", "begins_at": null, "first_words": "P", "contents": []},
+{"page": 233, "scan": 243, "kind": "blank", "begins_at": null, "first_words": "THE CHRIST THAT", "contents": []},
+{"page": 234, "scan": 244, "kind": "blank", "begins_at": null, "first_words": "r", "contents": []},
+{"page": 253, "scan": 263, "kind": "blank", "begins_at": null, "first_words": "JESUS’ MISSION, ACCORDING", "contents": []},
+{"page": 254, "scan": 264, "kind": "blank", "begins_at": null, "first_words": "aan ‘", "contents": []},
+{"page": 325, "scan": 335, "kind": "blank", "begins_at": null, "first_words": "THE NEW TESTAMENT", "contents": []},
+{"page": 326, "scan": 336, "kind": "blank", "begins_at": null, "first_words": "|", "contents": []},
+{"page": 373, "scan": 383, "kind": "blank", "begins_at": null, "first_words": "“REDEEMER”", "contents": []},
+{"page": 374, "scan": 384, "kind": "blank", "begins_at": null, "first_words": "kauly'€", "contents": []},
+{"page": 399, "scan": 409, "kind": "blank", "begins_at": null, "first_words": "|", "contents": []},
+{"page": 400, "scan": 410, "kind": "blank", "begins_at": null, "first_words": "Bey", "contents": []},
+{"page": 436, "scan": 446, "kind": "blank", "begins_at": null, "first_words": "*", "contents": []},
+{"page": 437, "scan": 447, "kind": "blank", "begins_at": null, "first_words": "XIT", "contents": []},
+{"page": 438, "scan": 448, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 464, "scan": 474, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 465, "scan": 475, "kind": "blank", "begins_at": null, "first_words": "XITI", "contents": []},
+{"page": 466, "scan": 476, "kind": "blank", "begins_at": null, "first_words": "”", "contents": []},
+{"page": 509, "scan": 519, "kind": "blank", "begins_at": null, "first_words": "THE", "contents": []},
+{"page": 510, "scan": 520, "kind": "blank", "begins_at": null, "first_words": "rt", "contents": []},
+{"page": 598, "scan": 608, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 599, "scan": 609, "kind": "blank", "begins_at": null, "first_words": "THE", "contents": []},
+{"page": 600, "scan": 610, "kind": "blank", "begins_at": null, "first_words": "Wy a)", "contents": []},
+{"page": 641, "scan": 651, "kind": "blank", "begins_at": null, "first_words": "THE MILLENNIUM AND THE APOCALYPSE", "contents": []},
+{"page": 642, "scan": 652, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"warfield-christology-1": {
+"lacking": [
+{"page": 50, "scan": 60, "kind": "blank", "begins_at": null, "first_words": "han DAE", "contents": []},
+{"page": 51, "scan": 61, "kind": "blank", "begins_at": null, "first_words": "MISCONCEPTION OF JESUS, AND BLAS-", "contents": []},
+{"page": 52, "scan": 62, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 95, "scan": 105, "kind": "blank", "begins_at": null, "first_words": "Til", "contents": []},
+{"page": 96, "scan": 106, "kind": "blank", "begins_at": null, "first_words": "DFW", "contents": []},
+{"page": 146, "scan": 156, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 147, "scan": 157, "kind": "blank", "begins_at": null, "first_words": "JESUS", "contents": []},
+{"page": 148, "scan": 158, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 178, "scan": 188, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 179, "scan": 189, "kind": "blank", "begins_at": null, "first_words": "CONCERNING SCHMIEDEL’S ‘ PILLAR-", "contents": []},
+{"page": 180, "scan": 190, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 256, "scan": 266, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 257, "scan": 267, "kind": "blank", "begins_at": null, "first_words": "THE “TWO NATURES ” AND RECENT", "contents": []},
+{"page": 258, "scan": 268, "kind": "blank", "begins_at": null, "first_words": "Ne eA, 4", "contents": []},
+{"page": 311, "scan": 321, "kind": "blank", "begins_at": null, "first_words": "CHRISTLESS", "contents": []},
+{"page": 312, "scan": 322, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 368, "scan": 378, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 369, "scan": 379, "kind": "blank", "begins_at": null, "first_words": "THE TWENTIETH-CENTURY", "contents": []},
+{"page": 370, "scan": 380, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 390, "scan": 400, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 391, "scan": 401, "kind": "blank", "begins_at": null, "first_words": "TX", "contents": []},
+{"page": 392, "scan": 402, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 445, "scan": 455, "kind": "blank", "begins_at": null, "first_words": "APPENDIX", "contents": []},
+{"page": 446, "scan": 456, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"warfield-counterfeit-miracles-1": {
+"lacking": [
+{"page": 32, "scan": 44, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 33, "scan": 45, "kind": "blank", "begins_at": null, "first_words": "PATRISTIC AND MEDIEVAL MARVELS", "contents": []},
+{"page": 34, "scan": 46, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 70, "scan": 82, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 71, "scan": 83, "kind": "blank", "begins_at": null, "first_words": "ROMAN CATHOLIC MIRACLES", "contents": []},
+{"page": 72, "scan": 84, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 125, "scan": 137, "kind": "blank", "begins_at": null, "first_words": "IRVINGITE", "contents": []},
+{"page": 126, "scan": 138, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 154, "scan": 166, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 155, "scan": 167, "kind": "blank", "begins_at": null, "first_words": "FAITH-HEALING", "contents": []},
+{"page": 156, "scan": 168, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 197, "scan": 209, "kind": "blank", "begins_at": null, "first_words": "MIND-CURE", "contents": []},
+{"page": 198, "scan": 210, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 231, "scan": 243, "kind": "blank", "begins_at": null, "first_words": "NOTES", "contents": []},
+{"page": 232, "scan": 244, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"warfield-plan-salvation-1": {
+"lacking": [
+{"page": 33, "scan": 35, "kind": "blank", "begins_at": null, "first_words": "© ©'£ \"** fc- tfc Si <^3 .-« r- * ©«~ I * o", "contents": []},
+{"page": 34, "scan": 36, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 35, "scan": 37, "kind": "blank", "begins_at": null, "first_words": "AUrOSOTE%lSM", "contents": []},
+{"page": 60, "scan": 62, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 61, "scan": 63, "kind": "blank", "begins_at": null, "first_words": "SACE%T>", "contents": []},
+{"page": 85, "scan": 87, "kind": "blank", "begins_at": null, "first_words": "UNIVEXSALISM", "contents": []},
+{"page": 109, "scan": 111, "kind": "blank", "begins_at": null, "first_words": "CALVINISM", "contents": []},
+{"page": 134, "scan": 136, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 135, "scan": 137, "kind": "blank", "begins_at": null, "first_words": "NOTES", "contents": []},
+{"page": 136, "scan": 138, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"warfield-right-systematic-1": {
+"lacking": [
+{"page": 12, "scan": 16, "kind": "blank", "begins_at": null, "first_words": "", "contents": []}
+]
+},
+"warfield-tertullian-augustine-1": {
+"lacking": [
+{"page": 110, "scan": 120, "kind": "blank", "begins_at": null, "first_words": "", "contents": []},
+{"page": 111, "scan": 121, "kind": "blank", "begins_at": null, "first_words": "rah", "contents": []},
+{"page": 112, "scan": 122, "kind": "blank", "begins_at": null, "first_words": "ie", "contents": []},
+{"page": 133, "scan": 143, "kind": "blank", "begins_at": null, "first_words": "Tit", "contents": []},
+{"page": 134, "scan": 144, "kind": "blank", "begins_at": null, "first_words": "f", "contents": []},
+{"page": 226, "scan": 236, "kind": "blank", "begins_at": null, "first_words": "\\", "contents": []},
+{"page": 227, "scan": 237, "kind": "blank", "begins_at": null, "first_words": "AUGUSTINE AND HIS ‘ CONFESSIONS ”", "contents": []},
+{"page": 228, "scan": 238, "kind": "blank", "begins_at": null, "first_words": "aor", "contents": []},
+{"page": 286, "scan": 296, "kind": "blank", "begins_at": null, "first_words": "P", "contents": []},
+{"page": 287, "scan": 297, "kind": "blank", "begins_at": null, "first_words": "AUGUSTINE", "contents": []},
+{"page": 288, "scan": 298, "kind": "blank", "begins_at": null, "first_words": "hi", "contents": []}
+]
+}
 }
 }
