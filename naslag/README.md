@@ -112,7 +112,7 @@ what `inhoud/pages.py` needs and runs it, which reads each page on the scan and 
 | kind | pages | what it is |
 |---|---|---|
 | on the page before | 79 in 13 works | the Bavinck case: a chapter's first page, without a page number at its head; its text is on the site's page before, from `begins_at` on. Split there, page, scan and contents are right again: 93 entries of the contents have a page too low, listed in `contents` (Kuyper's *E voto* 40, *De leer der verbonden* 19, Bavinck GD 13, *Encyclopaedie* deel 2 7, *Revisie der revisie-legende* 6, …) |
-| not on the site | 91 in 4 works | text the site does not have: Kuyper, *Encyclopaedie der heilige godgeleerdheid* deel 2, pp. 511–591 (and p. 510 and the top of p. 592: the site's "p. 510" is p. 592; it lacks the end of § 51 and §§ 52–64, see `note`); Kuyper, *E voto* pp. 357–362 (Zondag XIII, hoofdstuk IV); Scholten, *De leer der Hervormde Kerk* deel 2 pp. 182, 499, 544; Heppe, *Dogmatik* p. 109. These are to be read again from the scan. |
+| not on the site | 91 in 4 works | text the site does not have: Kuyper, *Encyclopaedie der heilige godgeleerdheid* deel 2, pp. 511–591 (and p. 510 and the top of p. 592: the site's "p. 510" is p. 592; it lacks the end of § 51 and §§ 52–64, see `note`); Kuyper, *E voto* pp. 357–362 (Zondag XIII, hoofdstuk IV); Scholten, *De leer der Hervormde Kerk* deel 2 pp. 182, 499, 544; Heppe, *Dogmatik* p. 109. These are to be read again from the scan: the *Encyclopaedie*'s are, in `herlees/` (below). |
 | contents or register | 103 in 9 works | the printed table of contents (A. A. Hodge, Miller, Alexander, Schweizer) or register (Scholten, most of its pp. 647–729; Hodge, *Constitutional History* pp. 512–515), which the site leaves out or has only in part |
 | elsewhere | 4 in 3 works | endnotes, which the site puts under the page that refers to them; nothing to do |
 | blank | 132 in 21 works | an empty page, a plate, or a title page whose title the site has as the heading of the text after it (Warfield's essays: a title page and an empty page before each); nothing to do |
@@ -125,3 +125,27 @@ numbers jump (pp. 43–47, 90–95, 184–193): those are the periodical's, and 
 Some pages `survey.py` gives are not looked at: where the scan has fewer pages than the print between two pages
 (a leaf lacking in the scan, or the print skipping numbers: Schweizer, Warfield's *Lord of Glory*), which is no fault
 of the site's. Kersten deel 1 and 2 lack none.
+
+## Pages read again from the scan
+
+`herlees/herlees.py` reads printed pages the site lacks from the scan (owner, 22-12: "Herlees de ontbrekende
+bladzijden van de Encyclopaedie van de scan"): Haiku over the subscription (`claude -p`, as `cloud/run.py`; never the
+API) with `herlees/prompt.txt` (a Dutch book of about 1900 as printed: its spelling, italics as `<i>`, Greek in Greek
+letters), from the scan's image with the PDF's text layer beside it. It checks each reading against that layer, and
+puts right from the scan's layout what the model does not always get right; its docstring and `tidy()` say how.
+
+`herlees/kuyper-encyclopaedie-2-1.json`: Kuyper, *Encyclopaedie der heilige godgeleerdheid* deel 2, pp. 510–592
+(scans 524–606), the end of § 51 and §§ 52–64: 83 pages, 174 blocks, some 30,000 words. Per page `blocks`, each
+[kind, text]: H a heading, C the text going on from the page before, P a paragraph (whole, its broken words joined),
+N a footnote (one, p. 571; its mark "1)" also in the text). For the site:
+
+- Its p. 510 is the print's p. 592 from the heading of § 65 on. Of p. 592 only the first `lacking_blocks` (3) are
+  lacking: the end of § 64, and the heading of chapter V ("HOOFDSTUK V." and its title), which the site's text
+  leaves out, as all its chapter headings (also those of chapters III and IV here, pp. 518 and 554).
+- `contents`: §§ 52–64 in the site's form, to go between § 51 (bl. 508) and § 65, whose page is bl. 592, not bl. 510.
+- The scan's `at` gets pp. 510–592 on scans 524–606 (the site's "510" becomes 592).
+- Checks: of the layer's words, the reading has 0.97 (the median) and at least 0.91 on every page but pp. 535, 539
+  and 588 (0.81–0.86), whose layer garbles their Greek; those three are right on the scan. Tidied: 4 paragraphs that
+  the print does not begin joined to the one before (pp. 520, 524, 529, 549), the first block of 5 pages made C, 2
+  running heads left out, the headings as printed. `remarks`: p. 589 ends in "geworden," in print, and the reading
+  has a full stop there; it is left as read (the reading is the script's), to be put right in the site's text.
