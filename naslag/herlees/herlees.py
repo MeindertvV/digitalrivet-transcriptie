@@ -1,8 +1,8 @@
 """Printed pages that the site's text lacks, read again from the scan (owner, 22-12: "Herlees de ontbrekende bladzijden
-van de Encyclopaedie van de scan").
+van de Encyclopaedie van de scan", then "Herlees ook de ontbrekende bladzijden van E voto").
 
     python3 naslag/herlees/herlees.py <work> <scan.pdf> <first page> <last page> <scan of the first page> <dir>
-        [--upto "§ 65."]
+        [--upto "§ 65."] [--from "VIERDE HOOFDSTUK"] [--toc "HOOFDSTUK=2"]
 
 Each page is read by Haiku over the subscription (`claude -p`, backend/common/via_claude.py, as cloud/run.py does;
 never the API) with prompt.txt here, from the scan's image (and its foot, with the footnotes, larger) with the PDF's
@@ -17,7 +17,10 @@ tidy() puts right from the scan's layout what the model does not always get righ
 page's "tidied". Writes <dir>/<work>.json: the pages with their blocks and their check, the headings, the §§ as
 entries of the contents in the site's form ([title, "bl. N", 1]), and "remarks": what is still to look at (a page
 ending in a full stop before a page that goes on in lower case). --upto: the last page lacks only up to the heading
-that begins with this (the site has the rest); its record says how many blocks ("lacking_blocks").
+that begins with this (the site has the rest); its record says how many blocks ("lacking_blocks"). --from: the first
+page lacks only from the heading that begins with this; its record says from which block ("lacking_from").
+--toc PATTERN=LEVEL (more than once): the headings that go in the contents, at that level (default "^§=1"); a title
+in capitals as the site writes it ("Vierde hoofdstuk.").
 """
 import base64, json, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
@@ -34,20 +37,45 @@ MODEL = "claude-haiku-5-5"            # Haiku only (CLAUDE.md)
 GOOD = 0.85
 
 args = sys.argv[1:]
-upto = None
-if "--upto" in args:
-    i = args.index("--upto"); upto = args[i + 1]; del args[i:i + 2]
+upto = since = None
+toc = []                                               # (pattern, level) of the headings that go in the contents
+while any(a.startswith("--") for a in args):
+    i = next(i for i, a in enumerate(args) if a.startswith("--")); opt, val = args[i], args[i + 1]; del args[i:i + 2]
+    if opt == "--upto": upto = val
+    elif opt == "--from": since = val
+    elif opt == "--toc": pat, _, lvl = val.rpartition("="); toc.append((pat, int(lvl)))
+    else: sys.exit("unknown option " + opt)
+toc = toc or [("^§", 1)]
 work, pdf, first, last, scan0, out = args[0], args[1], int(args[2]), int(args[3]), int(args[4]), Path(args[5])
 (out / "raw").mkdir(parents=True, exist_ok=True)
 SYSTEM = (HERE / "prompt.txt").read_text(encoding="utf-8")
 doc = pymupdf.open(pdf)
 
 
+HEAD = re.compile(r"^(?!\W*§)\W*\d{1,3}\b|\b\d{1,3}\W*$|Afd\.|Hfd?st|Hf\W?t\.")
+
+
+def rows(scan, head=False):
+    """The lines of the scan's text layer from its word boxes, [y of the middle, x0, x1, text] from the top, without
+    the running head: the first of the top three lines that has a page number at one end (or "Afd.", "Hfst."), with
+    the bits of it the layer gives as lines of their own ("§", ";") and anything above it. head: that line's text."""
+    ws = sorted(doc[scan - 1].get_text("words"), key=lambda w: ((w[1] + w[3]) / 2, w[0]))
+    lines = []
+    for w in ws:
+        cy = (w[1] + w[3]) / 2
+        if lines and abs(lines[-1][0] - cy) < 4:
+            ln = lines[-1]; ln[1], ln[2] = min(ln[1], w[0]), max(ln[2], w[2]); ln[3].append(w)
+        else: lines.append([cy, w[0], w[2], [w]])
+    lines = [[cy, x0, x1, " ".join(w[4] for w in sorted(ws, key=lambda w: w[0]))] for cy, x0, x1, ws in lines]
+    top = doc[scan - 1].rect.height * 0.15
+    hl = next((ln for ln in lines[:3] if ln[0] < top and HEAD.search(ln[3])), None)
+    if head: return hl[3] if hl else ""
+    return [ln for ln in lines if hl is None or ln[0] > hl[0] + 6]
+
+
 def layer(scan):
     """The PDF's text layer of a scan (1-based), without its running head, words broken at a line's end joined."""
-    lines = doc[scan - 1].get_text("text").splitlines()
-    lines = [x for x in lines if not re.search(r"Afd\.|Hfd?st|^\s*\d+\s*$", x)]
-    return re.sub(r"-\s*\n\s*", "", "\n".join(lines))
+    return re.sub(r"-\s*\n\s*", "", "\n".join(ln[3] for ln in rows(scan)))
 
 
 def words(s, markup=False):
@@ -61,7 +89,7 @@ def parse(text):
     """The blocks of an answer, and the lines that are none."""
     blocks, bad = [], []
     for line in text.strip().splitlines():
-        m = re.match(r"^([HCPN])\t+(.+)$", line.strip("\ufeff")) or re.match(r"^([HCPN])\s{2,}(.+)$", line)
+        m = re.match(r"^([HCPNQ])\t+(.+)$", line.strip("\ufeff")) or re.match(r"^([HCPNQ])\s{2,}(.+)$", line)
         if m: blocks.append([m.group(1), m.group(2).strip()])
         elif line.strip(): bad.append(line)
     return blocks, bad
@@ -75,41 +103,37 @@ def check(blocks, ocr):
 
 def foot(scan):
     """Where the footnotes begin: the short rule above them (a dark line a tenth to almost half the text's width, alone
-    on its row, with white above it) in the lower half of the scan, in points; or None."""
+    on its row, with white above it, beginning at the text's left edge: not a rule set in the middle, as above a
+    chapter's heading) in the lower part of the scan, in points; or None."""
     pix = doc[scan - 1].get_pixmap(dpi=150, colorspace=pymupdf.csGRAY)
     a = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width) < 200
     w = pix.width; a = a[:, int(0.06 * w):int(0.94 * w)]          # not the scan's dark edges
+    full = [np.flatnonzero(r)[0] for r in a if r.sum() > 0.1 * w]
+    left = sorted(full)[len(full) // 2] if full else 0                # the text's left edge
     for y in range(int(pix.height * 0.4), pix.height - 3):
         row = a[y]
         if not row.any(): continue
         ch = np.flatnonzero(np.diff(np.r_[0, row.astype(np.int8), 0]))
-        r = int((ch[1::2] - ch[0::2]).max())
-        if 0.1 * w <= r <= 0.45 * w and row.sum() <= 1.3 * r and a[y - 12:y - 3].sum() < 0.05 * w:
+        n = int(np.argmax(ch[1::2] - ch[0::2])); r = int(ch[2 * n + 1] - ch[2 * n])
+        if 0.1 * w <= r <= 0.45 * w and row.sum() <= 1.3 * r and a[y - 12:y - 3].sum() < 0.05 * w \
+                and ch[2 * n] <= left + 0.04 * w:
             return y * 72 / 150
     return None
 
 
 def layout(scan):
     """The lines of the scan's text layer, as (indent in points, its words in plain letters), without the running head
-    and its bits ("§" or ";" as lines of their own) and the lines narrower than 0.4 of the measure (a printer's mark,
-    a paragraph's last line, centred headings). A paragraph's first line is indented 5 to 30 points."""
-    ws = sorted(doc[scan - 1].get_text("words"), key=lambda w: ((w[1] + w[3]) / 2, w[0]))
-    lines = []                                         # [y of the middle, x0, x1, words]
-    for w in ws:
-        cy = (w[1] + w[3]) / 2
-        if lines and abs(lines[-1][0] - cy) < 4:
-            ln = lines[-1]; ln[1], ln[2] = min(ln[1], w[0]), max(ln[2], w[2]); ln[3].append(w)
-        else: lines.append([cy, w[0], w[2], [w]])
+    (rows()) and the lines narrower than 0.4 of the measure (a printer's mark, a paragraph's last line, centred
+    headings); the indent from the left edge of the lines around it. A paragraph's first line is indented 5 to 30
+    points."""
+    lines = rows(scan)
     if len(lines) < 6: return []
     W = max(x1 - x0 for _, x0, x1, _ in lines)
-    xs = sorted(x0 for _, x0, x1, _ in lines if x1 - x0 > 0.8 * W)
-    margin = xs[len(xs) // 2]
-    out = []
-    for _, x0, x1, words in lines:
-        text = " ".join(w[4] for w in sorted(words, key=lambda w: w[0]))
-        if x1 - x0 < 0.4 * W or re.search(r"Afd\.|Hfd?st|Hf\W?t\.", text): continue
-        out.append((x0 - margin, plain(text)))
-    return out
+    wide = [(x0, plain(text)) for _, x0, x1, text in lines if x1 - x0 >= 0.4 * W]
+    # the margin where the line is (the scan can be askew, and short paragraphs have as many first lines as others):
+    # the second leftmost of the lines around it, not the leftmost (a speck before a line, read as a character)
+    edge = lambda xs: sorted(xs)[1] if len(xs) > 2 else min(xs)
+    return [(x0 - edge([x for x, _ in wide[max(0, i - 4):i + 5]]), w) for i, (x0, w) in enumerate(wide)]
 
 
 def plain(s):
@@ -129,7 +153,8 @@ PARA = (5, 30)
 
 def tidy(blocks, scan):
     """What the model does not always get right, from the scan, said in what it returns:
-    - a running head read as a heading ("Afd.", "Hfst.", a page number before its §) is left out;
+    - a running head read as a heading is left out: with "Afd." or "Hfst.", or the page's number, or as the first
+      block the words of the scan's running head (not a §: the Encyclopaedie's running head names its §);
     - the first block is C or P by the indent of the page's first line (the model takes a page's first line for a
       paragraph's where the sentence of the page before goes on);
     - a P whose first words begin no indented line of the scan goes on the block before it (the model begins a
@@ -137,8 +162,11 @@ def tidy(blocks, scan):
     - the headings as printed: "HOOFDSTUK IV." in capitals (small capitals in print), a § with its title in italics
       ("§ 52. <i>Wat de aard van het principium eischt.</i>"); Greek, in Greek type in print, not in <i>."""
     said, keep = [], []
-    for k, t in blocks:
-        if k == "H" and (re.search(r"Afd\.|Hfd?st\.", t) or re.match(r"^\d+\.?\s*§|^\d{2,3}\s", t)):
+    rh, pn = set(plain(rows(scan, head=True))), str(page_of(scan))
+    for i, (k, t) in enumerate(blocks):
+        hw = plain(t)
+        if k == "H" and (re.search(r"Afd\.|Hfd?st\.", t) or re.match(r"^\d+\.?\s*§", t) or pn in re.findall(r"\d+", t)
+                         or i == 0 and "§" not in t and hw and len([w for w in hw if w in rh]) >= 0.8 * len(hw)):
             said.append("running head left out: " + t); continue
         keep.append([k, t])
     lines = layout(scan)
@@ -157,7 +185,7 @@ def tidy(blocks, scan):
                 said.append("not a new paragraph (no indent on the scan): " + t[:40])
                 out[-1][1] += " " + t; continue
         out.append([k, t])
-    heads = [plain(t) for k, t in out if k in "PCN"] + [plain(t) for k, t in out if k == "H"]
+    heads = [plain(t) for k, t in out]
     for ind, lw in lines[1:]:
         if PARA[0] <= ind <= PARA[1] and not any(starts(lw, h) for h in heads):
             said.append("indented line on the scan begins no block: " + " ".join(lw[:5]))
@@ -183,7 +211,7 @@ def image(pix):
 def ask(page, scan, n):
     pg = doc[scan - 1]
     ocr = layer(scan)
-    content = [image(pg.get_pixmap(dpi=175))]
+    content = [image(pg.get_pixmap(dpi=round(1520 * 72 / max(pg.rect.width, pg.rect.height))))]   # ~1520 px
     y = foot(scan)
     if y is not None:                                  # the footnotes' small type, larger
         clip = pymupdf.Rect(0, y - 4, pg.rect.width, pg.rect.height)
@@ -202,6 +230,10 @@ def ask(page, scan, n):
     text = msg.content[0].text
     (out / "raw" / ("%d.%d.txt" % (page, n))).write_text(text, encoding="utf-8")
     return text
+
+
+def page_of(scan):
+    return first + scan - scan0
 
 
 def read(page):
@@ -233,6 +265,10 @@ if upto:
     r = pages[-1]
     n = [i for i, (k, t) in enumerate(r["blocks"]) if k == "H" and t.startswith(upto)]
     r["lacking_blocks"] = n[0] if n else len(r["blocks"])
+if since:
+    r = pages[0]
+    n = [i for i, (k, t) in enumerate(r["blocks"]) if k == "H" and t.lower().startswith(since.lower())]
+    r["lacking_from"] = n[0] if n else 0
 remarks = []
 for a, b in zip(pages, pages[1:]):
     body = [t for k, t in a["blocks"] if k != "N"]
@@ -242,8 +278,10 @@ for a, b in zip(pages, pages[1:]):
                        "full stop?" % (a["page"], b["page"]))
 plain = lambda t: re.sub(r"\s+", " ", re.sub(r"</?i>", "", t)).strip()
 heads = [[plain(t), "bl. %d" % r["page"]] for r in pages for k, t in r["blocks"] if k == "H"]
-res = {"work": work, "pages": pages, "headings": heads,
-       "contents": [[t, p, 1] for t, p in heads if t.startswith("§")], "remarks": remarks}
+site = lambda t: t[0] + t[1:].lower() if t.upper() == t else t      # "VIERDE HOOFDSTUK.": "Vierde hoofdstuk."
+level = lambda t: next((lvl for pat, lvl in toc if re.search(pat, t, re.I)), None)
+contents = [[site(t), p, level(t)] for t, p in heads if level(t)]
+res = {"work": work, "pages": pages, "headings": heads, "contents": contents, "remarks": remarks}
 (out / (work + ".json")).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
 low = [r["page"] for r in pages if min(r["check"]["layer_words"], r["check"]["own_words"]) < GOOD or "unparsed" in r]
 print("%d pages, %d headings; below %.2f or unparsed: %s" % (len(pages), len(heads), GOOD, low or "none"))
