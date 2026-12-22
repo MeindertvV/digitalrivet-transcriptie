@@ -1,7 +1,7 @@
 """The slant of a line of print on the scan: the shear at which its vertical strokes stand sharpest (italic ~0.2)."""
 import numpy as np, pymupdf
 SHEARS = np.round(np.arange(-0.10, 0.41, 0.025), 3)
-def ink(doc, scan, bbox, zoom=2.5):
+def ink(doc, scan, bbox, zoom):
     x0, y0, x1, y1 = bbox
     pix = doc[scan].get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), clip=pymupdf.Rect(x0 - 2, y0 - 1, x1 + 2, y1 + 1), colorspace=pymupdf.csGRAY)
     a = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width).astype(float)
@@ -19,11 +19,12 @@ def word_slant(a):
         score = (np.diff(prof) ** 2).sum()
         if score > best: best, bs = score, s
     return float(bs)
-def slant(doc, scan, words):
-    """words: [(x0,y0,x1,y1)] of one line; the share of the ink in italic words and the median slant."""
+def slant(doc, scan, words, KW=1.0):
+    """words: [(x0,y0,x1,y1)] of one line; the share of the ink in italic words and the median slant.
+    KW: the book's line width over Kersten's, so that a letter has as many pixels as there."""
     res = []
     for b in words:
-        a = ink(doc, scan, b)
+        a = ink(doc, scan, b, 2.5 / KW)
         s = word_slant(a)
         if s is not None: res.append((s, a.sum()))
     if not res: return None, None

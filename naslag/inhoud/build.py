@@ -13,10 +13,14 @@ them.
 <work>.json: "inhoud" [[title, page]] (the printed INHOUD); "missing" [[page, line, printed]] (on the scan, not in the
 text, above that line); "runin" [[page, line]] (of those, the ones that are the end of that line's sentence);
 "caps" {printed: title}; "series" [[page, line, printed]] (a heading of a series whose line runs on into a list);
-"split" {"p.n": [[title, level, line?], …]} (one printed line with two headings; the second at the line below); "skip_before" (the page the text begins:
-the lines before it are no headings); "levels" {"p.n": level, 0 to leave out}; "titles" {"p.n": title}.
+"split" {"p.n": [[title, level, line?], …]} (one printed line with two headings; the second at the line below);
+"skip_before" (the page the text begins: the lines before it are no headings); "enum_levels" {"§": 2, "upper": 3, …}
+(the level of a heading by its number: § 1., A., a., I., 1.; where the number, not the type, says the level);
+"levels" {"p.n": level, 0 to leave out}; "titles" {"p.n": title}.
+A chapter's line is its large heading on its page, or else the line of that page with its title.
 """
 import json, re, sys
+from difflib import SequenceMatcher
 from pathlib import Path
 
 kinds = json.load(open(sys.argv[1]))
@@ -31,6 +35,8 @@ SERIES = [tuple(s) for s in CFG.get("series", [])]
 SPLIT = CFG.get("split", {})
 LEVELS = CFG.get("levels", {})
 TITLES = CFG.get("titles", {})
+ENUM_LEVELS = CFG.get("enum_levels", {})
+MISSED = {"%d.%d" % (p, n) for p, n, _ in MISSING}     # a level given there is the missing heading's, not its line's
 SKIP = CFG.get("skip_before", 0)
 ENUM = re.compile(r"^(§\s*\d+|[IVX]+|[A-Z]|[a-z]|\d+e?)\.\s")
 norm = lambda s: re.sub(r"[^a-zà-ÿ]", "", s.lower())
@@ -56,18 +62,19 @@ heads = []
 for x in kinds:
     k = x["kind"]; key = "%d.%d" % (x["p"], x["n"])
     if x["t"] in CAPS: k = "caps"
-    if (k.startswith("-") and key not in LEVELS) or k == "chapter": continue
+    if (k.startswith("-") and (key not in LEVELS or key in MISSED)) or k == "chapter": continue
     if x["p"] < SKIP: continue
     t = x["t"].strip()
     if k == "runin": t = tail(t, x["vtL"]); k = "right"
     if k == "side" and key not in LEVELS:
         if t[-1:] not in ".?)": continue                             # an item of a list that runs on
-        if (x.get("above") or 99) < 14 and (x.get("below") or 99) < 14: continue   # a tight list
+        if (x.get("above") or 99) < 14 * x["K"] and (x.get("below") or 99) < 14 * x["K"]: continue   # a tight list
     if k == "right" and t[-1:] in ",;:" and key not in LEVELS: continue
-    heads.append(dict(p=x["p"], n=x["n"], t=t, kind=k, a=x["a"], proofs=(x.get("nexth") or 99) < 10.5,
+    heads.append(dict(p=x["p"], n=x["n"], t=t, kind=k, a=x["a"], proofs=(x.get("nexth") or 99) < 10.5 * x["K"],
                       enum=enum_type(t), key=key, intext=True))
 for p, n, t in MISSING:
-    heads.append(dict(p=p, n=n, t=t, kind="right", a=None, proofs=False, enum=enum_type(t), key="%d.%d" % (p, n),
+    caps = sum(c.isupper() for c in t if c.isalpha()) / max(1, sum(c.isalpha() for c in t))
+    heads.append(dict(p=p, n=n, t=t, kind="caps" if caps > 0.7 else "right", a=None, proofs=False, enum=enum_type(t), key="%d.%d" % (p, n),
                       intext=(p, n) in RUNIN))
 for p, n, t in SERIES:
     heads = [h for h in heads if h["key"] != "%d.%d" % (p, n)]
@@ -93,6 +100,10 @@ def series_ok(hs):
 chap = []
 for title, page in INHOUD:
     at = next((x for x in kinds if x["p"] == page and x["kind"] == "chapter"), None)
+    if at is None:      # a chapter not set larger than the rest: the line of its page that has its title
+        at = max((x for x in kinds if x["p"] == page), default=None,
+                 key=lambda x: SequenceMatcher(None, norm(title), norm(x["t"])).ratio())
+        if at is not None and SequenceMatcher(None, norm(title), norm(at["t"])).ratio() < 0.7: at = None
     chap.append(dict(p=page, n=at["n"] if at else 1, t=title, kind="chapter", a=at["a"] if at else None,
                      key="%d.%d" % (page, at["n"] if at else 1), intext=bool(at), level=1))
 out = []
@@ -113,6 +124,7 @@ for ci, c in enumerate(chap):
         else:
             prev = next((x for x in reversed(out) if x["kind"] != "side" or x["enum"] != h["enum"]), c)
             h["level"] = (prev["level"] if prev is not c else 1) + 1
+        if h["enum"] in ENUM_LEVELS and h["kind"] != "caps": h["level"] = ENUM_LEVELS[h["enum"]]
         if h["key"] in LEVELS: h["level"] = LEVELS[h["key"]]
         if h["key"] in SPLIT:
             out += [dict(h, t=s[0], level=s[1], n=s[2] if len(s) > 2 else h["n"], split=True) for s in SPLIT[h["key"]]]
