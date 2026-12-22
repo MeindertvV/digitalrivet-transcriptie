@@ -56,9 +56,21 @@ The tools take any naslagwerk of the site whose scan has a text layer (`meta.jso
 Bavinck's second edition, have no scan). Nothing in them is Kersten's but the measures, and those are scaled to each book's own
 body text (`book.py`: the height of its lines and the width of a full line), and which scan holds which page comes
 from `naslag.scan.at`. Tried on Bavinck, *Gereformeerde dogmatiek* deel 1 (1895; a page less than half Kersten's
-size, OCR boxes taller than its letters, headings centred in roman): with a `<work>.json` of four chapters and
+size, OCR boxes taller than its letters, headings centred in roman): with a `<work>.json` of its chapters and
 `"enum_levels": {"§": 2, "upper": 3}` it gives 52 of the 54 headings of its (proofread) contents, with the same
-titles and levels; the two others are the preface and a heading that fills the whole line.
+titles and levels; the two others are the preface (a chapter of `inhoud` too) and a heading that fills the whole
+line (a `levels` entry).
+
+## Checked: nothing to redo
+
+The contents on the site of these agree with their print, entry for entry (title, page, level); `inhoud/<work>.json`
+rebuilds them, for a check after a change on the server:
+
+- `bavinck-gd-1` (owner, 22-12: as a trial): 54 of 54.
+- `bavinck-gd-2` (owner, 22-12: "Bavinck GD deel 2"): 22 of 22. Its INHOUD has only the chapters and the §§, and the
+  scan sets no other line apart (every centred line of its 570 pages is one of the 22); § 27 (86 pages) and § 28 (72)
+  are parted only by numbered paragraphs without a title, as all of Bavinck's §§ in this edition. `missing.py`: no
+  heading lacking in the text.
 
 1. `naslag/inhoud/run.sh <work> <dir>`. Without `inhoud/<work>.json` it stops after three drafts in `<dir>`:
    - `inhoud.txt`: the printed INHOUD read from the scan (`inhoud.py`): `[title, page]`, and `[…, page, "group"]` for
