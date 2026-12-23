@@ -1,0 +1,980 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561</h1>
+<p>26 scans met tekst, 26 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 875 regels vergeleken, gemiddelde overeenkomst 93%.</p>
+<div class=bar><i style='width:87.08571428571429%;background:var(--goed)' title='goed: 762'></i><i style='width:11.085714285714285%;background:var(--redelijk)' title='redelijk: 97'></i><i style='width:0.22857142857142856%;background:var(--afwijkend)' title='afwijkend: 2'></i><i style='width:1.6%;background:var(--geen)' title='geen: 14'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 762</span><span style='color:var(--redelijk)'>redelijk: 97</span><span style='color:var(--afwijkend)'>afwijkend: 2</span><span style='color:var(--geen)'>geen: 14</span><span>OCR-regels zonder transcriptie: 1</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=1' target=_blank>scan 1</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Forma</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>2</td><td>POLITIAE EC-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>3</td><td>clesiasticæ, nuper insti-</td><td class=o>cleſiaſticæ, nuper inſti-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>tutæ Londini in cœtu Gallo-</td><td class=o>tutæ Londini in cœtu Gallo-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>rum: Nicolao <mark>Gallasio</mark></td><td class=o>rum: Nicolao <mark>Gallalio</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>6</td><td>authore.</td><td class=o>authore.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>Excussum <mark>Londini</mark> in <mark>officina Ioan-</mark></td><td class=o>Excuſſum <mark>Landini</mark> in <mark>officine Toax-</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>nis Daij</mark> Typographi.</td><td class=o>Typographi.</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>9</td><td>Anno. 1561.</td><td class=o>Anno, 15 <mark>61.</mark></td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=3' target=_blank>scan 3</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>EXIMIO CHRISTI</mark> SERVO,</td><td class=o><mark>EXFMFO (RISTF</mark> SERVO,</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>&amp; reverendo</mark> patri. D. Edmundo</td><td class=o><mark>reuerendb</mark> patri. D. Edmundo</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>3</td><td>Grindallo, <mark>episcopo</mark> Londinensi</td><td class=o>Grindallo, <mark>epiſcops</mark> Londinenſi</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>Nicolaus</mark> Gallasius <mark>S. P. D.</mark></td><td class=o>Gallaſius</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>QUum te authore</mark> ac impulsore</td><td class=o><mark>Z 7 Vum teauthore</mark> ac impulſore_</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>(ornatissime presul) <mark>hæc instit-</mark></td><td class=o><mark>ZE</mark> (ornatiſſime preſul <mark>)bec iuſti-</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>uta</mark> scripserim, quibus eccle-</td><td class=o><mark>9) \ruta</mark> ſcripſerim quibus eccle⸗</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>siola nostra</mark> formaretur, eadẽ</td><td class=o><mark>frola nottra</mark> formaretur <mark>,</mark> eadẽ</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>certè</mark> sub tuo nomine, auspi-</td><td class=o><mark>icerte</mark> ſub tuo nomine, auſpi-</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>ciisq; tuis</mark> in medium <mark>prodire</mark></td><td class=o><mark>q: tuit</mark> in medium <mark>„ rodire—</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>æquum</mark> fuit. Addo etiam <mark>quòd</mark></td><td class=o><mark>(dum</mark> fuit. Addo etiam <mark>quod</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>12</td><td>peregrinorum qui <mark>istbic collecti</mark> sunt: quia non minus</td><td class=o>peregrinorum qui <mark>iſthic callecti</mark> ſunt: quia non minus</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>tibi <mark>quàm</mark> indigenarum cura incumbit, quidquid ad</td><td class=o>tibi <mark>quam</mark> indigenarum cura incumbit, quidquid ad</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td>cœtus nostri statum pertinet, id ad te, præsertim gra-</td><td class=o>cœtus noſtri ſtatum pertinet, id ad te, præſertim gra-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>uibus in causis, referendum est. Hoc autem omnium,</td><td class=o>uibus in cauſis, referendum eſt. Hoc autem omnium,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>&amp; iuissimum</mark> esse mihi videtur, ut <mark>quæ</mark> semel in eccle-</td><td class=o><mark>gr umiſſimum</mark> eſſe mihi videtur, vt <mark>que</mark> ſemel in eccle-</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>sia</mark> bene instituta fuerint quanta fieri potest cura <mark>&amp;</mark></td><td class=o><mark>ſta</mark> bene inſtituta fuerint quanta fieri poteſt cura <mark>e</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td>diligentia seruẽtur. Quod <mark>certé</mark> vix efficeret opera &amp;</td><td class=o>diligentia ſeruẽtur. Quod <mark>certè</mark> vix efficeret opera &amp;</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>industria nostra, nisi etiam authoritas tua <mark>intercede-</mark></td><td class=o>induſtria noſtra, niſi etiam authoritas tua <mark>intercedes</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>20</td><td>ret, qua contumaces &amp; præfractos homines reprime-</td><td class=o>ret, qua contumaces &amp; præfractos homines reprime-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>re cæterosq; omnes in <mark>officio</mark> continere possemus. Nam</td><td class=o>re cæteroſq; omnes in <mark>72</mark> continere poſſemus. Nam</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>etsi maxima pars</mark> sponte sese submittit verbo Dei,</td><td class=o>ſponte ſeſe ſubmittit verbo Dei,</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>23</td><td>nunquam tamẽ desunt qui omnem <mark>discipline</mark> neruum</td><td class=o>nunquam tamẽ deſunt qui omnem <mark>3</mark> neruum</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>24</td><td>abrumpere, ac veluti fractis <mark>repagulis</mark> exilire, &amp; suo</td><td class=o>abrumpere, ac veluti fractis <mark>repaguls</mark> exilire, &amp; ſuo</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>25</td><td>arbitratu viuere, <mark>omnẽq;</mark> licentiam captare vellent.</td><td class=o>arbitratu viuere <mark>,omntg,</mark> licentiam captare vellent.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Iis quoniam exhortationes</mark> aut scriptæ quædã normæ</td><td class=o><mark>Ls quoniamexhortationes</mark> aut ſcriptæ quædã normæ</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td>non sufficiunt, viuis legibus opus est, quibus ipsorum</td><td class=o>non ſufficiunt <mark>,</mark> viuis legibus opus eſt, quibus ipſorum</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>28</td><td>libido</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Epistola.</mark></td><td class=o><mark>E;/tola;</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>[illegible, ~2 words] domētur. Pręclarissime</mark> iam olim a</td><td class=o><mark>Lido C ulititia dometur, Preclar?ſane</mark> iam olim a</td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>3</td><td>philosophis dictum est parum posse magistratum sine</td><td class=o>philoſophis dictum eſt parum poſſe magiſtratum ſine</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>lege, <mark>aut legē</mark> sine magistratu: atque <mark>hæc</mark> duo sic inter</td><td class=o><mark>aut</mark> lege ſine magiſtratu: atque <mark>bac</mark> duo fic inter</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>se <mark>perpetuo</mark> in omni <mark>republica</mark> coniungenda esse, <mark>ut al-</mark></td><td class=o>ſe <mark>per petuò</mark> in omni <mark>ein</mark> coniungenda eſſe,</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>6</td><td>terum altero niti ac fulciri <mark>possit.</mark> Lex enim mutus est</td><td class=o>terum altero niti ac fulciri <mark>poſßit.</mark> Lex enim mutus eſt</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>7</td><td>magistratus: magistratum vero sic legi animam &amp;</td><td class=o>magiſtratus: magiſtratum vero ſic legi animam &amp;</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>vitam adferre decet,</mark> ut ipsemet lex viva <mark>meritó</mark> nomi-</td><td class=o>vt ipſemet lex viua <mark>merito</mark> nomi-</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>9</td><td>netur. Idem nobis <mark>omnino</mark> in politia ecclesiastica <mark>usu</mark></td><td class=o>netur. Idem nobis <mark>omuino</mark> in politia eccleſiaſtica</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td>venit: in qua parum proderunt vel optimæ leges, nisi</td><td class=o>venit: in qua parum proderunt vel optimæ leges, niſi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>plebs ad eas observandas <mark>pastorum</mark> &amp; episcoporum</td><td class=o>plebs ad eas obſeruandas <mark>paitorum</mark> &amp; epiſcoporum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>opera <mark>urgeatur.</mark> Itaq; inanes essent <mark>hæ constitutiones,</mark></td><td class=o>opera <mark>vroeatur</mark> Itaq; inanes eſſent <mark>he conſtituti. nes,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>nisi eas animare viuasque efficere omni conatu ego</td><td class=o>niſi eas animare viuasque efficere omni conatu ego</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>&amp; <mark>collegæ</mark> mei studeremus. Atque etiam plerunque</td><td class=o>&amp; <mark>college</mark> mei ſtuderemus. Atque etiam plerunque</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>frustra conaremur,</mark> nisi adesses ipse, <mark>vitamque integrā</mark></td><td class=o>niſi adeſſes ipſe, <mark>vitanque integra</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>ijs authoritate</mark> tua præstares. Quod <mark>quū</mark> sponte facias,</td><td class=o><mark>ys aut horitate</mark> tua præſtares. Quod <mark>quit</mark> ſponte facias,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>ut</mark> idem facere pergas, nosque uti <mark>cœpisti</mark> præsidio tuo</td><td class=o><mark>yt</mark> idem facere pergas, noſque vti <mark>cæpiſti</mark> præſidio tuo</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>munias, non est</mark> quod te maiorem in modum rogemus.</td><td class=o>quod te maiorem in modum rogemus.</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Satis enim ultro</mark> incitatus es, nec <mark>multis</mark> verbis opus</td><td class=o><mark>Satiserim Vitro</mark> incitatus es, nec <mark>mullis</mark> verbis opus</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>20</td><td>est <mark>apud</mark> te qui nulla in re unquam <mark>ecclesiis</mark> nostris de-</td><td class=o>eſt <mark>ahud</mark> te qui nulla in re vnquam <mark>eccleſys</mark> noſtris de-</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>fuisti: nec</mark> ullum recusasti laborem quoties vel ad re-</td><td class=o><mark>fuiſtimec</mark> vllum recuſaſti laborem quoties vel ad re-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>tundendam</mark> malorum <mark>pertinaciam</mark> vel ad sublevandos</td><td class=o><mark>tunden. lam</mark> malorum <mark>peruicaciam</mark> vel ad ſubleuandos</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td>inopes vel purgandos errores quos <mark>nōnulli spargebāt,</mark></td><td class=o>inopes vel purgandos errores quos <mark>nonulli ſpargebat,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>vel ad</mark> reprimendos sectarios homines eo nobis opus</td><td class=o><mark>velad</mark> reprimendos ſectarios homines eo nobis opus</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>25</td><td>fuit, ut ergo te nobis quam diutissime incolumē ecclesiæ suæ Dominus conseruet unicé optamus, summisq; votis a Deo petimus, ut que in te pietatis, doctrinæ verique zeli dona contulit, ea te tueatur, atque in dies augeat, quo magis ac magis eius gloriam, cuius ardes studio, promouere possis. Vale</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>IN[illegible]</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Quatuor</mark> ordines <mark>præ-</mark></td><td class=o><mark>Vatuor</mark> ordines</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>3</td><td>cipui in <mark>ecclesia. Fo. 1.</mark></td><td class=o>cipui in <mark>ecclſia.</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>4</td><td>De Pastoribus &amp; <mark>eorum</mark></td><td class=o>De Paſtoribus &amp; <mark>corum</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>5</td><td>electione. <mark>2.3.4.</mark></td><td class=o>electione.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Quibus</mark> de causis ministri</td><td class=o><mark>uibus</mark> de cauſis miniſtri</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td>ecclesiæ <mark>destituendi. 5.</mark></td><td class=o>eccleſiæ <mark>deſtituẽdi.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>8</td><td>Quibꝰ item de causis mo-</td><td class=o>Quibꝰ item de cauſis mo-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>nendi solum aut corri-</td><td class=o>nendi ſolum aut corri-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>gendi. <mark>5.</mark></td><td class=o>gendi.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>De numero &amp; tempore</td><td class=o>De numero &amp; tempore</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>concionum. <mark>6.</mark></td><td class=o>concionum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>De exercitatione prophe-</td><td class=o>De exercitatione prophe-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>tica. <mark>7.</mark></td><td class=o>tica.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>De officio <mark>doctorū</mark> &amp; lu-</td><td class=o>De officio <mark>doctorũ</mark> &amp; lu-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>16</td><td>dimagistrorum. <mark>8.</mark></td><td class=o>dimagiſtrorum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>De senioribus eorumque</td><td class=o>De ſenioribus eorumque</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>electione &amp; officio 9.10.</td><td class=o>electione &amp; officio 9.10.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Quomodo pastores &amp; se-</td><td class=o>Quomodo paſtores &amp; ſe-</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>20</td><td>F[illegible]</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>21</td><td>niores se gerere debeãt</td><td class=o>niores ſe gerere debeãt</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>erga eos</mark> qui <mark>ecclesiæ</mark> no</td><td class=o><mark>ergacos</mark> qui <mark>cccleſiz</mark> no</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>23</td><td>men dederunt. <mark>11.12.</mark></td><td class=o>men dederunt,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>De diaconis &amp; eorum of-</td><td class=o>De diaconis &amp; eorum of-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>ficio. <mark>13.14.</mark></td><td class=o>ficio.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>De Baptismo. <mark>15.</mark></td><td class=o>De Baptiſmo.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>De cœna Domini. <mark>16.</mark></td><td class=o>De cœna Domini.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>De ordine observãdo erga</td><td class=o>De ordine obſeruãdo erga</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>pueros antequã ad cœ-</td><td class=o>pueros antequã ad cœ-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>nam domini admittan-</td><td class=o>nam domini admittan-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>tur. <mark>17.</mark></td><td class=o>tur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>De matrimonio. <mark>18.</mark></td><td class=o>De matrimonio,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td>De visitandis ægrotis. 19.</td><td class=o>De viſitandis ægrotis. 19.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>34</td><td>De sepultura. <mark>19.</mark></td><td class=o>De ſepultura.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>35</td><td>Formulæ promissionum</td><td class=o>Formulæ promiſsionum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>36</td><td>quibꝰ pastores, seniores</td><td class=o>quibꝰ paſtores, ſeniores</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>37</td><td>&amp; diaconi ecclesiæ ad-</td><td class=o>&amp; diaconi eccleſiæ ad-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>38</td><td>stringunt. <mark>20,21.</mark></td><td class=o>ſtringunt.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>39</td><td>inis,</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>PRÆFATIO.</mark></td><td class=o><mark>PRAEFATFO. EN</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>CUm</mark> in ecclesia præter <mark>administrationẽ</mark></td><td class=o><mark>Vum</mark> in eccleſia præter <mark>adminiſtrationE</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>verbi</mark> aliqua etiam <mark>politia</mark> necessaria <mark>sit,</mark></td><td class=o><mark>verdi</mark> aliqua etiam <mark>poliria</mark> neceſſaria <mark>fir;</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>non</mark> solum ut seruetur puritas doctrinæ,</td><td class=o><mark>Pon</mark> folum vt ſeruetur puritas doctrinæ,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>5</td><td>sed etiam ut populus ad eam sequendam</td><td class=o><mark>AV, 8 S</mark> ſed etiam vt populus ad eam ſequendam</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>&amp; obseruãdam</mark> instigetur, <mark>aut</mark></td><td class=o><mark>obſeruädam</mark> inſtigetur,</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>veluti manu</mark> ducatur, præscribẽda <mark>est</mark> regula ex verbo Dei, quæ</td><td class=o><mark>nu</mark> ducatur, præſcribẽda <mark>elt</mark> regula ex verbo Dei, quæ</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>8</td><td>in posterum cuiq; pro ratione officii sui obseruanda</td><td class=o>in poſterum cuiq; pro ratione officii ſui obſeruanda</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>erit. Nam <mark>alii</mark> instituendi ut pueri, adolescentes, <mark>aliique</mark></td><td class=o>erit. Nam <mark>alti</mark> inſtituendi vt pueri, adoleſcentes, <mark>aliiq;</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td>rudes. Alii <mark>in officio</mark> cõtinendi ac mouendi. Alii <mark>cor-</mark></td><td class=o>rudes, Alii <mark>inofficio</mark> cõtinendi ac mouendi. Alii <mark>core</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>11</td><td>rigendi. Alii aut ope, aut consilio aut <mark>cõsolatione</mark> iu-</td><td class=o>rigendi. Alii aut ope, aut conſilio aut <mark>cofolatione</mark> iu-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>uandi sunt. Quæ omnia ad politiam <mark>ecclesiasticam</mark></td><td class=o>uandi ſunt, Quæ omnia ad politiam <mark>eccteſiaſticam</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>pertinent, eaque diligenter <mark>obseruata,</mark> diutius, ipsam</td><td class=o>pertinent, eaque diligenter <mark>obſecuara ,</mark> diutius ipſam</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>seruare</mark> atque augere possunt.</td><td class=o><mark>fcruare</mark> atque augere pofſunt.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>¶</mark> Quatuor ordines <mark>præcipui</mark> in Ecclesia.</td><td class=o><mark>F</mark> Quatuor ordines <mark>pracipui</mark> in Eccleſia,</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>SEd</mark> quum hæc soli ministri <mark>præstare</mark> non <mark>possint,</mark></td><td class=o><mark>QEd</mark> quum hæc ſoli miniſtri <mark>przſtate</mark> non</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>17</td><td>videndum est qui &amp; quales adiungi ipsis <mark>debeant,</mark></td><td class=o>videndum eſt qui &amp; quales adiungi ipſis</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>18</td><td>qui ipsorum ductu omnia hæc obire possunt.</td><td class=o>qui ipſorum ductu omnia hæc obire poſſunt.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Quatuor</mark> autem genera <mark>functionum a</mark> Christo &amp; A-</td><td class=o><mark>3</mark> autem genera <mark>functionuma</mark> Chriſto &amp; A. <mark>2,</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>postolis</mark> instituta <mark>scriptura</mark> docet, quibus <mark>certe nunq̃</mark></td><td class=o><mark>P = olis</mark> inſtituta <mark>ſeriptura</mark> docet, quibus <mark>certenung ——</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Ecclesia</mark> bene <mark>instituta</mark> carere potest. Primum genus</td><td class=o><mark>Eccle lia</mark> bene <mark>inſtitutà</mark> carere poteſt. Primum genus <mark>, Cora.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>22</td><td>est pastorum, qui etiam ministri &amp; episcopi vocãtur.</td><td class=o>eſt paſtorum, qui etiam miniſtri &amp; epiſcopi vocãtur. <mark>1.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Alterum</mark> doctorum. Tertium seniorum. Quartum</td><td class=o><mark>Altertum</mark> doctorum. Tertium ſeniorum. Quartum</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>24</td><td>diaconorum. A pastoribus ergo siue ministris initiũ</td><td class=o>diaconorum. A paſtoribus ergo ſiue miniſtris initiũ</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>nobis faciendum est: quia cæteris <mark>præire ac</mark> velut <mark>om-</mark></td><td class=o>nobis faciendum eſt: quia cæteris <mark>præireac</mark> velut <mark>oms</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>26</td><td>nium antesignani esse debent. Ad <mark>eos,</mark> pertinet prædi-</td><td class=o>nium anteſignani eſſe debent. <mark>|</mark> Ad <mark>cos.</mark> pertinet prædi-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td>catio verbi: ex cuius doctrina debent tum <mark>publicè</mark> tũ</td><td class=o>catio verbi: ex cuius doctrina debent tum <mark>publics</mark> tũ</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>priuatim admonere,</td><td class=o>priuatim admonere,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>hortari,</mark> consolari, increpare, ar-</td><td class=o><mark>hortati,</mark> conſolari, increpare, ar-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>guere, &amp; conuincere, administrare sacramenta, &amp;</mark> fra-</td><td class=o><mark>Sucre, e conuincete,adminiſtrare lacramenta-sc</mark> fra-</td><td class=s>85%</td></tr>
+<tr class=afwijkend><td class=n>31</td><td><mark>ternis correctionibus vti</mark> vna cum reliquis <mark>senioribꝰ, qui ipsis adiunguntur.</mark></td><td class=o><mark>vel</mark> vna cum reliquis <mark>ſeaioriby Uerniscorreftionibug</mark></td><td class=s>50%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>1</mark> Ut quis <mark>hoc munus</mark> exerceat sese ingerere non de-</td><td class=o><mark>t</mark> Vt quis <mark>hodmunus</mark> exerceat ſeſe /ingerere non de:</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td>bet nec quisquam admittendus est, nisi qui legitime</td><td class=o>bet nec quiſquam admittendus eſt, niſi qui legitime</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>sit vocatus.</td><td class=o>ſit vocatus.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>2 Priusquam ergo</mark> ad hoc munus <mark>quisquam</mark> admit-</td><td class=o>ad hoc munus. <mark>quiſpiam</mark> admit</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>tatur,</mark> tria observanda erunt. Primum ut non solum</td><td class=o><mark>tatut᷑,</mark> tria obſeruanda erunt, Primum vt non ſolum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>vera doctrina <mark>imbutus</mark> atque institutus <mark>sit,</mark> sed etiam</td><td class=o>Vera doctrina <mark>impurus</mark> atque inſtitutus <mark>ſir,</mark> ſed etiam</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>7</td><td>aptus ad <mark>eam</mark> tradendam, explicandam, atque accom-</td><td class=o>aptus ad <mark>cam</mark> tradendam, explicandam, atque accom-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>modandam in usum &amp; <mark>edificationem</mark> Ecclesiæ, quod</td><td class=o>modandam in vſum &amp; <mark>edi ficationem</mark> Eccleſiæ, quod</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>Paulus vno verbo <mark>διδακτικὸν</mark> vocat. Deinde, <mark>ut bonis</mark></td><td class=o>Paulus vno verbo <mark>ddr e</mark> vocat. Deinde,</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>moribus præditus</mark> sit, omniq; vitii nota <mark>careat.</mark> Ter-</td><td class=o><mark>caoribus predicus</mark> ſit omniq; vitii nota <mark>cargar.</mark> Ter-</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>11</td><td>tio, <mark>ut recipiatur,</mark> ac probetur tum a reliquis ministris</td><td class=o>tio <mark>yt recipiatup</mark> ac probetur tum a reliquis miniſtris</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>&amp; <mark>senioribus, tum</mark> etiam a toto populo aut maiore <mark>eius parte.</mark></td><td class=o>&amp; <mark>ſenionbis, tuin</mark> ętiam a toto populo aut maiore</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>13</td><td>3 <mark>Ut</mark> ministri <mark>electio</mark> fiat, tenendus est ordo quem</td><td class=o>3... <mark>Vc</mark> miniſtri <mark>clectio</mark> fiat, tenendus eſt ordo quem</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>14</td><td>vetus Ecclesia observauit. Nempe, ut primum mini-</td><td class=o>vetus Eccleſia obſeruauit. Nempe, vt primum mini-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>stri &amp; seniores ipsum eligant. <mark>Quum vero in pusillo</mark></td><td class=o>ſtri &amp; ſeniores ipſum eligant.</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>16</td><td>huius <mark>ecclesiæ</mark> statu <mark>pauci sunt</mark> ministri, is qui super-</td><td class=o>huius <mark>eecleſiæ</mark> ſtatu <mark>pauci-ſunt</mark> miniſtri, is qui ſuper-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>erit accersat ministros &amp; seniores ecclesiæ Belgicæ ut</td><td class=o>erit accerſat miniſtros &amp; ſeniores eccleſiæ Belgicæ vt</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>eorum <mark>consilio</mark> utatur, atque ita <mark>communibus utriusq;</mark></td><td class=o>eorum <mark>còͤ nfilio</mark> vtatur, atque ita <mark>comunibus vtriuſqʒ</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td>collegii suffragiis <mark>matura</mark> deliberatione facta mini- <mark>ster eligatur.</mark></td><td class=o>collegii ſuffragiis <mark>natura</mark> deliberatione facta mini-</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>20</td><td>4 <mark>Electus</mark> nominetur populo <mark>ut</mark> si quis adversus</td><td class=o>„4. <mark>EleQtus</mark> nominetur populo <mark>ve</mark> fi quis aduerſus</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>ipsum quidquam habeat,</mark> id significet ministro, <mark>ac se-</mark></td><td class=o>id ſignificet miniſtro,</td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>22</td><td>nioribus. <mark>Nominetur</mark> præterea <mark>Episcopo</mark> nostro, ne-</td><td class=o>nioribus. <mark>Nominetut᷑</mark> præterea <mark>Epi ſcopo</mark> noſtro, ne-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>quid absque ipsius iudicio &amp; approbatione fiat.</td><td class=o>quid abſque ipſius iudicio &amp; approbatione fiat.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>5</mark> Si <mark>is qui</mark> delectus est, iam antea <mark>ministerio</mark></td><td class=o>Si <mark>isqui</mark> delectus eſt, iam antea <mark>myniſterio</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>functus</mark></td><td class=o><mark>fü ctus</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>26</td><td>sit in aliis <mark>ecclesiis</mark> testimonium ab ea afferat e qua</td><td class=o>fit in aliis <mark>eceleſus</mark> teſtimonium ab ea afferat e qua</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>postremo profectus est, ut tum <mark>doctrinæ tum vitæ suæ</mark></td><td class=o>poſtremo proſectus eſt, vt tum <mark>doctrine</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>fidem faciat.</mark> Idque omnino necessarium est, nequa</td><td class=o><mark>dem faclat.</mark> Idque omnino neceſſarium eſt, nequa</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>29</td><td>nota ipsius ministerium &amp; <mark>libertatem</mark> in eo <mark>exercendo</mark></td><td class=o>nota ipſius miniſterium &amp; <mark>liberratem</mark> in eo <mark>exercedo</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>impediat:</mark> Ac nihilominus <mark>consensus</mark> &amp; approbatio</td><td class=o><mark>impcdiat.</mark> Ac nihilominus <mark>donſenſus</mark> &amp; approbatio</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>31</td><td>seniorum &amp; populi &amp; Episcopi confirmatio accedat.</td><td class=o>ſeniorum &amp; populi &amp; Epiſcopi confirmatio accedat.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>6 Si <mark>nunquam</mark> functus est ministerio, eligendus erit</td><td class=o>6 Si <mark>nunquã</mark> functus eſt miniſterio eligendus erit</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>33</td><td>ea tantum lege <mark>ut</mark> audiatur &amp; <mark>examinetur: atq; eadem</mark></td><td class=o>ea tantum lege <mark>yt</mark> audiatur &amp; <mark>examirietur:arg; eadern</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>34</td><td>lege &amp; conditione populo nominandus erit.</td><td class=o>Lege &amp; conditione populo nominandus erit.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=9' target=_blank>scan 9</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>7</mark> Ut doctrinæ suæ fidem faciat non solum testetur</td><td class=o>Vt doctrinæ ſuæ fidem faciat non ſolum teſtetur</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>se eam doctrinam probare quæ in ecclesia <mark>nostra ac-</mark></td><td class=o>ſe eam doctrinam probare quæ in eccleſia <mark>noſtraac-</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>cepta est,</mark> sed etiam de eius articulis saltem præcipuis</td><td class=o><mark>ceptaeſt,</mark> ſed etiam de eius articulis ſaltem præcipuis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>magisque <mark>necessariis interrogatur</mark> a ministro huius</td><td class=o>magiſque <mark>neceiſariis interrogetur</mark> a miniſtro huius</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>5</td><td>ecclesiæ cui aderunt ministri Belgici, seniores, atq; <mark>etiā</mark></td><td class=o>eccleſiæ cui aderunt miniſtri Belgici, ſeniores, atq; <mark>etiã</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>alii, si res postulet,</mark> qui sunt doctores in ecclesia.</td><td class=o>qui ſunt doctores in eccleſia.</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>8 Qui, ubi</mark> examinatus fuerit ac probatus, <mark>iterū</mark> spe-</td><td class=o><mark>ita</mark> examinatus fuerit ac probatus, <mark>iterũ</mark> ſpe-</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>cimē</mark> ædat <mark>exhortationis</mark> aut <mark>cōtionis</mark> ex loco scriptu-</td><td class=o><mark>cimẽ</mark> ædat <mark>exhorta: ionis</mark> aut <mark>cõtionis</mark> ex loco ſcriptu-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td>ræ qui ei propositus fuerit <mark>corā</mark> ministris &amp; senioribꝰ</td><td class=o>ræ qui ei propoſitus fuerit <mark>corã</mark> miniſtris &amp; ſenioribꝰ</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>utriusque ecclesiæ quibus saltem gallica lingua nota</td><td class=o>vtriuſque eccleſiæ quibus ſaltem gallica lingua nota</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>erit, atque <mark>etiam aliis</mark> quibusdam doctoribus ecclesiæ</td><td class=o>erit atque <mark>etiamaliis</mark> quibuſdam doctoribus eccleſiæ</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>qui</mark> aduocari poterunt ut inde iudicium fiat an in po-</td><td class=o><mark>ui</mark> aduocari poterunt vt inde iudicium fiat an in po-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>sterum</mark> idoneus ad docendum sit <mark>futurus.</mark></td><td class=o><mark>crum</mark> idoneus ad docendum fit <mark>tuturus,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>9 Quod ad vitam</mark> attinet, non solum a domesticis,</td><td class=o><mark>Quoaalvitam</mark> attinet, non ſolum a domeſticis,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td>sed etiam ab exteris testimonium habeat: ac regulam</td><td class=o>ſed etiam ab exteris teſtimonium habeat: ac regulam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>a Paulo præscriptam sequamur.</td><td class=o>a Paulo præſcriptam ſequamur.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>10 Tertium est,</mark> ut producatur ad populum <mark>atq;</mark> stas</td><td class=o>vt producatur ad populum <mark>atqʒ</mark> ſtas</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>18</td><td>biliatur. Quod ut fiat, prius <mark>ipsum</mark> publicam <mark>concionē</mark></td><td class=o>biliatur. Quod vt fiat, prius <mark>iplum</mark> publicam <mark>concionẽ</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td>habere <mark>oportet,</mark> idque dominico die, quo maior adsit</td><td class=o>habere <mark>oporiet,</mark> idque dominico die, quo maior adſit</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td>multitudo.</td><td class=o>multitudo.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>11</mark> Post concionem alter e ministris <mark>populū</mark> adhor-</td><td class=o>Poſt concionem alter e miniſtris <mark>populũ</mark> adhor⸗</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td>tetur ad preces &amp; ieiunium, eorumque diem indicat</td><td class=o>tetur ad preces &amp; ieiunium, eorumque diem indicat</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>atque admoneat ut si quis aduersus electum quidpiam</td><td class=o>atque admoneat vt ſi quis aduerſus electum quidpiam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>obiicere</mark> velit, intra octauum diem ad collegium <mark>se-</mark></td><td class=o><mark>oblicere</mark> velit, intra octauum diem ad collegium <mark>ſecs</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>25</td><td>niorum accedat, atque rationes suas proponat.</td><td class=o>niorum accedat, atque rationes ſuas proponat.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>12</mark> Si nulla fiat intercessio qui electus est populo of-</td><td class=o>Si nulla fiat interceſſio qui electus eſt populo of-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>feratur</mark> præfixo die, habita concione ab altero mini-</td><td class=o><mark>leratur</mark> præfixo die, habita concione ab altero mini-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>stro, atque ibidem, habitis precibus, uti moris est, ab</td><td class=o>ſtro, atque ibidem, habitis precibus, vti moris eſt, ab</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>episcopo confirmetur.</td><td class=o>epiſcopo confirmetur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>13</mark> Sed prius eo ipso tempore recitetur ei ex scripto</td><td class=o>Sed prius eo ipſo tempore recitetur ei ex ſcripto</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>promissio ad eius functionem pertinens cuius exem-</td><td class=o>promiſsio ad eius functionem pertinens cuius exem-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>plar postea subiicietur,</mark> eique, aut sublata manu aut</td><td class=o>eique, aut ſublata manu aut</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>saltem</mark> verbis &amp; vultu annuat.</td><td class=o><mark>laltem</mark> verbis &amp; vultu annuat,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>34</td><td>14 Si qua intercessio fiat eius cognitio <mark>sit</mark> penes mi-</td><td class=o>14 Si qua interceſſio fiat eius cognitio <mark>ſir</mark> penes mi-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>35</td><td>nistros &amp; seniores utriusque ecclesiæ peregrinorum, a</td><td class=o>niſtros &amp; ſeniores vtriuſque eccleſiæ peregrinorum, a</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>quibus electio</mark> facta est ut iudicent an admittenda <mark>sit</mark></td><td class=o><mark>io</mark> facta eſt vt iudicent an admittenda <mark>fir</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>necne:</mark> ac si quid <mark>fundamenti</mark> aut coloris habeat, res ad</td><td class=o>ac fi quid <mark>fundam enti</mark> aut coloris habeat, res ad</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td>episcopum <mark>referatur.</mark></td><td class=o>epiſcopum <mark>rcferatur.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td>15 Quidquid autem ab iis pronunciatum de <mark>inter-</mark></td><td class=o>15 Quidquid autem ab iis pronunciatum de <mark>inters</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>5</td><td>cessionum causis <mark>fuerit</mark> adhibita episcopi authoritate,</td><td class=o>ceſſionum cauſis <mark>tucrit</mark> adhibita epiſcopi authoritate,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>ratum ac firmum sit: ac quidquid actum fuerit populo</td><td class=o>ratum ac firmum fit: ac quidquid actum fuerit populo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>declaretur</td><td class=o>declaretur</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>16</mark> Si is qui electus est minister indignus repertus</td><td class=o>Si is qui electus eſt miniſter indignus repertus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>sit ac demonstratus legitimis probationibus, alius <mark>a</mark></td><td class=o>ſit ac demonſtratus legitimis probationibus, alius <mark>2</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>10</td><td>senioribus &amp; ministris eligatur.</td><td class=o>ſenioribus &amp; miniſtris eligatur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>¶ Hactenus</mark> de ijs <mark>quæ</mark> in electione &amp; <mark>confirmatione</mark> ministrorum</td><td class=o><mark>F Hattenus</mark> de ijs <mark>que</mark> in electione &amp; <mark>conſi rmatione</mark> miniſtrorum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>necessario observari debent, <mark>nunc</mark> de ijs agendum quibus in <mark>ossi-</mark></td><td class=o>neceſſario obſeruari debent, <mark>nune</mark> de ijs agendum quibus in <mark>off</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td>cio contineri possunt.</td><td class=o>cio contineri poſſunt,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>PRimum ut iam antehac moris fuit utriusque eccle-</td><td class=o>PRimum vt iam antehac moris fuit vtriuſque eccle⸗</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>siæ ministros &amp; seniores una colligi initio cuiusq;</td><td class=o>ſiæ miniſtros &amp; ſeniores vna colligi initio cuiuſq;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>mensis primo videlicet die lunæ, id etiam in <mark>posterū</mark></td><td class=o>menfis primo videlicet die lunæ, id etiam in <mark>poſterũ</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>obseruetur, ut mutuis <mark>consiliis</mark> &amp; monitionibꝰ utrique</td><td class=o>obſeruetur, vt mutuis <mark>conſilis</mark> &amp; monitionibꝰ vtrique</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>18</td><td>ecclesiæ prouideatur, aliique alios admoneant de rebꝰ</td><td class=o>eccleſiæ prouideatur, aliique alios admoneant de rebꝰ</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>omnibus quæ ad earum utilitatem &amp; conseruationem</td><td class=o>omnibus quæ ad earum vtilitatem &amp; conſeruationem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>pertinebunt.</td><td class=o>pertinebunt.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Quod</mark> si oborta fuerit ulla dissensio aut <mark>difficultas</mark> in</td><td class=o><mark>uod</mark> ſi oborta fuerit vlla diſſenſio aut <mark>difficulras</mark> in</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td>doctrina vel disciplina quæ ab altera ecclesia dirimi</td><td class=o>doctrina vel diſciplina quæ ab altera eccleſia dirimi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>aut expediri non potuerit, coniunctis utriusque sen-</td><td class=o>aut expediri non potuerit, coniunctis vtriuſque ſen-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>tentiis &amp; iudiciis definiatur.</td><td class=o>tentiis &amp; iudiciis definiatur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>Fiant deinde tertio quoque mense censuræ inter mi-</td><td class=o>Fiant deinde tertio quoque menſe cenſuræ inter mi-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>nistros &amp; seniores,</mark> hoc est fraternæ &amp; amicæ admoni-</td><td class=o>hoc eſt fraternæ &amp; amicæ admoni-</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>27</td><td>tiones quales ipsa res postulabit, ut <mark>vniuscuiusq;</mark> vitæ</td><td class=o>tiones quales ipſa res poſtulabit, vt <mark>vniuſcuiuſqʒ</mark> vitæ</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>28</td><td>&amp; <mark>moribus</mark> prospiciatur. Sic enim vitari poterunt</td><td class=o>&amp; <mark>moribns</mark> proſpiciatur. Sic enim vitari poterunt</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>scandala &amp; ministerii authoritas conseruari. Cauen-</td><td class=o>ſcandala &amp; miniſterii authoritas conſeruari. Cauen⸗</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>dum enim ne ob <mark>mala</mark> pastorum famam <mark>qui</mark> ipsi <mark>despecti</mark></td><td class=o>dum enim ne ob <mark>malã</mark> paſtorum famam <mark>quũ</mark> ipſi <mark>deſpe</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>fuerint, verbū quoq;</mark> ipsum contemptui habeatur.</td><td class=o><mark>a1 fuer int, verbũ quoqz</mark> ipſum contemptui habeatur.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>32</td><td>Ut autem <mark>admonendus</mark> &amp; corrigendus erit is qui lapsus</td><td class=o>Vt autem <mark>admonẽdus</mark> &amp; corrigendus erit is qui lapſus</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>fuerit,</mark> ita reprimendæ <mark>calumniæ</mark> &amp; <mark>falsæ</mark> criminationes</td><td class=o>ita reprimendæ <mark>calũniæ</mark> &amp; <mark>fallz</mark> criminationes</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>34</td><td>quibus insontes homines immerito traduci possent.</td><td class=o>quibus inſontes homines immerito traduci poſſent.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>HÆC</mark> NOTANDA</td><td class=o><mark>. 10</mark> NOTANDA</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>quæ</mark> in ministro <mark>nullo</mark></td><td class=o><mark>que</mark> in miniſtro <mark>nulla</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Hæresis.</mark></td><td class=o><mark>Hereſis.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>4</td><td>Schisma.</td><td class=o>Schiſma.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Rebellio</mark> adversus <mark>ordinē</mark></td><td class=o><mark>Rebciuo</mark> aduerſus <mark>ordinẽ</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>6</td><td>ecclesiasticum.</td><td class=o>eccleſiaſticum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>Blasphemia aperta &amp; le-</td><td class=o>Blaſphemia aperta &amp; le-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>gibus punienda.</td><td class=o>gibus punienda.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>Simonia &amp; <mark>donorum</mark> cor-</td><td class=o>Simonia &amp; <mark>donorũ</mark> cor-</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>10</td><td>ruptela.</td><td class=o>ruptela.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>Ambitus ad nova munia</td><td class=o>Ambitus ad noua munia</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>obtinenda aut <mark>occupa-</mark></td><td class=o>obtinenda aut <mark>occupã-</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>ndum</mark> alterius locum.</td><td class=o><mark>dum</mark> alterius locum.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>Crimen <mark>falsi.</mark></td><td class=o>Crimen <mark>falli,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>15</td><td>Periurium.</td><td class=o>Periurium.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>Adulterium vel scortatio</td><td class=o>Adulterium vel ſcortatio</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>aut <mark>solicitatio alienarū</mark></td><td class=o>aut <mark>ſolicitatioalienarũ</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td>nuptiarum, vel etiam</td><td class=o>nuptiarum, vel etiam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Sunt autem vitia quædam</td><td class=o>Sunt autem vitia quædam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>tollerari <mark>possunt</mark></td><td class=o>tollerari <mark>pollunt</mark></td><td class=s>88%</td></tr>
+<tr class=geen><td class=n>21</td><td>m[illegible] correc[illegible]</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Nova</mark> quædam &amp; inu-</td><td class=o><mark>N oua</mark> quædam &amp; inu-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>sitata ratio tractandæ</td><td class=o>ſitata ratio tractandæ</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>scripturæ.</td><td class=o>ſcripturæ.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>Curiosa <mark>inaniū</mark> quæstio-</td><td class=o>Curioſa <mark>inaniũ</mark> quæſtio:</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>26</td><td>num <mark>indagatio.</mark></td><td class=o>num <mark>indagat io.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Doctrinam</mark> non <mark>receptā</mark></td><td class=o><mark>Dottrinam</mark> non <mark>receptã</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>28</td><td>in ecclesia aut novum</td><td class=o>in eccleſia aut nouum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>quendā</mark> morem <mark>introd-</mark></td><td class=o><mark>&quot;_</mark> morem <mark>intro-</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>30</td><td>ucere.</td><td class=o>ucere.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>Negligentia in studiis ac</td><td class=o>Negligentia in ſtudiis ac</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>præsertim in legendis</mark></td><td class=o><mark>præſert m an.</mark></td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>33</td><td>libris sacræ scripturæ.</td><td class=o>libris ſacræ ſcripturæ.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>34</td><td>Negligentia in vitiis re-</td><td class=o>Negligentia in vitiis re⸗</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>35</td><td><mark>prehendendis</mark> quæ <mark>adus[illegible]</mark></td><td class=o><mark>prehcadddis</mark> quæ <mark>adu⸗</mark></td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>36</td><td>SVNT CRIMINA</td><td class=o>SVNT CRIMINA</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>37</td><td>modo <mark>tollerari</mark> possunt.</td><td class=o>modo <mark>tallerari</mark> poſſunt.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>38</td><td>puellarum.</td><td class=o>puellarum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>39</td><td>Furtum.</td><td class=o>Furtum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>40</td><td>Ebrietas.</td><td class=o>Ebrietas.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>41</td><td>Pugna aut digladiatio</td><td class=o>Pugna aut digladiatio</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>42</td><td>quæ legibus punitur.</td><td class=o>quæ legibus punitur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>43</td><td>Usura.</td><td class=o>Vſura.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>44</td><td>Ludi <mark>legib⁹</mark> prohibiti ex</td><td class=o>Ludi <mark>legibꝰ</mark> prohibiti ex</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>45</td><td>quibus scandala <mark>oriūs</mark></td><td class=o>quibus ſcandala <mark>oriũ⸗</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>46</td><td>tur.</td><td class=o>tur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>47</td><td>Saltationes &amp; <mark>lasciuiæ.</mark></td><td class=o>Saltationes &amp; <mark>laſciuix.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>48</td><td>Crimen quod notatur in</td><td class=o>Crimen quod notatur in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>49</td><td>samia.</td><td class=o>famia.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>50</td><td>Denique omnia crimina</td><td class=o>Denique omnia crimina</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>51</td><td>ob quæ alius quispiam</td><td class=o>ob quæ alius quiſpiam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>52</td><td>ab ecclesia separandus</td><td class=o>ab eccleſia ſeparandus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>53</td><td>esset.</td><td class=o>eſſet.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>54</td><td><mark>[illegible, ~1 letter]</mark> aut delicta quæ nonnihil <mark>[illegible,</mark></td><td class=o>aut delicta quæ nonnihil</td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>55</td><td><mark>~1 letter]odo</mark> fraterna <mark>corum [illegible, ~3</mark></td><td class=o><mark>modo</mark> fraterna <mark>eorum</mark></td><td class=s>62%</td></tr>
+<tr class=geen><td class=n>56</td><td>letters]tio fiat.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>57</td><td>lationi <mark>proxima</mark> est.</td><td class=o>lationi <mark>prox ima</mark> eſt.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>58</td><td>Scurrilitas.</td><td class=o>Scurrilitas.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>59</td><td>Mendacium.</td><td class=o>Mendacium.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>60</td><td><mark>Maledictia</mark> &amp; detractio.</td><td class=o><mark>Maledicẽtia</mark> &amp; detractio.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>61</td><td>Spurcus sermo,</td><td class=o>Spurcus ſermo.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>62</td><td>Conuitia &amp; iniuriæ.</td><td class=o>Conuitia &amp; iniuriæ.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>63</td><td>Temeritas.</td><td class=o>Temeritas.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>64</td><td>Vafrities &amp; praua astutia</td><td class=o>Vafrities &amp; praua aſtutia</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>65</td><td>Auaritia &amp; tenacitas, <mark>I-</mark></td><td class=o>Auaritia &amp; tenacitas,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>66</td><td><mark>ra</mark> &amp; excandescentia,</td><td class=o><mark>Ira</mark> &amp; excandeſcentia,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>67</td><td>Lites &amp; iurgia,</td><td class=o>Lites &amp; iurgia.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>68</td><td>Habitus, vestitus, gestus</td><td class=o>Habitus, veſtitus, geſtus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>69</td><td>dissolutus, aut parum</td><td class=o>diſſolutus, aut parum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>70</td><td><mark>decus,</mark> ac eiusmodi.</td><td class=o>ac eiuſmodi.</td><td class=s>80%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Si minister in graviora illa crimina inciderit quæ <mark>pu-</mark></td><td class=o>Si miniſter in grauiora illa crimina inciderit quæ <mark>pus</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>2</td><td>niuntur <mark>legibus</mark> nulloque modo tolerari debent, mi-</td><td class=o>njuntur <mark>leg ibus</mark> nulloque modo tolerari debent, mi-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>nistri ac seniores <mark>utriusque</mark> ecclesiæ illum ministerio</td><td class=o>niſtri ac ſeniores <mark>vtriulque</mark> eccleſiæ illum miniſterio</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>4</td><td>indignum iudicent, &amp; causa ad episcopum relata <mark>ipsū</mark></td><td class=o>indignum iudicent, &amp; cauſa ad epiſcopum relata <mark>ipſũ</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>destituant.</td><td class=o>deſtituant.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Si vero in ea crimina sit lapsus quorum prima inqui-</td><td class=o>Si vero in ea crimina fit lapſus quorum prima inqui-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>sitio &amp; notio ad consistorium ecclesiasticum pertinet,</td><td class=o>ſitio &amp; notio ad conſiſtorium eccleſiaſticum pertinet,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>ministri &amp; seniores rem <mark>diligenter</mark> examinent ut si</td><td class=o>miniſtri &amp; ſeniores rem <mark>diligenaer</mark> examinent vt ſi</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td>reus <mark>fuerit</mark> minister ad episcopum cum elogio mittat.</td><td class=o>reus <mark>fucrit</mark> miniſter ad epiſcopum cum elogio mittat᷑.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>In minoribus vero delictis <mark>teneatur</mark> is ordo quem</td><td class=o>In minoribus vero delictis <mark>tencatur</mark> is ordo quem</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>præscribit Christus <mark>Matt, 18. nec</mark> quisquam ad <mark>iudiciū</mark></td><td class=o>præſcribit Chriſtus <mark>Matr,18.nec</mark> quiſquam ad <mark>iudicin</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td>ecclesiasticum præterquam ad extremum, <mark>confugiat.</mark></td><td class=o>eccleſiaſticum præterquam ad extremum, <mark>confugiar,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>¶</mark> De numero &amp; tempore concionum.</td><td class=o>De numero &amp; tempore concionum.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>14</td><td>Certos</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>15</td><td>dies certasque horas concionibus præfigi &amp;</td><td class=o><mark>.</mark> dies certaſque horas concionibus præfigi &amp;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>assignari</mark> necesse est, ut sciat populus quando &amp;</td><td class=o><mark>——</mark> neceſſe eſt, vt ſciat populus quando &amp;</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>17</td><td>quamobrem convenire <mark>debeat.</mark> Hora ergo nona ante</td><td class=o>quamobrem conuenire <mark>debcat,</mark> Hora ergo nona ante</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>meridiem ut</mark> solet die dominico matutinæ concioni,</td><td class=o>ſolet die dominico matutinæ concioni,</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>19</td><td>secunda vero post meridiem alteri assignetur.</td><td class=o>ſecunda vero poſt meridiem alteri aſſignetur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>Quum vero Catechismus præ cæteris in ecclesia ne-</td><td class=o>Quum vero Catechiſmus præ cæteris in eccleſia ne-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>cessarius</mark> sit, non solum puerorum sed rudium causa,</td><td class=o><mark>ccſlarius</mark> ſit, non ſolum puerorum ſed rudium cauſa,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td>aptum &amp; <mark>cōmodum</mark> ei tempus constitui decet. Prima</td><td class=o>aptum &amp; <mark>cõmodum</mark> ei tempus conſtitui decet. Prima</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>igitur hora post meridiem eodem die dominico inter</td><td class=o>igitur hora poſt meridiem eodem die dominico inter</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>duas <mark>conciones</mark> ei poterit assignari.</td><td class=o>duas <mark>conc iones</mark> ei poterit aſsignari.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>Cæteris diebꝰ matutina concio maturius hoc est hora</td><td class=o>Cæteris diebꝰ matutina concio maturius hoc eſt hora</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>octaua auspicanda erit. <mark>Sed quōniam plēbs è semo-</mark></td><td class=o>octaua auſpicanda erit.</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>27</td><td>tis &amp; <mark>longe distantibus urbis</mark> partibus non statim ag-</td><td class=o>tis &amp; <mark>longe;diſtantibus yrbis</mark> partibus non ſtatim ag-</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>gregari potest,</mark> ne <mark>ii</mark> qui citius accesserunt tempus illic</td><td class=o>ne <mark>11</mark> qui citius acceſſerunt tempus illic</td><td class=s>81%</td></tr>
+<tr class=geen><td class=n>29</td><td>frustra terant, aut de rebus inanibus inter se nugētur, unus e senioribus aut diaconis aliquid leget è sacris literis ante concionē, vsque dum pastor eam incipiat, idqꝫ præsertim diebus dominicis &amp; Iouis, atque eum librum qui cœptus fuerit, iidem lectores deinceps suo ordine persequentur.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>30</td><td>Qui antea constitutus est precibus dies, Iouis sci-</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>licet idem observetur sedulo, ut populus ad invocan-</td><td class=o>licet idem obſeruetur ſedulo, vt populus ad inuocan-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>dum Deum pro necessitatibus publicis &amp; privatis in-</td><td class=o>dum Deum pro neceſsitatibus publicis &amp; priuatis in-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>citetur:</mark> induto etiam ieiunio quoties necessitas postu-</td><td class=o><mark>cicerur:</mark> induto etiam ieiunio quoties neceſsitas poſtu</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>4</td><td>labit.</td><td class=o>labit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>De exercitatione <mark>prophetica.</mark></td><td class=o>De exercitatione <mark>prophetice.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>CErteum</mark> quoque diem explicandæ scripturæ, quam</td><td class=o><mark>(Eun</mark> quoque diem explicandæ ſcripturæ, quam</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>7</td><td>propheticam exercitationem vocant, constitui o-</td><td class=o>propheticam exercitationem vocant, conſtitui o-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>portet. Mihi vero apti fore <mark>videntur solemnes</mark> ij dies</td><td class=o>portet. Mihi vero apti fore <mark>vidẽtur ſolempnes</mark> ij dies</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td>in quibus hic populus sæpius in anno feriatur, Ceteris</td><td class=o>in quibus hic populus ſæpius in anno feriatur. Ceteris</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>enim <mark>diebus</mark> tum propter occupationes tum propter</td><td class=o>enim <mark>dicbus</mark> tum propter occupationes tum propter</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>amplitudinem urbis non ita facile est mane <mark>convenire.</mark></td><td class=o>amplitudinem vrbis non ita facile eſt mane <mark>cõuenire.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>Solemnibus ergo illis diebus <mark>conveniunt</mark> ministri &amp;</td><td class=o>Solemnibus ergo illis diebus <mark>conuenient</mark> miniſtri &amp;</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>seniores hora secunda a prandio in ecclesia, ac quisque</td><td class=o>ſeniores hora ſecunda a prandio in eccleſia, ac quiſque</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>ordine suo vicissim locum <mark>eius</mark> libri qui propositus</td><td class=o>ordine ſuo viciſsim locum <mark>c:u&gt;</mark> libri qui propoſitus</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td>fuerit, exponet: non ut in concionibus, <mark>quæ</mark> habentur</td><td class=o>fuerit, exponet: non vt in concionibus, <mark>quz</mark> habentur</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>ad populum, sed velut in prælectionibus in quibꝰ stu-</td><td class=o>ad populum, ſed velut in prælectionibus in quibꝰ ſtu-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>dendum</mark> est, ut <mark>genuinus</mark> eruatur scripturæ sensus, <mark>atq3</mark></td><td class=o><mark>delum</mark> eſt, vt <mark>geuninus</mark> eruatur ſcripturæ ſenſus, <mark>atqʒ</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>18</td><td>ipsius vsus <mark>declaretur.</mark></td><td class=o>ipſius vſus <mark>declarerur,</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>Ad hanc exercitationem, <mark>hoc est, ad explicandum</mark></td><td class=o>Ad hanc exercitationem,</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>suo</mark> ordine <mark>locū scripturæ</mark> admittatur nemo, nisi qui</td><td class=o><mark>ſao</mark> ordine <mark>locũ ſcriprurz</mark> admittatur nemo, niſi qui</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>21</td><td>ministri &amp; seniorum iudicio idoneus <mark>censebitur, atq3</mark></td><td class=o>miniſtri &amp; ſeniorum iudicio idoneus <mark>cenſcbitur,atqz</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>in cathologum redigetur.</mark> Liberum tamen fiat aliis</td><td class=o>Liberum tamen fiat aliis</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>23</td><td>aut addere <mark>iis</mark> quæ dicta fuerint, si quid dederit Dñus,</td><td class=o>aut addere <mark>lis</mark> quæ dicta fuerint, ſi quid dederit Dñus,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>aut <mark>quæstionem</mark> proponere quæ ad rem faciat, modoue</td><td class=o>aut <mark>queſtionem</mark> proponere quæ ad rem faciat, modoue</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>25</td><td>euagari aut longius digredi cuiquam permittatur.</td><td class=o>euagari aut longius digredi cuiquam permittatur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Vbi conclusum ac definitum fuerit, nemo quidquam</td><td class=o>Vbi concluſum ac definitum fuerit, nemo quidquam</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>addat aut inquirat,</mark> ne disputationis species oriatur.</td><td class=o>ne diſputationis ſpecies oriatur.</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>28</td><td>Re <mark>peracta postquā</mark> discesserit populus admoneatur</td><td class=o>Re <mark>peratta poſtqui</mark> diſceſſerit populus admoneatur</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>29</td><td>prophetans <mark>fraternè</mark> &amp; <mark>amicè</mark> si qua in <mark>relapsus</mark> est.</td><td class=o>prophetans <mark>traterne</mark> &amp; <mark>amice</mark> ſi qua in <mark>re lapſus</mark> eſt.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>30</td><td>Secundum ordinem doctorum <mark>esse diximus, Eorū</mark></td><td class=o>Secundum ordinem doctorum <mark>eſſediximus.Eorũ</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>porro</mark> officium est veram &amp; sanam doctrinam tueri,</td><td class=o><mark>porto</mark> officium eſt veram &amp; ſanam doctrinam tueri,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>32</td><td>docere, explicare, ac modis omnibus precauere ne aut</td><td class=o>docere, explicare, ac modis omnibus precauere ne aut</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td>ignorantia aut errore, aut prauis opinionibus <mark>corrū-</mark></td><td class=o>ignorantia aut errore, aut prauis opinionibus <mark>corrũ-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>patur, atque is</mark> gradus ministerio propior, &amp; regimini</td><td class=o>gradus miniſterio propior, &amp; regimini</td><td class=s>85%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>ecclesiæ coniunctior est, præsertim eorum qui versan-</td><td class=o>eccleſiæ coniunctior eſt, præſertim eorum qui verſan⸗</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>tur in</mark> theologia. Sed quum exigua sit hæc ecclesia, &amp;</td><td class=o><mark>t urin</mark> theologia. Sed quum exigua ſit hæc eccleſia, &amp;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>maiore</mark> ex parte constet illiteratis <mark>hominibus,</mark> quibus</td><td class=o><mark>matore</mark> ex parte conſtet illiteratis <mark>hom iuibus,</mark> quibus</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>4</td><td>conciones &amp; <mark>catechismi</mark> abunde <mark>satisfaciunt,</mark> de iis tra-</td><td class=o>conciones &amp; <mark>catechilmi</mark> abunde <mark>ſatisfacinnt,</mark> de iis tra</td><td class=s>96%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>ctare ſuperuacai:</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>ctare superfluacaneum est.</mark> Quod si <mark>cresceret ecclesia, ac</mark></td><td class=o>Quod ſi <mark>creſcerer ecclelia,</mark></td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>6</td><td>numerus quispiam <mark>auditorum</mark> ad eam <mark>lectionem pa-</mark></td><td class=o>numerus quiſpiam <mark>auditorũm</mark> ad eam <mark>lectior</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td>ratus esset qui in posterum <mark>præessent ecclesiæ</mark> Dei, <mark>vt</mark></td><td class=o>ratus eſſet qui in poſterum <mark>prodeſſent eccleſia</mark> Dei,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>8</td><td>dabitur facultas ita ea <mark>vtendum erit.</mark> Huic ordini an-</td><td class=o>dabitur facultas ita ea <mark>vteudum crit.</mark> Huic ordini an-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td>numerantur ludimagistri ac <mark>præceptores</mark> qui tum in</td><td class=o>numerantur ludimagiſtri ac <mark>preceptores</mark> qui tum in</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>10</td><td>linguis tum <mark>scientiis</mark> pueros &amp; adolescentes <mark>instituunt,</mark></td><td class=o>linguis tum <mark>ſciẽtiis</mark> pueros &amp; adoleſcentes <mark>inſtituũt,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>quorum</mark> opera iis qui maiora assequi <mark>voluit</mark> perneces-</td><td class=o><mark>guorum</mark> opera iis qui maiora aſſequi <mark>volũt</mark> perneceſ-</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>12</td><td>saria est. Eorum officium quum sit imbuere pueros</td><td class=o>ſaria eſt. Eorum officium quum ſit imbuere pueros</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>vera religione, &amp; rudimenta <mark>christianæ</mark> fidei tradere,</td><td class=o>vera religione, &amp; rudimenta <mark>chriſtianz</mark> fidei tradere,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>nemo ad hanc functionem <mark>admitti</mark> debet qui vita &amp;</td><td class=o>nemo ad hanc functionem <mark>admiiti</mark> debet qui vita &amp;</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>doctrina probatus non sit, <mark>certumque testimonium</mark></td><td class=o>doctrina probatus non ſit, <mark>cerrumque teſt imonium</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>proferat ministris &amp; senioribus, qui deinde ipsam</td><td class=o>proferat miniſtris &amp; ſenioribus, qui deinde ipſam <mark>cz</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>episcopo</mark> offerant. Vbi probati fuerint ac recepti com-</td><td class=o><mark>piſcopo</mark> ofſerant. Vbi probati fuerint ac recepti com-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>18</td><td>municent cum <mark>ministris</mark> de libris quos discipulis suis</td><td class=o>municent cum <mark>miniſttis</mark> de libris quos diſcipulis ſuis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>exposituri <mark>sint,</mark> &amp; de ordine &amp; methodo quem <mark>secu-</mark></td><td class=o>expoſituri <mark>ſũt,</mark> &amp; de ordine &amp; methodo quem <mark>ſequu-</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>turi</mark> sunt in docendo atque <mark>vt antur eorū</mark> consil-</td><td class=o>ſunt in docendo atque <mark>vtantur eorũ</mark> conſil</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>21</td><td>io, quo</td><td class=o>io, quo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>facilius pueros promovere possint, nec <mark>quicqꝫ</mark> susci-</td><td class=o>facilius pueros promouere poſsint, nec <mark>quicꝗᷓ</mark> ſuſci-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>piant</mark> suo <mark>ipsorū</mark> arbitratu. <mark>Singulis diebus</mark> dominicis</td><td class=o><mark>plant</mark> ſuo <mark>ipſorũ</mark> arbitratu. <mark>Singulisdiebus</mark> dominicis</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td>discipulos suos <mark>iam</mark> antea instructos &amp; paratos ad re-</td><td class=o>diſcipulos ſuos <mark>iat</mark> antea inſtructos &amp; paratos ad re-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>sponsionem, adducant in templum, vt de catechismi</td><td class=o>ſponſionem, adducant in templum, vt de catechiſmi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>loco &amp; sua fide interrogati ministro respondeant. Se-</td><td class=o>loco &amp; ſua fide interrogati miniſtro reſpondeant. Se-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>d eant</mark> autem discipuli e regione cathedræ in <mark>præcepto-</mark></td><td class=o><mark>deant</mark> autem diſcipuli e regione cathedræ in <mark>precepto-</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>28</td><td>rum conspectu: vt modeste se gerant ac <mark>discedentes</mark> ab-</td><td class=o>rum conſpectu: vt modeſte ſe gerant ac <mark>diſcedẽtes</mark> ab-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>29</td><td>stineant a strepitu &amp; murmure, atque a <mark>præceptoribus</mark></td><td class=o>ſtineant a ſtrepitu &amp; murmure, atque a <mark>preceptoribus</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>30</td><td>ipsis vel pedagog-</td><td class=o>ipſis vel pedagog</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>is reducantur.</td><td class=o>is reducantur.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>¶ De senioribus,</mark> quos <mark>tertij</mark> ordinis esse <mark>diximus.</mark></td><td class=o><mark>us,</mark> quos <mark>terty</mark> ordinis eſſe <mark>diximns.</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>HI</mark> totius gregis atque singulorum statum obser-</td><td class=o><mark>I</mark> totius gregis atque ſingulorum ſtatum obſer-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>34</td><td>uare debent, eosque <mark>amicé</mark> &amp; <mark>bencuolé</mark> mouere</td><td class=o>uare debent, eoſque <mark>amice</mark> &amp; <mark>bencuole</mark> mouere</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>35</td><td>&amp; hortari quos aut aberrare aut delinquere, aut</td><td class=o>&amp; hortari quos aut aberrare aut delinquere, aut</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>36</td><td><mark>dissolutioris</mark> vitæ esse perspexerint, atque etiam vbi</td><td class=o>vitæ eſſe perſpexerint, atque etiam vbi</td><td class=s>84%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>res postulabit ad collegium sive consistorium referre,</td><td class=o>res poſtulabit ad collegium ſiue conſiſtorium referre,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>ubi <mark>correctionibus</mark> fraternis ex communi <mark>omnium</mark> sen-</td><td class=o>vbi <mark>correftionibus</mark> fraternis ex communi <mark>omniũ</mark> ſen-</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>tentia utentur.</mark> Deligendi <mark>ergo</mark> sunt ad hoc munus</td><td class=o>Deligendi <mark>etgo</mark> ſunt ad hoc munus</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>4</td><td>viri qrobæ &amp; <mark>honestæ</mark> vitæ, qui omni crimine atq;</td><td class=o>viri qrobæ &amp; <mark>honeſlz</mark> vitæ, qui omni crimine atq;</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>5</td><td>etiam criminis suspicione <mark>vacant,</mark> timentes Deum &amp;</td><td class=o>etiam criminis ſuſpicione <mark>vacent,</mark> timentes Deum &amp;</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>spirituali prudentia præditi. Ex singulis autem urbis</td><td class=o>ſpirituali prudentia præditi. Ex ſingulis autem vrbis</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>partibus, si</mark> fieri potest deligantur,</td><td class=o>fieri poteſt deligantur,</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>8</td><td>quo <mark>diligentior</mark></td><td class=o>quo <mark>diligẽtior</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>gregis</mark> observatio fiat. Sed antea omnia curandum est ut</td><td class=o><mark>gis</mark> obſeruatio fiat. Sed antea omnia curandum eſt vt</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>prudentes</mark> sint &amp; studiosi <mark>religionis.</mark></td><td class=o><mark>prudearecs</mark> ſint &amp; ſtudioſi <mark>religions.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>¶</mark> Forma <mark>electionis.</mark></td><td class=o>Forma <mark>eletlionis.</mark></td><td class=s>93%</td></tr>
+<tr><td class=n>12</td><td>F-</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>13</td><td>Ormam <mark>electionis eandē feré</mark> sequemur quæ hacte-</td><td class=o>Ormam <mark>ele&amp;ionis eandẽ ferè</mark> ſequemur quæ hacte-</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>14</td><td>nus <mark>observata</mark> fuit, ut vitemus murmura, &amp; <mark>omnium</mark></td><td class=o>nus <mark>ovſcruata</mark> fuit, vt vitemus murmura, &amp; <mark>omniũ</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>15</td><td>ora obstruamus. Omnes igitur qui iam antea eccle-</td><td class=o>ora obſtruamus. Omnes igitur qui iam antea eccle-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>fix</mark> nomen dederunt accedant <mark>ordine ad eorum men-</mark></td><td class=o><mark>{ix</mark> nomen dederunt accedant <mark>ordincad corum mens</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>17</td><td>sam qui suffragia describunt, atque</td><td class=o>ſam qui ſuffragia deſcribunt, atque</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>ab <mark>iis</mark> primum no-</td><td class=o>ab <mark>ris</mark> primum no-</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>19</td><td>men suum, deinde <mark>eorum</mark> quos sincero animi iudicio</td><td class=o>men ſuum, deinde <mark>corum</mark> quos ſincero animi iudicio</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td>puraque conscientia magis idoneos censent, nomina</td><td class=o>puraque conſcientia magis idoneos cenſent <mark>,</mark> nomina</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>describenda curent. Tertio scriptum illud ad superio-</td><td class=o>deſcribenda curent. Tertio ſcriptum illud ad ſuperio-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>rem mensam deferant ad eos qui numerant suffragia,</td><td class=o>rem menſam deferant ad eos qui numerant ſuffragia,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>&amp; <mark>singulorum</mark> scripta condunt aut eodem filo conne-</td><td class=o>&amp; <mark>ſingulotum</mark> ſcripta condunt aut eodem filo conne-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>ctunt:</mark> ac notatis suffragiis modeste alia via rece-</td><td class=o>ac notatis ſuffragiis modeſte alia via rece⸗</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>25</td><td>dant.</td><td class=o>dant,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>Atque hoc <mark>quidem</mark> in presens, <mark>in posterum</mark></td><td class=o>Atque hoc <mark>quid: m</mark> in preſens,</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>27</td><td>vero bene constitutis rebus aut <mark>saltem rite</mark> inchoatis</td><td class=o>vero bene conſtitutis rebus aut <mark>ſalrem rice</mark> inchoatis</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>28</td><td>quid magis expediat prospiciendum erit. An vero</td><td class=o>quid magis expediat proſpiciendum erit. An vero</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>perpetui an temporarii futuri sint postea <mark>videndi,</mark> &amp;</td><td class=o>perpetui an temporarii futuri ſint poſtea <mark>videndũ,</mark> &amp;</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>30</td><td>quod magis ex usu ecclesiæ futurum est statuendum</td><td class=o>quod magis ex vſu eccleſiæ futurum eſt ſtatuendum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>erit. Si enim posthac magis idonei accesserint, ecclesia</td><td class=o>erit. Si enim poſthac magis idonei acceſſerint, eccleſia</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>ipsorum opera &amp; ministerio <mark>privanda</mark> non est. <mark>Rursum</mark></td><td class=o>ipſorum opera &amp; miniſterio <mark>priuenda</mark> non eſt. <mark>Rurſũ</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>33</td><td>perturbationibus &amp; molestiis occurrendum <mark>erit</mark> quæ <mark>in</mark></td><td class=o>perturbationibus &amp; moleſtiis occurrendum <mark>exit</mark> quæ</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>eiusmodi mutationibus</mark> sæpe <mark>accidunt</mark> &amp; sane expe-</td><td class=o><mark>in ciuſmodimurationibus</mark> ſæpe <mark>accidũt</mark> &amp; ſane expe-</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>35</td><td>dit eos absque graui causa non mutari, ac retineri <mark>qui</mark></td><td class=o>dit eos abſque graui cauſa non mutari, ac retineri <mark>quit</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>36</td><td><mark>fideliter officio</mark> functi erunt. <mark>Quod</mark> tamen ecclesiæ</td><td class=o><mark>fideliterofficto</mark> functi erunt. <mark>_</mark> tamen eccleſiæ</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>37</td><td><mark>liberum</mark> faciemus,</td><td class=o><mark>berum</mark> faciemus,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>38</td><td>quæ in ea <mark>re</mark> pastorum &amp; <mark>ministrorum</mark></td><td class=o>quæ in ea <mark>te</mark> paſtorum &amp; <mark>miniſtrorũ</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>39</td><td>consilium sequutura est.</td><td class=o>conſilium ſequutura eſt,</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>¶</mark> Postquam seniores <mark>electi</mark> &amp; confirmati fuerint, <mark>hæ constitutiones</mark></td><td class=o>Poſtquam ſeniores <mark>eletti</mark> &amp; confirmati fuerint, <mark>be conſlitutiones</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>quæ</mark> ad ipsorum munus pertinent, ipsis præsentibus palam in <mark>tota</mark></td><td class=o><mark>qua</mark> ad ipſorum munus pertinent, ipſis præſentibus palam in <mark>tote</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>ecclesia</mark> recitentur.</td><td class=o><mark>eccicſia</mark> recitentur.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Partiantur</mark> seniores munia sua per decurias quam</td><td class=o><mark>Artiantur</mark> ſeniores munia ſua per decurias quam</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>commodissime</mark> fieri poterit, ac singuli descripta</td><td class=o><mark>ime</mark> fieri poterit, ac ſinguli deſcripta</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>6</td><td>habeant eorum nomina qui ipsorum curæ com-</td><td class=o>habeant eorum nomina qui ipſorum curæ com-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>missi fuerint, quo quisque suos diligentius <mark>observare,</mark></td><td class=o>miſsi fuerint, quo quiſque ſuos diligentius <mark>obſcruare,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>ac facilius <mark>munere</mark> suo defungi <mark>possit.</mark></td><td class=o>ac facilius <mark>muncre</mark> ſuo deſungi <mark>polsit.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td>2 Quum noui hospites Galli huc appulerunt <mark>quisp;</mark></td><td class=o>2 Quum noui hoſpites Galli huc appulerunt <mark>quiſq;</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td>seniorum in sua decuria de iis inquirat ac de cæteris</td><td class=o>ſeniorum in ſua decuria de iis inquirat ac de cæteris</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>quos secum ducunt, &amp; causam eorum <mark>aduentus</mark> explo-</td><td class=o>quos ſecum ducunt, &amp; cauſam eorum <mark>aduẽtus</mark> explo-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>ret diligenter. Qua animadversa pastorem <mark>admoneat,</mark></td><td class=o>ret diligenter. Qua animaduerſa paſtorem <mark>admontat,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>ut ipse officio suo fungatur.</td><td class=o>vt ipſe officio ſuo fungatur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>3 Quod si religionis causa aduenerit hospes, pastor</td><td class=o>3 Quod ſi religionis cauſa aduenerit hoſpes, paſtor</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>cum senioribus testimonium si quod attulerit perle-</td><td class=o>cum ſenioribus teſtimonium ſi quod attulerit perle⸗</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>gat</mark> atque obseruet. Si vero ob <mark>persecutionem</mark> aut <mark>al-</mark></td><td class=o><mark>pat</mark> atque obſeruet. Si vero ob <mark>perſequutionem</mark> aut <mark>a-</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>iud</mark> impedimentum præ nimia festinatione nullum</td><td class=o><mark>wud</mark> impedimentum præ nimia feſtinatione nullum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>testimoniū</mark> adferre potuerit, <mark>interrogatur</mark> de fide sua</td><td class=o><mark>teſtimoniũ</mark> adferre potuerit, <mark>interrogetur</mark> de fide ſua</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td>&amp; vitæ eius ratio <mark>obseruetur.</mark></td><td class=o>&amp; vitæ eius ratio <mark>obleruetur.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td>4 Si non religionis sed alius negotii causa aduene-</td><td class=o>4 Si non religionis ſed alius negotii cauſa aduene⸗</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>rit, aut religionem <mark>prætexens</mark> errorem aliquem aut</td><td class=o>rit, aut religionem <mark>præcexens</mark> errorem aliquem aut</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>prauam opinionem <mark>tueatur a</mark> qua recedere nolit ad e-</td><td class=o>prauam opinionem <mark>tucatura</mark> qua recedere nolit ad e-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>piscopum deferatur.</td><td class=o>piſcopum deferatur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>5 <mark>Quod</mark> attinet ad Gallos qui iam antea isthic habi-</td><td class=o>5 <mark>Quad</mark> attinet ad Gallos qui iam antea iſthic habi⸗</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>tarent</mark> priusquam euangelii <mark>libertas</mark> data esset, neque</td><td class=o><mark>tarunt</mark> priuſquam euangelii <mark>ſibertas</mark> data eſſet, neque</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>26</td><td>nomen suum ecclesiæ Gallicæ dederunt; obseruent se-</td><td class=o>nomen ſuum eccleſiæ Gallicæ dederunt: obſeruent ſe⸗</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>niores an Anglicam ecclesiam frequentent, atque <mark>etiā</mark></td><td class=o>niores an Anglicam eccleſiam frequentent, atque <mark>etiã</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>an Anglorum linguam intelligant: <mark>ut si neutri ecclesiæ</mark></td><td class=o>an Anglorum linguam intelligant:</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>adhæreat,</mark> aut simulent se alterutram frequentare, <mark>qui</mark></td><td class=o>aut ſimulent ſe alterutram frequentare,</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>30</td><td>ab <mark>utraque</mark> alieni sint, neque fidei doctrinam <mark>teneant,</mark></td><td class=o>ab <mark>ytraque</mark> alieni ſint, neque fidei doctrinam <mark>tencant,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>deferātur</mark> ad episcopum qui eos de fide sua</td><td class=o><mark>deferãtur</mark> ad epiſcopum qui eos de fide ſua <mark>—</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>interrogat,</mark> atque intelligat quid <mark>habeāt</mark> religionis. Idque sedulo</td><td class=o>atque intelligat quid <mark>habeãt</mark> religionis. Idque ſedulo</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>33</td><td>obseruandum erit ne sectis aut <mark>impiis hominibus im-</mark></td><td class=o>obſeruandum erit ne ſectis aut <mark>impi</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>pleatur</mark> hoc regnum, aut <mark>saltē</mark> natio nostra eiusmodi</td><td class=o><mark>pleatut</mark> hoc regnum, aut <mark>ſaltẽ</mark> natio noſtra eiuſmodi</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>35</td><td><mark>tabe</mark> ac sece purgetur.</td><td class=o><mark>dtabe</mark> ac fece purgetur.</td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=17' target=_blank>scan 17</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Quomodo p-stores</mark> ac <mark>seniores</mark> se gerere debeant erga</td><td class=o><mark>Quamodo p. ſtores</mark> ac <mark>ſenioret</mark> ſe gerere debeant erga</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>omnes</mark> qui <mark>ecclesiæ</mark> nomen dederunt.</td><td class=o><mark>cmnes</mark> qui <mark>ecclifue</mark> nomen dederunt.</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>IN</mark> corrigendis cuiusque vitiis aut delictis ordote-</td><td class=o><mark>N</mark> corrigendis cuiuſque uitiis aut delictis ordote.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>4</td><td>nendus erit quem præscripsit Christus, Matt. <mark>18.</mark></td><td class=o>nendus erit quem præſcripſit Chriſtus. Matt. <mark>ig.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Nempe,</mark> ut <mark>seorfim</mark> ac secreto <mark>reprehendatur</mark> ea <mark>quæ</mark></td><td class=o>vt <mark>ſeoriim</mark> ac ſecreto <mark>reprehendãtur</mark> ea <mark>qua</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>6</td><td>sunt occulta <mark>:</mark> nec quisquam <mark>proximum ad</mark> ecclesiam</td><td class=o>ſunt occulta: nec quiſquam <mark>proximumad</mark> eccleſiam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>adducat, ut <mark>cum</mark> delicti &amp; <mark>facinoris</mark> alicuius nondum</td><td class=o>adducat, vt <mark>eum</mark> delicti &amp; <mark>tacinoris</mark> alicuius nondum</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>8</td><td>noti aut diuulgati,</td><td class=o>noti aut diuulgati,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>ex quo nullum prodierit <mark>scandalū,</mark></td><td class=o>ex quo nullum prodierit <mark>ſcandalũ,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>palam</mark> accuset: modo is exhortationi ac reprehensioni</td><td class=o><mark>alam</mark> accuſet: modo is exhortationi ac reprehenſioni</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>non sit relustatus, nec</mark> se <mark>pertinacem</mark> præbuerit.</td><td class=o><mark>uec</mark> ſe <mark>peruicacem</mark> præbuerit.</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>12</td><td>7 Qui priuatas reprehensiones reiecerint aut deri-</td><td class=o>7 Qui priuatas reprehenſiones reiecerint aut deri.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>serint, rursum</mark> ab ecclesia moneantur. Quod <mark>si</mark> nullo-</td><td class=o><mark>erint, rxurſum</mark> ab eccleſia moneantur. Quod <mark>{i</mark> nullo-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>modo culpam agnoscere velint, licet <mark>conuicti, arceant</mark></td><td class=o>modo culpam agnoſcere velint, licet <mark>conutQi,arceant</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>a cœna domini, donec ad meliorem mentem redeant.</td><td class=o>a cœna domini, donec ad meliorem mentem redeant,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>8 Publica autem &amp; manifesta vitia quæ dissimulari</td><td class=o>8 Publica autem &amp; manifeſta vitia quæ diſsimulari</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>non possunt, si admonitionem solummodo <mark>requirant</mark></td><td class=o>non poſſunt, ſi admonitionem ſolummodo <mark>requir ant</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>coram ecclesia,</mark> hoc est, <mark>in</mark> seniorum cœtu <mark>amicè</mark> &amp; be-</td><td class=o>hoc eſt, <mark>n</mark> ſeniorum cœtu <mark>amice</mark> &amp; be-</td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>neuolè</mark> reprehendantur, ut se emendant <mark>qui iis dediti</mark></td><td class=o><mark>ncuole</mark> reprehendantur, vt ſe emendant</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>20</td><td>fuerint. Qui resipuerint nulla amplius molestia assi-</td><td class=o>fuerint. Qui reſipuerint nulla amplius moleſtia affi-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>ciantur.</td><td class=o>ciantur,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>9 Qui scelus aut</mark> flagitium admiserit quod</td><td class=o><mark>Quiſcelusavt</mark> flagitium admiſerit quod <mark>8</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>grauios-rem</mark> castigationem requirit, in eum uti res postulabit</td><td class=o><mark>rem</mark> caſtigationem requirit, in eum vti res poſtulabit</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>animaduertendum :</mark> eique denunciandum uti a cœna</td><td class=o><mark>ani maduertendum:</mark> eique denunciandum vti a cœna</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>abstineat</mark> ad tempus, ut humilietur coram Deo, <mark>cul-</mark></td><td class=o>ad tempus, vt humilietur coram Deo, <mark>culs</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>26</td><td>pamq; suam agnoscat atq; expendat.</td><td class=o>pamq; ſuam agnoſcat atq <mark>z</mark> expendat.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>10 Quod</mark> si contumacia aut rebellione ad <mark>sacramē-</mark></td><td class=o><mark>Quad</mark> ſi contumacia aut rebellione ad <mark>ſa cramẽ-</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>tum cœnæ contra prohibitionem se ingerat, arceatur</td><td class=o>tum cœnæ contra prohibitionem ſe ingerat, arceatur</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>a <mark>ministro, cùm</mark> ei ad communionem accedere non li-</td><td class=o>a <mark>miniſtro,cum</mark> ei ad communionem accedere non li-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>30</td><td>ceat. Quod si forte minister eum <mark>non</mark> animaduertat</td><td class=o>ceat. Quod fi forte miniſter eum <mark>yon</mark> animaduertat</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>imprudentia,</mark> aut <mark>obliuione prætereat, senioris officiū</mark></td><td class=o>aut <mark>obliuioue preteteat, ſeni oris officiũ</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>32</td><td>erit ipsum admonere.</td><td class=o>erit ipſum admonere.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>11</mark> Qui obstinata animi <mark>pertinacia</mark> sese obdurabunt,</td><td class=o>Qui obſtinata animi <mark>peruicacia</mark> ſeſe obdurabunt,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>34</td><td>nec fraternas correctiones admittent, <mark>denunciantur</mark> ec-</td><td class=o>nec fraternas correctiones admittent, <mark>denũcientur</mark> ec-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>35</td><td><mark>clesiæ tanquam</mark> deplorati homines, quibus extrema</td><td class=o><mark>clefix ranquam</mark> deplorati homines, quibus extrema</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>36</td><td><mark>quæq;</mark> remedia adhibenda sunt <mark>:</mark> ut pudore affecti ad</td><td class=o><mark>quzqz</mark> remedia adhibenda ſunt: vt pudore affecti ad</td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=18' target=_blank>scan 18</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>pœnitentiâ</mark> reducantur, atque humiliores reddantur.</td><td class=o><mark>pœnitentiã</mark> reducantur, atque humiliores reddantur.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td>Denique publicè arceantur a communione &amp; sacris,</td><td class=o>Denique publicè arceantur a communione &amp; ſacris,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>donec serio perculsi peccatum suum <mark>fateantur,</mark> ac <mark>tunc</mark></td><td class=o>donec ſerio perculſi peccatum ſuum <mark>ſateaatur,</mark> ac <mark>tune</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>4</td><td>etiam <mark>publicè</mark> reconcilientur <mark>toti</mark> ecclesiæ atque ad-</td><td class=o>etiam <mark>publice</mark> reconcilientur <mark>tort</mark> eccleſiæ atque ad-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>5</td><td>mittantur.</td><td class=o>mittantur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>12</mark> Item qui veram fidei <mark>confessionem</mark> obiurarint,</td><td class=o>Item qui veram fidei <mark>conſefs ionem</mark> obiurarint,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>aut qui post cœnæ <mark>perceptionem se se</mark> polluerint sacri-</td><td class=o>aut qui poſt cœnæ <mark>perceptioneui feſe</mark> polluerint ſacri-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td>legio missæ, aut nefandis aliis superstitionibus papi-</td><td class=o>legio miſſæ, aut nefandis aliis ſuperſtitionibus papi⸗</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>starum,</mark> non prius admittantur quam pœnitentiam</td><td class=o>non prius admittantur quam pœnitentiam</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>10</td><td>egerint, ac publicè <mark>se se ecclesiæ</mark> conciliarint.</td><td class=o>egerint᷑, ac publicè <mark>ſeſe eccleſia</mark> conciliarint.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>11</td><td>13 His tamen omnibus adhibeatur tanta moderatio</td><td class=o>13 His tamen omnibus adhibeatur tanta moderatio</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>ut nemo</mark> se <mark>inhumanius</mark> aut immitius <mark>tractati</mark> me-</td><td class=o>ſe <mark>innhumanius</mark> aut immitius <mark>tractatũ</mark> me-</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>13</td><td>rito queri possit. Danda enim opera ut correctiones</td><td class=o>rito queri poſsit. Danda enim opera vt correctiones</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>veræ sint medicinæ <mark>quibꝰ</mark> peccatores ad Christum re-</td><td class=o>veræ ſint medicinæ <mark>quib</mark> peccatores ad Chriſtum re-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>15</td><td>ducantur.</td><td class=o>ducantur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>14 <mark>Sic</mark> autem gerantur hæc omnia ut <mark>neqꝫ</mark> ministri</td><td class=o>14 <mark>S ie</mark> autem gerantur hæc omnia vt <mark>neqz</mark> miniſtri</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>neque seniores civilem iurisdictionem <mark>ullo modo</mark> u-</td><td class=o>neque ſeniores ciuilem iuriſdictionem <mark>vllomodo</mark> v-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>surpent: sed gladio verbi solummodo <mark>utantur.</mark></td><td class=o>ſurpent: fed gladio verbi ſolummodo <mark>vrantur,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td>15 Nemo pastorum aut seniorum cuiquam detegat</td><td class=o>15 Nemo paſtorum aut ſeniorum cuiquam detegat</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>ea <mark>quæ</mark> in consistorio acta fuerint, nisi <mark>a cœtu</mark> reiici &amp;</td><td class=o>ea <mark>quz</mark> in conſiſtorio acta fuerint, niſi <mark>acceru</mark> reiici &amp;</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>periturus</mark> haberi velit.</td><td class=o><mark>periurus</mark> haberi velit.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td>16 Ut hæc obseruentur &amp; subsistat aliqua disciplina</td><td class=o>16 Vt hæc obſeruentur &amp; ſubſiſtat aliqua diſciplina</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>in ecclesia Dei, pastores una cum senioribus semel in</td><td class=o>in eccleſia Dei, paſtores vna cum ſenioribus ſemel in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>hebdomada certo die collecti tractent de <mark>communi-</mark></td><td class=o>hebdomada certo die collecti tractent de <mark>communis</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>25</td><td>bus negotiis, &amp; <mark>eos</mark> qui monendi erunt ad se <mark>accersant.</mark></td><td class=o>bus negotiis, &amp; <mark>cos</mark> qui monendi erunt ad ſe <mark>accer-</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>17 Quod si obedire quispiam</mark> iis recuset dum fun-</td><td class=o><mark>iam</mark> iis recuſet dum fun-</td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>guntur</mark> officio deferatur <mark>ad episcopū ut eum coerceat.</mark></td><td class=o><mark>gurtur</mark> ofſicio deferatur <mark>«</mark></td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Rogandus</mark> autem erit episcopus ut coercitos rebelles</td><td class=o><mark>—</mark> autem erit epiſcopus vt coercitos rebelles</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>29</td><td>ad consistorium remittat, ut rursum ordine ecclesia-</td><td class=o>ad conſiſtorium remittat, vt rurſum ordine eccleſia-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>stico cum ipsis agatur.</td><td class=o>ſtico cum ipſis agatur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>18 Si qua in re dissentiant seniores, accersant dia-</td><td class=o>18 Si qua in re diſſentiant ſeniores <mark>,</mark> accerſant dia-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>conos, eorumque sententiam audiant. Quod <mark>si ab iis</mark></td><td class=o>conos, eorumque ſententiam audiant. Quod</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>33</td><td>non satis fiat, consulant ministros &amp; <mark>seniores ecclesiæ</mark></td><td class=o>non ſatis fiat, conſulant miniſtros &amp; <mark>ſcaiores eccleſia</mark></td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=19' target=_blank>scan 19</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Belgicæ,</mark> ut ex communi utriusque <mark>ecclesiæ</mark> iudicio</td><td class=o><mark>Belgicz,</mark> vt ex communi vtriuſque <mark>eccleſiz</mark> iudicio</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>2</td><td>res expediri possit.</td><td class=o>res expediri poſsit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Ubi</mark> hæc lecta <mark>fuerint</mark> senioribus promissio <mark>qualis</mark></td><td class=o><mark>Vhi</mark> hæc lecta <mark>fucrint</mark> ſenioribus promiſsio <mark>qua</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>4</td><td>obligant Deo ac ecclesiæ palam ipsis recitabi-</td><td class=o>obligant Deo ac eccleſiæ palam ipſis recitabi⸗</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>5</td><td>tur cui annuere debebunt. Eius exemplar</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>postea subiicietur</mark></td><td class=o><mark>ea ſubucietur</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>in fine libri.</mark></td><td class=o><mark>P gnelibri.</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>8</td><td>Ut contineantur in officio seniores eidem <mark>discipli-</mark></td><td class=o>Vt contineantur in officio ſeniores eidem <mark>diſciplis</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>9</td><td>næ cui pastores obnoxii sint, atque iisdem de causis</td><td class=o>næ cui paſtores obnoxii ſint, atque iiſdem de cauſis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>destituantur.</td><td class=o>deſtituantur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Quartus</mark> ordo, quem Diaconorum esse <mark>diximus.</mark></td><td class=o><mark>Auvtus</mark> ordo, quem Diaconorum eſſe <mark>diximns,</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>IN veteri</mark> ecclesia diaconorum genera duo fuerint:</td><td class=o><mark>Nveteri</mark> eccleſia diaconorum genera duo fuerint?</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>13</td><td>Unum <mark>eorum</mark> qui tum eleemosinas, <mark>tū etiā</mark> annuas</td><td class=o>Vnum <mark>corum</mark> qui tum eleemoſinas, <mark>tũ etiã</mark> annuas</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>14</td><td>pensione[s] reditusque &amp; fructus recipiebant atq; ad-</td><td class=o>penſiones redituſque &amp; fructus recipiebant atq; ad-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>ministrabant. Alterum <mark>eorum</mark> qui ægrotos &amp; infir-</td><td class=o>miniſtrabant. Alterum <mark>corum</mark> qui ægrotos &amp; infir-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>mos curabant. Id quod</td><td class=o>mos curabant. Id quod</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>in hac tenuitate nostra non-</td><td class=o>in hac tenuitate noſtra non-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>dum facile distinguere possumus. Ut tamen eo per-</td><td class=o>dum facile diſtinguere poſſumus. Vt tamen eo per-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>veniri <mark>possit, secer[n]antur</mark> ex iis qui delecti fuerint ii</td><td class=o>ueniri <mark>polsit, ſecetnantur</mark> ex iis qui delecti fuerint ii</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>qui</mark> magis idonei</td><td class=o><mark>ui</mark> magis idonei</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>videntur</mark> ad pecuniam <mark>administran-</mark></td><td class=o><mark>v identur</mark> ad pecuniam <mark>adminiſtri-</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>dam distribuendamq3,</mark> ac reddendas <mark>rationes: alii</mark> vero</td><td class=o><mark>m diſtribuẽdamqʒ,</mark> ac reddendas <mark>rationes:alii</mark> vero</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td>qui ad exhortandum &amp; consolandum apti sunt atque</td><td class=o>qui ad exhortandum &amp; conſolandum apti ſunt atque</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>etiam ad opem &amp; alleuationem ægrotis <mark>ferendā</mark> huic</td><td class=o>etiam ad opem &amp; alleuationem ægrotis <mark>ferendã</mark> huic</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>muneri <mark>destinantur.</mark> Quod si nunc hæc omnia diuidi</td><td class=o>muneri <mark>oe,</mark> Quod ſi nunc hæc omnia diuidi</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>non possint,</mark> singuli in ea vrbis <mark>regione</mark> quæ ipsis assi-</td><td class=o><mark>nou poſs int,</mark> ſinguli in ea vrbis <mark>tegione</mark> quæ ipſis aſſi-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>27</td><td>gnata fuerit utroque munere fungantur.</td><td class=o>gnata fuerit vtroque munere fungantur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>2</mark> Quia vero amplissima est <mark>ista urbs</mark> &amp; latè patet,</td><td class=o>Quia vero ampliſsima eſt <mark>iſtavrbs</mark> &amp; latè patet,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>augendus erit diaconorum numerus ut totidem sta-</td><td class=o>augendus erit diaconorum numerus vt totidem ſta-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>tuantur quot seniores, atque singulis senioribus</td><td class=o>tuantur quot ſeniores, atque ſingulis ſenioribus <mark>(ins</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>singuli</mark> diaconi adiungantur, ut mutuas operas inter se</td><td class=o><mark>guli</mark> diaconi adiungantur, vt mutuas operas inter ſe</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>32</td><td>tradere ac se <mark>invicè</mark> iuvare atq; <mark>etiā</mark> observare possint.</td><td class=o>tradere ac ſe <mark>inuicẽ</mark> iuuare atq; <mark>etiã</mark> obſeruare poſsint.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>33</td><td>In iis eligendis eadem forma nunc &amp; in <mark>posterū servetur</mark></td><td class=o>In iis eligendis eadem forma nunc &amp; in <mark>poſterũ ſer-</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>34</td><td><mark>quæ in senioribus.</mark></td><td class=o><mark>qu inſeaioribug, ..</mark></td><td class=s>80%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=20' target=_blank>scan 20</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>3</mark> Ut autem <mark>facilius</mark> suo defungantur munere, ope-</td><td class=o>Vt autem <mark>{icilius</mark> ſuo defungantur munere, ope-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>repretium</mark> est pecunias omnes quæ in pauperum <mark>gra-</mark></td><td class=o><mark>teprætium</mark> eſt pecunias omnes quæ in pauperum <mark>pc a-</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td>tiam vel una ab omnibus vel a singulis <mark>seorsim</mark> col-</td><td class=o>tiam vel vna ab omnibus vel a ſingulis <mark>ſcorſin.</mark> col <mark>-</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>lectæ fuerint</mark> una eademque crumena includi, <mark>quæ al-</mark></td><td class=o><mark>le ææ fucrint</mark> vna eademque crumena includi,</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>5</td><td>terius <mark>vicibus</mark> servetur a duobus diaconis quos ex <mark>eo-</mark></td><td class=o>terius <mark>v icibus</mark> ſeruetur a duobus diaconis quos ex <mark>co-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>rum <mark>numero seniores</mark> &amp; ministri elegerint. Nullus-</td><td class=o>rum <mark>nuinero ſenioræs</mark> &amp; miniſtri elegerint. Nullus</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>ergo collectam seorsim habeat <mark>pecuniæ, sed quidquid-</mark></td><td class=o>ergo collectam ſeorſim habeat <mark>pecuniã,</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>8</td><td>collegerint singuli conferant in commune.</td><td class=o>collegerint ſinguli conferant in commune.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>4</mark> Item duo per vices uti solitum est præsto sint ad-</td><td class=o>Item duo per vices vti ſolitum eſt præſto ſint ad</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>ianuam templi dum egreditur populus è <mark>concione,</mark> ut-</td><td class=o>ianuam templi dum egreditur populus è <mark>concionè,</mark> vt</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>quotidianas eleemosinas recipiant.</td><td class=o>quotidianas eleemoſinas recipiant.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>5 Ubi receperint statim numerent ei cui crumena-</td><td class=o>5 Vbi receperint ſtatim numerent ei cui crumena</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>commissa erit, ut non solum fraus, sed etiam fraudis-</td><td class=o>commiſſa erit, vt non ſolum ſraus, ſed etiam fraudis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>suspitio vitetur. Quidquid <mark>numeratū</mark> erit in scriptis-</td><td class=o>ſuſpitio vitetur. Quidquid <mark>numeraꝛũ</mark> erit in ſcriptis</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td>redigatur, diesque &amp; <mark>mensis</mark> notetur coram <mark>iis</mark> qui pe-</td><td class=o>redigatur, dieſque &amp; <mark>menlis</mark> notetur coram <mark>115</mark> qui pe-</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>cunias receperunt &amp; numerarunt, <mark>ut fideliter earum-</mark></td><td class=o>cunias receperunt &amp; numerarunt,</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>17</td><td>ratio reddi <mark>possit.</mark></td><td class=o>ratio reddi <mark>poſit,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td>6 <mark>Conveniant diaconi certa die vniuscuiusque</mark> heb-</td><td class=o>6 <mark>Conueniantdiaconicertadic yninſcniuſque</mark> heb-</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>domadæ,</mark> ut <mark>conferant</mark> inter se de pauperum <mark>incopia a-</mark></td><td class=o>vt <mark>conterant</mark> inter ſe de pauperum <mark>incpia</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>20</td><td>liisque ecclesiæ necessitatibus quibus <mark>pecuniæ</mark> subsidio-</td><td class=o>liiſque eccleſiæ neceſſitatibus quibus <mark>pecunia</mark> ſubſidio</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>opus est,</mark> ut <mark>iis communi</mark> omnium <mark>consilio</mark> remedia &amp;</td><td class=o>vt <mark>iiscommuni</mark> omnjum <mark>cofilio</mark> remedia &amp;</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>auxilia quærantur,</mark> nec quicquam seorsim vnius <mark>arbit-</mark></td><td class=o>nec quicquam ſeorſim vnius <mark>arbis</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>23</td><td>trio fiat.</td><td class=o>trio fiat.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>7 Quia libere ac vere ipsos inter se <mark>loqui</mark> &amp; com-</td><td class=o>7 Quia libere ac vere ipſos inter ſe <mark>loqut</mark> &amp; com</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>amunicare necesse erit quidquid ab iis dictum</mark> fuerit, si-</td><td class=o><mark>municare neceſſeerit quidquidab 1is dium</mark> fuerit, ſi-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>26</td><td>lentio tegatur, neque aliis communicare fas <mark>sit quàm-</mark></td><td class=o>lentio tegatur, neque aliis communicare fas <mark>ſii quam</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>ministris &amp; senioribꝰ.</mark> Sic enim <mark>vitabuntur</mark> murmura</td><td class=o>Sic enim <mark>vitabuntui</mark> murmura</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>28</td><td>&amp; rixæ, <mark>liberiusqꝫ</mark> &amp; alacrius <mark>munere</mark> suo defungent.</td><td class=o>&amp; rixæ, <mark>liberiuſq;</mark> &amp; alacrius <mark>muncre</mark> ſuo defungent᷑,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>8</mark> Si <mark>quæ</mark> in re ambigant diaconi seniorem accersant-</td><td class=o>Si <mark>qua</mark> in re ambigant diaconi ſeniorem accerſant</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>30</td><td>qui ei regioni <mark>vrbis</mark> præfectus est vnde quæstio <mark>oriturQ-</mark></td><td class=o>qui ei regioni <mark>vrb&#x27;s</mark> præfectus eſt vnde quæſtio <mark>oritur</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td>uod si is non sufficiat, plures accersantur, aut si dif-</td><td class=o>vod ſi is non ſufſiciat, plures accerſantur, aut ſi dif-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>ficilior erit quæstio, ad totum <mark>consistorium</mark> referatur.</td><td class=o>ficilior erit quæſtio, ad totum <mark>coſiſtorium</mark> referatur,</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>33</td><td>9 <mark>Si</mark> de renoua aut insolita quæstio sit, nihil absque-</td><td class=o>9. <mark>St</mark> de renoua aut inſolita quæſtio fit, nihil abſque</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>34</td><td><mark>authoritate consistorii</mark> ab iis agendum aut suscipien-</td><td class=o>ab iis agendum aut ſuſcipien-</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>35</td><td>dum <mark>erit.</mark></td><td class=o>dum <mark>crit. C</mark></td><td class=s>80%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=21' target=_blank>scan 21</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>10 Ut liber accepti,</mark> ita expensi describatur.</td><td class=o>ita expenſi deſcribatur.</td><td class=s>75%</td></tr>
+<tr><td class=n>2</td><td>11</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>3</td><td>Singulis mensibus reddatur ab iis ratio omnium</td><td class=o>Singulis menſibus reddatur ab iis ratio omnium</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>quæ accepta &amp; <mark>expensa fuerint corā</mark> senioribus &amp; aliis</td><td class=o>quæ accepta &amp; <mark>expenſafuerint corã</mark> ſenioribus &amp; aliis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>quibus hoc negotium commissum erit.</td><td class=o>quibus hoc negotium commiſſum erit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>12</mark> Quum vero <mark>eleemosinæ</mark> absentibus diaconis in</td><td class=o>Quum vero <mark>elcemolinz</mark> abſentibus diaconis in</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>7</td><td>templo fieri <mark>possint,</mark> arculam in aditu templi aut pro-</td><td class=o>templo fieri <mark>poſs int,</mark> arculam in aditu templi aut pro-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>pe eius limen statui oportebit, <mark>quæ duabus seris clau-</mark></td><td class=o>pe eius limen ſtatui oportebit,</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>9</td><td>datur, quarum unius clauis sit penes ministrum, <mark>alte-</mark></td><td class=o>datur, quarum vnius clauis ſit penes miniſtrum, <mark>altes</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>10</td><td>rius vero penes diaconos, <mark>eaque solū</mark> aperiatur eo die</td><td class=o>rius vero penes diaconos, <mark>caque {oli</mark> aperiatur eo die</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>11</td><td>quo rationes reddi debent, ac si quid inuentum in ea</td><td class=o>quo rationes reddi debent, ac ſi quid inuentum in ea</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>fuerit</mark> pecuniæ in easdem rationes referatur.</td><td class=o><mark>—</mark> pecuniæ in eaſdem rationes referatur,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>13</td><td>13 Quod attinet ad pecunias quibus alendi sunt mi-</td><td class=o>13 Quod attinet ad pecunias quibus alendi ſunt mi-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>nistri, quia diaconorū</mark> munus est non solum eleemo-</td><td class=o><mark>niſtri,quia diaconorũ</mark> munus eſt non ſolum eleemo-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>sinas recipere sed etiam colligere, administrare, distri-</td><td class=o>ſinas recipere ſed etiam colligere, adminiſtrare, diſtri</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>buere quamlibet pecuniam ecclesiæ usui aptam aut ne-</td><td class=o>buere quamlibet pecuniam eccleſiæ vſui aptam aut ne</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>cessariam, singuli diaconi descripta habeant nomina</td><td class=o>ceſſariam, ſinguli diaconi deſcripta habeant nomina</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>eorum qui in sua decuria conferre aliquid poterunt ac</td><td class=o>eorum qui in ſua decuria conferre aliquid poterunt ac</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>debebunt ut quum eam pecuniam collegerint ad <mark>illū deferant,</mark></td><td class=o>debebunt vt quum eam pecuniam collegerint ad <mark>illũ</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>qui</mark> uniuersam accipere ac ministro stipen-</td><td class=o><mark>——</mark> vniuerſam accipere ac miniſtro ſtipen-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td>dium <mark>persoluere</mark> debet.</td><td class=o>dium <mark>perloluere</mark> debet.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td>¶ <mark>Promissio qua</mark> se diaconi <mark>ecclesiæ astringunt in</mark></td><td class=o>1 <mark>Promiſcio qus</mark> ſe diaconi <mark>eccleſia eſtringunt</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>23</td><td>fine <mark>adjicietur.</mark></td><td class=o>fine <mark>adljcietur.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>BAptismus</mark> hora concionis solummodo atque a pa-</td><td class=o><mark>Aptiſmus</mark> hora concionis ſolummodo atque a pa <mark>-</mark></td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>storibus</mark> solum administretur.</td><td class=o><mark>Bates</mark> ſolum adminiſtretur, <mark>.</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>2</mark> Puerorum infantium qui baptizati fuerint no-</td><td class=o>Puerorum infantium qui baptizati ſuerint no-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>mina describantur in libro qui peculiariter ei rei de-</td><td class=o>mina deſcribantur in libro qui peculiariter ei rei de⸗</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>s- tinatus</mark> sit, additis nominibus parentum, &amp; <mark>eorū</mark> qui</td><td class=o><mark>ſtinatus</mark> ſit, additis nominibus parentum, &amp; <mark>eorũ</mark> qui</td><td class=s>98%</td></tr>
+<tr class=afwijkend><td class=n>29</td><td><mark>ipsorum nomine in Baptismo</mark> fideiusserint.</td><td class=o>fideiuſſerint.</td><td class=s>53%</td></tr>
+<tr class=goed><td class=n>30</td><td>3 Si quis spurius aut nothus oblatus fuerit, obseruet</td><td class=o>3 Si quis ſpurius aut nothus oblatus fuerit, obſeruet</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>pastor qui sint parentes,</mark> qui item fideiubeant eius no-</td><td class=o>qui item fideiubeant eius no</td><td class=s>70%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=22' target=_blank>scan 22</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>mine, nec priusquam</mark> id ei notum aut fideiussoris te-</td><td class=o>id ei notum aut fideiuſſoris te-</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>stimonio</mark> relatum sit, ipsum <mark>admittat:</mark> idque etiam</td><td class=o><mark>ſtimomo</mark> relatum fit, ipſum <mark>admirtat :</mark> idque etiam</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td>episcopo vel iis ad quos ea res pertinet significetur.</td><td class=o>epiſcopo vel iis ad quos ea res pertinet ſignificetur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>4 Nequis ad fideiubendum pro puello in sacro <mark>bap-</mark></td><td class=o>4 Nequis ad fideiubendum pro puello in ſacro <mark>ba-</mark></td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>tismo admittatur,</mark> nisi ii qui eandem profitentur no-</td><td class=o>niſi ii qui eandem profitentur no-</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>6</td><td>biscum fidem, quum nulli videlicet alii ad talia pro-</td><td class=o>biſcum fidem, quum nulli videlicet alii ad talia pro-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>missa danda &amp; facienda idonei sint.</td><td class=o>miſſa danda &amp; facienda idonei ſint.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Quod ut diligentius ac fidelius <mark>observari</mark> possit, ac-</td><td class=o>Quod vt diligentius ac fidelius <mark>obſcruari</mark> poſsit, ac-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td>cedat pater baptizandi puelli paulo antea ad <mark>pasto-</mark></td><td class=o>cedat pater baptizandi puelli paulo antea ad <mark>paſtos</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>10</td><td>rem, id est, aut pridie, aut saltem duabus horis ante</td><td class=o>rem, id eſt, aut pridie, aut ſaltem duabus horis ante</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>concionem ut intelligat quisnam ipse sit, quosnam</td><td class=o>concionem vt intelligat quiſnam ipſe ſit, quoſnam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>fideiussores aut compatres, ut vocant, adhibere velit.</td><td class=o>fideiuſſores aut compatres, vt vocant, adhibere velit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>DE COENA DOMINI.</mark></td><td class=o><mark>NE co NA DOM INI.</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>QUum coena a</mark> Christo instituta fuerit, ut <mark>frequens</mark></td><td class=o><mark>© hb ccenaa</mark> Chriſto inſtituta fuerit, vt <mark>frequẽs</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td>ipsius usus esset, <mark>quemadmodum</mark> in veteri ec-</td><td class=o>ipſius vſus eſſet, <mark>quemadmodam</mark> in veteri ec⸗</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td>clesia <mark>observatum est,</mark> donec sathan omnia pervertit</td><td class=o>cleſia <mark>obſeruatumeſt,</mark> donec ſathan omnia peruertit</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>atque sacramenti loco sacrificium aut potius sacri-</td><td class=o>atque ſacramenti loco ſacrificium aut potius ſacri-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>legium missæ substituit, danda est opera ut puro</td><td class=o>legium miſſæ ſubſtituit, danda eſt opera vt puro</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>ipsius usu restituto, frequentius quoque inter fideles</td><td class=o>ipſius vſu reſtituto, frequentius quoque inter fideles</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>celebretur: singulis ergo mensibus vel ad minimum</td><td class=o>celebretur: ſingulis ergo menſibus vel ad minimum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>alterius eam celebrari oportebit.</td><td class=o>alterius eam celebrari oportebit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>1 Eius porro</mark> celebrandæ initium faciemus, quum</td><td class=o><mark>Eivusporro</mark> celebrandæ initium faciemus, quum</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>23</td><td>a <mark>consistorio tempus</mark> præfixum erit, <mark>optimumque</mark> ex</td><td class=o>a <mark>conſiſtoriotempus</mark> præfixum erit, <mark>optimunque</mark> ex</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td>statu ecclesiæ iudicatum, ac paratus erit aliquis pio-</td><td class=o>ſtatu eccleſiæ iudicatum, ac paratus erit aliquis pio-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>rum numerus qui</mark> ad eam percipiendam idonei cen-</td><td class=o>ad eam percipiendam idonei cen-</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>26</td><td>sebuntur.</td><td class=o>ſebuntur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>2 <mark>Ministri panem</mark> &amp; vinum ordine &amp; ea qua decet</td><td class=o>2 <mark>Miniſtripanem</mark> &amp; vinum ordine &amp; ea qua decet</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>reverentia distribuant, nec</mark> quisquam cum <mark>ipsis</mark> ad ca-</td><td class=o><mark>xeuerenria diſtribuant,nec</mark> quiſquam cum <mark>iplis</mark> ad ca-</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>licem</mark> porrigendum admittatur, nisi <mark>è coetu seniorum,</mark></td><td class=o><mark>lice</mark> porrigendum admittatur, niſi <mark>Ecctuſeniorum,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>30</td><td>aut <mark>diaconorum:</mark> eamque ob causam ne maior calicum</td><td class=o>aut <mark>diaconorũ:</mark> eamque ob cauſam ne maior calicum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>31</td><td>numerus adhibeatur.</td><td class=o>numerus adhibeatur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>3 <mark>Mensæ vero</mark> in quibus administranda erit coena</td><td class=o>3 <mark>Menſzvero</mark> in quibus adminiſtranda erit cœna</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>33</td><td><mark>proxime sint cathedræ,</mark> quo aptius &amp; commodius sa-</td><td class=o>quo aptius &amp; commodius ſa-</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>cramenti</mark> ministerium explicari &amp; demonstrari queat.</td><td class=o><mark>&lt;crameti</mark> miniſterium explicari &amp; demonſtrari queat.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>35</td><td>4 Ne alibi quam in templo administretur, quoad</td><td class=o>4 Ne alibi quam in templo adminiſtretur, quoad</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=23' target=_blank>scan 23</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>meliore <mark>opportunitate</mark> oblata aliter decretum sit.</td><td class=o>meliore <mark>oportunitate</mark> oblata aliter decretum ſit.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>2</td><td>5 Quum celebranda erit cœna, prius octauo ad mi-</td><td class=o>5 Quum celebranda erit cœna, prius octauo ad mi-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>nus die <mark>populo</mark> denuncietur, ne quis aut puer aut alius</td><td class=o>nus die <mark>pupulo</mark> denuncietur, ne quis aut puer aut alius</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>4</td><td>minus instructus ad eam accedat.</td><td class=o>minus inſtructus ad eam accedat.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>6 Admoucantur exteri &amp; hospites ut prius sese <mark>offerant</mark></td><td class=o>6 Admoucantur exteri &amp; hoſpites vt prius ſeſe <mark>of-</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>ministro,</mark> ut ab ipso si ita res postulet instituan-</td><td class=o>vt ab ipſo ſi ita res poſtulet inſtituan-</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td>tur, nequis ad <mark>cœnā</mark> in <mark>iudiciū</mark> &amp; <mark>pernitiē suā</mark> accedat.</td><td class=o>tur, nequis ad <mark>cænã</mark> in <mark>iudiciũ</mark> &amp; <mark>pernitiẽ ſuã</mark> accedat.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>7</mark> Quin etiam</td><td class=o>Quin etiam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>ad <mark>cœnam</mark> admittatur nemo, nisi qui</td><td class=o>ad <mark>cænam</mark> admittatur nemo, niſi qui</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>bene</mark> cognitus aut testimonio probatus sit, atque <mark>etiā</mark></td><td class=o><mark>ene</mark> cognitus aut teſtimonio probatus ſit, atque <mark>etiã</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td>redderit rationem fidei <mark>suæ.</mark></td><td class=o>redderit rationem fidei <mark>ſux,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>12</td><td>8 Ut hoc commodius fiat, quisque seniorum curam</td><td class=o>8 Vt hoc commodius fiat, quiſque ſeniorum curam</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>gerat <mark>eorum</mark> qui ipsi <mark>commissi fuerint</mark> in decuria sua</td><td class=o>gerat <mark>corum</mark> qui ipſi <mark>— tucrint</mark> in decuria ſua</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>14</td><td>aut etiam viciniore, prout commodius earum parti-</td><td class=o>aut etiam viciniore, prout commodius earum parti-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>tio fieri poterit; ut</mark> diligenter obseruet omnes, at si</td><td class=o>diligenter obſeruet omnes at ſi</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>16</td><td>quid desideret quod emendare non possit, pastorem</td><td class=o>quid deſideret quod emendare non poſſit, paſtorem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>admoueat, imprimisque <mark>obseruet</mark> hospites qui non</td><td class=o>admoueat <mark>,</mark> imprimiſque <mark>obſcruer</mark> hoſpites qui non</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>multo</mark> tempore hic versati erunt.</td><td class=o><mark>mulro</mark> tempore hic verſati erunt.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>De</mark> ordine erga pueros obseruando <mark>priusquam</mark> ad</td><td class=o><mark>Dete</mark> ordine erga pueros obſeruando <mark>priuſuam</mark> ad</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>cœnam</mark> admittantur.</td><td class=o><mark>ttnam</mark> admittantur.</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Quotquot</mark> isti ecclesiæ nomen dederunt liberos</td><td class=o><mark>Votquot</mark> iſti eccleſiæ nomen dederunt liberos</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>22</td><td>suos si quos habeant, mittant ad Catechismum:</td><td class=o>ſuos ſi quos habeant, mittant ad Catechiſmum:</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>at illic una cum aliis de fide doceantur.</td><td class=o>at illic vna cum aliis de fide doceantur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>10</mark> Interrogentur vero pueri ex ea catechismi for-</td><td class=o>Interrogentur vero pueri ex ea catechiſmi for-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>mula quæ in <mark>hac ecclesia</mark> recepta est, atque iterum eo-</td><td class=o>mula quæ in <mark>haceccleſia</mark> recepta eſt, atque iterum eo⸗</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>rum quæ responderint ratio ab ipsis petatur, <mark>ut ita</mark></td><td class=o>rum quæ reſponderint ratio ab ipſis petatur,</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>periculū</mark> fiat an probe teneant id <mark>qꝫ antea responderūt.</mark></td><td class=o><mark>periculũ</mark> fiat an probe teneant id <mark>Þ</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>11 Posteaquam</mark> sic instructus fuerit puer ut <mark>Cate-</mark></td><td class=o><mark>Poſt:aquam</mark> ſic inſtructus fuerit puer vt <mark>Cates</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>29</td><td>chismo <mark>facile carere</mark> possit, eius summam <mark>palā</mark> recitet</td><td class=o>chiſmo <mark>facilecarere</mark> poſsit, eius ſummam <mark>—</mark> recitet</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>atqꝫ</mark> ita <mark>corā</mark> ecclesia religionis <mark>suæ professionē</mark> edat.</td><td class=o>ita <mark>corã</mark> eccleſia religionis <mark>ſuæprofeſſionẽ</mark> edat.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>31</td><td>12 Nullus <mark>puerorum</mark> ad <mark>cœnam</mark> admittatur <mark>priusqꝫ</mark></td><td class=o>12 Nullus <mark>pucrorum</mark> ad <mark>cænam</mark> admittatur <mark>priuſg</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>32</td><td>suam fidem publice sit professus, ac <mark>significetur paren-</mark></td><td class=o>ſuam fidem publice ſit profeſſus, ac <mark>ſiguificetur pareu</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>33</td><td>tibꝰ ne ante tempus <mark>preproperē</mark> ad <mark>cœnam</mark> ipsos addu- <mark>cant,</mark></td><td class=o>tibꝰ ne ante tempus <mark>prepropere</mark> ad <mark>cænam</mark> ipſos addu-</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>34</td><td>est enim periculosissimum tum <mark>liberis</mark> tum <mark>pa-</mark></td><td class=o>eſt enim periculoſiſſimum tum <mark>libetis</mark> tum <mark>pas</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>35</td><td>rentibus ipsos minus instructos ac fidei <mark>ignaros ad cœ-</mark></td><td class=o>rentibus ipſos minus inſtructos ac fidei <mark>ignarosad cæ.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>36</td><td>nam temere protrudere. Ut ergo fides <mark>ipsorum</mark> co-</td><td class=o>nam temere protrudere. Vt ergo fides <mark>iplorum</mark> co-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>37</td><td>gnosci &amp; <mark>probari</mark> possit, hic ordo tenendus est.</td><td class=o>gnoſci &amp; <mark>ꝑrobari</mark> poſſit, hic ordo tenendus eſt.</td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=24' target=_blank>scan 24</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>13 Qui <mark>hunc</mark> ordinem sequi <mark>noluerit ad consistoriū</mark></td><td class=o>13 Qui <mark>hure</mark> ordinem ſequi <mark>noJuerit</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>vocetur.</mark> Quod si pastoris &amp; seniorum consilio <mark>parer-</mark></td><td class=o>Quod ſi paſtoris &amp; ſeniorum conſilio <mark>pares</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>e</mark> nolit, <mark>deferatur</mark> ad episcopum, qui gravius in eum</td><td class=o><mark>te</mark> nolit, <mark>deteratur</mark> ad epiſcopum, qui grauius in eum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>animadverter.</mark></td><td class=o><mark>adnimaduertet.</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>5</td><td>14 Ut dignoscantur ii <mark>qui</mark> his in rebus officio fungi</td><td class=o>14 Vt dignoſcantur ii <mark>—</mark> his in rebus officio fungi</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>volent, <mark>quils;</mark> seniorum diligenter gregem suum ob-</td><td class=o>volent, <mark>quiſq;</mark> ſeniorum diligenter gregem ſuum ob</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>servet.</mark></td><td class=o><mark>ſeruct.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>8</td><td>DE <mark>MATRIMONIO.</mark></td><td class=o>DE <mark>MATAIMONI0O.</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>NE clam aut furtim</mark> ullæ coniugii sponsiones fiant,</td><td class=o><mark>im</mark> vllæ coniugii ſponſiones fiant,</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>vllumue matrimoniū</mark> legitimum censeatur quod</td><td class=o><mark>Nyllumue matrimoniũ</mark> legitimum cenſeatur quod</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>parentum,</mark> aut propinquorum qui vocandi erunt con-</td><td class=o>aut propinquorum qui vocandi erunt con-</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>12</td><td>sensu approbatum non sit.</td><td class=o>ſenſu approbatum non ſit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>2 Qualiter</mark> fecerint, ac <mark>præsertim</mark> ij qui liberos sub-</td><td class=o><mark>Quialiter</mark> fecerint, ac <mark>preſertim</mark> ij qui liberos ſub.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td>straxerunt ab obsequio parentum suorum aut pro-</td><td class=o>ſtraxerunt ab obſequio parentum ſuorum aut pro-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>pinquorum aut vllo modo subornarint coerceantur</td><td class=o>pinquorum aut vllo modo ſubornarint coerceantur</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>seuere,</mark> atque etiam castigentur <mark>sicut</mark> res <mark>postulabit.</mark></td><td class=o><mark>1 ,</mark> atque etiam caſtigentur <mark>ſicuti</mark> res <mark>poſtula-</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>17</td><td>3 Vt obuiam eatur huic periculo, qui sponsionem</td><td class=o>3 Vt obuiam eatur huic periculo, qui ſponſionem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>aliquam matrimonii <mark>facere volent,</mark> consilium petant</td><td class=o>aliquam matrimonii <mark>facerevolent ,</mark> conſilium petant</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>a seniore aut diacono qui eorum decuriæ præest, vt si</td><td class=o>a ſeniore aut diacono qui eorum decuriæ præeſt, vt ſi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>res difficilior fuerit aut deliberationem requirat, eam</td><td class=o>res difficilior fuerit aut deliberationem requirat, eam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>cum pastore communicet.</td><td class=o>cum paſtore communicet.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>4 Priusquam <mark>celebretur</mark> coniugium palam <mark>in eccles-</mark></td><td class=o>4 Priuſquam <mark>cclebretur</mark> coniugium palam <mark>ineccles</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>ia trinis diebus dominicis denuntietur.</td><td class=o>ia trinis diebus dominicis denuntietur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>5 Qui vero has denuntiationes fieri volent, prius</td><td class=o>5 Qui vero has denuntiationes fieri volent, prius</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>ad <mark>pastorem</mark> vel ad consistorium accedant, <mark>atq3</mark> si mi-</td><td class=o>ad <mark>paſtõrem</mark> vel ad conſiſtorium accedant, <mark>atqʒ</mark> ſi mi-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>26</td><td>nus noti sunt probos viros secum adducant qui ipsis</td><td class=o>nus noti ſunt probos viros ſecum adducant qui ipſis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>testimonium reddant: ac si res ita postulet subscribant</td><td class=o>teſtimonium reddant: ac ſi res ita poſtulet ſubſcribant</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>denunciationib9,</mark> vt hac ratione, periculis multis, <mark>quæ</mark></td><td class=o><mark>denunciationibꝰ,</mark> vt hac ratione, periculis multis, <mark>qua</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td>inter <mark>ignotos accidere</mark> solent occurratur.</td><td class=o>inter <mark>ignotosaccidere</mark> ſolent occurratur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>6 <mark>Cele bretur</mark> autem <mark>matrimoninum</mark> quoties ii quo-</td><td class=o>6 <mark>Celebretur</mark> autem <mark>matrimoninm</mark> quoties ii quo-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>31</td><td>rum interest postulabunt, tum dominicis tum <mark>prose-</mark></td><td class=o>rum intereſt poſtulabunt, tum dominicis tum</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>ssis</mark> diebus modo in concione, excepto die quo <mark>sacro-</mark></td><td class=o><mark>ſtis</mark> diebus modo in concione, excepto die quo</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>33</td><td>sancta <mark>cœna administratur.</mark></td><td class=o>ſancta <mark>ccenaadmimiſtratur.</mark></td><td class=s>92%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=25' target=_blank>scan 25</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>7 Quod si denunciationibus factis, ii qui desponsi</td><td class=o>7 Quod fi denunciationibus factis, ii qui deſponſi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>sunt</mark> diutius <mark>coniugii</mark> sui celebrationẽ <mark>differrent,</mark> post</td><td class=o><mark>unt</mark> diutius <mark>coniugi</mark> ſui celebrationẽ <mark>differtent,</mark> poſt</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>sesquimensem admonendi erunt, <mark>ne rem frustra aut</mark></td><td class=o>ſeſquimenſem admonendi erunt,</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>4</td><td>periculose diu protrahant.</td><td class=o>periculoſe diu protrahant.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>¶</mark> De visitandis <mark>ægrotis.</mark></td><td class=o>De viſitandis <mark>ægrotit.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>QUum</mark> aliquis in morbum inciderit, tunc ei vel</td><td class=o><mark>Vum</mark> aliquis in morbum inciderit, tunc ei vel</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>maxime</mark> ad Deum <mark>confugiendum esse omnibꝰ</mark> in</td><td class=o><mark>maximè</mark> ad Deum <mark>confugiendumelle&#x27;omnid?</mark> in</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>8</td><td>confesso est. Pauci tamen nisi ad <mark>extrema redacti,</mark> verã</td><td class=o>conſeſſo eſt. Pauci tamen niſi ad <mark>exttemaredacti,</mark> verã</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td>ex eius verbo consolationem petunt, ac potius <mark>de sa-</mark></td><td class=o>ex eius verbo conſolationem petunt, ac potius <mark>deſa-</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>nitate corporis quam de salute animæ <mark>solliciti</mark> sunt.</td><td class=o>nitate corporis quam de ſalute animæ <mark>iolliciti</mark> ſunt,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>Ita crebro accidit, ut prius <mark>eripiantẽ</mark> vita, quã de Deo</td><td class=o>Ita crebro accidit, vt prius <mark>eripiant᷑ è</mark> vita, quã de Deo</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>&amp; <mark>animæ salute</mark> cogitare cœperint, ac priuantur salu-</td><td class=o>&amp; <mark>arſimzſalute</mark> cogitare cœperint, ac priuantur ſalu-</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>13</td><td>tari doctrina eo tẽpore quo vel maxime opus habent.</td><td class=o>tari doctrina eo tẽpore quo vel maxime opus habent.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>Admonendi <mark>igitur erunt</mark> omnes, <mark>ut in ipsis morbi ini-</mark></td><td class=o>Admonendi <mark>igirurerunt</mark> omnes,</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>15</td><td>tiis &amp; animæ &amp; corpori <mark>præcipuum remedium quæ-</mark></td><td class=o>tiis &amp; animæ &amp; corpori <mark>przcipuum remediumquzs</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>rãt ex verbo Dei,</mark> ac significent in tempore valetudi-</td><td class=o>ac ſignificent in tempore valetudi-</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>17</td><td>nem suam diacono illius decuriæ, in qua habitant, ut</td><td class=o>nem ſuam diacono illius decuriæ, in qua habitant, vt</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>eos</mark> in tempore consolari possit. Parum enim prosunt</td><td class=o>in tempore conſolari poſsit. Parum enim proſunt</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td>exhortationes iis qui ad extrema redacti sunt: <mark>Diaco-</mark></td><td class=o>exhortationes iis qui ad extrema redacti ſunt: <mark>Diacos</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>20</td><td>nus vero, si ita res <mark>postulet, admoneat pastore,</mark> ut ipse</td><td class=o>nus vero, ſi ita res <mark>poſtulert,admoncar paſtorẽ,</mark> vt ipſe</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>21</td><td>quoque ægrotum visat. Admoneat autem oportune,</td><td class=o>quoque ægrotum viſat. Admoneat autem oportune,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>ne pastor a præcipuo munere, quod <mark>cõi</mark> unitet ad <mark>om-</mark></td><td class=o>ne paſtor a præcipuo munere, quod <mark>cõ q</mark> unitet ad <mark>ome</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>23</td><td>nes <mark>pertinet, distrahatur.</mark></td><td class=o>nes <mark>pertiner,diſtrahatur..</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>¶</mark> De sepultura.</td><td class=o>De ſepultura.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>MOrtuorum</mark> corpora <mark>sepeliantur</mark> honeste &amp; <mark>hu-</mark></td><td class=o><mark>Ortuorum</mark> corpora <mark>lepeliantur</mark> honeſte &amp; <mark>hus</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>maniter ac condantur terra</mark> in <mark>cœmeterio</mark> cu-</td><td class=o><mark>.| manitcrac condantur.terra</mark> in <mark>cœmiterio</mark> cu-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>iusqꝫ parochiæ,</mark> uti communi <mark>usu</mark> receptũ est.</td><td class=o><mark>iuſqʒ parrochiæ,</mark> vti communi <mark>yſu</mark> receptũ eſt,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>28</td><td>2 <mark>Quod</mark> attinet ad eos, qui funus prosequi &amp; comi-</td><td class=o>2 <mark>Qupd</mark> attinet ad eos, qui funus proſequi &amp; comi-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>29</td><td>tari debent, id propinquorum &amp; amicorum arbitrio <mark>relinquimus, modo</mark></td><td class=o>tari debent, id propinquorum &amp; amicorum arbitrio</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>30</td><td>ne ulla superstitio aut inanis põ-</td><td class=o>ne vlla ſuperſtitio aut inanis põ-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>pa toleretur.</td><td class=o>pa toleretur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>3 Admoneantur omnes ne præproperè mortuorum</td><td class=o>3 Admoneantur omnes ne præproperè mortuorum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td>corpora <mark>inhumẽt:</mark> ut vitentur pericula in <mark>quæ per</mark></td><td class=o>corpora <mark>inhument :</mark> vt vitentur pericula in <mark>quz pers</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>multinimia festinatione inciderunt.</mark> Rursum <mark>ne tar-</mark></td><td class=o><mark>anultinimiateſtipationeinciderunt,</mark> Rurſum <mark>netar-</mark></td><td class=s>92%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=26' target=_blank>scan 26</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>dius expedient,</mark> tum ut corruptio &amp; contagio quæ ex</td><td class=o>tum vt corruptio &amp; contagio quæ ex</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>cadavere manare potest, tum <mark>etiam, ut immodici luct⁹</mark></td><td class=o>cadauere manare poteſt, tum <mark>et iam,</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>3</td><td>vitentur. Expediet igitur funus non citius quam duo-</td><td class=o>vitentur. Expediet igitur funus non citius quam duo-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>decim aut quindecim horis ab obitu, nec tardius quã</td><td class=o>decim aut quindecim horis ab obitu, nec tardius quã</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>post viginti quatuor efferri.</td><td class=o>poſt viginti quatuor efferri.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>4 Porro <mark>nomina</mark> eorum quos è nostro cœtu colle-</td><td class=o>4 Porro <mark>nom ina</mark> eorum quos è noſtro cœtu colle-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>gerit Dominus tenere <mark>atq;</mark> obitum notare operæpre-</td><td class=o>gerit Dominus tenere <mark>atqz</mark> obitum notare operæpre-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>tium est.</mark> Ea ergo in libello describi oportebit, qui uni</td><td class=o>Ea ergo in libello deſcribi oportebit, qui vni</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>è diaconis committetur,</mark> ad quem reliqui diaconi sin-</td><td class=o>ad quem reliqui diaconi ſin-</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>10</td><td>guli è <mark>decuria sua, conferent</mark> eorum nomina, qui uno-</td><td class=o>guli è <mark>decuriaſua,conferent</mark> eorum nomina, qui vno-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>quoque mense obierint, ac diem obitus notabunt.</td><td class=o>quoque menſe obierint, ac diem obitus notabunt.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Formula promissionum</mark> quibus ministri <mark>se</mark></td><td class=o><mark>Formule promiſiionum</mark> quibus miniftri <mark>ſeſe</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>13</td><td>ecclesiæ <mark>astringunt.</mark></td><td class=o>eccleſiæ <mark>abſiringunt,</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Promitto Deo</mark> &amp; ecclesiæ ipsius me fideliter officio</td><td class=o>&amp; eccleſiæ ipſius me fideliter officio</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td>functurum in hoc ministerio ad quod sum <mark>vocat⁹,</mark></td><td class=o>functurum in hoc miniſterio ad quod ſum <mark>vocatꝰ,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>purè</mark> annunciaturum verbum Domini, ut <mark>a discetur</mark></td><td class=o><mark>—</mark> annunciaturum verbum Domini, vt <mark>adificetur</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>hæc ecclesia,</mark> cui me obligauit, neque abusurum eius</td><td class=o>cui me obligauit, neque abuſurum eius</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>18</td><td>doctrina, ut prauo affectu cupiditatiue ulli <mark>indulgeã,</mark></td><td class=o>doctrina, vt prauo affectu cupiditatiue vlli <mark>indulgea,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td>aut placeam ulli <mark>homini,</mark> sed eam me pura <mark>conscientia</mark></td><td class=o>aut placeam vlli <mark>hom ini,</mark> fed eam me pura <mark>conſciẽ̃ tia</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>tractaturum,</mark> ut gloriæ Dei &amp; populi, cui debitor sũ,</td><td class=o>vt gloriæ Dei &amp; populi, cui debitor ſũ,</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>21</td><td>vtilitati seruiam.</td><td class=o>vtilitati ſeruiam.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>2</mark> Item promitto me obseruaturum ecclesiasticas cõ-</td><td class=o>Item promitto me obſeruaturum eccleſiaſticas cõ</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>stitutiones &amp; disciplinam <mark>quæ hic inter nos recepta</mark></td><td class=o>ſtitutiones &amp; diſciplinam</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>24</td><td>est. Et quatenus iis iubeor <mark>admonere eos qui lapsi</mark></td><td class=o>eſt. Et quatenus iis iubeor</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>fuerint,</mark> me <mark>fideliter</mark> facturum: ita ut neque odio, neq, fa-</td><td class=o>me <mark>fidel iter</mark> facturum: ita vt neque odio, neq, fa-</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>26</td><td>uori, <mark>neq;</mark> ultioni aut prauo affectui cupiditatiue car-</td><td class=o>uori, <mark>neqʒ</mark> vltioni aut prauo affectui cupiditatiue car-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>27</td><td>nis locum præbeã: deniq; promitto me omnia facturũ</td><td class=o>nis locum præbeã: deniq; promitto me omnia facturũ</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>quæ ad munus boni &amp; fidelis ministri pertinent.</td><td class=o>quæ ad munus boni &amp; fidelis miniſtri pertinent.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>3 Tertio promitto me <mark>conseruaturum</mark> quantũ in me</td><td class=o>3 Tertio promitto me <mark>conſcruaturum</mark> quantũ in me</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>30</td><td>erit &amp; procuraturum honorem &amp; vtilitatem huius</td><td class=o>erit &amp; procuraturum honorem &amp; vtilitatem huius</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>regni, pacique &amp; tranquillitati eius consulturum, <mark>nec</mark></td><td class=o>regni, pacique &amp; tranquillitati eius conſulturum,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>32</td><td>vllomodo consensurum iis quibus perturbari, <mark>vlloue</mark></td><td class=o>vllomodo conſenſurum iis quibus perturbari, <mark>viloue</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>33</td><td>incõmodo affici posset: sed reuelaturũ &amp; <mark>patefacturũ</mark></td><td class=o>incõmodo affici poſſet: ſed reuelaturũ &amp; <mark>patc acturũ</mark></td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=27' target=_blank>scan 27</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>in <mark>tēpore episcopo</mark> vel aliis <mark>quorum ea scire intererit.</mark></td><td class=o>in <mark>teporeepiſcopo</mark> vel aliis <mark>quornm eaſcire intercrir.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>2</td><td>Denique promitto me gratitudinis <mark>omnis exemplū</mark></td><td class=o>Denique promitto me gratitudinis <mark>omais exemplũ</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>3</td><td>populo <mark>daturū,</mark> ut beneficium agnoscat quo afficimur</td><td class=o>populo <mark>daturũ,</mark> vt beneficium agnoſcat quo afficimur</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>in hoc regno, ubi humaniter excepti <mark>plena inuocandi</mark></td><td class=o>in hoc regno, vbi humaniter excepti</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>5</td><td>&amp; purè colendi Dei libertate donati <mark>sumus: perstitu-</mark></td><td class=o>&amp; purè colendi Dei libertate donati <mark>Ge pecſtitu⸗</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>rū</mark> in vocatione mea tam aduersis rebus quam pro-</td><td class=o><mark>rum</mark> in vocatione mea tam aduerſis rebus quam pro⸗</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td>speris,</td><td class=o>ſperis,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>siue bellum, siue fames, <mark>siue</mark> pestis, <mark>aut alia</mark></td><td class=o>ſiue bellum, ſiue fames, <mark>ſius</mark> peſtis,</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>calamitas</mark> ingruat: <mark>obtemperaturum magistratibus</mark> pro</td><td class=o><mark>mitas</mark> ingruat: <mark>obremperaturum magiſttatibus</mark> pro</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>10</td><td>ratione officii mei, hoc est, salua libertate, <mark>quæ nobis</mark></td><td class=o>ratione officii mei, hoc eſt, ſalua libertate,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>11</td><td>verbo dei data, &amp; <mark>regia benignitate</mark> concessa est.</td><td class=o>verbo dei data, &amp; <mark>regiabenignitate</mark> conceſſa eſt.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>¶</mark> Formula <mark>promissionis</mark> seniorum.</td><td class=o>Formula <mark>promiſiianis</mark> ſeniorum.</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>PRomitto Deo &amp; ecclesiæ,</mark> cui me dedico, me fideli-</td><td class=o>cui me dedico, me fideli</td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>14</td><td>ter functurum munere senioris ad quod sum voca-</td><td class=o>ter functurum munere ſenioris ad quod ſum voca⸗</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>tus: adiuturum <mark>pastores</mark> pro viribus meis, &amp; obserua-</td><td class=o>tus: adiuturum <mark>paltores</mark> pro viribus meis, &amp; obſerua⸗</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>turum omnes qui mihi <mark>cōmissi</mark> &amp; assignati <mark>fuerint:</mark></td><td class=o>turum omnes qui mihi <mark>cõmiſsi</mark> &amp; aſsignati <mark>fuetint:</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>curaturumque tam exemplo vitæ quam admonitio-</td><td class=o>curaturumque tam exemplo vitæ quam admonitio-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>nibꝰ fraternis, ut quisque obsequatur verbo Dei, adsit</td><td class=o>nibꝰ fraternis, vt quiſque obſequatur verbo Dei, adſit</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>concionibus, Deoque &amp; proximo seruiat: <mark>impedīturū</mark></td><td class=o>concionibus, Deoque &amp; proximo ſeruiat: <mark>impediturũ</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>scandala quantum in me erit, pacique &amp; <mark>cōcordiæ</mark> ec-</td><td class=o>ſcandala quantum in me erit, pacique &amp; <mark>cõcordiæ</mark> ec-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td>clesiæ <mark>consulturū,</mark> tum publicè tum priuatim denique</td><td class=o>cleſiæ <mark>conſulturũ,</mark> tum publicè tum priuatim denique</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>omnia <mark>facturum</mark> quæ ad gloriam Dei &amp; <mark>ædification-</mark></td><td class=o>omnia <mark>facturutum</mark> quæ ad gloriam Dei &amp; <mark>ædificatio⸗</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>em</mark> ecclesiæ pertinent.</td><td class=o><mark>nem</mark> eccleſiæ pertinent.</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Alii duo articuli</mark> ex superiore ministrorum pro-</td><td class=o>ex ſuperiore miniſtrorum pro-</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>missione</mark> hic addantur.</td><td class=o>hic addantur.</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>¶</mark> Forma <mark>promissionis diaconorum.</mark></td><td class=o>Forma <mark>promiſitonudiaconorum,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>PRomitto</mark> Deo &amp; ecclesiæ me fideliter functurum</td><td class=o><mark>Romitto</mark> Deo &amp; eccleſiæ me fideliter functurum</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>officio diaconi</mark> ad quod sum vocatus: pauperum <mark>&amp;</mark></td><td class=o>ad quod ſum vocatus: pauperum</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>29</td><td>infirmorum curam habiturum, atque iis opem</td><td class=o>infirmorum curam habiturum, atque iis opem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>laturū,</mark> prout muneris mei ratio postulat, <mark>tum mea cō-</mark></td><td class=o><mark>laturũ,</mark> prout muneris mei ratio poſtulat,</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>31</td><td>mendatione tum administratione eorum q̄ mihi <mark>cō-</mark></td><td class=o>mendatione tum adminiſtratione eorum q mihi <mark>cõ-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>32</td><td>missa <mark>fuerint: deniq;</mark> fidelem futurum in <mark>rationibꝰ</mark></td><td class=o>miſſa <mark>fuerint:deniq;</mark> fidelem futurum in <mark>rationib? ac-</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>accepti</mark> &amp; <mark>expēsi,</mark> &amp; <mark>rationē redditurū</mark> quoties opus <mark>erit.</mark></td><td class=o><mark>cepti</mark> &amp; <mark>expẽſi,</mark> &amp; <mark>ration redditurũ</mark> quoties opus <mark>crit,</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>2</mark> Item promitto me obseruaturum ecclesiasticas</td><td class=o>Item promitto me obſeruaturum eccleſiaſticas</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>35</td><td>constitutiones &amp; disciplinam quæ in hac ecclesia re-</td><td class=o>conſtitutiones &amp; diſciplinam quæ in hac eccleſia re-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>36</td><td>cepta est: &amp; quidquid ad huius muneris administra-</td><td class=o>cepta eſt: &amp; quidquid ad huius muneris adminiſtra⸗</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36331_Des_Gallars_Forma_politae_ecclesiastic_nuper_institut_Londin_1561.pdf#page=28' target=_blank>scan 28</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>tionem pertinet me fideliter relaturum <mark>sociis</mark> &amp; col-</td><td class=o>tionem pertinet me fideliter relaturum <mark>ſocĩis</mark> &amp; col-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td>legis meis, nec quidquam <mark>pro</mark> libidine mea aut <mark>favore</mark></td><td class=o>legis meis, nec quidquam <mark>fro</mark> libidine mea aut <mark>tzuore</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>aut odio gesturum,</mark> sed opẽ laturum &amp; omnia distri-</td><td class=o><mark>aur odiogeſturum ,</mark> ſed opẽ laturum &amp; omnia diſtri-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>4</td><td>buturum sine ulla personarum acceptione, <mark>vbicūque</mark></td><td class=o>buturum ſine vlla perſonarum acceptione, <mark>vbicũque</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>postulabit necessitas, denique omnia serui Dei fidelis</td><td class=o>poſtulabit neceſſitas, denique omnia ſerui Dei fidelis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>&amp;</mark> boni munia <mark>obiturum.</mark></td><td class=o>boni munia <mark>obiiurum.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td>Tertius articulus <mark>huius promissionis</mark> addatur</td><td class=o>Tertius articulus <mark>huts promiſSionts</mark> addatur</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>8</td><td>ex ultima promissione <mark>ministrorum.</mark></td><td class=o>ex vltima promiſſione <mark>mi niſtrurum.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>ATque</mark> hec quidem <mark>hactenus.</mark> Sunt enim <mark>præcipua</mark></td><td class=o><mark>A Tque</mark> hec quidem <mark>hactemis.</mark> Sunt enim <mark>precipua</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>quæ</mark> ad constituendam &amp; formandam hanc eccle-s-</td><td class=o><mark>que</mark> ad conſtituendam &amp; formandam hanc eccles</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>io&#x27;ãm</mark> pertinere magisque necessaria esse, <mark>atque</mark> adeo</td><td class=o><mark>ſio&#x27;am</mark> pertinere magisque neceſſaria eſſe, <mark>aique</mark> adeo</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>sufficere putauimus.</mark> Si quid <mark>postea</mark> addi oporteat, vsus</td><td class=o><mark>ſufficereputauimus.</mark> Si quid <mark>_=</mark> addi oporteat, vſus</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>13</td><td>ipse docebit, vel potius idẽ spiritus qui nobis aperuit</td><td class=o>ipſe docebit, vel potius idẽ ſpiritus qui nobis aperuit</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>viam, omnia <mark>reu[illegible, ~3 letters]abit. 21. Iulii. 1560.</mark></td><td class=o>viam, omnia <mark>teu: abit.</mark></td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>15</td><td>FINIS.</td><td class=o>FINIS.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>ERRATA SIC CORRIGITO.</td><td class=o>ERRATA SIC CORRIGITO,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>IN indiciẽ</mark> vltima li. leg. adstringũtur. pag. 2. <mark>l.</mark> 9. <mark>leg. διοικητικον pag.</mark> 6. <mark>l. 8. leg. diligenter.</mark></td><td class=o><mark>N indicis</mark> vltima li. leg. adſtringũtur. pag. 2. . . <mark>dddx rx</mark></td><td class=s>65%</td></tr>
+<tr class=geen><td class=n>18</td><td>pag. 7. li. 3. leg. inditio. eadem pag. li. 9. solemnes. eadem pag. li. 23. leg. catalogum.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>19</td><td>li. <mark>25. modo ne. pag. 8. li. 16.</mark> ipsum. pag. <mark>9.</mark> li. <mark>4. probæ. pag. 11. li. 18.</mark> emendent. <mark>pa. 12. li.</mark></td><td class=o>li. <mark>a0.</mark> ipſum. pag. <mark>ꝙ. Ii. &amp;. probe, pag. ii.</mark> li. <mark>id.</mark> emendent, <mark>pa.gite</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>6. abiuraerint.</mark> pag. 13. li. <mark>14.</mark> fuerunt. <mark>p-</mark></td><td class=o><mark>6abiurgrint,</mark> pag. 13, li.. fuerunt.</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>ag. 17. li. 7. perniciem.</mark></td><td class=o><mark>pernicients</mark></td><td class=s>67%</td></tr>
+</table></section>
