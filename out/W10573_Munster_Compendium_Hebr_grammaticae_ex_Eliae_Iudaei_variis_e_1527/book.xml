@@ -2399,6 +2399,7 @@
     <notes>Only the left-hand strip of the text column is visible; the right-hand part of every line is cut off. The isolated "C" at the head is the first letter of a word or heading whose remainder is cut off. The Hebrew words are transcribed as far as they are visible; the vowel points are partly cut off or faint. Hebrew vocalization and some letters are difficult to distinguish; several Hebrew words are transcribed as best read. The catchword appears as "uinctus" (possibly "vinctus" with a damaged initial).</notes>
   </page>
   <page type="text" lines="ocr" n="85" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <warning type="catchword_in_text">catchword taken out of the main text (a heading): In imp</warning>
     <warning type="line_split">only 37% of the letters found in the OCR layer: line breaks partly missing</warning>
     <layout>one page of text; running head at top; Latin glosses on the left with Hebrew forms on the right, with full-width Hebrew example lines and centred subheadings</layout>
     <running_head>HEB: GRAMMATICAE.</running_head>
@@ -2418,12 +2419,41 @@
       <l n="13">אתאהובתם &amp; אהוביהם אסורתכם לcapta nostra לבורתנו</l>
       <l n="14" type="heading" level="3" para="true">In plurali foem. בקורות visitatae.</l>
       <l n="15" para="true">אסורותיה אהובותיו אהובותי אהובותיךאסורותיהם &amp; אסורותימו הרוגותינו :Pronomẽ הן, nõ secus qꝫ הם affigitur.</l>
-      <l n="16" type="heading" level="3" para="true">In imp</l>
     </main_text>
     <notes>Hebrew vocalisation points are not reproduced in the transcription. The final line "In imp" is a catchword-like heading at the foot of the page.</notes>
+    <bottom_margin>
+      <catchword>In imp</catchword>
+    </bottom_margin>
   </page>
-  <page type="missing" n="86">
-    <warning type="missing_page">page 86 was not transcribed: hit max_tokens (raise --max-tokens)</warning>
+  <page type="text" lines="ocr" n="86" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
+    <layout>one page of text; running head at top; catchword and signature at foot</layout>
+    <running_head>COMPENDIVM</running_head>
+    <main_text>
+      <l n="1" type="heading" level="2" para="true">In imperatiuo kal.</l>
+      <l n="2" para="true">שִׁמְחוּ &amp; שִׁמְרָחוּ : שִׁמְרָה שִׁמְרֵנִי : שִׁמְרוּ Visita : שָׁקְדוּ</l>
+      <l n="3" para="true">Quando uero ultima definit in patha,</l>
+      <l n="4">habebit imperatiuus hāc in affixis for-</l>
+      <l n="5">mam : מִשְׁחֵהוּ Vnge eum, בְּחָנֵנִי pro-</l>
+      <l n="6">ba me, שְׁמָעֵנוּ Audi nos, &amp;c.</l>
+      <l n="7" type="heading" level="2" para="true">In plurali.</l>
+      <l n="8" para="true">בִּקְרוּהוּ בִּקְרוּהָ Visitate : שִׁמְרוּם שִׁמְרוּנִי</l>
+      <l n="9">וּבְרוּנִי &amp;c. בִּקְרוּ</l>
+      <l n="10" type="heading" level="2" para="true">In foem.</l>
+      <l n="11" para="true">שִׁמְרֵינָה בִּקְרֶינָה בִּקְרֶיהָ Visita : וּבְרֶינָה וּבְרִים uel וּבְרִים &amp;c.</l>
+      <l n="12" para="true">Loco pluralis foem. utimur plur. maf.</l>
+      <l n="13" para="true">Infinitiuus conformis est imperatiuo:</l>
+      <l n="14">ut לְשָׁמְרוֹ ad iudicandū nos, לְשָׁפְטֵנוּ</l>
+      <l n="15">ad custodiendum eum, לְרָדְפֶךָ ad per-</l>
+      <l n="16">sequēdum te, לְהָרְגָהּ ad occidendū eā.</l>
+      <l n="17" para="true">In Niphal, בְּהִבָּרְאָם in creando eos,</l>
+      <l n="18">hoc est, dum crearentur ipsi : Gen. 2.</l>
+      <l n="19">בְּהֵאָמְרוֹ Dum diceretur ipse, &amp;c.</l>
+    </main_text>
+    <bottom_margin>
+      <catchword>In futuro</catchword>
+      <signature>f</signature>
+    </bottom_margin>
+    <notes>Hebrew vocalisation is partly faint; the Hebrew words are transcribed as far as legible. The signature "f" stands at the foot to the left of the catchword.</notes>
   </page>
   <page type="text" lines="ocr" n="87" model="deepseek-ai/DeepSeek-V4.1-Flash-1214">
     <warning type="merged_lines">2 line(s) contain several printed lines merged together (longest 221 chars, median 39); line numbering is unreliable</warning>
