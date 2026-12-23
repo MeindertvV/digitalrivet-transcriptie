@@ -74,6 +74,9 @@ python cloud/run.py --via sail --no-translate --follow --budget 10 --tag ronde -
 - `--follow`: the works are shared out by name, so a list that grows keeps each work in one shard. It stops at its
   budget, when Sail refuses for lack of credit (402), or after 48 hours without a new work. "waiting for new works on
   main" in the log is normal: the server is fetching scans, or waiting for room on its disk.
+- Densely printed works (1,400 letters a page or more, `backend/transcription/density.py`) are not read: DeepSeek reads
+  them worse than Haiku (server, 23-12). The shard writes `out/<work>/dicht.txt` and goes on; the server reads them.
+- "download failed": a new scan may not be in R2 yet; with `--follow` the shard tries it again ten minutes later.
 - `--tag ronde`: the results go to `results-ronde-<shard>`, which the server takes in every hour.
 
 Check first with `--limit 1` that a work comes through. Report the works and pages done, the dollars spent (the last
