@@ -1,0 +1,644 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643</h1>
+<p>23 scans met tekst, 22 met bruikbare OCR, waarvan 1 waar de OCR de pagina slecht volgt. 535 regels vergeleken, gemiddelde overeenkomst 90%.</p>
+<div class=bar><i style='width:80.74766355140187%;background:var(--goed)' title='goed: 432'></i><i style='width:18.317757009345794%;background:var(--redelijk)' title='redelijk: 98'></i><i style='width:0.18691588785046728%;background:var(--afwijkend)' title='afwijkend: 1'></i><i style='width:0.7476635514018691%;background:var(--geen)' title='geen: 4'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 432</span><span style='color:var(--redelijk)'>redelijk: 98</span><span style='color:var(--afwijkend)'>afwijkend: 1</span><span style='color:var(--geen)'>geen: 4</span><span>OCR-regels zonder transcriptie: 13</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=1' target=_blank>scan 1</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=3' target=_blank>scan 3</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>AMPLISSIMO, CLARISSIMO,</td><td class=o>AMPLISSIMO, CLARISSIMO»&#x27;&#x27;</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>Doctissimo <mark>Viro,</mark></td><td class=o>Doctissimo</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>GASPARI BARLAEO,</mark></td><td class=o><mark>CASPARI:</mark></td><td class=s>57%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>Philosophiæ Professori <mark>in illustri</mark></td><td class=o>Philofophiae Profeffori</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>5</td><td>AMSTELODAMENSIUM</td><td class=o>AMSTELODAMENSIUM</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>6</td><td>GYMNASIO.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>7</td><td>Hoc exercitium <mark>Poëticum inscribit</mark></td><td class=o>Hoc exercitium <mark>Poeticum inferibie*</mark></td><td class=s>90%</td></tr>
+<tr><td class=n>8</td><td>A. V.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>Magne</mark> Pater vatum, <mark>redividi Glori-</mark></td><td class=o><mark>Agne</mark> Pater vatum</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>10</td><td>a Phœbi,</td><td class=o><mark>d</mark> A Phoebi,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>11</td><td>Cui residet <mark>pressis</mark> Laurea flexa comis.</td><td class=o>Cui refidet <mark>preflis</mark> Laurea flexa comis.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>Excipe per tenues rivos &amp; flumina <mark>ductum</mark></td><td class=o>Excipe per tenues rivos &amp; flumina <mark>dudum</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>Carmen, ab Aonij verticis <mark>exul</mark> aquis.</td><td class=o>Carmen <mark>,</mark> ab Aonij verticis <mark>exui</mark> aquis</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>Qui <mark>nunc exiguos mihi promit Cynthius</mark> ignes,</td><td class=o>Qui <mark>nuneexiguosmihi promitCynthius</mark> ignes,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>A vestro melius nomine pandet Epos.</td><td class=o>A veftro melius nomine pandet Epos.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Nam tibi per totas Helicon conceditur undas,</td><td class=o>Nam tibi per totas Helicon conceditur undas,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Phoeheusque</mark> tuo pendet ab ore latex.</td><td class=o><mark>Phcebeuique</mark> tuo pendet ab ore latex.</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Sit</mark> tuus his coeptis favor, &amp; concede canenti,</td><td class=o><mark>Sic</mark> tuus his coeptis favor, &amp; concede canenti</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>4</td><td>Qui nunc ignotam carmine radit humum.</td><td class=o>Qui nunc ignotam carmine radit humum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Tu mihi <mark>sternis</mark> viam : nam vasta per <mark>æquora</mark></td><td class=o>Tu mihi <mark>fterne</mark> viam : nam vafta per <mark>a:quora</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>6</td><td>puppim</td><td class=o>puppim</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>Dirigis, <mark>&amp; certum Navita</mark> carpis iter</td><td class=o>Dirigis, <mark>&amp;xertumNavita</mark> carpis iter</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Nos legimus</mark> terras, &amp; tuti littoris oras, <mark>Ne</mark></td><td class=o><mark>Ncfrlegiimus</mark> terras <mark>,</mark> &amp; tuti littoris oras,</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>situbet mediis</mark> naufraga puppis <mark>aquis.</mark></td><td class=o><mark>mq$is</mark> naufraga puppis <mark>^jqis.</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Tui officiosissimu-</mark></td><td class=o><mark>officiofijfimus</mark></td><td class=s>81%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>miifiuo Efutnuh 36 2ovii zounjj rocj woxR</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>i fcuubn^Djimciq idimzvxigixoanun iup</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>.eoq3 3obneq animoa wilomoifhrA</mark></td><td class=s>alleen OCR</td></tr>
+<tr><td class=n>11</td><td>s</td><td class=o></td><td class=s></td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>ADOLPH: VENATORIS</td><td class=o>.^ADOLPH: ‘VENATORIS</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>In Nativitatem</mark></td><td class=o><mark>Nativitite/iLJ</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>IESV</mark> CHRISTI</td><td class=o><mark>I E S V</mark> CHRISTI</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>POEMATION.</mark></td><td class=o><mark>T 0 E M A T</mark></td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Terarum</mark> columen, <mark>primâq;</mark> ab origine</td><td class=o><mark>Errarum</mark> columen, <mark>primaq:</mark> ab origine</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>gentem</mark> Dicere <mark>Christicolam, &amp;</mark> Divi cunabula partus</td><td class=o>Dicere <mark>Chrifticolam,&amp;</mark> Divi cunabula partus</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>7</td><td>Exagitata suo nituntur <mark>viscera</mark> motu.</td><td class=o>Exagitata fuo nituntur <mark>vifccra</mark> motu.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td>Quæ <mark>mihi, quæ</mark> facies rerum <mark>est?</mark> vel quis color?</td><td class=o>Quae <mark>mihi,quae</mark> facies rerum <mark>cft?</mark> vel quis color?</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>unde</mark> Carminibus nostris <mark>tanti</mark> primordia cantus</td><td class=o>Carminibus noftris <mark>ranti</mark> primordia cantus</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>10</td><td>Succedent? quis tollet humo mea membra? <mark>quis</mark></td><td class=o>Succedent? quis tollet humo mea membra</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Autor</mark> Præbet <mark>inaccessas, Musarum</mark> præmia, valles</td><td class=o>Praebet <mark>inaccefTas, Mularum</mark> praemia, valles</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>Audaci penetrare gradu? <mark>an Latonia proles,</mark></td><td class=o>Audaci penetrare gradu</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Musarumve</mark> Chori Timplæa per arva <mark>sonantes</mark></td><td class=o><mark>Mufarumvc</mark> Chori Timplaea per arva <mark>(onantes</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Promovêre</mark> pedes? languentique excita somno</td><td class=o><mark>Promovere</mark> pedes <mark>?</mark> languentique excita fomno</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>Nostra per Aonium ducunt vestigia <mark>clivum?</mark></td><td class=o>Noftra per Aonium ducunt veftigia <mark>chvuirL</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>16</td><td>Fallimur? anne sator Cœli, <mark>Genitorve</mark> Deorum</td><td class=o>Fallimur? anne fator Coeli, <mark>Gcnitorve</mark> Deorum,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td>Signa dedit, cogitque novis præcordia monstris</td><td class=o>Signa dedit, cogitque novis praecordia monftris</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>Ad delubra vocans, <mark>quâ</mark> non Thymbræus Apollo,</td><td class=o>Ad delubra vocans, <mark>qua</mark> non Thymbraeus Apollo,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Quâ</mark> non Pierij fontes, <mark>Musæve</mark> morantur?</td><td class=o><mark>Q^a</mark> non Pierij fontes, <mark>Mu (aeve</mark> morantur</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>20</td><td>Quicquid id est, <mark>Deus est,</mark> Deus est, qui <mark>tramite</mark></td><td class=o>Quicquid id eft, <mark>Deuseft,</mark> Deus eft, qui <mark>tramire</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>cæco</mark> Ambiguum vatem, <mark>cunctantem, &amp;</mark> multa timentem,</td><td class=o>Ambiguum vatem, <mark>cun&amp;antem , Sc</mark> multa timentem,</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>Fixa regens dextrâ</mark> vestigia, Numinis ortum,</td><td class=o>veftigia, Numinis ortum,</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>23</td><td>Et cantare dedit <mark>Divæ</mark> cunabula prolis.</td><td class=o>Et cantare dedit <mark>Divse</mark> cunabula prolis</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>24</td><td>Est locus Eoi solis conterminus undis,</td><td class=o>Eft locus Eoi folis conterminus undis,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>Dives opum tellus:</mark> multos regnata per <mark>annos</mark></td><td class=o><mark>:</mark> multos regnata per <mark>armos</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>26</td><td>Unde olim <mark>Regum</mark> ex <mark>jussis</mark> mandata ferebant</td><td class=o>Vnde olim <mark>Regura</mark> ex <mark>juflis</mark> mandata ferebant</td><td class=s>93%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>t^Jclph. Vtntttrh Vomtthiu</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Terrarum spatia,</mark> &amp; mundi moderata lupatum</td><td class=o><mark>,</mark> &amp; mundi moderata lupatum.»</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>2</td><td>Ad sua quæ domitas deduxit flagra phalanges</td><td class=o>Ad fua quae domitas deduxit flagra phalanges</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>Persarum</mark> regio: <mark>quæ</mark> nunc quoque <mark>Persia</mark> fertur.</td><td class=o>regio: <mark>quas</mark> nunc quoque <mark>Perfla</mark> fertur.</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>4</td><td>Hic soliti sunt, quam terris magis omnibus, orbes</td><td class=o>Hic foliti funt ,quam terris magis omnibus, orbes</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Astrorum radiis metiri; hinc præscia pacis</td><td class=o>Aftrorum radiis metiri <mark>;</mark> hinc praefcia pacis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Indicia,</mark> hinc motus orientis dicere belli,</td><td class=o><mark>,</mark> hinc motus orientis dicere belli</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td>Et quid quodque manet <mark>regnum, quidve</mark> imminet <mark>orbi.</mark></td><td class=o>Et quid quodque manet <mark>regnum,quidve</mark> imminet</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>8</td><td>Nox erat, &amp; placidi mitissima tempora <mark>somni</mark></td><td class=o>Nox erat, &amp; placidi mitiffima tempora <mark>(omni</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>9</td><td>In requiem <mark>pictas</mark> volucres, <mark>pecudesque, hominesque,</mark></td><td class=o>In requiem <mark>pidas</mark> volucres, <mark>pecudefquc, homincfque,</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Compulerant:</mark> cum forte Magos [ita nomine dicunt]</td><td class=o><mark>:</mark> cum forte Magos [ita nomine dicunt]</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Altius</mark> ardor agit, <mark>lectoque excussit; at illi</mark></td><td class=o><mark>Alrius</mark> ardor agit, <mark>ledoque exciiflit j ac</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>12</td><td>Corripuere gradum ad nemorosa cacumina montis,</td><td class=o>Corripuere gradum ad nemorofa cacumina montis.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Mons erat,</mark> ad medium cujus <mark>stat</mark> verticis <mark>æquor,</mark></td><td class=o>ad medium cujus <mark>flat</mark> verticis <mark>asquor</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>Liberum,</mark> agens <mark>oculos</mark> ad <mark>dissita</mark> culmina Cœli.</td><td class=o><mark>,</mark> agens <mark>cculos</mark> ad <mark>didita</mark> culmina Coeli</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>15</td><td>Hos ubi pervenere locos, <mark>ripasque</mark> virentes,</td><td class=o>Hos ubi pervenere locos, <mark>ripafqnc</mark> virentes</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>16</td><td>Floribus hi sparsi niveis, &amp; gramine textis</td><td class=o>Floribus hi fparfi niveis, &amp; gramine textis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>Succubuere toris, oculosque ad sidera volvunt.</td><td class=o>Succubuere toris, oculofque ad fidera volvunt.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>Pars <mark>Atlantiadæ</mark> sidus, <mark>pars cornua Lunæ,</mark></td><td class=o>Pars <mark>Atlantiada:</mark> fidus</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Pars stupet</mark> ad <mark>Papiæ</mark> properantia lumina <mark>stellæ.</mark></td><td class=o><mark>Parsflupet</mark> ad <mark>Paphiae</mark> properantia lumina <mark>flella:.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Iupiter huic, tardæque</mark> viæ Saturnius ignis.</td><td class=o><mark>Iupicer huic,tardaeque</mark> viae Saturnius ignis.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>21</td><td>Quique novo toties <mark>respergit</mark> sanguine campos</td><td class=o>Quique novo toties <mark>refperfic</mark> fanguine campos</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td>Mars Geticus, bellique regens moderatur habenas.</td><td class=o>Mars Geticus, bellique regens moderatur habenas.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>Quique novum toties reparatis cursibus annum</td><td class=o>Quique novum toties reparatis curfibus annum.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Texuit, inter utrosque</mark> volans, mediumque <mark>capessens,</mark></td><td class=o>volans, mediumque <mark>capeffcns,</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>25</td><td>Phœbus <mark>abest,</mark> neque <mark>quadrijugi</mark> super <mark>astra</mark> rotatus</td><td class=o>Phoebus <mark>abefl,</mark> neque <mark>quadrijngi</mark> fuper <mark>aflra</mark> rotatus</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>26</td><td>Lora vehit, curruve agilis lucescit <mark>eburno.</mark></td><td class=o>Lora vehit, curruve agilis lucefcit <mark>cburho.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Quisque</mark> tenet Cœli Zonas: tum forte <mark>sacratus</mark></td><td class=o><mark>Quifquc</mark> tenet Coeli Zonas: tum forte <mark>(aeratus</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>28</td><td>(Cœlitus ille venit: nec enim mortalia spirat)</td><td class=o><mark>(</mark> Coelitus ille venit: nec enim mortalia fpirat)</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Iri Natlvlt. Jf. ChiHl.</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Quidam ait.</mark> Ecce viri, <mark>quæ</mark> vos <mark>vesana</mark> morantur</td><td class=o>Ecce viri, <mark>quas</mark> vos <mark>vcfana</mark> morantur*</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Sidera,</mark> quæ veteri Cœli statione voluta</td><td class=o>quae veteri Coeli ftatione voluta^</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Cœlicus</mark> axis agit, raptatque volatilis ignes?</td><td class=o><mark>Cos liem</mark> axis agit, raptatque volatilis ignes?</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>4</td><td>Illa, <mark>videte</mark> viri, <mark>quæ</mark> nunc per inane micantem</td><td class=o>Illa, <mark>videre</mark> viri, <mark>quas</mark> nunc per inane micantem</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>5</td><td>Flammam agitat, Cœlique tenet vix vincula, nostris</td><td class=o>Flammam agitat, Coelique tenet vix vincula, noftris</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Temporibus ducit natalem, <mark>ortusque</mark> coævos</td><td class=o>Temporibus ducit natalem, <mark>ortufquc</mark> coaevos</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Stella:</mark> manet firmata, manet, <mark>nictuque</mark> trementi</td><td class=o><mark>:</mark> manet firmata, manet, <mark>ni&amp;uque</mark> trementi</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Nescio quid cœleste Iubar</mark> monet: an nova pandat</td><td class=o><mark>Nefcioquid ccelcfte lubar</mark> monet: an nova pandat</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Regna orbi, &amp;</mark> tumidos agat in fera prælia Reges.</td><td class=o><mark>&amp;C</mark> tumidos agat in fera praelia Reges.</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Quicquid id est,</mark> si fata manent nos, <mark>nostraque; fata</mark></td><td class=o>fi fata manent nos, <mark>noftraquejfata^</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>11</td><td>Vertantur, nostrisque velint succurrere rebus.</td><td class=o>Vertantur, noftrifque velint fuccurrere rebus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>Dixit, &amp; ambiguis finem <mark>sermonibus addit.</mark></td><td class=o>Dixit, &amp; ambiguis finem <mark>Termonibus addic.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>13</td><td>Tum senior, <mark>prestans promissam</mark> in <mark>pectore</mark> barbam,</td><td class=o>Tum fenior, <mark>prefians promiflam</mark> in <mark>pe&amp;ore</mark> barbam.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>14</td><td>Talia voce refert, fatique arcana <mark>revolvit.</mark></td><td class=o>Talia voce refert, fatique arcana <mark>revolvic</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>Dii patrii (nec enim est ignota potentia Cœli)</td><td class=o>Dii patrii (nec enim eft ignota potentia Coeli)</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>Hoc opus, hic vester labor est, <mark>viresque</mark> Deorum.</td><td class=o>Hoc opus, hic vefter labor eft, <mark>virefquc</mark> Deorum».</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>Scilicet <mark>assurgat</mark> magni <mark>super æthera nomen</mark></td><td class=o>Scilicet <mark>afiiirget</mark> magni <mark>fupernsthera nometL</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>18</td><td>Regis, Idumæis jam nunc nascentis in oris,</td><td class=o>Regis, Idumaeis jam nunc nafcentis in oris,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Cœlorum <mark>Divûmque</mark> genus, qui sæcula condet</td><td class=o>Coelorum <mark>Divumque</mark> genus, qui faecula condet.</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Aurea, qui populi afflicti</mark> miserebitur ultro.</td><td class=o><mark>affliefti</mark> miferebitur ultro.</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>21</td><td>Huic tamen indignis mors circumvolvitur alis.</td><td class=o>Huic tamen indignis mors circumvolvitur alis.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>Ulterius tentare vetor, tentare reclusum</td><td class=o>Ulterius tentare vetor, tentare reclufum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>Fatorum, auguriique aditum, &amp; penetrale futuri.</td><td class=o>Fatorum, auguriique aditum, &amp; penetrale futuri.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>At</mark> si quem juvet ire viri, mecumque secundum</td><td class=o>fi quem juvet ire viri, mecumque fecundum</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td>Carpere <mark>iter socium,</mark> &amp; cunas adolere, <mark>Deoque</mark></td><td class=o>Carpere <mark>iterfocium,</mark> &amp; cunas adolere, <mark>Deoquo</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td>Sacra dicare, Deique optatos cernere vultus.</td><td class=o>Sacra dicare. Deique optatos cernere vultus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>Rumpe moras, cui fert animus, mecumque sacrata</td><td class=o>Rumpe moras, cui fert animus, mecumque facrata.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>Thura fove, <mark>ut</mark> facilis <mark>sua</mark> præbeat ora tuenti.</td><td class=o>Thura fove, <mark>uc</mark> facilis <mark>fiia</mark> praebeat ora tuenti <mark>*</mark></td><td class=s>94%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Finierat senior: tum tres <mark>ex</mark> ordine <mark>lectos</mark></td><td class=o>Finierat fenior: tum tres <mark>cx</mark> ordine <mark>le&amp;os</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Instituunt,</mark> qui thura ferant, <mark>Myrrhamque, precesque,</mark></td><td class=o><mark>Jnflituunr,</mark> qui thura ferant, <mark>Myrrhamquc,preccfquc/,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>3</td><td>Aureaque ad sacras qui volvant munera cunas</td><td class=o>Aureaque ad facras qui volvant munera cunas</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>Placatura Deum, aut Divorum ab origine prolem.</td><td class=o>Placatura Deum, aut Divorum ab origine prolem**</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Et jam tempus erat, roseum cum Aurora cubile</td><td class=o>Et jam tempus erat <mark>,</mark> rofeum cum Aurora cubile*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Conscia <mark>venturæ</mark> lucis linquebat, &amp; atras</td><td class=o>Confcia <mark>venturas</mark> lucis linquebat, &amp; atras</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td>Terrarum tenebras radio excutiebat Eoo</td><td class=o>Terrarum tenebras radio excutiebat Eoo</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Lucifer, &amp; ductor</mark> famulatus Apollinis igni</td><td class=o><mark>, 5L dudor</mark> famulatus Apollinis igni</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>9</td><td>Sidereas pellit Choreas, comitesque <mark>Dianæ.</mark></td><td class=o>Sidereas pellit Choreas, comitefque <mark>Diana:.</mark></td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Tum Juvenum lecti, &amp; senior</mark> sub luce rubenti</td><td class=o><mark>lenior</mark> fub luce rubenti</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>11</td><td>Proripiunt patriæ <mark>gressus,</mark> atque auspice Cœli</td><td class=o>Proripiunt patriae <mark>greflus,</mark> atque aufpice Coeli</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>Sidere <mark>devenere</mark> viam, <mark>quæ proxima terræ</mark></td><td class=o>Sidere <mark>deveneie</mark> viam</td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Iudææ promittit</mark> iter: nunc oppida <mark>lustrat</mark></td><td class=o><mark>Iudasas promittir</mark> iter: nunc oppida <mark>luftrac</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>14</td><td>Nil tardata <mark>virûm</mark> virtus, nunc æquora campi</td><td class=o>Nil tardata <mark>virum</mark> virtus, nunc aequora campi</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>Calcant, <mark>diversoque</mark> agitant vestigia callo.</td><td class=o>Calcant, <mark>diverloque</mark> agitant veftigia callo.</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>Hinc refugus Iordanis, <mark>&amp; hinc sua cornua Nilus</mark></td><td class=o>Hinc refugus Iordanis,</td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>17</td><td>Per septemgemini rapit ostia fluminis, illinc</td><td class=o>Per feptemgemini rapit oftia fluminis, illinc</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>Squallida semirutæ Jeruchus <mark>se</mark> mœnia pandunt,</td><td class=o>Squallida femirutae Jeruchus <mark>le</mark> moenia pandunt*.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Cœlorum Divûmque</mark> odium. mox Regius urbis</td><td class=o><mark>Caelorum Divumque</mark> odium <mark>.</mark> mox Regius urbis</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Crescit</mark> apex, <mark>libratque suis è</mark> turribus ignes</td><td class=o><mark>Crefcic</mark> apex, <mark>librarque fuise</mark> turribus ignes</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Fatorum satur, &amp;</mark> propius properante <mark>ruinâ</mark></td><td class=o>propius properante <mark>ruina</mark></td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>In regnum,</mark> veteres <mark>destructurâque</mark> Triumphos.</td><td class=o><mark>,</mark> veteres <mark>deftruduraque</mark> Triumphos.</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>23</td><td>Stella tamen firmata suis <mark>stationibus</mark> hæret,</td><td class=o>Stella tamen firmata fuis <mark>Rationibus</mark> haeret*,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td>Nil temerare diem verita, <mark>&amp; se</mark> credere luci.</td><td class=o>Nil temerare diem verita, <mark>6C le</mark> credere luci <mark>.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>25</td><td>Interea populi tacitas volitabat in aures</td><td class=o>Interea populi tacitas volitabat in aures</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Fama, ferens <mark>venisse</mark> viros, quos <mark>sedula vestis;</mark></td><td class=o>Fama, ferens <mark>venifle</mark> viros, quos <mark>ledula veftisj</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>27</td><td>Nec facilis <mark>flecti</mark> facies, &amp; nubila vultus</td><td class=o>Nec facilis <mark>fle&amp;i</mark> facies, &amp;: nubila vultus</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Promiere</mark> acres pietate in numina <mark>Divûm;</mark></td><td class=o><mark>Promiiere</mark> acres pietate in numina <mark>Divum ,</mark></td><td class=s>96%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=9' target=_blank>scan 9</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Persarumque</mark> modo cognatas edere voces.</td><td class=o><mark>Pcrfarumque</mark> modo cognatas edere voces.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td>Interea hi peragunt <mark>gressus,</mark> Regemque requirunt.</td><td class=o>Interea hi peragunt <mark>greflus,</mark> Regemque requirunt*.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td>Mox ubi pervenere locos, <mark>quá</mark> sulta columnis</td><td class=o>Mox ubi pervenere locos, <mark>qua</mark> fulta columnis</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>Regia jactat opes:</mark> illi intra <mark>tecta</mark> vocati</td><td class=o>illi intra <mark>te&amp;a</mark> vocati</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>5</td><td>Ad <mark>solium, ardentesque</mark> in Regis vertice <mark>flammas</mark></td><td class=o>Ad <mark>lolium, ardentcfquc</mark> in Regis vertice <mark>dammas</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Obstupuere,</mark> sedet gelidis rigor omnibus idem.</td><td class=o><mark>Obllupucrc,</mark> fedet gelidis rigor omnibus idem-</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td>Hinc <mark>Trabeæ</mark> decus, hinc litui, nunc purpura <mark>vestis,</mark></td><td class=o>Hinc <mark>Trabeas</mark> decus <mark>,</mark> hinc litui <mark>,</mark> nunc purpura <mark>vellis.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>8</td><td>Nunc <mark>solii fulgor, stellataque</mark> Jaspide <mark>serta. (</mark></td><td class=o>Nunc <mark>foiii-fulgor, ftellataquc</mark> Jafpide <mark>lerta.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>9</td><td>Omen erant regni ) <mark>luctantia</mark> verba morantur.</td><td class=o><mark>(</mark> Omen erant regni ) <mark>ludantia</mark> verba morantur.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td>Sic tandem <mark>senior</mark> pudibunda <mark>silentia</mark> rumpit.</td><td class=o>Sic tandem <mark>lenior</mark> pudibunda <mark>lilentia</mark> rumpit.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>11</td><td>Hoc <mark>vestrum</mark> miramur Ebur <mark>(</mark> Rex maxime <mark>)</mark> tanti</td><td class=o>Hoc <mark>veflrum</mark> miramur Ebur (Rex maxime <mark>J</mark> tanti</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>Indecores splendore tuam referente Tiaram.</td><td class=o>Indecores fplendore tuam referente Tiaram-.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>Quidve autem <mark>insoliti</mark> vultus, quid <mark>thura, quid</mark> aurum?</td><td class=o>Qujdve autem <mark>inloliti</mark> vultus, quid <mark>thura,quid</mark> aurum?</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Quidve</mark> requirat iter variis ambagibus hæres?</td><td class=o><mark>Quidvc</mark> requirat iter variis ambagibus haeres <mark>?</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>Dicam equidem <mark>[ né</mark> te dubias <mark>suspensa</mark> per artes</td><td class=o>Dicam equidem <mark>[ne</mark> te dubias <mark>fufpcnfa</mark> per artes</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>16</td><td>Vox agitet ] tantarum evolvens pondera rerum.</td><td class=o>Vox agitet 1 tantarum evolvens pondera rerum-.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>Vidimus insuetum <mark>jubar</mark> illic, <mark>quá sua</mark> Phœbus</td><td class=o>Vidimus infuetum <mark>lubar</mark> illic, <mark>quafua</mark> Phoebus</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td>Lumina matutinus agit: dum lampade fervet</td><td class=o>Lumina matutinus agit: dum lampade fervet</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Eoos inter fines <mark>&amp;</mark> littora Gangis.</td><td class=o>Eoos inter fines <mark>6c</mark> littora Gangis <mark>.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>Hoc ubi <mark>Cœlestes</mark> nobis volventibus orbes</td><td class=o>Hoc ubi <mark>Coelefies</mark> nobis volventibus orbes</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>21</td><td>Emicuit, natalia agens sub tempore <mark>noctis:</mark></td><td class=o>Emicuit, natalia agens fub tempore <mark>nodis:</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td>Præmonuit <mark>venisse</mark> Ducem, qui lucida <mark>vestrum</mark></td><td class=o>Praemonuit <mark>venific</mark> Ducem <mark>,</mark> qui lucida <mark>veltrum.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>23</td><td>Nomen in <mark>astra</mark> ferens <mark>dominati</mark> in sidera <mark>tendat.</mark></td><td class=o>Nomen in <mark>altra</mark> ferens <mark>dominari</mark> in fidera <mark>tendao.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Audisti,</mark> quæ causa viæ, <mark>quáque</mark> improba <mark>durum</mark></td><td class=o><mark>Audilli,</mark> quae caufa viae, <mark>quaque</mark> improba <mark>dqrum-</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>Vicit</mark> iter <mark>pietas</mark> Cœli <mark>studiosa, Deúmque.</mark></td><td class=o>iter <mark>pictas</mark> Coeli <mark>lludiofa, Deumque.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>26</td><td>Quasve autem Rex hic genitus <mark>se misit</mark> in <mark>ædes</mark></td><td class=o>Qu^afve autem Rex hic genitus <mark>Ce milit</mark> in <mark>aed&lt;$</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>27</td><td>Scrutari libet, atque locos <mark>ediscere</mark> partus.</td><td class=o>Scrutari libet, atque locos <mark>edilcere</mark> partus.</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Dixerat, &amp;</mark> summo senior <mark>sermone reledit.</mark></td><td class=o>fummo fenior <mark>lermone refodit*.</mark></td><td class=s>75%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>CAfolfb. Vtmltrli &#x27;TeemtlcH-j</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Obriguit Rex, &amp; deceptus</mark> imagine rerum,</td><td class=o><mark>, 5C deceptas</mark> imagine rerum#</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>2</td><td>Ludit in <mark>ambiguâ, stimulos fraudisque,</mark> doliq́ue</td><td class=o>Ludit in <mark>ambigua, (limulos fraudifquc,</mark> dolique</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>3</td><td>Hinc fovet, hinc rapit: at tandem gravia ora resolvens,</td><td class=o>Hinc fovet, hinc rapit: at tandem gravia ora refolvens,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Rector</mark> Idumæus <mark>sic verba</mark> reciproca reddit.</td><td class=o><mark>Redor</mark> Idumaeus <mark>ric (rerba</mark> reciproca reddit.</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Audiimūs,</mark> quo tendat iter, <mark>quæ</mark> fata, <mark>quis auctor</mark></td><td class=o>quo tendat iter, <mark>qua?</mark> fata</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>6</td><td>Impulerit, <mark>jussitque</mark> Ducis <mark>serrarier</mark> ortus.</td><td class=o>Impulerit, <mark>jutfitque</mark> Ducis <mark>fermarier</mark> ortus.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td>Quis locus, aut <mark>sedes</mark> tanti cunabula partus</td><td class=o>Quis locus, aut <mark>(edes</mark> tanti cunabula partus</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>8</td><td>Excipit, &amp; teneram primævo <mark>à</mark> flore juventam,</td><td class=o>Excipit, &amp;: teneram primaevo <mark>a</mark> flore juventam,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td>Vobiscum ignorare datur. Vos corpora <mark>fesse</mark></td><td class=o>Vobifcum ignorare datur. Vos corpora <mark>fe(ft</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Procurate viri, &amp;</mark> Cereri <mark>indulgere,</mark> meroque,</td><td class=o><mark>, Sc</mark> Cereri <mark>indulgete,</mark> meroque,</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>11</td><td>Qualia multa mei plenis famulata <mark>canistris</mark></td><td class=o>Qualia multa mei plenis famulata <mark>caniflris</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>Agmina servitii fundunt, onerantque, feruntque.</mark></td><td class=o><mark>, oncrancque, feruntqUfe/#</mark></td><td class=s>57%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Hos autem,</mark> quos purpurei textura <mark>coloris</mark></td><td class=o>quos purpurei textura <mark>eoioris</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>14</td><td>Ambit, &amp; ad numeros vestigia <mark>sedula</mark> pergunt,</td><td class=o>Ambit, &amp; ad numeros veftigia <mark>(edula</mark> pergunt,</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>15</td><td>(Gens <mark>Pharafæorum est)</mark> me <mark>consuluisse</mark> juvabit.</td><td class=o><mark>(</mark> Gens <mark>Pharafeorum efl)</mark> me <mark>confuluifle</mark> juvabit.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>16</td><td>His etenim Cœli favor, &amp; clementia <mark>Divûm</mark></td><td class=o>His etenim Coeli favor, &amp; clementia <mark>Divftm#</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>17</td><td>Cœlitus inspirat mentemque, animumque futuri.</td><td class=o>Coelitus infpirat mentemque, animumque futuri.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>Desiit, &amp; tumidis <mark>innascitur</mark> ira medullis.</td><td class=o>Defiit <mark>,</mark> &amp; tumidis <mark>innafeitur</mark> ira medullis.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td>Ac veluti magno torqueri murmure <mark>pinum</mark></td><td class=o>Ac veluti magno torqueri murmure <mark>pinunL.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Cernimus:</mark> illa tremens primo lapsura <mark>sub</mark> Euro</td><td class=o>illa tremens primo lapfura <mark>(ub</mark> Euro</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>21</td><td>Nutat, &amp; occiduo <mark>depressat</mark> vertice frondes.</td><td class=o>Nutat, &amp; occiduo <mark>depretiat</mark> vertice frondes</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td>Mox ubi ventorum <mark>sedet</mark> impetus, illa <mark>sub</mark> auras</td><td class=o>Mox ubi ventorum <mark>(edet</mark> impetus, illa <mark>(ub</mark> auras</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>23</td><td>Altior insurgit, rutilæ <mark>&amp; vestigia</mark> Lunæ</td><td class=o>Altior infurgit, rutilae <mark>5C veibgia</mark> Lunae</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>24</td><td>Lambit, <mark>&amp;</mark> intonsi superat fastigia Pindi.</td><td class=o>Lambit, <mark>61</mark> intonfi fuperat faftigia Pindi.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td>Haud aliter magnos pariunt præcordia motus</td><td class=o>Haud aliter magnos pariunt praecordia motus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Regis Idumæi, atque armata exæstuat <mark>irâ</mark></td><td class=o>Regis Idumaei <mark>,</mark> atque armata exaeftuat <mark>ira</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td>Vis <mark>læsi</mark> Ducis, ambiguisque in <mark>fluctibus</mark> hærens,</td><td class=o>Vis <mark>la:fi</mark> Ducis, ambiguifque in <mark>fludibus</mark> haerens,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>Quidve agat, ignorat, vel <mark>quâ</mark> concurrere <mark>possit</mark></td><td class=o>Qu&gt;idve agat <mark>,</mark> ignorat, vel <mark>qua</mark> concurrere <mark>poffic</mark></td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Arte, queat <mark>victor</mark> genito <mark>quâ</mark> illudere Regi:</td><td class=o>Arte, queat <mark>vi&amp;or</mark> genito <mark>qua</mark> illudere Regi:</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td>Ne forte imperii fasces, ac vincla <mark>fatigent.</mark></td><td class=o>Ne forte imperii fafces, ac vincla <mark>fatilcant.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>3</td><td>Mox ubi prima quies animo, &amp; furor impete</td><td class=o>Mox ubi prima quies animo, &amp; furor impete</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>cæco Desiit,</mark> in pia <mark>tecta</mark> rapit vestigia, <mark>quâ</mark></td><td class=o><mark>Dcfiic,</mark> in pia <mark>te&amp;a</mark> rapit veftigia <mark>,</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>se</mark> Purpureis pandit Pharasaica turba catervis:</td><td class=o>Purpureis pandit Pharafaica turba catervis:</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Consessum</mark> capit in mediis, <mark>quâ plurima vocis</mark></td><td class=o><mark>Conleflum</mark> capit in mediis</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>7</td><td>Aura valet, <mark>cunctasque</mark> agitur vox pulsa per aures.</td><td class=o>Aura valet, <mark>cundlafquc</mark> agitur vox pulfa per aures.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>8</td><td>Hic <mark>residens</mark> strepero Herodes prior ore locutus.</td><td class=o>Hic <mark>relidens</mark> ftrepero Herodes prior ore locutus.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td>Turba <mark>virûm,</mark> cui <mark>se</mark> convexi pagina Cœli</td><td class=o>Turba <mark>virum,</mark> cui <mark>le</mark> convexi pagina Coeli</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td>Credit, <mark>&amp; æterni</mark> famulantur verba Tonantis,</td><td class=o>Credit, <mark>&amp;C asterni</mark> famulantur verba Tonantis,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>Audisti <mark>venisse</mark> viros, qui sidera dicunt</td><td class=o>Audifti <mark>venifle</mark> viros, qui fidera dicunt&#x27;</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Prævia,</mark> qui geniti referunt natalia Regis.</td><td class=o>qui geniti referunt natalia Regis.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>13</td><td>Ferte viri, <mark>quâ se</mark> tanti cunabula Regis</td><td class=o>Ferte viri, <mark>qua le</mark> tanti cunabula Regis</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td>Explicuere, mihique alternas reddite voces.</td><td class=o>Explicuere, mihique alternas reddite voces*</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>Cum quidam <mark>ingenius</mark> rerum <mark>( cui nomen Alethes )</mark></td><td class=o>Cum quidam <mark>ingenuus</mark> rerum</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>16</td><td>Fatur, <mark>&amp;</mark> eloquii destringit pondera Regum.</td><td class=o>Fatur, <mark>6c</mark> eloquii deftringit pondera. Regum»;</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>17</td><td>Maxime, <mark>quæsitis</mark> consultas addere voces</td><td class=o>Maxime, <mark>quaslitis</mark> confultas addere voces</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td>Si datur, <mark>&amp; doctis edocto</mark> dicere <mark>rebus,</mark></td><td class=o>Si datur, <mark>&amp;C dodlis .edo&amp;o</mark> dicere <mark>rqbus,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>19</td><td>Et licito <mark>sermone</mark> frui; non copia fandi</td><td class=o>Et licito <mark>Icrmone</mark> frui* non copia fandi</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>20</td><td>Deerit, <mark>&amp;</mark> ignoto lucem <mark>superaddere Regi.</mark></td><td class=o>Deerit, <mark>6c</mark> ignoto lucem <mark>fuperaddereRegi.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td>Fare age, <mark>Rector</mark> ait: tanti emolumenta laboris</td><td class=o>Fare, age <mark>, Re&amp;or</mark> ait <mark>:</mark> tanti emolumenta laboris</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Incassum</mark> fluere haud patiar. tu <mark>lumina cæcis</mark></td><td class=o><mark>Incaflum</mark> fluere haud patiar <mark>.</mark> ,.tu <mark>liimina c^is</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>23</td><td>Adde, per ambiguas circumversatior <mark>artes.</mark></td><td class=o>Adde, per ambiguas circumverfatior <mark>jirtes;.,</mark></td><td class=s>96%</td></tr>
+<tr class=afwijkend><td class=n>24</td><td><mark>Maxime Rex: si scripta Patrum</mark> ( sic insit <mark>Alethes )</mark></td><td class=o>( fic infit <mark>Afethes</mark></td><td class=s>52%</td></tr>
+<tr class=goed><td class=n>25</td><td>Quærimus, his inerunt, queis <mark>se discrimina sortis</mark></td><td class=o>Quaerimus, his inerunt, queis <mark>le diferimina (bitis</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Volvendæ expedient:</mark> his <mark>implorare</mark> quod <mark>usquam</mark></td><td class=o><mark>Volvend# ejepediene :</mark> his <mark>imperare</mark> quod <mark>u^uamcR</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>est Concessere</mark> Dii, <mark>&amp;</mark> rebus <mark>gaudere futuris.</mark></td><td class=o><mark>Conccflerq-</mark> Dii, <mark>E</mark> rebus <mark>gaudete futuri</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>Nunc <mark>autem, quæ me teneat sententia,</mark> dicam.</td><td class=o>Nunc <mark>aLUet»yqu« mc teneacfentemia ,</mark> dicam.</td><td class=s>79%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Verutorh &#x27;Tccmtfetu</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=goed><td class=n>1</td><td>Urbs antiqua <mark>jacet nostris</mark> contermina campis,</td><td class=o>Urbs antiqua <mark>jaccc noftri?</mark> contermina campis</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Bethleemum</mark> dicunt populi: <mark>quæ</mark> paupere <mark>tecto</mark></td><td class=o><mark>Bcthlehemum</mark> dicunt populi: <mark>qua:</mark> paupere <mark>cedo</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>3</td><td>Surgit, <mark>&amp;</mark> invisis non conspicienda <mark>Theatris</mark></td><td class=o>Surgit <mark>, 8c</mark> invifis non confpicienda <mark>1 hearris</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>4</td><td>Mole <mark>arcta</mark> tegitur: <mark>quâ</mark> olim regalis origo</td><td class=o>Mole <mark>arda</mark> tegitur; <mark>qua</mark> olim regalis origo</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Descendit</mark> (quod si sub vero <mark>regmine</mark> vatum</td><td class=o><mark>Ddcendit</mark> (quod fi fub vero <mark>tegmine</mark> vatum,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Conscripsere</mark> Patres soliis mandata <mark>sacrati,</mark></td><td class=o><mark>Confcripfcrc</mark> Patres foliis mandata <mark>(acrat/,</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Promissique</mark> manent) hunc illis <mark>affore ab oris,</mark></td><td class=o><mark>Promiflilque</mark> manent) hunc illis <mark>afforeaboris.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>8</td><td>Qui regat imperio populos, <mark>Stygiumque Tyrannum</mark></td><td class=o>Qui regat imperio populos, <mark>StygiumqucTyrannum,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Qui</mark> premat, <mark>&amp;</mark> diri Princeps penetralia Ditis</td><td class=o><mark>Qi^i</mark> premat, <mark>6C</mark> diri Princeps penetralia Ditis</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Laxet,</mark> &amp; undosi divellat claustra profundi:</td><td class=o><mark>,</mark> &amp; undofi divellat clauftra profundi</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Nil mortale sonans,</mark> teneris qui regnet in auris,</td><td class=o>teneris qui regnet in auris,</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Et</mark> soboles cognata Polo, summoque Tonanti.</td><td class=o><mark>Ec</mark> foboles cognata Polo, fummoque Tonanti.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td>Finiit, &amp; summo tacitum os <mark>sermone reclusit.</mark></td><td class=o>Finiit, &amp; fummo tacitum os <mark>femnone reclufir.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>14</td><td>Protinus ipsa tamen Regi <mark>haud</mark> fiducia <mark>cessit:</mark></td><td class=o>Protinus ipfa tamen Regi <mark>hand</mark> fiducia <mark>ceffir:</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Quo scelerum</mark> telis, vel quo molimine fraudum,</td><td class=o><mark>Qgo (celerum</mark> telis, vel quo molimine fraudum,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>Versat, in obstantem <mark>possit</mark> consurgere motum.</td><td class=o>Verfat, in obftantem <mark>poflit</mark> confurgere motum,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td>Tandem ad <mark>se</mark> Persas vocat, <mark>affaturque</mark> vocatos,</td><td class=o>Tandem ad <mark>fc</mark> Perfas vocat, <mark>aflFaturquc</mark> vocatos</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>18</td><td>Nos etiam <mark>Cœli</mark> curas, arasque Deorum</td><td class=o>Nos etiam <mark>Cccli</mark> curas, arafque Deorum.</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>Volvimus obsequio:</mark> nec tam plaga solis iniqui</td><td class=o><mark>:</mark> nec tam plaga folis iniqui</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>20</td><td>Aversos jungit <mark>Judæâ à gente</mark> jugales.</td><td class=o>Averfos jungit <mark>Judaea agente</mark> jugales.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>21</td><td>Novi inconspicuum Regem, &amp; flammantis Olympi</td><td class=o>Novi inconfpicuum Regem, &amp; flammantis Olympi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Rectoremque</mark> orbis: qui vasta tonitrua <mark>quassans,</mark></td><td class=o><mark>Rcdoremque</mark> orbis* qui vafta tonitrua <mark>quaflans.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td>Et qui fulmineos jaculatus ab arcibus ignes</td><td class=o>Et qui fulmineos jaculatus ab arcibus ignes</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>Aethereis Cœli atque soli fundamina <mark>solvit.</mark></td><td class=o>Aethereis Coeli atque foli fundamina <mark>(olvit</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>25</td><td>Ille Deus nobis latæ telluris habenas</td><td class=o>Ille Deus nobis latae telluris habenas</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Imperio dedit, <mark>&amp;</mark> Regali accumbere in <mark>ostro.</mark></td><td class=o>Imperio dedit, <mark>BC</mark> Regali accumbere in <mark>offro.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>27</td><td>Vos acres celerate viam, &amp; cunabula Regis</td><td class=o>Vos acres celerate viam, &amp;; cunabula Regis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Bethleemi</mark> in <mark>tectis studio</mark> explorate fideli.</td><td class=o><mark>Bethlchemi</mark> in <mark>tedis (ludio</mark> explorate fideli <mark>•</mark></td><td class=s>88%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Hinc etenim ille Deum <mark>promissus</mark> origine <mark>surget</mark></td><td class=o>Hinc etenim ille Deum <mark>promiflus</mark> origine <mark>furgee</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td>Rex: mihi mox gnari rerum <mark>transacta</mark> referte.</td><td class=o>Rex: mihi mox gnari rerum <mark>tranfa&amp;a</mark> referte^.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>Et mihi fert animus tremulis imponere flammis</td><td class=o>Et mihi fert animus tremulis imponere flammis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Delectosque</mark> greges, <mark>&amp; mascula</mark> thura Sabæum</td><td class=o><mark>Dele&amp;ofque</mark> greges,’ <mark>&amp;mafcula</mark> thura Sabaeum</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>5</td><td>Litatura Duci, <mark>&amp;</mark> capitis Diadema corusci</td><td class=o>Litatura Duci, <mark>St</mark> capitis Diadema corufci</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td>Huic puero <mark>cessisse, &amp;</mark> splendida vincla Tiaræ.</td><td class=o>Huic puero <mark>cefflflc, St</mark> fplendida vincla Tiarae.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>7</td><td>Sic fraudes, <mark>sic</mark> ille dolos texebat. <mark>at</mark> illi</td><td class=o>Sic fraudes, <mark>fle</mark> ille dolos texebat, <mark>ac</mark> illi</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>8</td><td>Monstratum <mark>peragunt</mark> iter, <mark>&amp;</mark> loca læta requirunt.</td><td class=o>Monftratum <mark>peragunr</mark> iter, <mark>8t</mark> loca laeta requirunt.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>9</td><td>Illi, ubi <mark>surgentes depresso</mark> culmine muros</td><td class=o>illi <mark>,</mark> ubi <mark>Turgentes depreflo</mark> culmine muros</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td>Conspicuis videre procul. <mark>Bethlehemidum</mark> in oris,</td><td class=o>Confpicuis videre procul <mark>Bcthlemidum</mark> in oris,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>11</td><td>Hæsere, atque imis <mark>uascuntur</mark> gaudia <mark>fibris</mark></td><td class=o>Haefere, atque imis <mark>uaicuntur</mark> gaudia <mark>flbris</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td>Læta Dei cunis, intentique ora tenebant</td><td class=o>Laeta Dei cunis, intentique ora tenebant</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>In Cœlum, <mark>&amp;</mark> sociæ comitantia sidera flammæ.</td><td class=o>In Coelum, <mark>St</mark> fociae comitantia fidera flammae.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>Mox ubi <mark>stella</mark> locos Cœli sublimis ab arce</td><td class=o>Mox ubi <mark>Aelia</mark> locos Coeli fublimis ab arce*</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>15</td><td>Vidit, <mark>&amp; Ætherei præsepia</mark> conscia partus:</td><td class=o>Vidit, <mark>St i£therei praelepia</mark> confcia partus</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Constitit</mark> extemplo, <mark>&amp;</mark> tardatis <mark>cursibus</mark> hæsit.</td><td class=o><mark>Con Aitit</mark> extemplo, <mark>St</mark> tardatis <mark>curflbus</mark> haefit <mark>•</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>17</td><td>Tum tacitam <mark>monuisse</mark> tulit longæva <mark>vetustas.</mark></td><td class=o>Tum tacitam <mark>monuifle</mark> tulit longaeva <mark>vetuflas.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td>Hæc <mark>domus, hæc sedes,</mark> hæc tantæ patria prolis,</td><td class=o><mark>Haecdomus,</mark> haec <mark>(edes,</mark> haec tantae patria prolis,</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Æthereique</mark> lares: nunc <mark>si</mark> cui certa voluntas</td><td class=o><mark>iEthereique</mark> lares-&#x27; nunc <mark>fl</mark> cui certa voluntas</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>Divinam nati faciem, vultusque <mark>coruscos</mark></td><td class=o>Divinam nati faciem <mark>,</mark> vultufque <mark>coru (cos</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Intentá lustrare acie:</mark> vos limina <mark>gressu</mark></td><td class=o><mark>Intenta luArare acio:</mark> vos limina <mark>greflu</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>22</td><td>Haud tardi opprimite, <mark>&amp; sobole</mark> loca <mark>sæta</mark> Deorum</td><td class=o>•Haud tardi opprimite, <mark>St (obole</mark> loca <mark>foeta</mark> Deorum</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td>Intrepido peragrate gradu. Non divitis <mark>ostri</mark></td><td class=o>Intrepido peragrate gradu <mark>.</mark> Non divitis <mark>oAri</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td>Splendor, vel rutilo flammæ radiantis ab auro</td><td class=o>Splendor, vel rutilo flammae radiantis ab auro</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>Fulgura <mark>compressi restringent</mark> vincula visus.</td><td class=o>Fulgura <mark>comprcfli reAringent</mark> vincula vifus.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>26</td><td>Pauperies, <mark>&amp;</mark> nil cupientis copia vitæ</td><td class=o>Pauperies <mark>, St</mark> nil cupientis copia vitae</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td>Hæc tenet, <mark>&amp;</mark> teneræ <mark>consors</mark> clementia vitæ,</td><td class=o>Haec tenet, <mark>St</mark> tenerae <mark>con fors</mark> clementia vitae,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Casta</mark> fides <mark>justique</mark> tenax hæc limina complet,</td><td class=o><mark>CaAa</mark> fides <mark>juAique</mark> tenax haec limina complet</td><td class=s>92%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Quæque habitat niveis pax &amp; concordia <mark>tectis,</mark></td><td class=o>Quaeque habitat niveis pax &amp; concordia <mark>tc&amp;ie</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td>Talia secreto fingit <mark>dixisse</mark> susurro</td><td class=o>Talia fecreto fingit <mark>dixiife</mark> fufurro</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Ætas</mark> cana patrum, <mark>stabili</mark> dum vertice <mark>sidus</mark></td><td class=o><mark>iEcas</mark> cana patrum <mark>, ftabuli</mark> dum vertice <mark>Cidus</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>Considet, &amp;</mark> fixis <mark>radiis audentius ardet.</mark></td><td class=o>fixis <mark>radiisaudencius ardec.</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>5</td><td>Convenere Magi, &amp; <mark>stabili</mark> loca <mark>læta</mark> citato <mark>I-</mark></td><td class=o>Convenere Magi, &amp; <mark>ftabuli</mark> loca <mark>Ixca</mark> citato</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>ngressu pressere</mark> graves: non pulsa catervis</td><td class=o><mark>IngrelTu pt edere</mark> graves: non pulfa catervis</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>7</td><td>Limina, non vario <mark>turgentes</mark> agmine <mark>turbæ,</mark></td><td class=o>Limina, non vario <mark>curgenres</mark> agmine <mark>turba? 3</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>8</td><td>Conventusque <mark>virûm</mark> densi, <mark>streperæque coronæ</mark></td><td class=o>Conventufque <mark>virum</mark> denfi, <mark>dreperaque corona?</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>9</td><td>Hos nixu prohibere valent, queis <mark>pectora</mark> vivus</td><td class=o>Hos nixu prohibere valent, queis <mark>pe&amp;ofa</mark> vivus</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>10</td><td>Urget amor Cœli, <mark>fibrasque interritus</mark> urget.</td><td class=o>Urget amor Coeli, <mark>fibralque interricus</mark> urget</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>11</td><td>Illi ubi <mark>suppressas ædes, vulgoque</mark> petitas,</td><td class=o>Illi ubi <mark>fupprefias sedes, vulgoqu e</mark> petitas,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td>Angustosque lares videre, inopesque colonos,</td><td class=o>Anguftofque lares videre, inopefque colonos,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Obstupuere. senex, quisnam</mark> hic, ait, abdita</td><td class=o><mark>Obftupuero. fenex,quifnam</mark> hic, ait, abdita</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Divi</mark> Et <mark>genitæ</mark> nobis aperit cunabula prolis?</td><td class=o>Et <mark>genitas</mark> nobis aperit cunabula prolis</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Nati forte parens</mark> (quem sic male credidit orbis)</td><td class=o><mark>(</mark> quem fic male credidit orbis</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>16</td><td>Astitit, <mark>eloquiturque,</mark> &amp; <mark>amica</mark> talia fatur</td><td class=o>Aftitit, <mark>eloquitiirque</mark> ,&amp; <mark>amic&amp;</mark> talia fatur</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Voce.</mark> Viri (dixit <mark>Ioseph)</mark> quos Persia nutrit,</td><td class=o>Viri (dixit <mark>lofeph )</mark> quos Perfia nutrit,</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>18</td><td>Hoc habitus monstrat nitor, <mark>&amp;</mark> vox <mark>dissona linguæ,</mark></td><td class=o>Hoc habitus monftrat nitor, <mark>6C</mark> vox <mark>didona lingua?,</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>Quem petitis?</mark> quæ <mark>causa viæ est?</mark> nobisque remoti</td><td class=o><mark>?</mark> quae <mark>caufavi* effc-</mark> nobifque remoti</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>20</td><td>Cur maria, <mark>&amp;</mark> terras, <mark>disjunctaque quæritis arva?</mark></td><td class=o>Cur maria, <mark>&amp;C</mark> terras, <mark>disjundlaque quarit is atva&gt;*</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Sic contra senior.</mark> non divitis <mark>ostia</mark> Nili</td><td class=o><mark>.</mark> non divitis <mark>oflia</mark> Nili</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>22</td><td>Mixta solo patrio properantia vota <mark>morantur.</mark></td><td class=o>Mixta folo patrio properantia vota <mark>moramuri.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td>Nos procul Eoo vicini limite solis,</td><td class=o>Nos procul Eoo vicini limite folis,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>Lustratum <mark>Ætheream sobolem,</mark> &amp; cunabula Divi</td><td class=o>Luftratum <mark>/Ethercam lobolcm,</mark> &amp; cunabula Divi</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>Venimus,</mark> &amp; <mark>sparsos</mark> populi penetravimus agros. <mark>Vi-</mark></td><td class=o><mark>,</mark> &amp; <mark>fparlbs</mark> populi penetravimus agros.</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>dimus</mark> Herodem, <mark>tumidæ quâ</mark> murmure vocis</td><td class=o><mark>Vidimus</mark> Herodem, <mark>tumidajqui</mark> murmure vocis</td><td class=s>91%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>qui nos ad limitis mifiD</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>27</td><td>Fulminat in <mark>plebem: qui nos ad limina misit</mark></td><td class=o>Fulminat in <mark>plebeto,</mark></td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Bethlemidum,</mark> ac <mark>vestras jussit prorumpere</mark> in oras.</td><td class=o><mark>Bethlcmidum,</mark> ac <mark>vedris juflu proratpperc</mark> in oras*</td><td class=s>77%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Nunc autem, <mark>nostræ</mark> placeat si <mark>gratia gentis,</mark></td><td class=o>Nunc autem, <mark>noflrae</mark> placeat -fi <mark>grana genns,</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>2</td><td>Tu Juvenis <mark>nobis dic, quâ</mark> cunabula <mark>præstat</mark></td><td class=o>Tu Juvenis <mark>nobisdic, qua</mark> cunabula <mark>preflat</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>Celsa Jovis proles, privative incole tecti</mark></td><td class=o><mark>, privatique incola te&lt;5li</mark></td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>4</td><td>Lustrat humum, ac <mark>nostræ</mark> ducit consortia <mark>vitæ.</mark></td><td class=o>Luftrat humum <mark>,</mark> ac <mark>noflrae</mark> ducit confortia <mark>vira?.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>5</td><td>Sic tandem contra loquitur <mark>Iosephus,</mark> &amp; <mark>infit.</mark></td><td class=o>Sic tandem contra loquitur <mark>lofephus ,</mark> &amp;: <mark>infir</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>6</td><td>Digne senex <mark>Cœlo,</mark> &amp; nulli pietate <mark>secunde,</mark></td><td class=o>Digne fenex <mark>Ccelo,</mark> &amp; nulli pietate <mark>fecundo.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>7</td><td>Illic invenies puerum cum Matre jacentes,</td><td class=o>Illic invenies puerum cum Matre jacentes.</td><td class=s>100%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Qua fhbulum commune</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Quâ stabulam commune</mark> feris, hominumque</td><td class=o>feris, hominumque</td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>catervis</mark> Hospitii loca <mark>præbet</mark> inops. <mark>Ego prævius</mark> ibo.</td><td class=o>Hofpitii loca <mark>probet</mark> inops, <mark>fgo pravius</mark> ibo.</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>10</td><td>Illa, licet <mark>magnâ</mark> deducat origine nomen,</td><td class=o>Illa <mark>,</mark> licet <mark>magna</mark> deducat origine nomen-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td>Me patrem proles vocat: <mark>at</mark> me virginis ora</td><td class=o>Me patrem proles vocat: <mark>ac</mark> me virginis ora.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>Non <mark>ullâ tetigisse</mark> manu, ac <mark>mulsisse</mark> maritum</td><td class=o>Non <mark>ulla tetigifle</mark> manu, ac <mark>mulfifle</mark> maritum.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>13</td><td>Agnovit <mark>Cœli</mark> Pater, &amp; moderator Olympi,</td><td class=o>Agnovit <mark>Cceli</mark> Pater, &amp; moderator Olympi,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Auguriumque</mark> dedit. nunc, si libet, <mark>ite, meamque</mark></td><td class=o><mark>Auguriumquc</mark> dedit, nunc, fi libet, <mark>ice, meamquo</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>15</td><td>Uxorem, &amp; rudibus nixam <mark>præsepibus</mark> altis</td><td class=o>Uxorem, &amp; rudibus nixam <mark>ptaefepibus</mark> altis</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td>Dis genitam prolem <mark>spectate, &amp;</mark> carpite gressus,</td><td class=o>Dis genitam prolem <mark>fpedlate, 6c</mark> carpite greffus,</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Quos</mark> libant nostris <mark>vestigia</mark> prævia plantis.</td><td class=o><mark>Qjuos</mark> libant noftris <mark>vefligia</mark> praevia plantis.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td>Dixit, <mark>&amp;</mark> urget iter: cupido mox agmine <mark>Persæ</mark></td><td class=o>Dixit, <mark>6C</mark> urget iter: cupido mox agmine <mark>Pcrfe</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Ingressi</mark> cepere viam, <mark>ductumque secuti</mark></td><td class=o><mark>IngrefTi</mark> cepere viam, <mark>dudumque fccuti</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>20</td><td>Iosephi mixtis penetrant loca <mark>sæta</mark> catervis.</td><td class=o>Iofephi mixtis penetrant loca <mark>foeta</mark> catervis.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>21</td><td>Hærebant ædes domui (quam turba virorum</td><td class=o>Haerebant aedes domui <mark>(</mark> quam turba virorum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Implerat strepitu socio</mark> non unius orbis)</td><td class=o><mark>I mplerat flrepitu Cocio</mark> non unius orbis <mark>)</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td>Contiguæ, capris, <mark>positumque</mark> cubile caballis;</td><td class=o>Contiguae, capris, <mark>po/Itumque</mark> cubile caballis</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>24</td><td>Nec desunt asini, <mark>prestandæque</mark> ubera vaccæ.</td><td class=o>Nec defunt afini, <mark>preflandaeque</mark> ubera vaccae.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td>Hoc illæ stabulo <mark>stabant,</mark> avidoque sub <mark>ore</mark></td><td class=o>Hoc illae ftabulo <mark>flabant ,</mark> avidoque fub <mark>oro</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>26</td><td>Corripiunt siccas detonsi graminis herbas.</td><td class=o>Corripiunt ficcas detonfi graminis herbas</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>Has tum Diva <mark>patens</mark> comites, brutasque sodales</td><td class=o>Has tum Diva <mark>parens</mark> comites, brutafque fodales</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>28</td><td>Obtinuit, <mark>quæ nunc</mark> magni super <mark>ætheris</mark> auram</td><td class=o>Obtinuit, <mark>qua: nuric</mark> magni fuper <mark>atheris</mark> auram</td><td class=s>94%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Venttoru rTo&#x27;em*Uoiu&gt;</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=goed><td class=n>1</td><td>Nomen agit, Cœlique tenet pellucida <mark>sedes.</mark></td><td class=o>Nomen agit, Coelique tenet pellucida <mark>(edet.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Tum Persæ</mark> occubuere <mark>solo,</mark> &amp; subnixa ferebant</td><td class=o><mark>TumPerlie</mark> occubuere <mark>lolo,</mark> &amp; fubnixa ferebant</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td>Membra genu ante Dei cunas sub limine <mark>sparsi.</mark></td><td class=o>Membra genu ante Dei cunas fub limine <mark>fpat(i*</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>4</td><td>Sic prior ora Magus <mark>senior sermonibus aptat.</mark></td><td class=o>Sic prior ora Magus <mark>lenior termonibus aprae»</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>5</td><td>Hoc memorans, <mark>rapiturque</mark> in verba <mark>precantia supplex.</mark></td><td class=o>Hoc memorans, <mark>rapicurque</mark> in verba <mark>precanda (upplex</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>6</td><td>Dis <mark>prognate</mark> puer, seu <mark>tu</mark> stirps alma Tonantis,</td><td class=o>Dis <mark>prognare</mark> puer, feu <mark>cu</mark> ftirps alma Tonantis,</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>Seu sis ipse Tonans: seu</mark> tu Saturnia Cœli</td><td class=o><mark>: leu</mark> tu Saturnia Coeli</td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>8</td><td>Regna <mark>tenes,</mark> terramve tuis <mark>sub fascibus</mark> urges,</td><td class=o>Regna <mark>renes,</mark> terramve tuis <mark>lub falcibus</mark> urges.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>9</td><td>Seu <mark>Phlegetontæi</mark> moderaris <mark>sceptra</mark> profundi,</td><td class=o>Seu <mark>Phlegcconrxi</mark> moderaris <mark>Iceptra</mark> profundi</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>10</td><td>Seu Stygias <mark>Ditique</mark> domos, <mark>&amp;</mark> limina mortis</td><td class=o>Seu Stygias <mark>Dicilque</mark> domos, <mark>5c</mark> limina mortis</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>11</td><td>Imperio premis, aut circum flammantia Cœli</td><td class=o>Imperio premis, aut circum flammantia Coeli</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>Culmina sidereum jubar erras. <mark>An Deus alti</mark></td><td class=o>Culmina fidereum Jubar erras.</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Immensique</mark> maris venias, ac Thetyos undis</td><td class=o><mark>Jmmenlique</mark> maris venias, ac Thetyos undis</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>Cœlitus immin eas.</mark> tu nostra in vota vocatus</td><td class=o><mark>•</mark> tu noftra in vota vocatus</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Fautor ades,</mark> jam <mark>fautor ades:</mark> quique ora fatigat</td><td class=o><mark>,</mark> jam <mark>fautorades:</mark> quique ora fatigat</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>16</td><td>Nostra tumor paritura preces vocesque rogantum,</td><td class=o>Noftra tumor paritura preces vocefque rogantum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>Tu releva auxiliis, <mark>&amp;</mark> nostris excute labris.</td><td class=o>Tu releva auxiliis, <mark>8c</mark> noftris excute labris.</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>Tu patriæ Dux <mark>sospes</mark> ades, <mark>tu Numine plenus</mark></td><td class=o>Tu patriae Dux <mark>Ibfpes</mark> ades,</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>Telluremque Polumque riga: <mark>te Martius ardor</mark></td><td class=o>Telluremque Polumque riga. <mark>:</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Præside subsidat,</mark> pulsis pax ingruat <mark>armis.</mark></td><td class=o><mark>Prafide fublidar,</mark> pulfis pax ingruat <mark>annis.</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Tu scelerum rabiem, &amp;</mark> veteris vestigia <mark>vitæ</mark></td><td class=o><mark>, &amp;C</mark> veteris veftigia <mark>vita:</mark></td><td class=s>70%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Tu fcclerum rabiem</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>In melius referes.</mark> Sic <mark>te</mark> natalia Cœli</td><td class=o>Sic <mark>tc</mark> natalia Coeli</td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Sidera concipiant</mark> serum, <mark>patriumque Tonantem</mark></td><td class=o><mark>Sideraconcipiant</mark> ferum, <mark>patriumqtie TonantetiL»</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Tardior invisas:</mark> sed divisi agmina mundi</td><td class=o>fed divifi agmina mundi</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Te</mark> cultu reverente habeant, foveantque, <mark>colantque.</mark></td><td class=o><mark>Tc</mark> cultu reverente habeant, foveantque, <mark>colantquo.</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>Illa autem,</mark> vestris quæ nunc <mark>imponimus</mark> aris</td><td class=o>veftris quae nunc <mark>imponimns</mark> aris <mark>yiioZy</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>27</td><td>Munera, queis flammis vestras <mark>adolebimus</mark> ædes,</td><td class=o>Munera, queis flammis veftras <mark>adolcbimus</mark> aedes,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>Excipe pacatis <mark>animis, &amp; pectore</mark> largo.</td><td class=o>Excipe pacatis <mark>animis,&amp; pedore</mark> largo <mark>.</mark></td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=17' target=_blank>scan 17</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Talia</mark> fatus erat, tum <mark>presso</mark> obmutuit ore.</td><td class=o><mark>Tatia</mark> fatus erat» tum <mark>prelTo</mark> obmutuit ore.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>2</td><td>Persarum <mark>senior:</mark> mox <mark>illum missus</mark> ab <mark>astris</mark></td><td class=o>Perfarum <mark>fonior:</mark> mox <mark>ilium miflus</mark> ab <mark>aflris</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>3</td><td>Spiritus intus <mark>agit, totáque</mark> in mole <mark>resedit.</mark></td><td class=o>Spiritus intus <mark>agir, coraque</mark> in mole <mark>refodit*.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>4</td><td>Submissi mox dona ferunt, &amp; Myrrha <mark>sacratis</mark></td><td class=o>Submiffi mox dona ferunt, &amp;: Myrrha <mark>focracis</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>5</td><td>Ingeritur flammis, <mark>&amp;</mark> odori copia thuris.</td><td class=o>Ingeritur flammis, <mark>&amp;c</mark> odori copia thuris.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Crescit odor, lambitque</mark> humilis <mark>laquearia fumus,</mark></td><td class=o><mark>Crefoitodor, Jambitque</mark> humilis <mark>laqueariafumus,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td>Vulcano spumante, domus, <mark>volvitque</mark> favillas,</td><td class=o>Vulcano fpumante, domus, <mark>voivicquc</mark> favillas,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>8</td><td>Et tremulum crepat æde jubar: tum lucidus auri</td><td class=o>Et tremulum crepat aede jubar: tum lucidus auri</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>Succedit splendor. sic</mark> dona ac præmia complent.</td><td class=o><mark>lic</mark> dona ac praemia complent.</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>10</td><td>Atque <mark>ea</mark> dum thalami <mark>arcaná</mark> sub parte geruntur,</td><td class=o>Atque <mark>ca</mark> dum thalami <mark>arcana</mark> fub parte geruntur.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>11</td><td>Quidam <mark>missus adest;</mark> qui muta <mark>silentia</mark> rumpens</td><td class=o>Quidam <mark>milTus adell *</mark> qui muta <mark>Alentia</mark> rumpens</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>Dixit adesse viros,</mark> genitæ qui Numina Prolis</td><td class=o>genitae qui Numina Prolis</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>13</td><td>Voce petunt: genus <mark>esse</mark> rude, &amp; nisi lumina</td><td class=o>Voce petunt: genus <mark>cfle</mark> rude, &amp; nifi lumina</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>fallant, Pastorum è</mark> numero, &amp; terram <mark>proscindere suetos.</mark></td><td class=o><mark>Pallorum e</mark> numero, &amp; terram <mark>profoinderefuetos.</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>15</td><td>I, <mark>Josephus</mark> ait, refer, &amp; mea <mark>dicta</mark> reporta:</td><td class=o>I, <mark>lofophus</mark> ait, refer, &amp; mea <mark>dida</mark> reporta.</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>16</td><td>Dic penetrale petant, <mark>stabulique ad</mark> limina pergant</td><td class=o>Dic penetrale petant, <mark>ftabuliquead</mark> limina pergant</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Spectatum</mark> cunas, &amp; debita pignora Cœlo.</td><td class=o><mark>Spe&amp;atum</mark> cunas, &amp;: debita pignora Coelo,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td>Ille abit, acceditque viros, ac talia fatur.</td><td class=o>Ille abit <mark>,</mark> acceditque viros <mark>,</mark> ac talia fatur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Quem</mark> puerum visura <mark>tenet</mark> cum Matre cupido,</td><td class=o><mark>Qgcm</mark> puerum vifura <mark>renet</mark> cum Matre cupido <mark>i</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>20</td><td>Rumpe moras, licet <mark>ire,</mark> datur fiducia patri.</td><td class=o>Rumpe moras, licet <mark>irc,</mark> datur fiducia patri.</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>Unde illos <mark>venisse</mark> viros, <mark>patriamque, domosque,</mark></td><td class=o>Unde illos <mark>venifie</mark> viros</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Autoremque vitæ, &amp;</mark> genitricis mœnia terræ</td><td class=o><mark>Autorcmque via:,&amp;</mark> genitricis moenia terrae-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td>Evolvam, &amp; dubiis superaddam lumina rebus.</td><td class=o>Evolvam, &amp;: dubiis fuperaddam lumina rebus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>Forte inter <mark>sylvas,</mark> atque arva recentia rivis</td><td class=o>Forte inter <mark>Cyl vas,</mark> atque arva recentia rivis</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Pastores</mark> ovium <mark>pastis</mark> sub <mark>nocte</mark> capellis</td><td class=o><mark>Pallores</mark> ovium <mark>pallis</mark> fub <mark>no&amp;e</mark> capellis</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>Custodes, hæsere:</mark> vigil tenet agmina cura.</td><td class=o><mark>Cullodes hifere:</mark> vigil tenet agmina cura.. <mark>iz‘imtsp</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>27</td><td>Non tum cornuta <mark>lustrabat</mark> lampade terras</td><td class=o>Non tum cornuta <mark>lufirabat</mark> lampade terras</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>28</td><td>Alma soror Phœbi, <mark>sed sulvas</mark> igne rigarat</td><td class=o>Alma foror Phoebi <mark>, fcd fulva$</mark> igne rigarat</td><td class=s>96%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=18' target=_blank>scan 18</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Splendidiore faces, &amp; Cœlica regna tenebat.</td><td class=o>Splendidiore faces,&#x27; &amp; Coelica regna tenebat</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Cum statæ</mark> ad medium <mark>noctis</mark> devenerat umbra,</td><td class=o><mark>(lata?</mark> ad medium <mark>nodHs</mark> devenerat umbra^,</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Æqualique rotâ medias</mark> diviserat horas:</td><td class=o><mark>iEqualique rota medtas</mark> diviferat horas <mark>:</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>4</td><td>Tum celer <mark>intonsis Pastoribus affitit</mark> acri</td><td class=o>Tum celer <mark>intonds Paftoribusaftitit</mark> acri</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>5</td><td>Lux gyro <mark>contorta,</mark> agilem &amp; diverberat <mark>auram.</mark></td><td class=o>Lux gyro <mark>contorra,</mark> agilem &amp; diverberat <mark>aurarrL</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Quodnam</mark> hoc <mark>omen, ait Mycon? quid</mark> fulgura <mark>flammæ?</mark></td><td class=o><mark>Qupdnam</mark> hoc <mark>omen,ait MyconPquid</mark> fulgura <mark>flamma?/</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td>Quid portenta ferunt? &amp; quis bona <mark>tempota noctis</mark></td><td class=o>Quid portenta ferunt <mark>?</mark> &amp; quis bona <mark>tempora no&amp;is</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>8</td><td>Turbo interrumpit, nostroque agit ore timores?</td><td class=o>Turbo interrumpit, noftroque agit ore timores?</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Vix</mark> bene <mark>desierat,</mark> rutilis cum surgit in alis</td><td class=o><mark>Yix</mark> bene <mark>dederat,</mark> rutilis cum furgit in alis</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td>Angelus, humanæ volitans sub imagine <mark>formæ.</mark></td><td class=o>Angelus, humanae volitans fub imagine <mark>format v</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>Hic contra aggrediens Pastores talia fatur.</td><td class=o>Hic contra aggrediens Paftores talia fatur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>Turba intonsa <mark>virûm, placidæ</mark> queis munera vitæ</td><td class=o>Turba intonfa <mark>virum, placida</mark> queis munera vitae</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>Sunt curis <mark>concessa Deûm,</mark> qui vestra coortus</td><td class=o>Sunt curis <mark>concefla Deum,</mark> qui veftra coortus</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>14</td><td>Terruit ora sonus, <mark>lævitque in</mark> gramine campi;</td><td class=o>Terruit ora fonus, <mark>faevitquein</mark> gramine campi,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>Et stupidum <mark>partâ</mark> angustat formidine <mark>pectus;</mark></td><td class=o>Et ftupidum <mark>parta</mark> anguftat formidine <mark>pc&lt;5fcus$</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>16</td><td>Divorum labor <mark>est:</mark> hi vos ad littora mandant</td><td class=o>Divorum labor <mark>efti</mark> hi vos ad littora mandant</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>17</td><td>Bethlemidum gradier per opaci pascua ruris.</td><td class=o>Bethlemidum gradier per opaci pafcua ruris</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>Illis de Cœlo genitus latet abditus oris,</td><td class=o>Illis de Coelo genitus latet abditus oris,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Hospitiique tenet vulgo mapalia <mark>fœti.</mark></td><td class=o>Hofpitiique tenet vulgo mapalia</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Hæc</mark> ubi <mark>cœlesti</mark> pius Angelus edidit ore,</td><td class=o><mark>Ha:c</mark> ubi <mark>ccelcfti</mark> pius Angelus edidit ore»,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>21</td><td>Par levibus ventis Zephyro <mark>subnixus agebat</mark></td><td class=o>Par levibus ventis Zephyro <mark>fu bnixus agebar</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>Remigium alarum,</mark> ac tenuem <mark>evanescit</mark> in auram;</td><td class=o><mark>,</mark> ac tenuem <mark>evanefeit</mark> in auram*;</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>23</td><td>Mortalesque celer visus <mark>reliquit. at illi</mark></td><td class=o>Mortalefque celer vifus <mark>relliquit .</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Imperio parere, ac jussa capessere Divûm</mark></td><td class=o><mark>, acrjufla capeflere Divum/ n:nl</mark></td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>25</td><td>Approperant, studioque acres <mark>gressuque feruntur.</mark></td><td class=o>Approperant, ftudioque acres <mark>grefluque feruntor.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>26</td><td>Quatuor <mark>è</mark> numero Pastorum <mark>immensa</mark> viarum</td><td class=o>Quatuor <mark>e</mark> numero Paftorum <mark>immctda</mark> viarum/</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>27</td><td>Compita <mark>poscebant:</mark> reliquos devinxerat agris</td><td class=o>Compita <mark>pofcebantt</mark> reliquos devinxerat agris</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>28</td><td>Cura gregum, ac niveo mulgendæ <mark>lacte capellæ.</mark></td><td class=o>Cura gregum <mark>,</mark> ac niveo mulgendae <mark>la&amp;e capcltev</mark></td><td class=s>87%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=19' target=_blank>scan 19</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Iamque iter <mark>emensi summæ fastigia</mark> turris</td><td class=o>Iamque iter <mark>cmenfi fumma? fartigia</mark> turris</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>Ardua cernebant avidi, <mark>portasque subibant.</mark></td><td class=o>Ardua, cernebant avidi</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>3</td><td>Mox <mark>stabulum</mark> petere, &amp; tenero præsepia cultu</td><td class=o>Mox <mark>(labulum</mark> petere, &amp; tenero praefepia cultu</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Festinant</mark> rapidi <mark>gressus, stabulique</mark> reperto</td><td class=o><mark>Fertinant</mark> rapidi <mark>grertus, (labulique</mark> reperto</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Vestibulo</mark> adstabant; cum <mark>pulsas</mark> nuncius aures</td><td class=o><mark>Vertibulo</mark> adftabant*, cum <mark>pullas</mark> nuncius aures</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Iosephi</mark> quatit, atque viros <mark>venisse</mark> reportat,</td><td class=o><mark>Io(ephi</mark> quatit, atque viros <mark>venirte</mark> reportat,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>7</td><td>Agrorum dominos, <mark>intonsisque</mark> ora foventes</td><td class=o>Agrorum dominos, <mark>inronfisque</mark> ora foventes</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td>Frondibus: his intra <mark>tectum</mark> ac <mark>præsepe</mark> vocatis,</td><td class=o>Frondibus-* his intra <mark>te&amp;um</mark> ac <mark>prafepe</mark> vocatis.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>9</td><td>Tum sua nudatus <mark>sic infit</mark> tempora <mark>Mycon.</mark></td><td class=o>Tum fua nudatus <mark>Cic infic</mark> tempora <mark>Mycom*</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>10</td><td>Dicite <mark>Bethlemidæ, queis celsi</mark> pignora Cœli</td><td class=o>Dicite <mark>Bcthlemidac, queiscelfi</mark> pignora Coeli</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Delituere casis:</mark> procul hinc nos illius ergo</td><td class=o><mark>:</mark> procul hinc nos illius ergo</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Venimus allatum</mark> viridantis munera campi,</td><td class=o><mark>Venimusallatum</mark> viridantis munera campi,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Primitiasque gregum.</mark> tum sic <mark>Iosephus</mark> amicos</td><td class=o><mark>Primitiafquegregum.</mark> tum fic <mark>lofephus</mark> amicos</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>Fudit <mark>ab ore</mark> sonos, hilarique ita voce profatur.</td><td class=o>Fudit <mark>abore</mark> fonos, hilarique ita voce profatur.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Ecce viri, adspicite, &amp;</mark> cunabula cernite Divi.</td><td class=o>cunabula cernite Divi <mark>•</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Mox</mark> illi intendunt <mark>oculos, &amp;</mark> imagine gaudent,</td><td class=o>illi intendunt <mark>oculos,&amp;</mark> imagine gaudent,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Præsentemque</mark> Deum non uno lumine cingunt.</td><td class=o><mark>Prxfentcmquc</mark> Deum non uno lumine cingunt.,</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>18</td><td>Tunc fruges campi, &amp; spumantia cymbia <mark>lactis,</mark></td><td class=o>Tunc fruges campi, &amp;. fpumantia cymbia <mark>ladlis,.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td>Balantemque agnum geniti ad <mark>cunabula sistunt.</mark></td><td class=o>Balantemque agnum geniti ad <mark>cunabula^firtunG</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>His ubi patratis venerunt otia rebus,</td><td class=o>His ubi patratis venerunt otia rebus,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>Tum Iosephus ait, <mark>sic facta</mark> voce locutus.</td><td class=o>Tum Iofephus ait, <mark>(ic fada</mark> voce locutus.</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>Si vacet uxoris,</mark> nostrosque audire labores,</td><td class=o><mark>,</mark> noftrofque audire labores</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>23</td><td>Et breviter casus, quos (qui nunc <mark>vescitur aurâ)</mark></td><td class=o>Et breviter cafus, quos (qui nunc <mark>vefeitur aura</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Pertulerit</mark> puer: attentas mihi pandite mentes.</td><td class=o><mark>Pcrtulerit</mark> puer <mark>:</mark> attentas mihi pandite mentes</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Forsitan</mark> alternis jungebam fœdera dextris</td><td class=o><mark>Foifitan</mark> alternis jungebam foedera dextris</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>Conjugii, <mark>Mariamque meâ</mark> sub <mark>sorte tenebam.</mark></td><td class=o>Conjugii, <mark>Mariamqucmca</mark> fub <mark>lortc tcnebarcv.j</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Non</mark> tamen ullus Hymen nostri solennia <mark>voti</mark></td><td class=o><mark>Nop</mark> tamen ullus Hymen noftri folennia <mark>yoci</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Gaudia compleat;</mark> tumidi <mark>cum</mark> pondera ventris</td><td class=o><mark>t</mark> tumidi <mark>eum</mark> pondera ventris</td><td class=s>75%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=20' target=_blank>scan 20</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Ut</mark> vidi, obstupui, &amp; violato <mark>à</mark> conjugis <mark>ore</mark></td><td class=o><mark>Uc</mark> vidi <mark>,</mark> obftupui <mark>,</mark> &amp; violato <mark>d</mark> conjugis <mark>orts</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Ardeo</mark> abire <mark>fugâ, &amp;</mark> thalamo <mark>cessisse</mark> jugali.</td><td class=o><mark>Ardco</mark> abire <mark>fuga , 8C</mark> thalamo <mark>cefTiflc</mark> jugali</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>3</td><td>Sed tamen illa <mark>Deûm</mark> profugæ discrimina mentis</td><td class=o>Sed tamen illa <mark>Deum</mark> profugae difcrimina mentis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Præscivit</mark> Pater, &amp; certus præsagia cepit.</td><td class=o><mark>Praefcivic</mark> Pater <mark>,</mark> &amp; certus praefagia cepit</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>5</td><td>Vix bene <mark>nocturnos</mark> agitabat Cynthia currus</td><td class=o>Vix bene <mark>nodurnos</mark> agitabat Cynthia currus</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>Sidereis <mark>evecta</mark> rotis, cum lumine largo</td><td class=o>Sidereis <mark>eveda</mark> rotis <mark>,</mark> cum lumine largo</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td>Astitit Angelicæ non infima Gloria turbæ</td><td class=o>Aftitit Angelicae non infima Gloria turbae</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Angelus, <mark>imposito</mark> Gabriel qui nomine <mark>dictus:</mark></td><td class=o>Angelus, <mark>impolito</mark> Gabriel qui nomine <mark>didus:</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td>Ille alacres quatiens alas ita vocibus infit.</td><td class=o>Ille alacres quatiens alas ita vocibus infit</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>Vir <mark>celso dilecte</mark> Jovi, cui laus datur uni</td><td class=o>Vir <mark>celio dilede</mark> Jovi <mark>,</mark> cui laus datur uni</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>11</td><td>Divorum dici genitor: quo nunc tua partu</td><td class=o>Divorum dici genitor: quo nunc tua partu</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>Virgo tumet, qui nunc magnum evasurus in <mark>orbem</mark></td><td class=o>Virgo tumet, qui nunc magnum evafurus in <mark>orbent/</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>Illibata tenet casti præcordia ventris:</td><td class=o>Illibata tenet cafti praecordia ventris:</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Nuncius <mark>à</mark> Jove <mark>missus</mark> adest, qui Numine plenus</td><td class=o>Nuncius <mark>a</mark> Jove <mark>milTus</mark> adeft, qui Numine plenus</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Templa riget plebemque:</mark> est illi spiritus Autor</td><td class=o>eft illi fpiritus Autor*</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Cœlicus, Æternumque</mark> manens, <mark>&amp;</mark> corpore cæco</td><td class=o><mark>Ccelicus , ^Gternumque</mark> manens, <mark>&amp;C</mark> corpore caeco</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Hic erit Emanuel</mark> titulo propriore vocatus.</td><td class=o><mark>HiccrkEmanuel</mark> titulo propriore vocatus</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>18</td><td>Vix ea fatus erat, sedes petit ille <mark>Deorum,</mark></td><td class=o>Vix ea fatus erat <mark>,</mark> fedes petit ille <mark>Deorurrb</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>19</td><td>Seque levi liquidum relevabat in æthera <mark>pennâ.</mark></td><td class=o>Seque levi liquidum relevabat in aethera <mark>penna.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td>Ergo ubi prima diem mihi lux præbebat, <mark>&amp;</mark> ortus;</td><td class=o>Ergo ubi prima diem mihi lux praebebat, <mark>&amp;c</mark> ortus</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>21</td><td>Proripio <mark>stratus gressus,</mark> &amp; limina <mark>tecti</mark></td><td class=o>Proripio <mark>ftratis grefTus ,</mark> &amp; limina <mark>tedi</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>22</td><td>Virginis haud ignota peto, uxoremque reviso.</td><td class=o>Virginis haud ignota peto, uxoremque revifo.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>Et jam tempus erat Latii cum <mark>jussa</mark> per orbem</td><td class=o>Et jam tempus erat Latii cum <mark>jufia</mark> per orbem/</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>24</td><td>Cæsaris ad patrias revocabant agmina terras,</td><td class=o>Caefaris ad patrias revocabant agmina terras</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Censendi causâ,</mark> &amp; signandi nomina gentis.</td><td class=o><mark>Cenlendi causa,</mark> &amp; fignandi nomina gentis <mark>.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>26</td><td>Nos ubi <mark>Bethlehemidas, &amp;</mark> avitæ mœnia terræ</td><td class=o>Nos ubi <mark>Bethlemidas, 8c</mark> avitae moenia terrae</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>Pressimus,</mark> hospitii haud <mark>sedem, tacitasque latebras</mark></td><td class=o><mark>Prefiimu9 ,</mark> hofpitii haud <mark>ledem</mark></td><td class=s>67%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Invcniflcdatum eft</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Invenisse datum est:</mark> incerto ac tramite <mark>lassi</mark></td><td class=o><mark>:</mark> incerto ac tramite <mark>lafll</mark></td><td class=s>64%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=21' target=_blank>scan 21</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Venimus ad stabuli <mark>tandem præsepia</mark> foedi.</td><td class=o>Venimus ad ftabuli <mark>eandem prxfcpia</mark> foedi <mark>.</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>2</td><td>Vix bene certa quies fuerat, cum pondera ventris</td><td class=o>Vix bene certa quies fuerat, cum pondera ventris</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>Non uxor tulit, <mark>&amp;</mark> vivas in luminis oras</td><td class=o>Non uxor tulit, <mark>Sc</mark> vivas in luminis oras.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td>Divino peperit fœtus enixa parenti.</td><td class=o>Divino peperit foetus enixa parenti.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Hic labor <mark>&amp;</mark> casus, hæc sunt natalia Divi</td><td class=o>Hic labor <mark>Sc</mark> cafus, haec funt natalia Divi</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>6</td><td>Auspicia, &amp; totum portenta ferenda per orbem.</td><td class=o>Aufpicia, &amp; totum portenta ferenda per orbem,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>Hæc ubi <mark>Iosephus,</mark> Persis mirantibus, ortus</td><td class=o>Haec ubi <mark>loiephus,</mark> Perfis mirantibus, ortus</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Acta renarrasset</mark> pueri, hoc sub fine quievit.</td><td class=o><mark>A&amp;a renarrarfet</mark> pueri, hoc fub fine quievit*.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td>Hæc dum res <mark>effecta,</mark> Magi vestigia quærunt</td><td class=o>Haec dum res <mark>efFe&amp;a ,</mark> Magi veftigia quaerunt</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td>In patriam, reducesque vias triviasque sequuntur.</td><td class=o>In patriam, reducesque vias triviafque fequuntur*.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>Iamque illi in medium spatium <mark>arescentis arenæ,</mark></td><td class=o>Iamque illi in medium fpatium <mark>arefeentis arena:,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Ægyptique solum,</mark> atque incommoda frugibus</td><td class=o><mark>JEgyptique folurn;</mark> atque incommoda frugibus</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>arva</mark> Protulerant <mark>gressus</mark> (celeres nam <mark>missa</mark> per auras</td><td class=o>Protulerant <mark>greifus</mark> (celeres nam <mark>miflfa</mark> per auras</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>14</td><td>Vox monuit Persas, neve huic loca subdita Divo,</td><td class=o>Vox monuit Perfas <mark>,</mark> neve huic loca fubdita Divo,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>Et Regi Herodi approperent <mark>transacta</mark> referre.)</td><td class=o>Et Regi Herodi approperent <mark>tranfa&amp;a</mark> referre.)</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td>Cum Gabriel Iosephum adiens <mark>ita</mark> vocibus infit.</td><td class=o>Cum Gabriel Iofephum adiens <mark>ira</mark> vocibus infit.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td>Ecce iterum Cœli convexo <mark>missus</mark> ab axe</td><td class=o>Ecce iterum Coeli convexo <mark>mi/Tus</mark> ab axe.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Iosephe</mark> advenio, <mark>&amp;</mark> Divum mandata reporto.</td><td class=o><mark>Iofephc</mark> advenio, <mark>8c</mark> Divum mandata reporto.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>19</td><td>Vos procul <mark>à</mark> motu securam ducitis auram:</td><td class=o>Vos procul <mark>a</mark> motu fecuram ducitis auram.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td>Cum tamen Herodes, non uno turbine <mark>quassus,</mark></td><td class=o>Cum tamen Herodes, non uno turbine <mark>qua /Tus,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td>Faucibus <mark>immin eat</mark> vestris, <mark>cædesque</mark> minetur.</td><td class=o>Faucibus <mark>-immineat</mark> veftris <mark>, caedesquc</mark> minetur.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td>Heu fugite <mark>ignaræ</mark> mentes, pedibusque citatis</td><td class=o>Heu fugite <mark>ignaras</mark> mentes, pedibusque citatis</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>Ægyptum petite, &amp;</mark> peregrini littora regni.</td><td class=o><mark>, 6c</mark> peregrini littora regni</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>24</td><td>Cum venit illa dies, <mark>quæ tum</mark> suprema <mark>superbum</mark></td><td class=o>Cum venit illa dies, <mark>quartum</mark> fuprema <mark>fnperbum.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>25</td><td>Herodem rapiet, Matrem <mark>Puerumque</mark> paternis</td><td class=o>Herodem rapiet <mark>,</mark> Matrem <mark>Pncrumqite</mark> paternis</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>Sedibus ipse refer:</mark> qui nunc <mark>lactantia</mark> carpit</td><td class=o>qui nunc <mark>labantia</mark> carpit</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>27</td><td>Ubera, Divinas animo <mark>stimulante</mark> loquelas,</td><td class=o>Ubera, Divinas animo <mark>flimulantc</mark> loquelas,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>28</td><td>Et referet totis portenta <mark>sonantia</mark> terris.</td><td class=o>Et referet totis portenta <mark>{btoantia</mark> terris.-</td><td class=s>94%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=22' target=_blank>scan 22</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Clarissimo, Doctissimo, Consultissimoque</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>2</td><td>VIRO,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>IACOBO</mark> REYNERO, <mark>J. U. D.</mark></td><td class=o>REYNERO</td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>&amp;</mark> Secretario <mark>ENCHUSANO,</mark></td><td class=o>Secretario <mark>Emchvsano,</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>5</td><td>Felix anni <mark>auspiciū</mark> exoptat</td><td class=o>Felix anni <mark>aufpicium</mark> exoptat</td><td class=s>94%</td></tr>
+<tr><td class=n>6</td><td>A. V.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>Aud tangunt humiles fulminea domos Flamme, quas rutilo dejecit impetu Divorum Pater, ignesque vibranibus Expendens manibus vasta cacumina Dissolvit, tenere non memores casæ Vel que præcipiti</mark> turget <mark>ab Africa Tempestas; Boreæ</mark> seu labor, &amp; <mark>Noti Insulam</mark> placidum transvolat <mark>æquoris Depressi spatium, mox magis arduis Hærens verticibus,</mark> non aliter <mark>graves Curas</mark> excipiunt, qui solii decus <mark>Sectantur,</mark> dubio <mark>spem sociam</mark> loco <mark>Jungentes: At sis non tenes obsita Res privata novis corda tumultibus.</mark></td><td class=o><mark>qua pracipiti</mark> turget <mark>Afrtio aft . TempofttU ) Borea</mark> feu labor <mark>y</mark> &amp; <mark>Tioti rnf^2ud{3Ufi3 ’ [nfultui</mark> placidum transvolat <mark>aquoris . . Vepreji (patiunt , wox •*H.3qxaa Harent verHabui,</mark> non aliter <mark>gravet Ii 3Jfl37 fflljD ni fnoboisH</mark> excipiunt <mark>,</mark> qui folii decus <mark>&gt; 1C i</mark> dubio <mark>jpem faciam</mark> loco <mark>Seflantur ,</mark></td><td class=s>55%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=23' target=_blank>scan 23</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Quid Regem ambiguo versat</mark> in <mark>tempetu</mark></td><td class=o><mark>•€*&#x27; *tg‘» *mbiguo vtrfat</mark> in <mark>impetu</mark></td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>Horror, <mark>vel streperis excutit</mark> ensibus</td><td class=o>Horror, <mark>veljlreperit concutit</mark> enfibus</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>Bellorum, <mark>exiguâ</mark> exulat <mark>à domo</mark></td><td class=o>Bellorum <mark>, oxiguk</mark> exulat <mark>i domi</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Propulsus</mark> laribus: <mark>sed</mark> melior <mark>quies Et</mark></td><td class=o><mark>Tropulfus</mark> laribus <mark>sfed</mark> melior <mark>quier i\\</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>secura</mark> beat: dum <mark>profugos</mark></td><td class=o><mark>Et/eeura</mark> beat <mark>:</mark> dum <mark>profugo?</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>agit Motus, cum dubium Mare facit aleam</mark></td><td class=o><mark>tMotus, &lt;um dubim Martjam adumLJ</mark></td><td class=s>66%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>Venturi <mark>exitii: cur tegitur foris</mark></td><td class=o>Venturi <mark>exMi ,&lt;nr igiturforte</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Mens</mark> privata quatit <mark>liminibus aulicis?</mark></td><td class=o><mark>eMetu</mark> privata quatit <mark>liminis aulici t</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>Privato</mark> melius <mark>præsidet à lare</mark></td><td class=o><mark>&#x27;Trivato</mark> melius <mark>prajlitit Hiarem</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Vitæ</mark> inconspicuam ducere originem.</td><td class=o><mark>Viu</mark> inconfpicuam ducere originem</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Unde haud Gaza,</mark> Ducum sub penetralibus,</td><td class=o><mark>Vndebaud $a%a,</mark> Ducum fub penetralibus</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>Infestâ</mark> animum verberat <mark>tædium.</mark></td><td class=o><mark>Infeftit</mark> animum verberat <mark>i3ibut .</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Quâ deur nitidos, &amp;</mark> sine nubibus</td><td class=o>fine nubibus</td><td class=s>58%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>JranfegiJJi dies</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>14</td><td>Transgressæ dies, inimicis procul</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Terræ fata Deûm</mark> mixta favoribus.</td><td class=o><mark>ferra fota Deum</mark> mixta favoribus</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Nos, umbræ</mark> teretes, viribus <mark>exili</mark></td><td class=o><mark>1Sos , umbra</mark> teretes, viribus <mark>exciti</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>(Vir magne) ingeniis, quod sibi propriam</mark></td><td class=o><mark>ingenii, quodJibi proprians</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Sedem</mark> sub cerebro <mark>constituit tuo,</mark></td><td class=o><mark>S*dem</mark> fub cerebro <mark>conflituit</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Hæc</mark> pro thure damus carmina, <mark>quæ</mark> mihi</td><td class=o><mark>fkf</mark> pro thure damus carmina, <mark>qua</mark> mihi</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Vestræ Pierides</mark> cum <mark>Triviæ Deâ</mark></td><td class=o><mark>Vc/lra+Pieriies</mark> cum <mark>,Trivia Dea</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Insistant: reducûm</mark> tibi lumina</td><td class=o>tibi lumina</td><td class=s>56%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Iant</mark> utrisque <mark>suis</mark> frontibus ingruunt.</td><td class=o><mark>lanl</mark> utrifque <mark>fuit</mark> frontibus ingruunt <mark>.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>23</td><td>Et <mark>qui</mark> nunc rigidi bella crepant viri,</td><td class=o>Et <mark>qni</mark> nunc rigidi bella crepant viri</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Iusti depositu</mark> Delius ignibus</td><td class=o>Delius ignibus</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Martis,</mark> clavigeri limina claudere</td><td class=o>clavigeri limina claudere^</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Iani:</mark> ut <mark>Divitiû</mark> Pax gravidum caput</td><td class=o>ut <mark>Divitiis</mark> Pax gravidum caput</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>Quassans</mark> per mediam se ferat <mark>orbem</mark></td><td class=o><mark>fhtajjans</mark> per mediam fe ferat <mark>orbitam^,</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Mundi, quâ soboles</mark> digna <mark>Iovis</mark> feri</td><td class=o><mark>tMundl, quafoboles</mark> digna <mark>lovis</mark> feri</td><td class=s>88%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W34463_Venator_Adolph_Venatoris_In_nativitatem_Jesu_Christi_poemati_1643.pdf#page=24' target=_blank>scan 24</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Maturinus agit lumina Cynthius, Aut sive Hesperio</mark> lux <mark>micat</mark> solo. <mark>At quod si placidis</mark> non <mark>libet omnibus Pacari studiis:</mark> nos tumido procul <mark>Divisi</mark> populo <mark>saepe canemus hac: Triviatis melius</mark> pro <mark>Foribus latet,</mark> Exclusi ex humili limine <mark>surbines.</mark></td><td class=o><mark>tMotutinm ogH lumino Cynthim, tfe/perio</mark> lux <mark>nitui</mark> folo. <mark>fivt V. quodfi fUtldk</mark> non <mark>lltot omo&amp;tu \c Faarifiudik :</mark> nos tumido procul <mark>•</mark> populo <mark>fitpe cuttomm tue. Ifc a &#x27;Trivttu rnlim</mark> pro <mark>Poritm Utott</mark> Exclufi ex humili limine <mark>turtineo.</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>2</td><td>Tui <mark>officiosissimus</mark></td><td class=o>•Tui <mark>officiofiffirnus</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td>ADOLPH: VENATOR.</td><td class=o>ADOLPH: VENATOR</td><td class=s>100%</td></tr>
+</table></section>
