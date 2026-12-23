@@ -112,7 +112,7 @@ what `inhoud/pages.py` needs and runs it, which reads each page on the scan and 
 | kind | pages | what it is |
 |---|---|---|
 | on the page before | 79 in 13 works | the Bavinck case: a chapter's first page, without a page number at its head; its text is on the site's page before, from `begins_at` on. Split there, page, scan and contents are right again: 93 entries of the contents have a page too low, listed in `contents` (Kuyper's *E voto* 40, *De leer der verbonden* 19, Bavinck GD 13, *Encyclopaedie* deel 2 7, *Revisie der revisie-legende* 6, …) |
-| not on the site | 91 in 4 works | text the site does not have: Kuyper, *Encyclopaedie der heilige godgeleerdheid* deel 2, pp. 511–591 (and p. 510 and the top of p. 592: the site's "p. 510" is p. 592; it lacks the end of § 51 and §§ 52–64, see `note`); Kuyper, *E voto* pp. 357–362 (and p. 356 from its chapter heading: Zondag XIII, hoofdstuk IV); Scholten, *De leer der Hervormde Kerk* deel 2 pp. 182, 499, 544; Heppe, *Dogmatik* p. 109. These are to be read again from the scan: the *Encyclopaedie*'s and *E voto*'s are, in `herlees/` (below). |
+| not on the site | 91 in 4 works | text the site does not have: Kuyper, *Encyclopaedie der heilige godgeleerdheid* deel 2, pp. 511–591 (and p. 510 and the top of p. 592: the site's "p. 510" is p. 592; it lacks the end of § 51 and §§ 52–64, see `note`); Kuyper, *E voto* pp. 357–362 (and p. 356 from its chapter heading: Zondag XIII, hoofdstuk IV); Scholten, *De leer der Hervormde Kerk* deel 2 pp. 182, 499, 544; Heppe, *Dogmatik* p. 109. All four are read again from the scan, in `herlees/` (below). |
 | contents or register | 103 in 9 works | the printed table of contents (A. A. Hodge, Miller, Alexander, Schweizer) or register (Scholten, most of its pp. 647–729; Hodge, *Constitutional History* pp. 512–515), which the site leaves out or has only in part |
 | elsewhere | 4 in 3 works | endnotes, which the site puts under the page that refers to them; nothing to do |
 | blank | 132 in 21 works | an empty page, a plate, or a title page whose title the site has as the heading of the text after it (Warfield's essays: a title page and an empty page before each); nothing to do |
@@ -129,18 +129,28 @@ of the site's. Kersten deel 1 and 2 lack none.
 ## Pages read again from the scan
 
 `herlees/herlees.py` reads printed pages the site lacks from the scan (owner, 22-12: "Herlees de ontbrekende
-bladzijden van de Encyclopaedie van de scan", then "… ook … van E voto"): Haiku over the subscription (`claude -p`, as `cloud/run.py`; never the
-API) with `herlees/prompt.txt` (a Dutch book of about 1900 as printed: its spelling, italics as `<i>`, Greek in Greek
-letters), from the scan's image with the PDF's text layer beside it. It checks each reading against that layer, and
-puts right from the scan's layout what the model does not always get right; its docstring and `tidy()` say how.
-Blocks, each [kind, text]: H a heading, C the text going on from the page before, P a paragraph (whole, its broken
-words joined), N a footnote (its mark "1)" also in the text), Q a quotation set apart (a motto under a heading; its
-reference a Q of its own). Options: `--upto`/`--from` for a last or first page the site has in part, `--toc` for
-the headings that go in the contents.
+bladzijden van de Encyclopaedie van de scan", then "… ook … van E voto" and "… van Scholten en Heppe"): Haiku over
+the subscription (`claude -p`, as `cloud/run.py`; never the API) with `herlees/prompt.txt` (the book as printed: the
+spelling of each of its languages, italics as `<i>`, Greek in Greek letters), from the scan's image with the PDF's
+text layer beside it. It checks each reading against that layer, and puts right from the scan's layout what the
+model does not always get right; its docstring and `tidy()` say how. Blocks, each [kind, text]: H a heading, C the
+text going on from the page before, P a paragraph (whole, its broken words joined), N a footnote (its mark "1)" also
+in the text; a note going on from the page before has none), Q a quotation set apart (a motto under a heading; its
+reference a Q of its own), F a box of a diagram or a cell of a table (from the top down, left to right).
+
+```bash
+python3 naslag/herlees/herlees.py <work> <scan.pdf> <pages> <dir> [options]
+```
+
+`<pages>`: "510-592@524" (pp. 510–592 on scans 524 on) or "182@200,499@519". Options: `--book` what book it is
+(for the prompt; by default a Dutch book of 1880–1910), `--upto`/`--from` for a last or first page the site has in
+part, `--toc` for the headings that go in the contents, `--sentence-case` for headings in capitals that the site's
+contents give in small letters, `--zoom` for pages in small type (the page's halves as well, twice as large),
+`--note` for a remark checked by hand on the scan.
 
 `herlees/kuyper-encyclopaedie-2-1.json`: Kuyper, *Encyclopaedie der heilige godgeleerdheid* deel 2, pp. 510–592
 (scans 524–606), the end of § 51 and §§ 52–64: 83 pages, 174 blocks, some 30,000 words, one footnote (p. 571).
-For the site:
+Read with `510-592@524 --upto "§ 65."`. For the site:
 
 - Its p. 510 is the print's p. 592 from the heading of § 65 on. Of p. 592 only the first `lacking_blocks` (3) are
   lacking: the end of § 64, and the heading of chapter V ("HOOFDSTUK V." and its title), which the site's text
@@ -154,8 +164,8 @@ For the site:
   has a full stop there; it is left as read (the reading is the script's), to be put right in the site's text.
 
 `herlees/kuyper-e-voto-1.json`: Kuyper, *E voto Dordraceno* deel 1, pp. 356–362 (scans 366–372), Zondag XIII
-chapter IV ("Heere"): 7 pages, 68 blocks, all but the first two lacking on the site (some 2,800 words). For the
-site:
+chapter IV ("Heere"): 7 pages, 68 blocks, all but the first two lacking on the site (some 2,800 words). Read with
+`356-362@366 --from "VIERDE HOOFDSTUK" --toc "HOOFDSTUK=2" --sentence-case`. For the site:
 
 - Its p. 356 has the first two paragraphs of p. 356 (`lacking_from`: 2), and from its line 3 on p. 363 (Zondag XIV;
   `missing-pages.json` has that, with the contents' page of "Zondagsafdeeling XIV." and its "Eerste hoofdstuk.").
@@ -164,3 +174,42 @@ site:
 - The scan's `at` gets pp. 357–363 on scans 367–373.
 - Checks: of the layer's words, the reading has 0.95–0.98 on every page; each page's paragraphs are the ones
   indented on the scan (two of them one short line, pp. 359 and 362); no remarks.
+
+`herlees/scholten-leer-hervormde-kerk-2.json`: Scholten, *De leer der Hervormde Kerk* deel 2, pp. 182, 499 and 544
+(scans 200, 519, 564): 3 pages, 8 blocks, some 800 words. Read with `182@200,499@519,544@564 --toc "^[IVXL]+\.=1"
+--book "a Dutch book printed about 1860 (theology), with Latin, German and French quotations in its footnotes"`, and
+again with `--zoom`; the file has the closer of the two readings of each page on the scan (p. 499 the zoomed one).
+For the site:
+
+- P. 182 is chapter VI's first page: its heading (one H) and the first lines of its first paragraph, which the
+  site's p. 183 goes on with ("doch bleef, bij" / "gebrek aan wijsgeerige"). `contents`: "VI. DE BELIJDENIS VAN
+  GODS VOLSTREKTE OPPERHEERSCHAPPIJ, OP PROTESTANTSCHEN BODEM GEHANDHAAFD TEGEN DE MISKENNING VAN HET
+  SOCINIANISME." (bl. 182, level 1), between V (bl. 131) and VII (bl. 271).
+- P. 499: three lines of the text (C, after the site's p. 498 "…en die derhalve de"), the end of a note from p. 498
+  (N without a mark: "hominis arbitrio, p. 185: …") and the beginning of note 1) ("Wat Episcopius zegt: …"), which
+  goes on on p. 500. The site's p. 500 lacks its first word: the print has "eene <i>noodzakelijkheid</i>", the site
+  "noodzakelijkheid".
+- P. 544: the text (C, ending in "souve-", which the site's p. 545 goes on with: "reiniteit") and the end of the
+  note that the site's p. 543 breaks off in "Ro" (N without a mark: "mang: …", Romang).
+- The scan's `at` gets pp. 182, 499, 544 on scans 200, 519, 564.
+- Checks: of the layer's words, the reading has 0.95, 0.83 and 0.89. Below 0.85 on p. 499 for its small type and
+  quotations in four languages; checked on the scan line by line, it has four slips, in `remarks` with the two of
+  p. 544 (as "Charakteristik" for the print's "Characteristik", "meespreken" for "meêspreken"; italics), left as
+  read. Author's names in spaced letters are not in `<i>`, as on the site.
+- Scholten's register (most of pp. 647–729, "contents or register" in `missing-pages.json`) is not read again: the
+  site leaves registers out.
+
+`herlees/heppe-dogmatik-1.json`: Heppe, *Die Dogmatik der evangelisch-reformirten Kirche*, p. 109 (scan 121): 30
+blocks, some 220 words. Read with `109@121 --zoom --book "a German book printed in 1861 (theology), whose pages quote
+Latin sources"`. For the site:
+
+- The page has two lines of the text (C: "pro salute eorum … repugnet,"), between the site's p. 108 ("…quartum de
+  missione Christi") and p. 110 ("et viris magnis…"), and under the notes' rule Beza's chart "Summa totius
+  Christianismi": 29 F, a box each, from the top down and from left to right, the last its line under the chart ("O'
+  altitudo iudiciorum Dei! … Rom. 2, 36."). The chart is the end of the footnote "* Im supralapsarischen Sinne stellt
+  am vollständigsten Beza den ordo rerum decretarum … in folgender Weise dar:", which the site has on its p. 110:
+  it goes after that note. A chart of boxes and lines is not text: the boxes in this order, as the note's lines,
+  keep its words; the scan beside it shows the chart.
+- The scan's `at` gets p. 109 on scan 121.
+- Checks: of the layer's words, the reading has 0.87. On the scan, one slip: "multantis" for the print's
+  "mulctantis" ("mul-ctantis"), in `remarks`, left as read; "Chrito" and "pollutuio" are as printed.
