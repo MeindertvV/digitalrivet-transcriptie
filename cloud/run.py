@@ -140,6 +140,25 @@ def make_layer(pdf: Path, dest: Path, pool) -> int:
     return words
 
 
+def dense(work: str, pdf: Path) -> int | None:
+    """The letters on a page of a work printed too densely for DeepSeek (transcription/density.py, its border), or None.
+    Such a work waits for Haiku on the server: the reason is out/<work>/dicht.txt, its folder has no book.json, so
+    ops/cloud/import_results.sh passes it by. A work whose text says too little is read (as before)."""
+    code = ("import sys; from pathlib import Path; from transcription import density; "
+            "v = density.route(Path(sys.argv[1])); print(v[1] if v[0] == 'api' else '')")
+    env = {**os.environ, "PRDL_DATA": str(OUT)}
+    r = subprocess.run([sys.executable, "-c", code, str(pdf)], cwd=ROOT / "backend", env=env, text=True,
+                       capture_output=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"density: {r.stderr.strip().splitlines()[-1:]}")
+    v = r.stdout.strip()
+    if not v:
+        return None
+    (OUT / work).mkdir(parents=True, exist_ok=True)
+    (OUT / work / "dicht.txt").write_text(f"{v}\n")
+    return int(v)
+
+
 def step(work: str, name: str, cmd: list[str], env: dict) -> int:
     """One step for one work, from backend/, its output in out/<work>/<name>.log."""
     log = OUT / work / f"{name}.log"
@@ -211,7 +230,8 @@ def main() -> None:
         if a.reverse:
             mine.reverse()
         if sail:
-            mine = [w for w in mine if w not in special]   # --profile reads with Haiku only
+            # --profile reads with Haiku only, and so does a densely printed work (dense())
+            mine = [w for w in mine if w not in special and not (OUT / w / "dicht.txt").exists()]
         return mine
 
     env = {**os.environ, "PRDL_DATA": str(OUT), "PYTHONIOENCODING": "utf-8"}
@@ -241,6 +261,7 @@ def main() -> None:
     done = 0
     cost: dict = {}                        # --budget: the dollars per work in out/
     tried: set = set()                     # --follow: a work begun once is not begun again in a later round
+    fails: dict = {}                       # its downloads that failed: a new scan may not be in R2 yet (hourly sync)
     idle_since, stop = time.time(), False
     while not stop:
       mine = [w for w in read_mine() if w not in tried]
@@ -255,7 +276,6 @@ def main() -> None:
             stop = True
             break
         tried.add(w)
-        begun = True
         pdf = PDFS / f"{w}.pdf"
         t0 = time.time()
         fut = ready.pop(w, None) or ahead.submit(prepare, w)
@@ -264,7 +284,24 @@ def main() -> None:
             ready[nxt] = ahead.submit(prepare, nxt)
         if (err := fut.result()):
             print(f"download failed {w}: {err}", flush=True)
+            fails[w] = fails.get(w, 0) + 1
+            if fails[w] < 12:              # --follow: once more in a next round, ten minutes later
+                tried.discard(w)
             continue
+        begun = True
+        if sail and not (OUT / w / "book.json").exists() and not (OUT / w / "raw").exists():
+            try:
+                v = dense(w, pdf)
+            except Exception as e:
+                print(f"{w}: {e}; not read", flush=True)
+                pdf.unlink(missing_ok=True)
+                continue
+            if v:
+                print(f"{time.strftime('%H:%M:%S')} {w} {v} letters a page: too dense for DeepSeek, waits for Haiku",
+                      flush=True)
+                pdf.unlink(missing_ok=True)
+                push(w, branch, w not in layered)
+                continue
         wid = w.split("_")[0]
         profile = ["--profile"] if w in special else []
         # --geen-proef: the check whether the library has the text already needs the server's index and books, not here
