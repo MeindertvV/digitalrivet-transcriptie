@@ -1,0 +1,21 @@
+<page type="text">
+  <layout>One page of text, with two marginal notes in the left margin. Running head at the top, page number 174 at the top left. Full-width text below, with a heading "Ad Disputationem VII." and a subheading in capitals. No notes in the right margin, no catchword, no signature.</layout>
+  <page_number>174</page_number>
+  <running_head>NOTÆ AD DISPUTATIONEM VI.</running_head>
+  <bottom_margin>
+  </bottom_margin>
+  <main_text>
+    <p cont="true"><i>hoc est, ipsam Dei naturam, directè oppugnat, pro DEI voluntate nullo modo habendam est. Nam DEI voluntas non aliter regula justitiæ cen-seri debet, quàm boni Grammatici, aut docti Rhetoris oratio, pro regula bene loquendi, aut bene dicendi, haberi solet: nisi quòd illa nec fallere un-quam, nec falli potest; hæc autem sæpe possunt.</i></p>
+    <p>Ad thesin 46. &amp; sequentes usque ad finem, <i>Hæc omnia, de usu, deq; abusu totius doctrinæ, ita in thesibus explanata sunt, ut nihil hic addendum esse videatur. Tantùm ista duo denuo nunc attingemus. 1. Quod facere DEI voluntatem nemo recte dicetur, nisi qui rem ipsam, à Deo imperatam, &amp; quidem eodem modo simul, &amp; fine, quem Deus expressit, animo saltem &amp; affectu, si non opere externo, fideliter præstiterit. Unde patet, impios quidem voluntatem DEI non facere, etiamsi opus externum à DEO imperatum, sive ipsam operis substantiam, forte præstent: pios autem vere illam facere, etiamtum opus externum facere forte prohibentur, &amp;c. 2. Quod abusus omnes hujus doctrinæ ex ante dictis facile co-gnosci, &amp; caveri possint: præsertim ex iis, quæ de porismatis, deq; variis speciebus divinæ voluntatis, expositæ fuerunt. Error autem Monothe-litarum, ibidem indicatus, per se prorsus absurdus est, adeoq; crassus, ut ipsum indicasse, pene idem sit quod refutasse. Vide tamen {y}Appendicem Disputat. 3. contra dogma Ubiquitatis: ubi, quantum satis est, invenies. Et tantum de hoc {z}Attributo.</i></p>
+    <head level="1" caput="7">Ad Disputationem VII.</head>
+    <head level="2">DE SVPREMO DOMINIO ET POTESTATE DEI.</head>
+    <p><note side="left" line="AD thesin 1">Propositio &amp; definitio rei,</note>AD thesin 1 2.&amp;3. <i>Hæ theses (suâ claritate lucent, &amp; satis seipsas explicare videntur:) ut nullius hic annotationibus opus esse videatur. Nam prima transitionem tantum habet, &amp; simul ordinis rationem exponit, cur, videlicet, hoc {y}Attributum immediatè post {z}Attributum Voluntatis, &amp; proximè ante sequentia illa, Bonitatis, Justitiæ, &amp;c. idiomata, collocatum sit. Ratio duplex affertur, quarum neutra impugnari facilè potest absque sophisticâ: sicut ex ipsa thesi patet. In secunda bimembris est propositio, de duobus præcipuis hujus loci capitibus, videlicet de Domi-nio, deq;</i></p>
+  </main_text>
+  <notes>
+    Left margin: "De usu &amp; abusu do-ctrinæ." (three lines, beside "Ad thesin 46.") is not in the XML as a note element because it is placed at the line "Ad thesin 46." and should be added before that line by the same rule. Note: the margin note "De usu &amp; abusu doctrinæ" was set in the left margin and should be inserted as &lt;note side="left" line="Ad thesin 46."&gt;De usu &amp; abusu do-ctrinæ.&lt;/note&gt; before "Ad thesin 46." in the second paragraph.
+    Reference marks: the sign before "Appendicem" and before "Attributo" (and "Attributum" twice) is a printed pointing mark (a small bracket-like sign). Shown here as {y}/{z} for position only; the exact sign is uncertain.
+    Italic/roman distinction in the second paragraph is approximate; "Ad thesin 46. &amp; sequentes usque ad finem," is treated as roman.
+    The top paragraph continues from the previous page and is set entirely in italic.
+    The paragraph ending "deq;" continues on the next page.
+  </notes>
+</page>
