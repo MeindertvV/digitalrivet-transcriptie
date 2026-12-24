@@ -215,13 +215,37 @@
   },
   {
    "n": 3,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 3 was not transcribed: hit max_tokens (raise --max-tokens)"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "In Doctarum Docti Viri MAGISTRI ROBERTI BARONII, Divini Verbi apud NEAPREDONENSES Ministri, & in ACADEMIA MARESCHALL. S. Theolog. Professoris.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "PYERIDES celebrent Phœbum, Phœbique ministros: Turba Poetarum, [illegible, ~2 words] fata, colat. BARONI cerebrum, Scriptura est capsula Sacræ: [illegible, ~2 words] Divini eloquii, [illegible, ~2 words] fuit. Caduca interpres Sacri, [illegible, ~2 words] [illegible, ~2 words] [illegible, ~2 words] Doctrinæ scuta, dogmata [illegible, ~2 words] Quis cuncta boni? opus est, Musarum viribus impar [illegible, ~2 words] Angelicus, Jupiter esse [illegible, ~1 word]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "ROMANUS, Scotus, est Subtilis Doctor, Aquinas, Angelicus, fidei lumina magna suæ. Angelica æquiparat, Thomam Baronius arte, Et subtile Scoti mentis acumen habet. Conveniunt multis, tamen est discrimen in uno: Romani simulant, quam tenet ille fidem.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "AD",
+   "signature": "¶ 2",
+   "notes": "Show-through from the reverse side is visible throughout the page and is not transcribed. Several lines in the first verse paragraph are heavily obscured by show-through and cannot be read reliably. A large capital H appears in the right margin beside the middle of the first verse paragraph; it is unclear whether it is printed on this page or show-through."
   },
   {
    "n": 4,
