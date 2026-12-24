@@ -13206,6 +13206,10 @@
    "number": "134",
    "warnings": [
     {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: vera est"
+    },
+    {
      "type": "line_split",
      "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
@@ -13224,7 +13228,7 @@
     },
     {
      "n": 3,
-     "text": "3. Contradicis etiam tibi non obscurè:dum ais,Deum per mandata significare,{(18)}quid à nobis fieri velit &c. Et tamen Dei mandata,quasi voluntati ejusdem {(19)}repugnantia,passim eidem opponis. Quod perinde certè sonat,ac si diceres,Deum idem velle,& non velle. Nam juxta praeceptum {(20)}vult, ut V.g. sanctè semper vivamus.Neque tamen haec vera est",
+     "text": "3. Contradicis etiam tibi non obscurè:dum ais,Deum per mandata significare,{(18)}quid à nobis fieri velit &c. Et tamen Dei mandata,quasi voluntati ejusdem {(19)}repugnantia,passim eidem opponis. Quod perinde certè sonat,ac si diceres,Deum idem velle,& non velle. Nam juxta praeceptum {(20)}vult, ut V.g. sanctè semper vivamus.Neque tamen haec",
      "heading": 0,
      "para": true
     }
@@ -13327,17 +13331,147 @@
      "text": "Id est, significat, hoc sibi placere."
     }
    ],
+   "catchword": "vera est",
    "notes": "Layout: one text column, notes in the left margin only. Numbered notes 7 to 20 are keyed to the printed (7)–(20) in the text; I placed each note beside the line its first line stands on, taking the lower line where it fell between two. Placements of the lower notes (13–20) are approximate because the line spacing is tight. Uncertain readings: note 15 opening word \"Mi\" (possibly another word); note 19 \"non\" is covered by a dark blot; note 18 \"strictè\" and \"hac\" as read. The line \"vera est\" is short and I took the paragraph as ending there, though the page may run on; the page ends mid-sentence in \"Neque tamen haec vera est\". Printed \"Israel\" and \"postea\" read with plain s, as the rules require."
   },
   {
    "n": 137,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "135",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 137 was not transcribed: invalid XML: not well-formed (invalid token): line 5, column 826"
+     "type": "merged_lines",
+     "text": "2 line(s) contain several printed lines merged together (longest 784 chars, median 139); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "vera est ipsius (21) voluntas, ex tuo quidem sensu, nisi quum reipsa sanctè vivimus: quia voluntas Dei vera, juxta te, semper actu impletur. At praestat, nos ipsi Christo credere, ejusque S. Apostolis: qui nobis clarè satis testantur, hanc esse veram Dei voluntatem, ut omnes Evangelio (22) credamus, utq; (23) sanctè vivamus &c. sive nos reipsa id praestemus, sive non. Vide Johan. 6. & 1. Thess. 4. &c. Et tales sententiae ubiq; in S. literis obviae sunt: quum contrà divortium illud praecepti, & voluntatis, quod tu nobis ingeris, ne minimo quidem (24) verbo usquam illic indicatum sit: sicut ex ante dictis satis superque constare credo.",
+     "heading": 0,
+     "merged": true
+    },
+    {
+     "n": 2,
+     "text": "pus Dei, ut credatis &c. Id est, opus Deo placens. Versu autem 40. dicitur, Haec est voluntas ejus qui misit me, ut omnis qui credit in filium, habeat vitam &c.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "23) Ista quidem verba rectè allegantur ex 1. Thess. 4. v. 3. Sed ibi per voluntatem non intelligitur illa de qua hic sermo est: sed mandatum: ut patet ex collatione versus praecedentis.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "24) Imò compluribus verbis atq; sententiis: ut videre est Genes. 22. v. 2. & 12. Exod. 4. v. 21, & 23. Actor. 2. v. 23. & cap. 4. versu 28.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "SECTIO LXXIX. De variis Dei praefinitionibus, deq; immutabilitate voluntatis divinae.",
+     "heading": 1,
+     "caput": "79",
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "Pag.306. affirmat, Dei voluntatem in quibusdam rebus <i>aliquo modo</i> 1. mutabilem esse: & Deum aliquando mutare decretum suum, sed non totum: & quaedam <i>aliter</i> 2. saepe evenire, quàm Deus per se vellet: & quaedam Deum relinquere 3. <i>indefinita</i>, deq; iis nullam esse certam Dei voluntatem &c.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "Nota Piscatoris.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "Haec omnia 1.2.3.4. ἀδιάλογα sunt.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "Responsio Vorstii.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "1. Fulmen sanè quoddam theologicum hic videre mihi videor, (ignosce joco) ubi tam (1) peremtorie omnia, idq; sine ulla (2) ratione, damnari audio. Et perfacilis profecto victoria est, ubi sola dicentis (3) auctoritas pro ratione sufficit. Sed haec agendi ratio à te, tuíque similibus, quàm longissimè abesse debebat. Hoc enim ipsum verè ἀδιάλογον est, in theologica (4) συζητήσει nudas sententias tuas Antagonistae opponere; nere; praesertim decisivas, & damnatorias: quum contrà verè theologicum sit, demonstrationes semper aliquas è S. literis adducere, cur hoc, vel illud, aut asserendum nobis, aut repudiandum sit. (5) Quid autem à me, quaeso te, hic dicitur, quod tam praecisè damnari mereatur? Certè sive verba spectes, sive res potissimùm verbis subiectas: nihil hic occurrit <i>mutabilem esse. Hac assertio pugnat cum his scripturae dictis,</i> Consilium meum stabit, & omnis voluntas mea",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "right",
+     "at": "vera est ipsius",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "21) Nempe illa qua vult velipse aliquid efficere, vel permittere ut ab aliis fiat, Interim dum ista volunta-tes concurrunt in illis qui sancte secundum Dei pra-cepta vivunt."
+    },
+    {
+     "side": "right",
+     "at": "nobis ingeris, ne",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "22) Hac sententia falsò allegatur ex Joh. 6. quia ibi non exstat. Dicitur quidem vers. 29. Hoc illud est c-"
+    },
+    {
+     "side": "right",
+     "at": "Responsio Vorstii.",
+     "line_from": 9,
+     "line_to": 9,
+     "text": "Notæ Piscatoris."
+    },
+    {
+     "side": "right",
+     "at": "1. Fulmen sanè",
+     "line_from": 10,
+     "line_to": 10,
+     "text": "1) Et quodpium pectus non indignaretur ad dogmata tam manifeste pugnantia cum Verbo Dei!"
+    },
+    {
+     "side": "right",
+     "at": "pro ratione sufficit.",
+     "line_from": 10,
+     "line_to": 10,
+     "text": "2) Et[?] quid opus est in ma-nifestis falsis solicitè ratio-nes damnandi inquirere?"
+    },
+    {
+     "side": "right",
+     "at": "nere; praesertim decisivas,",
+     "line_from": 10,
+     "line_to": 10,
+     "text": "3) Apage. Non oppono tibi authoritatem meam."
+    },
+    {
+     "side": "right",
+     "at": "vel illud, aut",
+     "line_from": 10,
+     "line_to": 10,
+     "text": "4) Non institueram tecum συζήτησιν: sed scriptionem brevium notarum."
+    },
+    {
+     "side": "right",
+     "at": "sive verba spectes,",
+     "line_from": 10,
+     "line_to": 10,
+     "text": "5) Audi igitur. Dicis primò, voluntatem Dei in quibusdam rebus aliquo modo"
+    }
+   ],
+   "notes": "Upper right margin: notes 21 and 22 of the text. Bottom right margin: notes 1 to 5 of the Responsio, with the heading \"Notæ Piscatoris.\" in the margin beside \"Responsio Vorstii.\" Note 5 runs on into the foot line at the bottom (\"mutabilem esse ... omnis voluntas mea\"), which I have treated as continuation of the note, not as main text; the italic line is uncertain. Doubtful: \"Et[?]\" in note 2 (first letter unclear); \"quodpium\" and \"dogmata\" in note 1 as printed; Greek \"ἀδιάλογα\" and \"ἀδιάλογον\" and \"συζήτησιν\" read from a small scan; \"συζήτησιν\" in note 4 may be \"συζητήσει\" as in the text. The Greek words are copied as I read them. Reference marks (1)–(5) and (21)–(24) are printed in parentheses and are kept as printed. No running head, catchword or signature is visible."
   },
   {
    "n": 138,
