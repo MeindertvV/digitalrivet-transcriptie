@@ -1,0 +1,149 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W36283_Barrow_Spiritus_sanctus_est_persona_distincta_1670</h1>
+<p>1 scans met tekst, 1 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 121 regels vergeleken, gemiddelde overeenkomst 92%.</p>
+<div class=bar><i style='width:94.21487603305785%;background:var(--goed)' title='goed: 114'></i><i style='width:3.3057851239669422%;background:var(--redelijk)' title='redelijk: 4'></i><i style='width:0.0%;background:var(--afwijkend)' title='afwijkend: 0'></i><i style='width:2.479338842975207%;background:var(--geen)' title='geen: 3'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 114</span><span style='color:var(--redelijk)'>redelijk: 4</span><span style='color:var(--afwijkend)'>afwijkend: 0</span><span style='color:var(--geen)'>geen: 3</span><span>OCR-regels zonder transcriptie: 0</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W36283_Barrow_Spiritus_sanctus_est_persona_distincta_1670.pdf#page=1' target=_blank>scan 1</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>Spiritus <mark>sanctus</mark> est persona <mark>distincta,</mark></td><td class=o>Spiritus <mark>ſanftus</mark> eſt perſona</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>2</td><td>Patri Filioque coessentialis, <mark>&amp;</mark></td><td class=o>Patri Filioque coeſſentialis</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>ab</mark> utroque procedens.</td><td class=o>utroque procedens.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Sit</mark> quale numen quis capiat, <mark>nisi-</mark></td><td class=o><mark>Alt</mark> quale numen quis capiat, <mark>nift</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>5</td><td>Qui lucis <mark>ipse</mark> est incola <mark>propriæ;</mark></td><td class=o>Qui lucis <mark>iple</mark> eſt incola <mark>propriz</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>6</td><td>Quis eloquatur, <mark>præter</mark> unum-</td><td class=o>Quis eloquatur, <mark>preter</mark> unum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td>Indigenam <mark>venerandæ abyssi?</mark></td><td class=o>Indigenam <mark>venerandz abyſſ1</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>8</td><td>Hinc, hinc pusillam mens aciem <mark>procu[?]</mark></td><td class=o>Hinc, hinc puſillam mens aciem <mark>procul</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td>Humana <mark>flectat; nil</mark> crepet hic suum-</td><td class=o>Humana <mark>fleart ; mil</mark> crepet hic ſuum</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>10</td><td>Vox nuper infans; quadrat auri-</td><td class=o>Vox nuper infans <mark>z</mark> quadrat auri</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>Sobria credulitas <mark>recenti.</mark></td><td class=o>Sobria credulitas <mark>recent1.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>Unus seipso est teste Deus, <mark>suæ-</mark></td><td class=o>Unus ſeipſo eſt teſte Deus, <mark>ſuz</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Alt</mark> unitatis tres socios <mark>habet;</mark></td><td class=o><mark>Aſt</mark> unitatis tres ſocios <mark>haber ;</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>14</td><td>Mirandus hos nodus <mark>coärctat,</mark></td><td class=o>Mirandus hos nodus <mark>coarCtat,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td>Limes <mark>&amp;</mark> hos dirimit stupendus-</td><td class=o>Limes <mark>8</mark> hos dirimit ſtupendus;</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>Haud ille <mark>tantùm</mark> nomine <mark>dissonat-</mark></td><td class=o>Haud ille <mark>tantim</mark> nomine <mark>diflonar</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>17</td><td>Trino, nec uno nomine consonat-</td><td class=o>Trino, nec uno nomine conſonat</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Cœtus;</mark> sed ipsum abjungit ipsa-</td><td class=o><mark>Ccerus,</mark> ſed ipſum abjungit ipſa</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>19</td><td>Res, ligat <mark>ipsáque</mark> res eundem-</td><td class=o>Res, ligat <mark>ipsaque</mark> res eundem</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td>Non <mark>distrahit</mark> partitio sectilis,</td><td class=o>Non <mark>diſtrahir</mark> partitio ſeCtilis,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Confusio</mark> nec textilis implicat;</td><td class=o><mark>Confuſto</mark> nec textilis implicat <mark>;</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td>Sed perstat idem quisque, &amp; <mark>æquu[?]</mark></td><td class=o>Sed perſtat idem quiſque, &amp; <mark>axquus</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td>Cum paritate tenetur ordo.</td><td class=o>Cum paritate tenetur ordo,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Originali</mark> luce pater micat;</td><td class=o><mark>Original</mark> luce pater micat <mark>3</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>Pulchram emicando gignit imaginem-</td><td class=o>Pulchram emicando gignit imaginem,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Perfectiones <mark>quæ</mark> parentis-</td><td class=o>Perfectiones <mark>qua</mark> parentis</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td>Omnigenas referens <mark>adæquat.</mark></td><td class=o>Omnigenas referens <mark>adaquat</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>Par gloriosum se sibi protinus-</td><td class=o>Par glorioſum ſe fibi protinus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>Arctissimis</mark> complexibus ingerit;</td><td class=o><mark>ArRifſimis</mark> complexibus ingerit <mark>;</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>30</td><td>Rex <mark>indè</mark> Cœlorum alter idem-</td><td class=o>Rex <mark>inde</mark> Coelorum alter idem</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>Sanctus</mark> Amor <mark>placidè resultat-</mark></td><td class=o><mark>Sanus</mark> Amor <mark>placide reſultar</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>Æterna</mark> sic exuberat <mark>&amp;</mark> simul-</td><td class=o><mark>Mterna</mark> ſic exuberat <mark>8</mark> fimul</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>33</td><td>Primo seipsam <mark>essentia</mark> continet-</td><td class=o>Primo ſeipſam <mark>eflentia</mark> continet</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>34</td><td>In fonte; se confert duobus,</td><td class=o>In fonte <mark>;</mark> ſe confert duobus,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>35</td><td>Nec <mark>minus</mark> hic sibi se reservat-</td><td class=o>Nec <mark>minis</mark> hic fibi ſe reſervat:</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>36</td><td>Ceu <mark>cùm</mark> supremi participem throni-</td><td class=o>Ceu <mark>cum</mark> ſupremi participem throni</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>37</td><td>Natum benignus constituit parens,</td><td class=o>Natum benignus conſtituit parens,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>38</td><td><mark>Junctique</mark> mox natus <mark>parénque-</mark></td><td class=o><mark>Jundique</mark> mox natus <mark>parenſque</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>39</td><td>Munus idem attribuunt nepot[?]</td><td class=o>Munus idem attribuunt nepot1,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>40</td><td>Tribus potestas <mark>sufficit</mark> unica,</td><td class=o>Tribus poteſtas <mark>(ufficit</mark> unica,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>41</td><td><mark>Simpléxque cunctis</mark> gloria competit-</td><td class=o><mark>Simplexque-cunctis</mark> gloria competit</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>42</td><td>Cernunt <mark>eádem</mark> mente cuncta,</td><td class=o>Cernunt <mark>eadem</mark> mente cuncta,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>43</td><td>Cuncta manu peragunt <mark>eáden[?]</mark></td><td class=o>Cuncta manu peragunt <mark>eadem,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>44</td><td>Insignit omnes fallere nescia-</td><td class=o>Inſignit omnes fallere neſcia</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>45</td><td><mark>Summé</mark> colendo pagina nomine,</td><td class=o><mark>Summe</mark> colendo pagina nomine,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>46</td><td>Quod nil creatum <mark>adsumat absqu[?]</mark></td><td class=o>Quod nil creatum <mark>adſamat abſque</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>47</td><td>Sacrilegi vitio furoris;</td><td class=o>Sacrilegi vitio furoris <mark>;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>48</td><td><mark>Tantóque</mark> dignas res titulo simul-</td><td class=o><mark>Tantoque</mark> dignas res titulo fimul</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>49</td><td><mark>Adscribit,</mark> ortis viribus absonas,</td><td class=o><mark>Adfſcribir,</mark> ortis viribus abſonas,</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>50</td><td><mark>Quis fretus</mark> Orbis <mark>rector</mark> arcis-</td><td class=o>Orbis <mark>reRor</mark> arcis</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>51</td><td>Occupat <mark>æthereæ</mark> cacumen:</td><td class=o>Occupat <mark>#there#</mark> cacumen <mark>:</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>52</td><td>Durando prima excedere secula;</td><td class=o>Durando prima excedere ſecula <mark>z</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>53</td><td>Præsentia complere quod uspiam</td><td class=o>Praeſentia complere quod uſpiam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>54</td><td><mark>es[?]Loci,</mark> futurum est quicquid <mark>altá-</mark></td><td class=o><mark>Loci ;</mark> futurum eſt quicquid <mark>alta</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>55</td><td>E <mark>speculá</mark> procul intueri,</td><td class=o>E <mark>ſpecula</mark> procul intueri;</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>56</td><td>Rerum stupendam de nihili sinu-</td><td class=o>Rerum ſtupendam de nihili finu</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>57</td><td><mark>Exciere</mark> molem; <mark>&amp;</mark> ( quod <mark>magis</mark></td><td class=o><mark>Excire</mark> molem <mark>; 8</mark> ( quod <mark>mags</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>58</td><td><mark>a[?]Ejus</mark> gravi attritam <mark>ruinâ-</mark></td><td class=o><mark>Ejus</mark> gravi attritam <mark>ruina</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>59</td><td><mark>Præcipuam</mark> reparare partem;</td><td class=o><mark>Prezcipuam</mark> reparare partem</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>60</td><td>Grandem tueri lumine provido,</td><td class=o>Grandem tueri lumine provido,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>61</td><td><mark>Nutúque</mark> forti <mark>vertere</mark> machinam;</td><td class=o><mark>Nurtiique</mark> forti <mark>vectere</mark> machinam</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>62</td><td>Natura quas observat omnes-</td><td class=o>Natura quas obſervat omnes</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>63</td><td>Pro libitu variare leges.</td><td class=o>Pro libitu variare leges,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>64</td><td>Sic attributis singula maximis-</td><td class=o>Sic attributis ſingula maximis!</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>65</td><td>Persona <mark>fulget;</mark> non <mark>superabili-</mark></td><td class=o>Perſona <mark>tulger ;</mark> non <mark>ſuperal{lli</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>66</td><td>Virtute juxta quisque pollet;</td><td class=o>Virtute juxta quiſque pollet <mark>;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>67</td><td><mark>Gloriáque</mark> una coronat <mark>omnes.</mark></td><td class=o><mark>Gloriaque</mark> una coronat <mark>ones,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>68</td><td>Hinc <mark>cùm salutis</mark> janua panditur,</td><td class=o>Hinc <mark>cum (alutis</mark> janua panditur,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>69</td><td><mark>Ac alma</mark> justo <mark>fœdere</mark> gratia-</td><td class=o><mark>Acalma</mark> juſto <mark>{cedere</mark> gratia</td><td class=s>94%</td></tr>
+<tr class=geen><td class=n>70</td><td>Sancitur, immundóque verè [illegible, ~1 letter][illegible, ~2 letters][illegible, ~1 letter][illegible, ~2 letters][illegible, ~2 letters][illegible, ~1 letter][illegible, ~1 letter][illegible, ~1</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>71</td><td>letter][illegible, ~1 letter][illegible, ~1 letter][illegible, ~1 letter][illegible, ~1 letter][illegible, ~1 letter][illegible, ~1 letter][illegible, ~1 letter][illegible, ~6 letters] ) Nos benedicta repurgat unda ;</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>72</td><td>Par jure cultus redditur omnibus <mark>;</mark></td><td class=o>Par jure cultus redditur omnibus <mark>z</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>73</td><td>Par, quippe summus ; nititur integra</td><td class=o>Par, quippe fummus ; nititur integra</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>74</td><td>Spes <mark>singulis</mark> ; <mark>sanctè</mark> dicatur</td><td class=o>Spes <mark>{ingulis</mark> ; <mark>ſancte</mark> dicatur</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>75</td><td><mark>Oblequium</mark> Tribus <mark>æquum,</mark> &amp; Uni.</td><td class=o><mark>Obſequium</mark> Tribus <mark>xquum ,</mark> &amp; Uni.</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>76</td><td><mark>Hæc</mark> ore certo ipsissima veritas</td><td class=o><mark>Hzc</mark> ore certo ipſiſſima veritas</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>77</td><td>De se retexit ; Spiritus <mark>hæc</mark> fide</td><td class=o>De ſe retexit ; Spiritus <mark>hec</mark> fide</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>78</td><td>Dignissimus nos de superna</td><td class=o>Digniffimus nos de ſuperna</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>79</td><td>Edocuit cathedra Magister.</td><td class=o>Edocuit cathedra Magifter,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>80</td><td>Episcopo Romano nulla in Ecclesiam</td><td class=o>Epiſcopo Romano nulla in Ecclefiam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>81</td><td>Anglicanam <mark>jurisdictio competit.</mark></td><td class=o><mark>|</mark> Anglicanam <mark>juriſdittio compettt.</mark></td><td class=s>93%</td></tr>
+<tr><td class=n>82</td><td>T-</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>83</td><td>rans mare quid dubiis <mark>ità</mark> nos <mark>cōmittere ventis</mark></td><td class=o>Rans mare quid dubiis <mark>ita</mark> nos <mark>comittere</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>84</td><td><mark>; Quæ</mark> rigidas Alpes scandere <mark>cauta</mark></td><td class=o><mark>Quz</mark> rigidas Alpes ſcandere <mark>cauſa</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>85</td><td><mark>jubet ?</mark> Scilicet <mark>Autoniis</mark> leges arcessimus oris <mark>:</mark></td><td class=o>Scilicet <mark>Auſoniis</mark> leges arcefſimus oris:</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>86</td><td>Usque <mark>adeò</mark> stolidis merx peregrina <mark>placet.</mark></td><td class=o>Uſque <mark>adeo</mark> ſtolidis merx peregrina <mark>placer,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>87</td><td><mark>At</mark> potiora domi, <mark>quàm quæ</mark> venalia <mark>Romæ,</mark></td><td class=o><mark>Ar</mark> potiora domi, <mark>quam quz</mark> venalia <mark>Rome,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>88</td><td><mark>Et facilè</mark> &amp; gratis sumere jura licet.</td><td class=o><mark>Er facile</mark> &amp; gratis ſumere jura licet,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>89</td><td>Prostat <mark>Cœli</mark> lex, <mark>æternis illita</mark> chartis ;</td><td class=o>Proftat <mark>Ceeli</mark> lex, <mark>zternis illira</mark> chartis ;</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>90</td><td><mark>Doctorémque ultrò</mark> se dedit ipse Deus <mark>;</mark></td><td class=o><mark>DoRoremque ultro</mark> ſe dedit ipſe Deus</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>91</td><td>An desunt oculi nobis, an corda <mark>?</mark> quid <mark>ergò</mark></td><td class=o>An deſunt oculi nobis, an corda* quid <mark>ergo</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>92</td><td>Scitamur Latii sensa maligna <mark>fori</mark> ?</td><td class=o>Scitamur Latii ſenſa maligna <mark>feri</mark> 2</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>93</td><td>Cimmerias quorsum latebras invisere, nostros</td><td class=o>Cimmerias quorſum latebras inviſere, noſtros</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>94</td><td><mark>Cùm</mark> lux irradiet desuper orta lares ?</td><td class=o><mark>Cum</mark> lux irradiet deſuper orta lares *</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>95</td><td><mark>Præclaro Musæ passim fulgore</mark> coruscant,</td><td class=o><mark>Preclaro Muſz paſſin tulgore</mark> coruſcant,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>96</td><td><mark>Et Papæ injussu</mark> quod sapiamus <mark>adest.</mark></td><td class=o><mark>| Er Pap injuſlu</mark> quod ſapiamus <mark>adefſt,</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>97</td><td>Hic quoque <mark>sanctorum</mark> constat successio Vatum <mark>;</mark></td><td class=o>Hic quoque <mark>ſantorum</mark> conſtat ſucceſſio Vatum</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>98</td><td><mark>In nostro</mark> multus <mark>præsidet</mark> Orbe Petrus <mark>;</mark></td><td class=o><mark>| Tnnofſtro</mark> multus <mark>prefidet</mark> Orbe Petrus</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>99</td><td>Heu miser ille Petrus, <mark>cathedræ</mark> si affigitur</td><td class=o>Heu miſer ille Petrus, <mark>cathedrz</mark> fi affigitur</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>100</td><td><mark>uni, Et</mark> solo <mark>vetuli</mark> cogitur ore loqui.</td><td class=o><mark>Er</mark> ſolo <mark>verul</mark> cogitur ore loqui,</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>101</td><td>Insula <mark>Romanæ</mark> nihil est cur Anglica cedat <mark>;</mark></td><td class=o>Infula <mark>Romane</mark> nihil eſt cur Anglica cedat</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>102</td><td>Non <mark>minùs hæc</mark> sanctum pascere docta</td><td class=o>Non <mark>minus hxc</mark> ſanctum paſcere docta</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>103</td><td><mark>gregem ;</mark> Non <mark>minùs</mark> in sacris justum sancire decorem,</td><td class=o>Non <mark>minus</mark> in ſacris juſtum ſancire decorem,</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>104</td><td>Causas <mark>ancipites</mark> vel resecare valens.</td><td class=o>Cauſas <mark>anctpites</mark> vel reſecare valens,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>105</td><td>Quin puro verum sincerius edocet ore,</td><td class=o>Quin puro verum fincerius edocet ore,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>106</td><td><mark>Nósque magis</mark> justa cum ditione regit.</td><td class=o><mark>Noſque mag1s</mark> juſta cum ditione regit,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>107</td><td>Est nobis quoque nata fidem virtute tueri,</td><td class=o>Eſt nobis quoque nata fidem virtute tueri,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>108</td><td>Haud <mark>fictâ</mark> radians luce, corona triplex <mark>;</mark></td><td class=o>Haud <mark>ficta</mark> radians luce, corona triplex</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>109</td><td><mark>Quæ</mark> sapit, &amp; <mark>cœli</mark> delatos munere nolet <mark>Fucatâ titulos</mark></td><td class=o><mark>Quz</mark> ſapit, 8&amp; <mark>cli</mark> delatos munere nolet <mark>Cn</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>110</td><td><mark>ambitione premi ;</mark> Nec, quicquid bruti <mark>jaculetur</mark> Roma fragoris,</td><td class=o><mark>j</mark> Nec, quicquid bruti <mark>jaculerur</mark> Roma fragoris,</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>111</td><td>Nos sinet immani subdere colla jugo.</td><td class=o>Nos finet immani ſubdere colla jugo,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>112</td><td>Arte <mark>suâ</mark> facilis ludat <mark>præcordia</mark> Galli,</td><td class=o>Arte <mark>ſu</mark> facilis ludat <mark>precordia</mark> Galli,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>113</td><td><mark>Hispanúmque</mark> gravem cogat iniqua pati <mark>;</mark></td><td class=o><mark>Hiſpaniimque</mark> gravem cogat iniqua pati</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>114</td><td><mark>Nativi</mark> juris vindex prudentior Anglus</td><td class=o><mark>Nativ!</mark> juris vindex prudentior Anglus</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>115</td><td>Haud Italis <mark>prædam</mark> se dabit, atque jocum.</td><td class=o>Haud Italis <mark>praxdam</mark> ſe dabit, atque jocum,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>116</td><td>Invigiles <mark>propriæ sedes</mark> Romane saluti,</td><td class=o>Invigiles <mark>propriz ſodes</mark> Romane ſaluti,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>117</td><td>Te <mark>nostræ frustrà sollicitudo tenet</mark> ;</td><td class=o>Te <mark>noſtrz fruſtra ſollicitudorenet</mark> ,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>118</td><td>Sollicitudo tui <mark>potiùs</mark> tenet anxia <mark>fastûs,</mark></td><td class=o>Sollicitudo tui <mark>potits</mark> tenet anxia <mark>faſtiis,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>119</td><td><mark>Et quæstûs</mark> urget non <mark>satianda</mark> fames <mark>:</mark></td><td class=o><mark>Er queſtis</mark> urget non <mark>(atianda</mark> fames:</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>120</td><td>Jus dare vis, nummos ut possis demere <mark>; si</mark></td><td class=o>Jus dare vis, nummos ut poſſis demere,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>121</td><td><mark>non</mark> Desipimus, lis hoc cardine fixa <mark>jacet.</mark></td><td class=o>Deſipimus, lis hoc cardine fixa <mark>jacer,</mark></td><td class=s>92%</td></tr>
+<tr class=geen><td class=n>122</td><td>Julii 4. 1670. In vesperiis Comit. Respond. Isaaco Barrow, pro Gradu S. Theol. Doct. Coll. Trin. Soc.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
