@@ -82,6 +82,18 @@ python cloud/run.py --via sail --no-translate --follow --budget 10 --tag ronde -
 Check first with `--limit 1` that a work comes through. Report the works and pages done, the dollars spent (the last
 "spent:" line, or the sum of `cost_usd`), the pages left in `failed.txt`, and why it stopped.
 
+## The dense works with Haiku (haiku_works.tsv)
+
+The works the round left out as too dense for DeepSeek (owner, 24-12), read with Haiku on the subscription:
+
+```
+python cloud/run.py --no-translate --tag haiku --shard 0 --of 10 --workers 6 --list haiku_works.tsv --base "$PDF_BASE"
+```
+
+First the whole shard without the translation, then the same command without `--no-translate` (English, also Haiku on
+the subscription). The file `haiku_stop` on main stops the run within five minutes, also halfway a work: the server
+puts it there when the week's usage reaches 85%. Then do not start again; pages read are on the branch.
+
 ## OCR layers (a second, separate job)
 
 `cloud/ocr.py` makes Tesseract OCR layers (no model, no credit) for the works of `ocr_works.tsv`: invisible text
