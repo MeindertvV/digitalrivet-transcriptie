@@ -1,0 +1,660 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740</h1>
+<p>19 scans met tekst, 19 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 554 regels vergeleken, gemiddelde overeenkomst 89%.</p>
+<div class=bar><i style='width:73.46570397111914%;background:var(--goed)' title='goed: 407'></i><i style='width:23.826714801444044%;background:var(--redelijk)' title='redelijk: 132'></i><i style='width:1.263537906137184%;background:var(--afwijkend)' title='afwijkend: 7'></i><i style='width:1.444043321299639%;background:var(--geen)' title='geen: 8'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 407</span><span style='color:var(--redelijk)'>redelijk: 132</span><span style='color:var(--afwijkend)'>afwijkend: 7</span><span style='color:var(--geen)'>geen: 8</span><span>OCR-regels zonder transcriptie: 15</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=1' target=_blank>scan 1</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>EXERCITATIO</mark> PHILOSOPHICA,</td><td class=o>PHILOSOPHICA,</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>2</td><td>QUA</td><td class=o>QUA</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>EORUM, QUI</mark> JUVENTUTI</td><td class=o><mark>EORUM,QUI</mark> JUVENTUTI</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>EDUCANDÆ PRÆSUNT,</mark></td><td class=o><mark>EDUCANDA PROSUNT,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>5</td><td>OFFICIA EXAMINANTUR</td><td class=o>OFFICIA EXAMINANTUR</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>ET DEMONSTRANTUR,</td><td class=o>ET DEMONSTRANTUR,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>QUAM,</td><td class=o>QUAM,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>AUSPICIIS</td><td class=o>Auspiciis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>SERENISSIMI ET CELSISSIMI PRINCIPIS</td><td class=o>SERENISSIMI ET CELSISSIMI PRINCIPIS</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>AC DOMINI,</td><td class=o>AC DOMINI,</td><td class=s>100%</td></tr>
+<tr class=afwijkend><td class=n>11</td><td><mark>DN. FRIDERICI,</mark></td><td class=o><mark>I D E R</mark></td><td class=s>53%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>HASSIÆ LANDGRAVII</mark> RELIQ.</td><td class=o><mark>HASSI /E LANDGRA VII</mark> Reliq^.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>ACADEMIÆ RECTORIS</mark> MAGNIFICENTISSIMI,</td><td class=o><mark>ACADEMI/E</mark> MAGNIFICENTISSIMI</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>PRÆSIDE</mark></td><td class=o><mark>Pr,ESIDE</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>VIRO</mark> PRÆNOBILISSIMO, <mark>AMPLISSIMO,</mark> CLARISSIMO,</td><td class=o>PRAENOBILISSIMO CLARISSIMO</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>D. JOH. ADOL. P.</mark> HARTMANN,</td><td class=o><mark>D.JOH-ADOLP.</mark> HARTMANN,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>HIST.</mark> ET ELOQUENT. PROF. <mark>P. O.</mark></td><td class=o><mark>H-st.</mark> et Eloquent. Prof.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>PRÆCEPTORE</mark> ET PATRONO <mark>ÆTATEM</mark> COLENDO,</td><td class=o><mark>PR/ECEPTORE</mark> ET PATRONO <mark>/ETATEM</mark> COLENDO,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td>VENERANDO,</td><td class=o>VENERANDO,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>PLACIDÆ</mark> DD. COMMILITONUM DISQUISITIONI,</td><td class=o><mark>PLACIDM</mark> DD. COMMILITONUM DISQUISITIONI,</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>AD</mark> DIEM <mark>XXII. SEPTEMB.</mark> ANNI <mark>MDCCXL.</mark></td><td class=o><mark>SEPTEMB.</mark> DIEM ANNI <mark>M&amp;CCXL.</mark></td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>HORA</mark> X. MATUTINA,</td><td class=o>X. MATUTINA,</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>IN</mark> PHILOSOPHORUM ACROATERIO,</td><td class=o>PHILOSOPHORUM ACROATERIO,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td>SPECIMINIS CONSUETI LOCO</td><td class=o>SPECIMINIS CONSUETI LOCO</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>SUBJICIT</td><td class=o>SUBJICIT</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>HENR. <mark>WILHELMUS</mark> ESKUCHE,</td><td class=o>HENR. <mark>\VILHELMUS</mark> ESKUCHE,</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>WOLFHAGA <mark>- HASSUS. AUCTOR.</mark></td><td class=o>WolfhaGa</td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>28</td><td>MARBURGI <mark>CATTORUM,</mark></td><td class=o>MARBURGI <mark>CATTO RUm7~~</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>TYPIS PHILIPP.</mark> CASIMIR. MULLER. <mark>ACAD. TYPogr.</mark></td><td class=o>CASIMIR. MULLER. <mark>ac ad.</mark></td><td class=s>65%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Digitized by Google</mark></td><td class=s>alleen OCR</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=3' target=_blank>scan 3</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>EXERCITATIO PHILOSOPHICA.</td><td class=o>EXERCITATIO PHILOSOPHICA.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>QUA</td><td class=o>QUA</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>EORUM, QUI JUVENTUTI</mark></td><td class=o><mark>EORUM,&amp;U IJUVENTUTI</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>EDUCANDÆ PRÆSUNT,</mark> OFFICIA</td><td class=o><mark>PROSUNT,</mark> OFFICIA</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>5</td><td>EXAMINANTUR ET DEMONSTRANTUR.</td><td class=o>EXAMINANTUR ET DEMONSTRANTUR.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Juventutem reip. olim</mark> futuræ basim <mark>esse &amp; ab</mark></td><td class=o><mark>uventutem</mark> futurae bafim</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>7</td><td>ea civitatem ejusque felicitatem &amp; infelicitatem</td><td class=o>ea civitatem ejusque felicitatem &amp; infelicitatem</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>pendere,</mark> tam liquidum <mark>est, quotidianæ</mark> do-</td><td class=o>tam liquidum <mark>pendere, quotidiana</mark> do-</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>cente experientia, <mark>ut de eo nemo hom-</mark></td><td class=o>cente experientia</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>inum</mark> queat dubitare. Utut enim id gra-</td><td class=o><mark>num</mark> queat dubitare. Utut enim id gra-</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>tis</mark> etiam <mark>demus, accidere</mark> posse, <mark>ut</mark> Alcibiades</td><td class=o><mark>ut</mark> etiam poffe Alcibiades</td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>aliquis,</mark> in juventute <mark>dissolutissimus, suæ olim reip.</mark></td><td class=o><mark>,</mark> in juventute <mark>diiTolutiflimus , aliquis</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>insigni</mark> sit amolumento, tam rari tamen istiusmodi</td><td class=o>fit amolumento <mark>,</mark> tam rari tamen iftiufmodi</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>sunt</mark> casus, ut miraculi imo phœnicis instar valeant</td><td class=o>cafus <mark>,</mark> ut miraculi imo phoenicis inftar valeant</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>existimari;</mark> potius, cum <mark>ipsa</mark> educatio totius futuræ <mark>vitæ</mark></td><td class=o><mark>exiflimari;</mark> potius, cum <mark>i pfa</mark> educatio totius futurae</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>ut exordium,</mark> ita &amp; fundamentum sit, adeo-</td><td class=o>ita &amp; fundamentum fit, adeo-</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>que,</mark> quotquot unquam sapuere mortalium, <mark>primam</mark></td><td class=o>quotquot unquam fapuere mortalium, <mark>que, pri-</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>18</td><td>omnium eam existimaverint esse curam suam.</td><td class=o>omnium eam exiftimaverint effe curam fuam,</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>ut</mark> liberi quam curatissime educentur, non omnino</td><td class=o>liberi quam curatiffime educentur, non omnino</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>inutilem nos</mark> suscepturos operam judicavimus, <mark>si</mark></td><td class=o><mark>ut</mark> fufcepturos operam judicavimus,</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>eorum,</mark> quibus educandæ juventutis cura est <mark>com-</mark></td><td class=o>quibus educandae juventutis cura eft <mark>coro-</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>missa,</mark> officia &amp; examinaremus, &amp;, quantum vires</td><td class=o>officia &amp; examinaremus, &amp;, quantum vires</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>5</td><td>nostræ valeant exploraturi, demonstraremus.</td><td class=o>noftrae valeant exploraturi, demonftraremus.</td><td class=s>100%</td></tr>
+<tr><td class=n>6</td><td>§. I.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Actiones</mark> hominum sunt vel <mark>liberæ</mark> vel <mark>necessariæ.</mark></td><td class=o><mark>ABiones</mark> hominum funt vel <mark>liber£</mark> vel <mark>necejfa</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>8</td><td>Omne enim ens simplex gaudet vi agendi, <mark>anima</mark></td><td class=o>Omne enim ens fimplex gaudet vi agendi, <mark>a-</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td>vero humana est ens simplex, proinde extra</td><td class=o>vero humana eft ens fimplex, proinde extra</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>controversiam</mark> erit, animam humanam vim agendi</td><td class=o>erit, animam humanam vim agendi</td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>habere; ipsæ vero</mark> animæ <mark>actiones</mark> &amp; operationes,</td><td class=o>animae <mark>a&amp;iones</mark> &amp; operationes,</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>vel se exerunt in</mark> re cognoscenda, <mark>vel volenda.</mark></td><td class=o>re cognofcenda, <mark>in exierunt vo‘enda.</mark></td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Quæ intellectui</mark> tantum subsunt, dicuntur <mark>necessariæ,</mark></td><td class=o><mark>intellecftui</mark> tantum fubfunt <mark>,</mark> dicuntur <mark>necejjari*&gt;</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>quæ</mark> autem a voluntate proficiscuntur, <mark>liberæ, cum vero</mark></td><td class=o>autem a voluntate proficifcuntur, <mark>liber</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>15</td><td>anima hominis duplicem hanc facultatem tantum</td><td class=o>anima hominis duplicem hanc facultatem tantum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>habeat, actiones</mark> ejus vel sunt necessariæ vel liberæ.</td><td class=o><mark>aftiones</mark> ejus vel funt neceffariae vel liberae/</td><td class=s>91%</td></tr>
+<tr><td class=n>17</td><td>§. II.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Dantur actiones</mark> hominis <mark>liberæ. Homo constat</mark></td><td class=o><mark>Tuantur aBiones</mark> hominis <mark>liberx.</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>19</td><td>corpore organico &amp; anima rationali; hæc autem</td><td class=o>corpore organico &amp; anima rationali haec autem</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>duo</mark> entia harmonice agunt, <mark>ita, ut ad nutum animæ</mark></td><td class=o>entia harmonice agunt,</td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>21</td><td>corpus agat, &amp; viceversa; ergo voluntati etiam</td><td class=o>corpus agat, &amp; viceverfa; ergo voluntati etiam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>subjiciuntur corporis <mark>actiones,</mark> actiones autem (§.</td><td class=o>fubjiciuntur corporis <mark>a&amp;iones,</mark> actiones autem (§.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>1.)</mark> quæ voluntati subsunt dicuntur liberæ, cumque</td><td class=o>quae voluntati fubfunt dicuntur liberae, cumque</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>tales etiam</mark> sint <mark>actiones</mark> corporis, dantur corporis</td><td class=o>fint <mark>a&lt;ftiones</mark> corporis, dantur corporis</td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>actiones liberæ.</mark> Homo vero cum tantum <mark>constituatur</mark></td><td class=o><mark>etiam</mark> Homo vero cum tantum <mark>conftitua-</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>26</td><td>per animam rationalem &amp; corpus organicum,</td><td class=o>per animam rationalem &amp; corpus organicum,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>hæc vero duo</mark> libere agant; dantur <mark>act-</mark></td><td class=o>libere agant; dantur <mark>adiones homi-</mark></td><td class=s>61%</td></tr>
+<tr class=afwijkend><td class=n>28</td><td><mark>iones hominis</mark> liberæ.</td><td class=o>liberae.</td><td class=s>54%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>§.</mark> III.</td><td class=o>III.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>Actiones</mark> hominis <mark>liberæ</mark> vel possunt <mark>esse bonæ,</mark></td><td class=o><mark>ABiones</mark> hominis <mark>liber£</mark> vel poffunt <mark>e[fe bo&gt;i&lt;e-&gt;</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>vel malæ.</mark> Omnis <mark>actio,</mark> adeoque etiam libera, mu-</td><td class=o><mark>tnal*.</mark> Omnis <mark>adtio,</mark> adeoque etiam libera, mu-</td><td class=s>86%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>tationem inducit, quia vero mutatio in homine <mark>sta-</mark></td><td class=o>tationem inducit, quia vero mutatio&#x27; in homine <mark>fa-bera</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td>tum hominis absolvit, ex <mark>actionibus</mark> liberis status in-</td><td class=o><mark>*</mark> tum hominis abfolvit, ex <mark>adionibus</mark> liberis ftatus in <mark>vel</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>homine enascitur.</mark> Quando vero mutabilia in ho-</td><td class=o>Quando vero mutabilia in ho-^</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>4</td><td>mine tantum considerantur, <mark>status</mark> internus adest;</td><td class=o>mine tantum confiderantur, internus <mark>flatus</mark> adeft;</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>5</td><td>sin autem relationum habetur ratio, quas homo ex-</td><td class=o>fin autem relationum habetur ratio, quas homo ex-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>tra se habet, <mark>status</mark> externus locum obtinet. <mark>Pers-</mark></td><td class=o>tra fe habet, <mark>Jlatus</mark> externus locum obtinet. <mark>Per-</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>7</td><td>picuum igitur est ex <mark>actione</mark> libera sequi &amp; <mark>statum</mark></td><td class=o>(picuum igitur eft ex <mark>adione</mark> libera fequi &amp; <mark>flatum</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>8</td><td>internum &amp; externum. Si status, quo afficitur ho-</td><td class=o>internum &amp; externum. Si ftatus, quo afficitur ho-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>mo, conformatur iis, quæ constanter insunt, ita ut</td><td class=o>mo, conformatur iis quae conftanter infunt, ita ut</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>eundem finem habeat cum naturalibus animæ &amp; cor-</td><td class=o>eundem finem habeat cum naturalibus animae &amp; cor-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>poris, status hominis perficitur; quando autem sta-</td><td class=o>poris, ftatus hominis perficitur; quando autem fta-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>tus, quo afficitur homo, naturæ hominis repugnat,</td><td class=o>tus, quo afficitur homo, naturae hominis repugnat,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>imperfectior redditur,</mark> juxta rationem <mark>perfectionis</mark></td><td class=o>juxta rationem <mark>perfedionis</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>14</td><td>&amp; <mark>imperfectionis. Actio</mark> itaque libera vel potest</td><td class=o><mark>;</mark> &amp; <mark>imperfedionis. Adio</mark> itaque libera vel poteft</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>15</td><td>statum hominis <mark>perfectum</mark> reddere vel <mark>imperfectum,</mark></td><td class=o><mark>‘:-\t</mark> ftatum hominis <mark>perfedum</mark> reddere vel <mark>imperfedum,</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>actio</mark> vero libera, quæ <mark>perfectioni</mark> status conducit,</td><td class=o><mark>Vyadio</mark> vero libera, quae <mark>perfedioni</mark> ftatus conducit,</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>dicitur bona,</mark> quæ autem <mark>imperfectionem</mark> ejusdem</td><td class=o>quae autem <mark>imperfedionem</mark> ejufdem</td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>efficit,</mark> mala; propterea <mark>actiones</mark> hominum <mark>liberæ</mark></td><td class=o>mala; propterea <mark>adiones</mark> hominum <mark>liber*</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>19</td><td>vel <mark>possunt esse</mark> bonæ vel malæ.</td><td class=o>vel <mark>poflunt efie</mark> bonae vel malae.</td><td class=s>93%</td></tr>
+<tr><td class=n>20</td><td>§. IV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Exsistit</mark> obligatio vel ad volendum vel nolen-</td><td class=o><mark>Exiflit</mark> obligatio vel ad volendum vel nolen- <mark>Datur</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>22</td><td>dum. Voluntas &amp; Noluntas determinantur per mo-</td><td class=o>dum. Voluntas &amp; Noluntas determinantur per mo- <mark>ligatio</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>tiva, ita,</mark> ut, quidquid agimus libere, non tamen</td><td class=o>ut, quidquid agimus libere, non tamen <mark>volendum</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>24</td><td>sine motivis agamas. Connexio <mark>motivi</mark> cum <mark>actione</mark></td><td class=o>fine motivis agamas. Connexio <mark>tnotivi</mark> cum <mark>aBtone ™Jf</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>25</td><td>dicitur Obligatio, ergo <mark>actiones</mark> liberæ certam secum</td><td class=o>dicitur Obligatio <mark>,</mark> ergo <mark>adiones</mark> liberae certam fecum <mark>aum*</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>habent obligationem; <mark>actiones liberæ sunt actiones</mark></td><td class=o>habent obligationem;</td><td class=s>57%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>vel voluntatis vel</mark> noluntatis, adeoque <mark>exsistit</mark> obli-</td><td class=o>noluntatis, adeoque <mark>exiftit</mark> obli-</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>28</td><td>gatio ad volendum vel nolendum.</td><td class=o>gatio ad volendum vel nolendum.</td><td class=s>100%</td></tr>
+<tr><td class=n>29</td><td>§. V.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>30</td><td>Homines obligantur ad bonum faciendum &amp;</td><td class=o>Homines obligantur ad bonum faciendum &amp; <mark>Homo</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>31</td><td>ad malum omittendum. Cum <mark>actiones</mark> bonas, <mark>quando ea-</mark></td><td class=o><mark>.</mark> ad malum omittendum <mark>,</mark> Cum <mark>adiones</mark> bonas, <mark>qua n-ljgatur</mark></td><td class=s>86%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>do earum honestatem <mark>intrinsecam</mark> nobis <mark>repræsenta-</mark></td><td class=o>do earum honeftatem <mark>intrinlecam</mark> nobis <mark>reprafenta-</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td>mus, velimus; malas autem, dum turpitudinem</td><td class=o>mus, velimus; malas autem, dum turpitudinem</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>earum</mark> intrinsecam <mark>cognoscimus, nolimus; obligatio</mark></td><td class=o><mark>rum</mark> intrinfecam <mark>cognolcinnis ,</mark></td><td class=s>64%</td></tr>
+<tr class=afwijkend><td class=n>4</td><td><mark>adsit, necesse</mark> est, ad <mark>actiones bonas patrandas</mark></td><td class=o><mark>adiones bonas</mark> eft, ad</td><td class=s>50%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>&amp;</mark> malas omittendas (§. 4.), <mark>quia patramus, quod</mark></td><td class=o>malas omittendas (§. 40 <mark>’</mark></td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>volumus,</mark> omittimus, quod <mark>nolimus. Claret igitur,</mark></td><td class=o><mark>lumus,</mark> omittimus, quod <mark>nolumus.</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>homines obstrictos</mark> esse ad bonum faciendum &amp; ma-</td><td class=o>effe ad bonum faciendum &amp; ma-</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>8</td><td>lum omittendum.</td><td class=o>lum omittendum.</td><td class=s>100%</td></tr>
+<tr><td class=n>9</td><td>§. VI.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>10</td><td>Fac <mark>bonum,</mark> omitte malum, lex <mark>est. Fac b-</mark></td><td class=o>Fac <mark>bo-</mark> omitte malum <mark>,</mark> lex <mark>ejl.</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>onum,</mark> omitte malum est propositio, secundum quam</td><td class=o><mark>o- num&gt;</mark> omitte malum eft propofitio <mark>,</mark> fecundum quam</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>actiones nostras liberas</mark> instituere tenemur, Propo-</td><td class=o>inftituere tenemur, Propo-</td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>sitio, secundum quam actiones</mark> nostras liberas <mark>insti-</mark></td><td class=o><mark>a^iones</mark> noftras liberas <mark>injli-</mark></td><td class=s>67%</td></tr>
+<tr class=afwijkend><td class=n>14</td><td><mark>tuere debemus,</mark> est Lex, adeoque <mark>lex est, fac bo-</mark></td><td class=o><mark>eft,</mark> eft Lex <mark>,</mark> adeoque</td><td class=s>54%</td></tr>
+<tr class=goed><td class=n>15</td><td>num, omitte malum.</td><td class=o>num <mark>,</mark> omitte malum*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>§.</mark> VII.</td><td class=o>VII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>Cum <mark>status</mark> hominis internus, tum externus,</td><td class=o>Cum <mark>flatus</mark> hominis internus <mark>,</mark> tum externus</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>perficiendus est.</mark> Omnis homo <mark>adstrictus</mark> est ad</td><td class=o><mark>per-</mark> Omnis homo <mark>adftridus</mark> eft ad</td><td class=s>77%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>perficjejulus cfl,</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>legem servandam,</mark> lex autem jubet, <mark>ut faciamus</mark></td><td class=o><mark>l ut faciamus</mark> lex autem jubet, <mark>fervandam, fit,</mark></td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>bonum,</mark> omittamus malum, cum autem bonum <mark>sit,</mark></td><td class=o><mark>num,</mark> omittamus malum, cum autem bonum</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>21</td><td>quod &amp; statum internum &amp; externum perficit, ma-</td><td class=o>quod &amp; ftatum internum &amp; externum perficit, ma-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>lum, quod utrumque reddit <mark>imperfectiorem; omnis</mark></td><td class=o>lum <mark>,</mark> quod utrumque reddit <mark>imperfediorem</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>23</td><td>homo utrumque statum <mark>perfectiorem</mark> reddere debet,</td><td class=o>homo utrumque ftatum <mark>perfediorem</mark> reddere debet,</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>&amp; e contrario ea, quæ imperfectionem</mark> promovent,</td><td class=o><mark>qua: imperfedionem</mark> promovent,</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>25</td><td>omittere.</td><td class=o>omittere.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>§.</mark> VIII.</td><td class=o>VIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>Parentes liberorum <mark>statum</mark> cum internum, tum</td><td class=o>Parentes liberorum <mark>Jlatutn</mark> cum internum, tum</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>externum, perficere debent.</mark> Liberi sunt homines,</td><td class=o>Liberi funt homines,</td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>adeoque</mark> (§. 5.) obligantur ad bonum faciendum</td><td class=o>( §. <mark>f.)</mark> obligantur ad bonum faciendum</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>&amp;</mark> malum omittendum, cum vero rationis usu &amp; cor-</td><td class=o>malum omittendum <mark>,</mark> cum vero rationis ufu &amp; cor-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>31</td><td>pore firmo adhuc sint destituti, adeoque, sibi <mark>solis</mark></td><td class=o>pore firmo adhuc fint deftituti, adeoque, fibi</td><td class=s>94%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>relicti,</mark> nec statum suum internum, nec externum,</td><td class=o>nec ftatum fuum internum, nec externum,</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>2</td><td>perficere queant: Ubi autem aliquis aliqua re indi-</td><td class=o>perficere queant: Ubi autem aliquis aliqua re indi-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>get,</mark> quam ipse acquirere nequit, alii illum adjuva-</td><td class=o>quam ipfe acquirere nequit, alii illum adjuva-</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>re</mark> obligantur, <mark>liberi ab</mark> aliis <mark>postulare</mark> possunt, ut</td><td class=o>obligantur, aliis <mark>poftularc</mark> poffunt, ut</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>ipsis alii succurrant. Si</mark> alii liberorum statum cum</td><td class=o>alii liberorum ftatum cum</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>6</td><td>internum, tum externum, perficiunt, eos educare</td><td class=o>internum, tum externum, perficiunt, eos educare</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>dicuntur,</mark> parentes autem, qui liberos procreant,</td><td class=o>parentes autem, qui <mark>dicuntur,</mark> liberos procreant,</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>eosdem</mark> etiam educare tenentur, <mark>necesse</mark> etiam est, <mark>ut</mark></td><td class=o>etiam educare tenentur, <mark>necefle</mark> etiam eft,</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>9</td><td>parentes liberorum statum, cum internum, tum</td><td class=o>parentes liberorum ftatum <mark>,</mark> cum internum <mark>,</mark> tum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>externum,</mark> perficere studeant.</td><td class=o>perficere ftudeant,</td><td class=s>81%</td></tr>
+<tr><td class=n>11</td><td>§. IX.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>12</td><td>Gubernator <mark>est persona,</mark> cui cura <mark>status liberorum</mark></td><td class=o>Gubernator <mark>efi perfiona ,</mark> cui cura <mark>flatus libe- tor</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>perficiendi ab eo <mark>commissa est,</mark> qui liberos <mark>educare</mark></td><td class=o>perficiendi ab eo <mark>cointnijfa ejl ,</mark> qui liberos <mark>edu-</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>tenetur.</mark> Status internus <mark>complectitur</mark> corporis</td><td class=o>Status internus <mark>compleditur</mark> corporis</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>&amp;</mark> animæ <mark>perfectiones,</mark> externus præcipue genus vi-</td><td class=o>animae <mark>perfediones,</mark> externus praecipue genus vi-</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>tæ, cui</mark> admovendi <mark>sunt liberi.</mark> In utroque statu</td><td class=o>admovendi In utroque ftatu</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>perficiendo quamvis (§. 8.), <mark>laborare debeant pa-</mark></td><td class=o>perficiendo quamvis (§. 8.),</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>rentes;</mark> attamen, quia usu ipso percipimus, mune-</td><td class=o>attamen, quia ufu ipfo percipimus, mune-</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>ra in rep.,</mark> sive publica sint <mark>sive</mark> privata, tam varia</td><td class=o><mark>A</mark> five publica fint <mark>fivc</mark> privata, tam varia</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>esse,</mark> tam multiplicia, ut unicus homo &amp; iis admi-</td><td class=o>tam multiplicia, ut unicus homo &amp; iis admi-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>21</td><td>nistrandis, &amp; liberis simul educandis, nequaquam</td><td class=o>niftrandis, &amp; liberis fimul educandis, nequaquam</td><td class=s>100%</td></tr>
+<tr class=afwijkend><td class=n>22</td><td><mark>possit sufficere: potest pater, qui</mark> est caput familiæ,</td><td class=o>eft caput familiae,</td><td class=s>52%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>vel alius, qui</mark> liberos educare tenetur, cum perso-</td><td class=o>liberos educare tenetur, cum perfo-</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>na</mark> quadam <mark>pactum</mark> inire, ut illa persona loco ipsius</td><td class=o>quadam <mark>padum</mark> inire, ut illa perfona loco ipfius</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>curam gerat</mark> liberorum, quo status <mark>illorum perse-</mark></td><td class=o><mark>illorum perfe-</mark> liberorum <mark>,</mark> quo ftatus</td><td class=s>63%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>ctior reddatur,</mark> cui <mark>personæ vicissim is,</mark> qui liberos <mark>educare</mark></td><td class=o><mark>gerat</mark> cui <mark>perfonse viciffimis,</mark> qui liberos <mark>e-</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>27</td><td>tenetur, certam constituat mercedem. Per-</td><td class=o>tenetur, certam conftituat mercedem. Per-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>sonam</mark> adeo talem, quem gubernatorem dicimus,</td><td class=o>adeo talem, quem gubernatorem dicimus,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>aliter</mark> definiri non <mark>posse</mark> intelligimus, atque quod <mark>sit</mark></td><td class=o>definiri non <mark>pofle</mark> intelligimus <mark>,</mark> atque quod <mark>lit</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>persona,</mark> cui cura status liberorum perficiendi ab eo</td><td class=o>cui cura ftatus liberorum perficiendi ab eo</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>commissa</mark> est, qui liberos educare tenetur, quæque</td><td class=o>eft, qui liberos educare tenetur, quaeque</td><td class=s>89%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>adeo ex pacto</mark> gerit curam status liberorum <mark>perfi-</mark></td><td class=o>gerit curam ftatus liberorum <mark>nerfi-</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>2</td><td>ciendi.</td><td class=o>ciendi.</td><td class=s>100%</td></tr>
+<tr><td class=n>3</td><td>§. X.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>4</td><td>Gubernator curare debet, ut soboles ipsi <mark>com-</mark></td><td class=o>Gubernator curare debet, ut foboles ipfi <mark>cotnA</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>5</td><td>missa <mark>victu</mark> &amp; <mark>amictu</mark> salutari instruatur. Sobo-</td><td class=o>miffa <mark>viBu</mark> &amp; <mark>atniBu</mark> falutari inftruatur• Sobo-</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>6</td><td>les humana ubi <mark>nascitur,</mark> in <mark>actu</mark> tantum primo fa-</td><td class=o>les humana ubi <mark>nafeitur,</mark> in <mark>adtu</mark> tantum primo fa-..</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td>cultates animæ &amp; corporis in illa se <mark>exerunt,</mark> ita ut</td><td class=o>cultates animae &amp; corporis in illa fe <mark>exferunt,</mark> ita ut</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>successive</mark> cum corpus, tum anima, habitus suos</td><td class=o><mark>fuccelfive</mark> cum corpus <mark>,</mark> tum anima, habitus fuos</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>acquirat,</mark> propter harmoniam vero, <mark>quæ</mark> animam</td><td class=o>propter harmoniam vero, <mark>qux</mark> animam</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>10</td><td>inter &amp; corpus intercedit, id insuper experientia cer-</td><td class=o>inter &amp; corpus intercedit, id infuper experientia cer-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>tum,</mark> quod corpore male <mark>affecto</mark> anima <mark>actiones suas</mark></td><td class=o><mark>,</mark> quod corpore male <mark>affedlo</mark> anima <mark>adtiones Tuas&#x27;</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>12</td><td>producere nequeat, tantum abest, ut ex ad <mark>certum</mark></td><td class=o>producere nequeat, tantum abeft, ut ex ad <mark>certut</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>finem dirigi <mark>possint, corporis</mark> nostri ratio <mark>habenda</mark></td><td class=o>finem dirigi noftri ratio <mark>habencL</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>14</td><td>est, ut illud ad suam <mark>perfectionem</mark> perducatur; est</td><td class=o>eft, ut illud ad fuam <mark>perfedtionem</mark> perducatur; eft</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>autem <mark>perfectio</mark> corporis valetudo ejusdem &amp; firmi-</td><td class=o>autem <mark>perfedtio</mark> corporis valetudo ejufdem &amp; firmi-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>tas,</mark> ad quem utrumque scopum facit <mark>victus</mark> &amp; <mark>amict-</mark></td><td class=o><mark>,</mark> ad quem utrumque fcopum facit <mark>vidtus</mark> &amp; <mark>amirjtf</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>us. Talis proinde victus</mark> &amp; <mark>amictus</mark> a <mark>gubernato-</mark></td><td class=o><mark>tas vidlus</mark> &amp; <mark>amidtus</mark> a <mark>gubernata-^</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>18</td><td>re <mark>commissis suæ</mark> educationi liberis porrigi debet, ut</td><td class=o>re <mark>commillis fux</mark> educationi liberis porrigi debet, ut:</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>19</td><td>valetudini &amp; firmitati consulatur, id quod sine <mark>victu</mark></td><td class=o>valetudini &amp; firmitati confulatur, id quod fine <mark>vidhi</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>&amp; amictu</mark> salutari obtineri nequaquam poterit. <mark>conf.</mark></td><td class=o><mark>&amp;amidlu</mark> falutari obtineri nequaquam poterit, <mark>cot</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>WOLF.</mark> Jus <mark>Naturæ Tom. I. §. 644.</mark></td><td class=o><mark>\V o l f.</mark> Jus <mark>Natur* Totn,</mark></td><td class=s>76%</td></tr>
+<tr><td class=n>22</td><td>§. XI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>23</td><td>Cibi, <mark>sanitati</mark> conducentes, a gubernatore <mark>eli-</mark></td><td class=o>Cibi, <mark>favitati</mark> conducentes, a gubernatore <mark>etN</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>gendi sunt.</mark> Cibi crudi &amp; duriores valetudini</td><td class=o>Cibi crudi &amp; duriores valetudini</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>nocent,</mark> ergo alimenta nec cruda, nec <mark>concoctu diffi-</mark></td><td class=o><mark>cent,</mark> ergo alimenta nec cruda, nec <mark>concodlu diiE-i -i:&#x27;.</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>26</td><td>ciliora <mark>educandæ</mark> soboli <mark>præberi</mark> debent, nec <mark>permit-</mark></td><td class=o>ciliora <mark>educandx</mark> foboli <mark>prxberi</mark> debent, nec <mark>permUg^jL</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>27</td><td>ti; Si cibi nimium sint delicati, ipsum corpus <mark>homi-</mark></td><td class=o>ti; Si cibi nimium fint delicati, ipfum corpus <mark>homf»^</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>28</td><td>nis, istiusmodi cibis pastum, <mark>emollescit</mark> &amp; debita <mark>ner-</mark></td><td class=o>nis, iftiufmodi cibis paftum, <mark>cmollefcit</mark> &amp; debita <mark>na5£/&gt;</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>29</td><td>vorum firmitate destituitur, propterea nec cibi ni-</td><td class=o>vorum firmitate deftituitur, propterea nec cibi ni-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>mis delicati dari debent, &amp; quoniam <mark>ancillæ</mark> vel nu-</td><td class=o>mis delicati dari debent, &amp; quoniam <mark>ancillx</mark> vel nu-</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>trices</mark> cibum <mark>præparant</mark> &amp; apponunt, illis <mark>injungi</mark></td><td class=o>cibum <mark>prxparant</mark> &amp; apponunt, <mark>trices</mark> illis <mark>iojuq&amp;r-.J</mark></td><td class=s>74%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=9' target=_blank>scan 9</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>debet,</mark> ut cibi <mark>sanitatī</mark> liberorum conducentes, quos</td><td class=o><mark>Eedebet,</mark> ut cibi <mark>fanitati</mark> liberorum conducentes, quos</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>gubernator <mark>ipse præscribere poterit,</mark> eligant appa-</td><td class=o>gubernator eligant appa- <mark>ipfe praeferibere poterit,</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>3</td><td>rentque.</td><td class=o>rentque.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>§.</mark> XII.</td><td class=o>XII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Corpus teneræ adhuc <mark>sobolis</mark> firmum <mark>est faci-</mark></td><td class=o>Corpus tenerae adhuc <mark>[obolis</mark> firmum</td><td class=s>88%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>efi faci- Corporis</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>endum</mark> &amp; conservandum. Corporis enim <mark>perfectio</mark></td><td class=o><mark>aidum</mark> &amp; confervandum. Corporis enim <mark>perfediofirmitas</mark></td><td class=s>83%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>appetitionibus curatJda.</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>cum</mark> consistat in aptitudine motus, <mark>appetitionibus</mark></td><td class=o>confiftat in aptitudine motus <mark>,</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>&amp; <mark>aversionibus</mark> animæ convenientes, <mark>producendi,</mark></td><td class=o><mark>yU</mark> &amp; <mark>averiionibus producendi</mark> animae convenientes</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>9</td><td>&amp; situs tam totius corporis, quam membrorum ejus</td><td class=o>&amp; fitus tam totius corporis quam membrorum ejus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>externorum, determinandi, ea vero aptitudo sine</td><td class=o><mark>K*:</mark> externorum determinandi <mark>,</mark> ea vero aptitudo fine</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>11</td><td>corporis firmitate obtineri nequeat, ut experientia</td><td class=o>corporis firmitate obtineri nequeat, ut experientia</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>nos docet in iis, qui corpore sunt infirmo, guber-</td><td class=o>nos docet in iis, qui corpore funt infirmo, guber-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>natori <mark>profecto</mark> incumbit curare, ut corpus com-</td><td class=o><mark>^</mark> natori <mark>profedo</mark> incumbit curare, ut corpus com-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>missæ</mark> sibi juventutis firmum faciat &amp; conservet.</td><td class=o><mark>jiv mifi*</mark> fibi juventutis firmum faciat &amp; confervet,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>§.</mark> XIII.</td><td class=o>XIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>Modica ideo &amp; ludicra &amp; seria exercitia ju-</td><td class=o>Modica ideo &amp; ludicra &amp; feria exercitia ju~ <mark>Hinc</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>ventuti suppeditanda.</mark> Modica juventutis exercitia, <mark>siv-</mark></td><td class=o><mark>ventutifuppeditanda.</mark> Modica juventutis exercitia, <mark>fi- erciti*</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>e ludicra sint,</mark> sive seria, &amp; <mark>conjunctus</mark> cum <mark>iis</mark></td><td class=o>five feria, &amp; <mark>conjundus</mark> cum</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>labor,</mark> dum motu modico vitalem hominis calorem</td><td class=o><mark>; bor,</mark> dum motu modico vitalem hominis calorem</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td>conservant, nervos ipsos &amp; reliqua corporis organa,</td><td class=o><mark>-</mark> confervant, nervos ipfos &amp; reliqua corporis organa/</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>motui destinata, ad varios motus expedita faciunt,</td><td class=o>motui deftinata, ad varios motus expedita faciunt,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>corpus firmum &amp; ad labores motusque alias postu-</td><td class=o><mark>•Ja</mark> corpus firmum &amp; ad labores motusque alias poftu-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>latos robustum &amp; aptum efficiunt, ad eam vero a-</td><td class=o>latos robuftum &amp; aptum efficiunt, ad eam vero a-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>ptitudinem (§. 12.), cum firmitas corporis requira-</td><td class=o>ptitudinem ( §. <mark>iz.),</mark> cum firmitas corporis requira-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td>tur, quin modica exercitia suppeditari debeant, ne-</td><td class=o>tur, quin modica exercitia fuppeditari debeant, ne-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>mo poterit dubitare.</mark> Ideo etiam FULGENTIUS de</td><td class=o>Ideo etiam Fulgentius de</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>27</td><td>corporis exercitatione sic loquitur: est <mark>vitæ huma-</mark></td><td class=o>corporis exercitatione fic loquitur <mark>t</mark> eft</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>28</td><td>næ conservatio, caloris naturalis lima, excitatio dor-</td><td class=o>nae confervatio, caloris naturalis lima, excitatio dor-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>mientis <mark>naturæ,</mark> virtutum corroboratio, <mark>superflui-</mark></td><td class=o>mientis <mark>natur*,</mark> virtutum corroboratio,</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>30</td><td>tatum consumptio, otio inimicum temporis lucrum,</td><td class=o>tatum confumptio, otio inimicum temporis lucrum,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>juventutis</mark> debitum &amp; <mark>senectutis</mark> gaudium. <mark>Hinc</mark></td><td class=o><mark>Hinc</mark> debitum &amp; <mark>fenedutis</mark> gaudium.</td><td class=s>75%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>PLATO vult, ut corpus &amp; animum exerceamus. Et</td><td class=o>Plato vult, ut corpus &amp; animum exerceamus. Et;</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>qui in pueritia,</mark> adolescentia &amp; juventute corpus ex-</td><td class=o>adolefcentia &amp; juventute corpus ex-</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>3</td><td>ercuere, <mark>sæpissime</mark> fundamentum posuerunt <mark>senectu-</mark></td><td class=o>ercuere, <mark>farpiflime</mark> fundamentum pofuerunt <mark>fenecftu-</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>tis &amp;</mark> viridis &amp; <mark>robustissimæ,</mark> ut Argantonius, <mark>qui</mark></td><td class=o>viridis &amp; <mark>robuftiifimae ,</mark> ut Argantonius</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>5</td><td>juxta CICERONEM de <mark>Senectut. &amp;</mark> PLINIUM centum <mark>vi-</mark></td><td class=o>juxta Ciceronem de <mark>Scne&amp;nt.%L</mark> Plinium centum</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>xit &amp; viginti annos;</mark> ut Gorgias Leontinus, <mark>qui vi-</mark></td><td class=o><mark>vi-</mark> ut Gorgias Leontinus, <mark>quivi--</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>7</td><td>tam produxit ad annum centesimum &amp; Septimum;</td><td class=o>tam produxit ad annum centefimum &amp; Septimum;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>ut Sophocles, qui in ipsa <mark>senectute</mark> jam adulta,</td><td class=o>ut Sophocles, qui in ipfa <mark>fenedtute</mark> jam adulta,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>singulari</mark> fuisse <mark>&amp;</mark> corporis &amp; animi vigore, memoratur.</td><td class=o><mark>gulari</mark> fuiffe ^corporis &amp; animi vigore <mark>,</mark> memoratur.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>§.</mark> XIV.</td><td class=o>XIV.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>Curandum etiam gubernatori, <mark>ut facultas in-</mark></td><td class=o>Curandum etiam gubernatori <mark>,</mark></td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>ferior ad <mark>actum</mark> bene perducatur. <mark>Quia enim homo</mark></td><td class=o>ferior ad <mark>a&amp;wn</mark> bene perducatur.</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>13</td><td>præter corpus anima etiam constat, <mark>perfectionis</mark> mul-</td><td class=o>praeter corpus anima etiam conftat, <mark>perfedlionis</mark> mul-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>tiplicis capace, ab ipso liberorum, fidei ipsius com-</td><td class=o>tiplicis capace, ab ipfo liberorum, fidei ipfius com- <mark>VvSV</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td>missorum, curatore <mark>perfectio</mark> eorundem <mark>studiose pro-</mark></td><td class=o>mifforum <mark>,</mark> curatore <mark>perfe&amp;io</mark> eorundem <mark>ftudiofepro-</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>curanda, ideoque</mark> solicite ab eo invigilandum, ut</td><td class=o>folicite ab eo invigilandum, ut</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>17</td><td>ii, qui ipsi commissi sunt, animæ etiam <mark>perfectiones</mark></td><td class=o>ii, qui ipfi commiffi funt, animae etiam <mark>perfedtiones</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>quam <mark>possunt</mark> maximas <mark>acquirant. Constat autem</mark></td><td class=o>quam <mark>poflunt</mark> maximas</td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>19</td><td>anima duplici facultate &amp; cognoscitiva &amp; appetitiva,</td><td class=o>anima duplici facultate &amp; cognofcitiva &amp; appetitiva,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>proinde &amp; Cognoscitiva &amp; Appetitiva a gubernato-</td><td class=o>proinde &amp; Cognofcitiva &amp; Appetitiva a gubernato-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>re quam <mark>studiosissime</mark> erit excolenda. Cognoscitiva</td><td class=o>re quam <mark>ftudiofiflime</mark> erit excolenda. Cognofcitiva</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>vero cum distinguatur in Superiorem &amp; Inferiorem,</td><td class=o>vero cum diftinguatur in Superiorem &amp; Inferiorem,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>ipsa etiam facultas cognoscitiva superior ab inferiore</td><td class=o>ipfa etiam facultas cognofcitiva fuperior ab inferiore</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>dependeat, ita ut illa</mark> sine hac locum habere ne-</td><td class=o>fine hac locum habere ne-</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>25</td><td>queat; consequitur inferiorem facultatem, quæ <mark>ex-</mark></td><td class=o>queat; confequitur inferiorem facultatem, quae <mark>cx-</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td>ercendo <mark>successive</mark> perficitur, per solicitam guberna-</td><td class=o>ercendo <mark>fucceflive</mark> perficitur, per folicitam guberna-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td>toris industriam ad <mark>actum</mark> bene perducendam.</td><td class=o>toris induftriam ad <mark>adum</mark> bene perducendam.</td><td class=s>96%</td></tr>
+<tr><td class=n>28</td><td>§. XV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>29</td><td>Circa <mark>rectum</mark> sensuum usum gubernator solici-</td><td class=o>Circa <mark>reSum</mark> fenfuum ufum gubernator folici-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>30</td><td>tus <mark>esse</mark> debet. Facultas Inferior dispescitur intres a-</td><td class=o>tus <mark>ejfe</mark> debet. Facultas Inferior difpefcitur intres a-</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>lias, Sensationem,</mark> Imaginationem &amp; Memoriam;</td><td class=o>Imaginationem &amp; Memoriam;</td><td class=s>75%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Imaginatio &amp; Memoria operari nequeunt <mark>absque sen-</mark></td><td class=o>Imaginatio &amp; Memoria operari nequeunt <mark>abfquefen-</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>sationibus, Sensationes itaque primum sunt, de quo</td><td class=o>fationibus, Senfationes itaque primum funt, de quo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>in <mark>commissa</mark> fidei <mark>suæ</mark> juventute tenera solicitus de-</td><td class=o>in <mark>comroiiTa</mark> fidei <mark>Tuae</mark> juventute tenera folicitus de-</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>4</td><td>bet <mark>esse</mark> gubernator, <mark>ut</mark> illæ <mark>rectæ</mark> sint, neque occa-</td><td class=o>bet <mark>efle</mark> gubernator, illae <mark>redae</mark> fint, neque occa-</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>sionem</mark> ulterius a <mark>perfectione,</mark> ad quam homo ob-</td><td class=o><mark>lionem</mark> ulterius a <mark>perfedione,</mark> ad quam homo ob-</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>stringitur,</mark> aberrandi præbeant.</td><td class=o>aberrandi praebeant.</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>§.</mark> XVI.</td><td class=o>XVI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Organa sensoria <mark>præservanda</mark> sunt ab omni</td><td class=o>Organa fenforia <mark>pnefcrvanda</mark> funt ab omni <mark>Organa</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>vitio.</mark> Formantur nimirum sensationes <mark>conformiter</mark></td><td class=o>Formantur nimirum fenfationes <mark>conformiterfenforiaab</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>10</td><td>iis mutationibus, quæ in organis sensoriis accidunt,</td><td class=o>iis mutationibus, quae in organis fenforiis accidunt, <mark>°mni</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td>proinde organis sensoriis aut aliquo vitio laboranti-</td><td class=o>proinde organis fenforiis aut aliquo vitio laboranti--/^&#x27;&#x27;**^**</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>bus aut quovis modo corruptis, mutationes legiti-</td><td class=o>bus aut quovis modo corruptis <mark>,</mark> mutationes legiti-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>mo modo fieri non <mark>possunt,</mark> hoc vero si eveniet,</td><td class=o>mo modo fieri non <mark>poflunt,</mark> hoc vero fi eveniet,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>sensationes sive ideas sensuales falso res, quæ muta-</td><td class=o>fenfationes five ideas fenfuales falfo res, quae muta-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>tionem</mark> inorganis efficiunt, <mark>repræsentare</mark> necesse est,</td><td class=o>inorganis efficiunt, <mark>repraelentare</mark> neceffe eft</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>16</td><td>organa itaque sensoria ab omni vitio aut corruptione</td><td class=o>organa itaque fenforia ab omni vitio aut corruptione</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>præservari debent ab eo, cui cura alterius educandi</td><td class=o>praefervari debent ab eo, cui cura alterius educandi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>commissa</mark> est.</td><td class=o><mark>commifla</mark> eft.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>§.</mark> XVII.</td><td class=o>XVII.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Sæpissime</mark> ea exhibeantur juventuti, <mark>quæ</mark> ipsi</td><td class=o><mark>Sspijirne</mark> ea exhibeantur juventuti <mark>, qu&lt;e</mark> ipfi <mark>Jmagina-</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>21</td><td>perquam <mark>nota esse</mark> cupimus. Experientia quemlibet</td><td class=o>perquam <mark>hota ejfe</mark> cupimus. Experientia quemlibet <mark>tio</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>22</td><td>docet, nos non ea tantum, quæ nobis præsentia</td><td class=o>docet, nos non ea tantum, quae nobis praefentia</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>fiuntur,</mark> percipere &amp; <mark>nobis repræsentare,</mark> sed &amp; o-</td><td class=o><mark>ftuntur,</mark> percipere &amp; fed &amp; o-^ <mark>nobis repraefentare ,</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>24</td><td>lim percepta nos nobis denuo præsentia sistere <mark>posse,</mark></td><td class=o>lim percepta nos nobis denuo praefentia fiftere <mark>pofle ,</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>illa vero facultas, quæ</mark> ideas <mark>absentes,</mark> jam olim ha-</td><td class=o><mark>qurc</mark> ideas <mark>ahfentes ,</mark> jam olim ha-</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>26</td><td>bitas, reproducit, dicitur facultas imaginandi. Ima-</td><td class=o>bitas <mark>,</mark> reproducit <mark>,</mark> dicitur facultas imaginandi. Ima-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>ginatio vero eo vividior &amp; fortior est, quo recentior</td><td class=o>ginatio vero eo vividior &amp; fortior eft, quo recentior</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>est &amp; crebrius repetita sensatio; adeoque omne illud,</td><td class=o>eft &amp; crebrius repetita fenfatio <mark>;</mark> adeoque omne illud,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>quod</mark> juventuti perquam notum esse <mark>volumus, &amp;</mark></td><td class=o>juventuti perquam notum <mark>quod</mark> effe</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>ut</mark> sibi <mark>facile</mark> ejus <mark>ideas possit reproducere il-</mark></td><td class=o><mark>facile il-</mark> fibi <mark>poffit</mark> ejus</td><td class=s>55%</td></tr>
+<tr class=goed><td class=n>31</td><td>lud sæpissime nobis ut exhibemus, <mark>ita &amp; a gube-</mark></td><td class=o>lud faepiffime nobis ut exhibemus, <mark>V</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>rnatore,</mark></td><td class=o><mark>tore,</mark></td><td class=s>73%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>tore, ut idem in suæ</mark> fidei <mark>commissa</mark> juventute obti-</td><td class=o><mark>fuac</mark> fidei <mark>commifla</mark> juventute obti-</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>2</td><td>neat, agendum erit.</td><td class=o>neat, agendum erit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>§.</mark> XVIII.</td><td class=o>XVIII.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>4</td><td>Attentioni ut assuefiat educandus, solicite</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>5</td><td>etiam curandum gubernatori. <mark>Præter imaginationem</mark></td><td class=o>etiam curandum gubernatori.</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>6</td><td>animæ humanæ etiam competit Memoria, <mark>per quam</mark></td><td class=o>animae humanae etiam competit Memoria, <mark>perquam’</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>res,</mark> per imaginationem <mark>productas, recognosci-</mark></td><td class=o>per imaginationem <mark>reprodudtas,</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>mus;</mark> juvatur vero memoria non parum ab <mark>ipsa</mark> at-</td><td class=o><mark>;</mark> juvatur vero memoria non parum ab <mark>ipia</mark> at-</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>tentione,</mark> quæ in juvenibus per iteratam <mark>ejusdem</mark> rei</td><td class=o>quae in juvenibus per iteratam <mark>ejufdcm</mark> rei</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>præsentis</mark> perceptionem non parum excitatur; cum</td><td class=o><mark>pracf entis</mark> perceptionem non parum excitatur; cum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>vero sæpe</mark> multum intersit, ut absentia recognoscamus,</td><td class=o><mark>verofaepe</mark> multum interfit, ut abfentia recognofcamus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>gubernatori in eo elaborandum, ut fidei illius <mark>commissi</mark></td><td class=o>gubernatori in eo elaborandum, ut fidei illius <mark>commi/fi</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>13</td><td>diu rebus attendere ab juventute <mark>assuescant.</mark></td><td class=o>diu rebus attendere ab juventute <mark>afluefeant.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>§.</mark> XIX.</td><td class=o>XIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>Teneri adhuc pueri appetitu tantum sensiti-</td><td class=o>Teneri adhuc pueri appetitu tantum fenfiti3&#x27;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>vo</mark> &amp; aversatione sensitiva <mark>instructi</mark> operantur. <mark>Ete-</mark></td><td class=o><mark>tjo</mark> &amp; averfatione fenfitiva <mark>inftruBi</mark> operantur.</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>nim cum facultate cognoscitiva <mark>inferiori conjuncta</mark></td><td class=o>nim cum facultate cognofcitiva</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>18</td><td>est facultas appetitiva vel aversativa sensualis, quid-</td><td class=o>eft facultas appetitiva vel averfativa fenfualis, quid-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>quid vero homines sibi repræsentant tanquam bonum,</td><td class=o>quid vero homines fibi repraefentant tanquam bonum,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>id appetunt, quod vero sibi <mark>repræsentant</mark> ut malum,</td><td class=o>id appetunt, quod vero fibi <mark>reprifentant</mark> ut malum,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td>idipsum aversantur, cum autem in teneris adhuc pue-</td><td class=o>idipfum averfantur <mark>,</mark> cum autem in teneris adhuc pue-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>ris, &amp; non raro etiam juvenibus, primo tantum o-</td><td class=o>ris, &amp; non raro etiam juvenibus, primo tantum o-!</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>peretur facultas cognoscitiva inferior, <mark>hæc</mark> autem con-</td><td class=o>peretur facultas cognofcitiva inferior <mark>, ha:c</mark> autem con-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>24</td><td>fuse tantum bonum &amp; malum <mark>repræsentet,</mark> appetere</td><td class=o>fufe tantum bonum &amp; malum <mark>reprarfentet ,</mark> appetere</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>non possunt</mark> nisi bonum, confuse perceptum, <mark>&amp; aver-</mark></td><td class=o><mark>nonpoflunt</mark> nifi bonum, confufe perceptum</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>26</td><td>sari non <mark>possunt</mark> nisi malum <mark>confuse</mark> itidem perceptum,</td><td class=o>fari non <mark>poflunt</mark> nifi malum <mark>confule</mark> itidem perceptum,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>27</td><td>ex confusa vero boni perceptione cum oriatur ap-</td><td class=o>ex confufa vero boni perceptione cum oriatur ap-&#x27;</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>petitus sensitivus,</mark> ex <mark>confusa</mark> mali perceptione aver-</td><td class=o>ex <mark>confula</mark> mali perceptione aver-</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>satio sensitiva: consequitur</mark> in teneris adhuc pueris,</td><td class=o>in teneris adhuc pueris,</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>non</mark> raro etiam juvenibus tantum <mark>esse</mark> appetitum sen-</td><td class=o><mark>aon</mark> raro etiam juvenibus tantum <mark>elTe</mark> appetitum fen-</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>sitivum &amp; aversationem sensitivam,</mark> quibus tantum in-</td><td class=o><mark>fitivum&amp; averfationemfenfitivam,</mark> quibus tantum in-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>structi</mark> operantur.</td><td class=o><mark>ftrudi</mark> operantur.</td><td class=s>90%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr><td class=n>1</td><td>§. XX.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>2</td><td>Animi fidei <mark>suæ commissorum</mark> a gubernatore Animi</td><td class=o>Animi fidei <mark>fux comtnijforum</mark> a gubernatore Animi</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>sunt investigandi.</mark> Cum enim gubernator fidei <mark>suæ</mark> puerorum</td><td class=o>Cum enim gubernator fidei <mark>fux</mark> puerorum</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>commissos</mark> ad <mark>perfectionem</mark> perducere obligetur, ex-</td><td class=o><mark>jj§ commiflbs</mark> ad <mark>pcrfe&amp;ionem</mark> perducere obligetur, ex- <mark>Mvejiigw</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>perientia</mark> vero notum sit, diversas inesse hominibus,</td><td class=o><mark>jerientia</mark> vero notum fit, diverfas ineffe hominibus,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>easque confusas, boni vel mali <mark>repræsentationes,</mark> ex</td><td class=o>easque confufas, boni Vel mali <mark>reprxfentationes,</mark> ex</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td>quibus ipsorum appetitiones &amp; aversationes, quasi</td><td class=o>quibus ipforum appetitiones &amp; averfationes <mark>,</mark> quafi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>naturales oriuntur, adeo, ut idem alius existimet</td><td class=o>naturales oriuntur, adeo, ut idem alius exiftimet</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>esse bonum, quod alter malum habet, adeoque et-</td><td class=o>effe bonum, quod alter malum habet, adeoque et»</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>iam hic ob aliquam rem <mark>tædio</mark> afficiatur, ob quam</td><td class=o>iam hic ob aliquam rem <mark>txdio</mark> afficiatur, ob quam</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>alius voluptate afficitur; quæ animi inclinationes &amp;</td><td class=o>alius voluptate afficitur; quae animi inclinationes &amp;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>aversationes</mark> in pueris, &amp; tenerioribus adhuc juve-</td><td class=o><mark>averiationes</mark> in pueris, &amp; tenerioribus adhuc juve-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>nibus,</mark> eo magis <mark>conspicuæ</mark> sunt, quo minus norunt</td><td class=o><mark>yg&amp;[nibus,</mark> eo magis <mark>confpicux</mark> funt, quo minus norunt</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>simulare;</mark> quod itidem experientia nos docent, homi-</td><td class=o><mark>lunulare;</mark> quod itidem experientia nos docent, homi-</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>nes ea promptius</mark> exsequi, quæ ex naturali inclina-</td><td class=o>exfequi, .quae ex naturali inclina-</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>16</td><td>tione appetunt, omittere vero illud, quod ex natu-</td><td class=o>tione appetunt, omittere vero illud, quod ex natu-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>rali</mark> aversatione aversantur; prudentis sane guberna-</td><td class=o><mark>Tali</mark> averfatione averfantur; prudentis fane guberna-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td>toris est, ut naturales hasce inclinationes &amp; aversa-</td><td class=o>toris eft, ut naturales hafce inclinationes &amp; averfa-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>tiones intime cognoscat, quo ita in <mark>iis,</mark> quæ facere</td><td class=o>^tiones intime cognofcat, quo ita in quae facere</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>æquum est, <mark>quantum fieri potest,</mark> naturali inclina-</td><td class=o><mark>£?!.•</mark> aequum eft naturali inclina-</td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>21</td><td>tione vel aversatione ita utantur, ut simul <mark>æquita-</mark></td><td class=o><mark>!*&amp;?</mark> &#x27;tione vel averfatione ita utantur, ut fimul <mark>xquita-</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>tem</mark> totius <mark>actionis</mark> vel noscere incipiant, vel, si co-</td><td class=o><mark>;i.tem</mark> totius <mark>a&lt;flionis</mark> vel nofcere incipiant, vel, fi co-</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>gnitionis</mark> hujus capaces nondum sint, laudatam in re-</td><td class=o><mark>finitionis</mark> hujus capaces nondum fint, laudatam in re-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>24</td><td>bus amandis contrahant consuetudinem, <mark>quæ</mark> dein-</td><td class=o>bus amandis contrahant confuetudinem <mark>, qux</mark> dein-</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>de eos suaviter ad <mark>similia</mark> impellat. <mark>Eodem modo</mark></td><td class=o>de eos fuaviter ad <mark>ftmilia</mark> impellat.</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>ipsi</mark> procedendum in <mark>iis, quæ sunt omittenda,</mark> quo</td><td class=o>procedendum in <mark>,</mark> quo</td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>27</td><td>ita naturali aversatione utatur, ad ea fugienda a-</td><td class=o>ita naturali averfatione utatur, ad ea fugienda a-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>versandaque.</td><td class=o>verfandaque.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>§. XXI.</mark></td><td class=o><mark>XXL</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>30</td><td>Exempla boni &amp; mali a gubernatore pueris e-</td><td class=o>Exempla boni &amp; mali a gubernatore pueris e-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>jus fideicommissis</mark> adduci debent. <mark>Nondum enim ad-</mark></td><td class=o><mark>-jusfideicomtnijfis</mark> adduci debent• <mark>e a* :</mark></td><td class=s>79%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>ulti <mark>cum</mark> rationis usu <mark>perfecto</mark> destituantur, habeant</td><td class=o>ulti <mark>cura</mark> rationis ufu <mark>perfedto</mark> deftituantur, habeant!</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td>tamen analogum aliquid rationis, <mark>exspectationem</mark> ni-</td><td class=o>tamen analogum aliquid rationis, <mark>exfpeftationem</mark> ni-:|</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td>mirum casuum similium, <mark>quæ</mark> in eo <mark>versatur,</mark> quod</td><td class=o>mirum cafuum fimilium, <mark>quse</mark> in eo <mark>verlatur,</mark> quod</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>4</td><td>quando certas olim circumstantias &amp; determinatos e-</td><td class=o>quando certas olim circumftantias &amp; determinatos e-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>ventus, cum iis connexos, observavimus, recur-</td><td class=o>ventus <mark>,</mark> cum iis connexos obfervavimus <mark>,</mark> recur-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>rentibus iisdem <mark>circumstantiis</mark> eosdem etiam exspe-</td><td class=o>rentibus iifdem <mark>circumflandis</mark> eofdem etiam exfpe-</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>ctemus</mark> eventus; pronum est <mark>statuere,</mark> quia teneri</td><td class=o><mark>dtemus</mark> eventus; pronum <mark>flatuere</mark> eft <mark>,</mark> quia teneri</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>8</td><td>adhuc per rationem bonum tanquam bonum cogno-</td><td class=o>adhuc per rationem bonum tanquam bonum cogno-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>scere nequeunt,</mark> uti nec malum tanquam malum,</td><td class=o>uti nec malum tanquam malum,</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>10</td><td>adeoque appetitum rationalem uti &amp; aversationem</td><td class=o>adeoque appetitum rationalem uti &amp; averfationem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>rationalem non habent, quod, cum bonum &amp; ma-</td><td class=o>rationalem non habent, quod, cum bonum &amp; ma-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>lum <mark>discernere</mark> nequeant, &amp; tamen ab eo educandi</td><td class=o>lum <mark>difeernere</mark> nequeant <mark>,</mark> &amp; tamen ab eo educandi</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>sint, <mark>necessarium sit gubernatori,</mark> ut casus <mark>singula-</mark></td><td class=o>fint, <mark>neceflarium</mark> ut cafus <mark>lingula-</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>14</td><td>res adducat, ubi quis bonum peregit, eventusque <mark>il-</mark></td><td class=o>res adducat, ubi quis bonum peregit, eventusque <mark>i!«!</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>15</td><td>lud ipsum bonus est subsecutus vel ubi quis malum</td><td class=o>lud ipfum bonus eft fubfecutus vel ubi quis malum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>commisit, cujus comes fuit eventus sinister &amp; adver-</td><td class=o>commifit, cujus comes fuit eventus finifter &amp; adver-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>sus.</mark> Unde &amp; a majoribus nostris <mark>ex</mark> non <mark>improbata</mark></td><td class=o>Unde &amp; a majoribus noftris <mark>e*</mark> non <mark>improbatas</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>18</td><td>historiæ, quæ tenerorum adhuc <mark>captum</mark> nequaquam</td><td class=o>hiftoriae <mark>,</mark> quae tenerorum adhuc <mark>&lt;?aptum</mark> nequaquam</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>19</td><td>superant, eoque sunt modo <mark>comparatæ,</mark> ut teneræ</td><td class=o>fuperant, eoque funt modo <mark>comparat* ,</mark> ut tenerae</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td>adhuc mentes eam, cujus capaces sunt, boni &amp; ma-</td><td class=o>adhuc mentes eam <mark>,</mark> cujus capaces funt, boni &amp; ma</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>li cognitionem <mark>consequantur</mark></td><td class=o>li cognitionem <mark>conlequantur</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>§.</mark> XXII.</td><td class=o>XXII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Domestici</mark> ne, gubernatoris <mark>fideicommissis pr-</mark></td><td class=o><mark>Domejlici</mark> ne, gubernatoris <mark>fideicommijfis pr&lt;t-</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>æsentibus,</mark> turpe quid committant, ei sedulo caven-</td><td class=o><mark>fentibus ,</mark> turpe quid committant <mark>,</mark> ei fedulo caven-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>dum. Quia enim</mark> in tenera adhuc <mark>ætate</mark> constituti</td><td class=o><mark>^nm%</mark> in tenera adhuc <mark>atate</mark> conftituti <mark>i</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>facultate</mark> tantum gaudent cognoscitiva inferiori, non</td><td class=o><mark>facu ltate</mark> tantum gaudent cognofcitiva inferiori <mark>,</mark> non</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>possunt non</mark> ea imitari, quæ, ab aliis <mark>facta,</mark> suis sensi-</td><td class=o><mark>poffuntnon</mark> ea imitari quae, ab aliis <mark>fadla,</mark> fuis fenfi-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>bus perceperunt; cum vero gubernatoris sit <mark>eos</mark> edu-</td><td class=o>bus perceperunt <mark>;</mark> cum vero gubernatoris fit <mark>cos</mark> edu-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>care,</mark> adeoque curare, ut, quidquid malum &amp; vi-</td><td class=o>adeoque curare, ut, quidquid malum &amp; vi-</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>30</td><td>tiosum est, omittant, ejus etiam est cavere, ne quid</td><td class=o>tiofum eft, omittant, ejus etiam eft cavere, ne quid</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>mali, quoad ejus fieri potest, sensu percipiant, un-</td><td class=o>mali, quoad ejus fieri poteft, fenfu percipiant <mark>,</mark> un-</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>de &amp;</mark> domestici obligandi, ne quid turpe aut prohi-</td><td class=o>domeftici obligandi, ne quid turpe aut prohi-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>bitum</mark> illis præsentibus patrent, aut, si agant con-</td><td class=o><mark>itum</mark> illis praefentibus patrent, aut, fi agant con-</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>trarium,</mark> a consortio illorum sunt removendi.</td><td class=o><mark>&#x27;l^trarium ,</mark> a confortio illorum funt removendi.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>§.</mark> XXIII.</td><td class=o>XXIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Cum <mark>actionibus</mark> bonis educandorum <mark>sæpe præ- mia</mark></td><td class=o>Cum <mark>aBionibus</mark> bonis educandorum <mark>fepe pne- Pr&lt;emi*</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>sunt conjungenda.</mark> Cum enim appetitus sensiti-</td><td class=o>Cum enim appetitus fenfiti-</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>vus</mark> eo vehementior fiat, quo clarius bonum men-</td><td class=o>eo vehementior fiat, quo clarius bonum men-^**</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>ti sistitur,</mark> imaginatio autem bonum clarissime sibi</td><td class=o>imaginatio autem bonum <mark>fiftitur,</mark> clariffime <mark>ti</mark> fibi</td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>repræsentet,</mark> si id <mark>sæpissime</mark> cum voluptate sensit, <mark>patet,</mark></td><td class=o>fi id <mark>facpiffime</mark> cum voluptate fenfit, <mark>pa-</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>10</td><td>appetitum ad bonum esse majorem, quo cre-</td><td class=o>appetitum ad bonum effe majorem, quo cre-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>brius</mark> id bonum cum voluptate sentimus, majorique</td><td class=o>id bonum cum voluptate fentimus <mark>,</mark> majorique</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>adeo</mark> cum inclinatione educandi bonum agent, &amp;</td><td class=o>cum inclinatione educandi bonum agent <mark>,</mark> &amp;</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>actiones</mark> virtuosas <mark>efficient,</mark> quanto frequentiorem <mark>ex</mark></td><td class=o><mark>adiones</mark> virtuofas quanto frequentiorem</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>iis</mark> voluptatem eos capere permittimus; cum au-</td><td class=o><mark>Mf,[ ^</mark> voluptatem eos capere permittimus; cum au-</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>tem educandi</mark> ex præmiis voluptatem capiant, <mark>ea,</mark></td><td class=o>ex praemiis voluptatem capiant,</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>ut</mark> cum inclinatione majori easdem repetant, cum</td><td class=o>cum inclinatione majori eafdem repetant, cum</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>actionibus,</mark> quas committunt, bonis sæpissime erunt</td><td class=o><mark>adionibus,</mark> quas committunt, bonis faepiffime erunt</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td>conjungenda.</td><td class=o>conjungenda.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>§.</mark> XXIV.</td><td class=o>XXIV.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Pœnæ</mark> cum <mark>actionibus</mark> malis educandorum sunt</td><td class=o><mark>Pa?n&lt;e</mark> cum <mark>aBionibus</mark> malis educandorum funt <mark>Panacum</mark></td><td class=s>83%</td></tr>
+<tr class=afwijkend><td class=n>21</td><td><mark>conjungendæ.</mark> Cum enim aversatio <mark>sensitiva tanto fiat</mark></td><td class=o><mark>fenfitiva tanto a^&quot;ibus</mark> Cum enim averfatio <mark>^conjungenda.</mark></td><td class=s>52%</td></tr>
+<tr class=goed><td class=n>22</td><td>vehementior, quanto clarius malum menti sisti-</td><td class=o>vehementior,&quot; quanto clarius malum menti fifti-”</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>tur,</mark> imaginatio vero malum clarissime sibi sistat, si</td><td class=o>imaginatio vero malum clariffime fibi fiftat, fi*</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>id</mark> cum <mark>actione</mark> mala <mark>conjunctum,</mark> non sine aversa-</td><td class=o>cum <mark>adione</mark> mala <mark>conjundum,</mark> non fine averfa-</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>tione sensit, ut</mark> educandus a malo abhorreat, <mark>id</mark></td><td class=o>educandus a malo abhorreat,</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>cum</mark> pœnis erit conjungendum.</td><td class=o>poenis erit conjungendum.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>§.</mark> XXV.</td><td class=o>XXV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>Oportet tamen in præmiis quam pœnis guber-</td><td class=o>Oportet tamen in praemiis quam poenis guber- <mark>Pronia</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>29</td><td>natorem ubi indolem <mark>nactus est</mark></td><td class=o>natorem ubi indolem <mark>nadus</mark></td><td class=s>88%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>efl eleqantiorem ,</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>30</td><td>elegantiorem, <mark>esse co-</mark></td><td class=o><mark>efl</mark> elegantiorem <mark>,</mark></td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>piosiorem.</mark> Cum enim gubernator ad ea <mark>educan- dum</mark></td><td class=o>Cum enim gubernator ad ea <mark>educan-^^J</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>perducere debeat, quæ</mark> statum ipsius internum</td><td class=o><mark>quse</mark> ftatum ipfius internum</td><td class=s>73%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>&amp; externum <mark>perfectiorem</mark> faciunt, <mark>perfectior</mark> vero is</td><td class=o>&amp; externum <mark>perferiorem</mark> faciunt, <mark>perfedlior</mark> vero is</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>sit status,</mark> ubi quis ratione &amp; laudis amore ducitur,</td><td class=o>ubi quis ratione &amp; laudis amore ducitur,</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>quam ubi servi instar,</mark> invitus quodammodo, ad a-</td><td class=o><mark>fit ftatus,</mark> invitus quodammodo, ad a-</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>4</td><td>gendum impellitur, primum vero operentur <mark>præmia,</mark></td><td class=o>gendum impellitur, primum vero operentur <mark>prxmia,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>5</td><td>servilem vero animum <mark>pœnæ</mark> ingenerent, liquet gu-</td><td class=o>fervilem vero animum <mark>poen*</mark> ingenerent, liquet gu-</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>bernatorem ad præmia potius, quam ad <mark>pœnas</mark> re-</td><td class=o>bernatorem ad praemia potius <mark>,</mark> quam ad <mark>pcenas</mark> re-</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>petendas inclinare debere. <mark>Id quod agnovit etiam</mark></td><td class=o>petendas inclinare debere.</td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Poëta canens:</mark> sit piger ad <mark>pœnas,</mark> velox ad <mark>præmia</mark></td><td class=o>fit piger ad <mark>pcenas ,</mark> velox ad <mark>prxmia</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>9</td><td>princeps.</td><td class=o>princeps,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>§.</mark> XXVI.</td><td class=o>XXVI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>Bonis artibus pro <mark>ætatis</mark> cujusque capacitate</td><td class=o>Bonis artibus pro <mark>retatis</mark> cujusque capacitate</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>educandi a gubernatore sunt imbuendi. <mark>Faciendus</mark></td><td class=o>educandi a gubernatore funt imbuendi. <mark>i-—.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>13</td><td>nimirum status educandorum <mark>perfectior,</mark> ad eam ve-</td><td class=o>nimirum ftatus educandorum <mark>perferior,</mark> ad eam ve-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>ro <mark>perfectionem</mark> quin pertineant bonæ artes, tam cer-</td><td class=o>ro <mark>perferionem</mark> quin pertineant bonae artes, tam cer-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>tum est,</mark> ut hic <mark>demonstrare</mark> nemo possit postula-</td><td class=o>ut hic <mark>demonftrari</mark> nemo poffit poftula-</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>re.</mark> Proinde bonis artibus <mark>pro</mark> capacitate sunt im-</td><td class=o>Proinde bonis artibus <mark>pfo</mark> capacitate funt im-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>buendi.</td><td class=o>buendi.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>§.</mark> XXVII.</td><td class=o>XXVII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Ad convenientem morum elegantiam a guber-</td><td class=o>Ad convenientem morum elegantiam a guber-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>natore educandus <mark>est assue</mark> faciendus. <mark>Vivendum e-</mark></td><td class=o>natore educandus <mark>ejl ajfue</mark> faciendus.</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>nim erit</mark> ipsi educando, dum ætate major fuerit, in</td><td class=o>ipfi educando <mark>,</mark> dum aetate major fuerit, in</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>22</td><td>aliorum hominum frequentia, utpote sine qua cre-</td><td class=o>aliorum hominum frequentia, utpote fine qua cre-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>diti olim officii sui partibus defungi non poterit, in</td><td class=o>diti olim officii fui partibus defungi non poterit <mark>,</mark> in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>ea vero hominum frequentia ii adhibendi sunt mo-</td><td class=o>ea vero hominum frequentia ii adhibendi funt mo-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>res,</mark> qui ex laudato Reip. illius usu publica sunt au-</td><td class=o>qui ex laudato Reip. illius ufu publica funt au-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>ctoritate introducti,</mark> quod moribus iis aliorum no-</td><td class=o><mark>roritate introduri,</mark> quod moribus iis aliorum no-</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>27</td><td>bis conciliamus &amp; existimationem <mark>&amp;</mark> benevolentiam,</td><td class=o>bis conciliamus &amp; exiftimationem <mark>8t</mark> benevolentiam,</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>28</td><td>contrariis vero &amp; agrestibus eam a nobis repellimus;</td><td class=o>contrariis vero &amp; agreftibus eam a nobis repellimus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>ut vero hos mores facile tum exerceat <mark>ille,</mark> habitus</td><td class=o>ut vero hos mores facile tum exerceat <mark>,</mark> habitus</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>illorum est acquirendus,</mark> qui cum per frequentatas</td><td class=o><mark>ille</mark> qui cum per frequentatas</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>actiones</mark> demum acquiratur, <mark>teste</mark> experientia, ab</td><td class=o><mark>a&amp;iones</mark> demum acquiratur experientia <mark>,</mark> ab</td><td class=s>91%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Digitized bysCpgrfle</mark></td><td class=s>alleen OCR</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=17' target=_blank>scan 17</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>ipsa juventute ad frequentatos mores decoros &amp; ele-</td><td class=o>ipfa juventute ad frequentatos mores decoros &amp; ele-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>gantes educandus a gubernatore erit assuefaciendus.</td><td class=o>gantes educandus a gubernatore erit affuefaciendus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>§. XXVIII.</mark></td><td class=o><mark>XXVI II.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>Inter <mark>cætera</mark> vera Virtutibus moralibus a gu-</td><td class=o>Inter <mark>extera</mark> vera Virtutibus moralibus a gu-</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>bernatore sunt assuefaciendi. Sunt nimirum educan-</mark></td><td class=o><mark>bernatovefunt ajjuefacicndi.</mark></td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>6</td><td>di ab eo <mark>(§.</mark> 9.) habitusque boni eisdem communi-</td><td class=o>di ab eo (§.9.) habitusque boni eifdem communi--^**</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>candi (§. 27.), frequens vero virtutum moralium ex-</td><td class=o>candi ( <mark>§. zy.)</mark> , frequens vero virtutum moralium ex-&#x27;</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td>ercitium habitum in iisdem generare experientia no-</td><td class=o>ercitium habitum in iifdem generare experientia no-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>tum est, proinde ut habitus boni in educando pro-</td><td class=o>tum eft <mark>,</mark> proinde ut habitus boni in educando pro-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>gignantur, ad continuum virtutum moralium exer-</td><td class=o>gignantur, ad continuum virtutum moralium exer*</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>citium sunt <mark>assuefaciendi.</mark></td><td class=o><mark>*</mark> citium funt <mark>afluefaciendi</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>§.</mark> XXIX.</td><td class=o>XXIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>Fidei gubernatoris <mark>commissi educandi</mark> ad Deum</td><td class=o>Fidei gubernatoris <mark>commijjieducandi</mark> ad Deum <mark>dd</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>colendum sunt adducendi. <mark>Vult enim Deus ab ho-</mark></td><td class=o>colendum funt adducendi,</td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>15</td><td>minibus coli universis, <mark>quia, quotquot sunt homi-</mark></td><td class=o>minibus coli univerfis,</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>16</td><td>nes, <mark>actiones</mark> suas liberas dirigere ex Divina volun-</td><td class=o>nes <mark>, adiones</mark> fuas liberas dirigere ex Divina volun- <mark>cendt*</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>17</td><td>tate debent, ut gloria divina manifestetur, adeoque</td><td class=o>tate debent, ut gloria divina manifeftetur, adeoque</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>ut attributa divina <mark>sint</mark> motiva <mark>actionum</mark> humana-</td><td class=o>ut attributa divina <mark>lint</mark> motiva <mark>adionum</mark> humana-</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>rum,</mark> adeoque Deus vult, ut <mark>certas actiones eda-</mark></td><td class=o>adeoque Deus vult, ut</td><td class=s>63%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>mus, quia ipsum <mark>agnoscimus, eas non edituri, si</mark></td><td class=o>mus, quia ipfum <mark>agnofeimus,</mark></td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>21</td><td>eum non cognosceremus (§. 1121. Tom. <mark>I. Jur.</mark> Nat.).</td><td class=o>eum non cognofceremus (§. 1 <mark>ixi.</mark> Tom, <mark>I,Jur,</mark> Nat,),</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>22</td><td>Sunt autem fidei gubernatoris commissi homines, a</td><td class=o>Sunt autem fidei gubernatoris commiffi homines, a</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>quibus Deus</mark> coli vult, adducendi igitur sunt a gu-</td><td class=o>coli vult, adducendi igitur funt a gu-</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>24</td><td>bernatore educandi, ut Divinas <mark>perfectiones</mark> agno-</td><td class=o>bernatore educandi <mark>,</mark> ut Divinas <mark>perfediones</mark> agno-</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>scant,</mark> eas <mark>actionum</mark> suarum liberarum motiva ha-</td><td class=o>eas <mark>adionum</mark> fuarum liberarum motiva ha*</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>26</td><td>beant, &amp;, dum <mark>hæcipsa</mark> constanter agere <mark>assuescunt,</mark></td><td class=o>beant <mark>,</mark> &amp; <mark>,</mark> dum <mark>hxc ipfa</mark> conftanter agere <mark>afiuefcunt</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>laudatissimam</mark> contrahant consuetudinem <mark>huic in</mark></td><td class=o>contrahant confuetudinem</td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>28</td><td>Deum officio constantissime satisfaciendi.</td><td class=o>Deum officio conftantiffime fatjsfaciendi.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>§.</mark> XXX.</td><td class=o>XXX,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>Ex quibus, liquet gravissimam <mark>esse</mark> gubernato-</td><td class=o>Ex quibus, liquet graviffimam <mark>cfle</mark> gubernato-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>ris</mark> obligationem, ab <mark>eoque</mark> postulari, ut educando-</td><td class=o><mark>?fis</mark> obligationem, ab <mark>eoqye</mark> poftulari, ut educando-</td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=18' target=_blank>scan 18</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>rum indolem &amp; ingenium noscat, ut propositis vir-</td><td class=o>rum indolem &amp; ingenium nofcat, ut propofitis vir-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>tutum exemplis eos ad similia <mark>excitet, &amp; enarratis</mark></td><td class=o>tutum exemplis eos ad fimilia</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>3</td><td>malorum pœnis a flagitiis avertat, &amp;, dum corpo-</td><td class=o>malorum poenis a flagitiis avertat, &amp;, dum corpo-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>pori firmando &amp; ad omnes <mark>actiones</mark> olim efficiendas</td><td class=o>pori firmando &amp; ad omnes <mark>aftiones</mark> olim efficiendas</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>5</td><td>idoneo faciendo invigilat, id ita agat, ne pravo alio-</td><td class=o>idoneo faciendo invigilat, id ita agat, ne pravo alio-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>rum exemplo teneram educandi indolem corrumpi</td><td class=o>rum exemplo teneram educandi indolem corrumpi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>permittat; excitandus est præmiis sæpe repetitis, ubi</td><td class=o>permittat; excitandus eft praemiis faepe repetitis, ubi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>educandus præclare egit, &amp;, ubi asper est monenti,</td><td class=o>educandus praeclare egit, &amp;, ubi afper eft monenti,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>pœnis etiam cogendus.</mark> Inter scientias, educando</td><td class=o>Inter fcientias <mark>,</mark> educando</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>10</td><td>utiles, earumque ordinem caute ipsi distinguendum,</td><td class=o>utiles <mark>,</mark> earumque ordinem caute ipfi diftinguendum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>ne ætati unicuique apta negligat, <mark>alia, quibus edu-</mark></td><td class=o>ne aetati unicuique apta negligat,</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>12</td><td>candi ætas matura nondum, &amp; tempus utiliora agendi</td><td class=o>candi aetas matura nondum, &amp; tempus utiliora agendi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>eidem eripiat; imprimis vero ad virtutes Deumque</td><td class=o>eidem eripiat <mark>;</mark> imprimis vero ad virtutes Deumque</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>colendum <mark>assuefaciendus</mark> est fidei <mark>ejus commissus,</mark> &amp;,</td><td class=o>colendum <mark>aflucfaciendus</mark> eft fidei <mark>ejuscommiffus,</mark> &amp;,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td>cum quotidiana exempla animum educandi post se</td><td class=o>cum quotidiana exempla animum educandi poft fe</td><td class=s>100%</td></tr>
+<tr class=afwijkend><td class=n>16</td><td><mark>facile trahant, ipse gubernator præclaris</mark> semper ex-</td><td class=o><mark>prjcclaris</mark> femper ex-</td><td class=s>51%</td></tr>
+<tr class=goed><td class=n>17</td><td>emplis, educando quotidie debet prælucere, ne in</td><td class=o>emplis, educando quotidie debet praelucere, ne in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>gubernatorem applicari possit Plautinum illud.</td><td class=o>gubernatorem applicari poffit Plautinum illud.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>19</td><td>Probum patrem esse oportet, qui filium suumEsse probiorem, quam ipse fuerit, postulat.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>20</td><td>§. XXXI.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>21</td><td>Paragraphos, in quibus principia nostrarum</td><td class=o>Paragraphos, in quibus principia noftrarum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>demonstrationum in Philosophia Wolffiana evincun-</td><td class=o>demonftrationum in Philofophia Wolffiana evincun-</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>tur,</mark> allegare non <mark>necessarium esse duximus: quo-</mark></td><td class=o>allegare non <mark>neceflarium</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>24</td><td>niam illa jam <mark>lectori</mark> nota <mark>esse supponimus:</mark></td><td class=o>niam illa jam <mark>le&amp;ori</mark> nota <mark>efle iupponiraus</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>25</td><td>TANTUM.</td><td class=o>TANTUM.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=19' target=_blank>scan 19</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Theses aliquot</td><td class=o>Thefes aliquot</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>I.</mark> Alamus <mark>in statu integritatis si perstitisset,</mark> non opus</td><td class=o><mark>it</mark> Alamus <mark>inflatu integritatisfi perflitiffet*</mark> non opus</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>habuisset</mark> revelatione.</td><td class=o><mark>habuijftt</mark> revelatione</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>4</td><td>II. <mark>Anima singulis</mark> momentis producit ideam</td><td class=o>II. <mark>Animafingulis</mark> &#x27;momentis producit ideam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>hujus</mark> universi.</td><td class=o><mark>jus</mark> univerfi.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>6</td><td>III. Animarum <mark>praexistentia</mark> maximo probabi-</td><td class=o>III. Animarum <mark>prxexiftentia</mark> maximo probabi-</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td>litatis gradu defendi <mark>potest.</mark></td><td class=o>litatis gradu defendi <mark>potefi.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>8</td><td>IV. Athei in republica tolerari nequeunt.</td><td class=o>IV. Athei in republica tolerari nequeunt.</td><td class=s>100%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>irttcUcSus Divini</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>9</td><td>V. <mark>Infinitudo intellectus Divini</mark> optime <mark>potest</mark></td><td class=o>V. <mark>lnfinhudo</mark> optime <mark>potefl</mark></td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>demonstrari.</mark></td><td class=o><mark>demonflrari.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>11</td><td>VI. <mark>Intellectus</mark> Dei <mark>est</mark> unicus fons <mark>essentiarum.</mark></td><td class=o>VI. <mark>InteUeSus</mark> Dei <mark>efl</mark> unicus fons <mark>efientiarum.</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>12</td><td>VII. Deus ideo <mark>exsistit,</mark> quia <mark>est possibilis.</mark></td><td class=o>VII. Deus ideo <mark>exiftit ,</mark> quia <mark>efl pojftbilis.</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>VIII.</mark> Difficile admodum videtur probatu</td><td class=o>Difficile admodum <mark>•</mark> videtur probatu</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>ex</mark> principiis rationis, mundum <mark>esse</mark> creatum in tempore,</td><td class=o>principiis rationis <mark>,</mark> mundum <mark>ejje</mark> creatum in tempore,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>non</mark> vero ab <mark>aeterno.</mark></td><td class=o><mark>7wn</mark> vero ab <mark>aterno</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>16</td><td>IX. Origo primi peccati Adami bene <mark>est conci-</mark></td><td class=o>IX. Origo primi peccati Adami bene <mark>efl conce-</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>pibilis.</mark></td><td class=o><mark>ppibilis.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>X. Omnes</mark> mutationes entis <mark>compositi sunt permotum.</mark></td><td class=o><mark>X.Omnes</mark> mutationes entis <mark>compofitifiuntpermotum.</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>19</td><td>ad Dn. <mark>Respondentem.</mark></td><td class=o>ad Dn. <mark>Refpondenten.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Quo</mark> tendis properante gradu? quis <mark>suscitat</mark> ardor?</td><td class=o><mark>uo</mark> tendis properante gradu <mark>?</mark> quis <mark>fufeitat</mark> ardor</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td>Scandere vis cathedram? digna argumenta</td><td class=o><mark>VA</mark> Scandere vis cathedram <mark>?</mark> digna argumenta</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>juventæ,</mark></td><td class=o><mark>ventae»</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>23</td><td>Et digna ingenii vis <mark>docti</mark> ostendere <mark>signa?</mark></td><td class=o>Et digna ingenii vis <mark>do&amp;i</mark> oftendere <mark>ligna?</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>24</td><td>Sic bene! nempe suam debet diffundere lucem,</td><td class=o>Sic bene! nempe fuam debet diffundere lucem.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>Sol, oculus mundi, nescitque latere tenebris,</td><td class=o>Sol, oculus mundi, nefcitque latere tenebris.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Sic etiam ingenii <mark>nescit latuisse</mark> facultas</td><td class=o>Sic etiam ingenii <mark>nefeit latuifle</mark> facultas</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>In lucem erumpit,</mark> radiis laudanda coruscis.</td><td class=o>radiis laudanda corufcis.</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>28</td><td>Gratulor ingenii lucem, <mark>quæ</mark> pulchra nitoris</td><td class=o>Gratulor ingenii lucem <mark>, quz</mark> pulchra nitoris</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>29</td><td>Signa hodie prodit. Votorum <mark>hæc summa</mark> meorum,</td><td class=o>Signa hodie prodit. Votorum <mark>hzc lumina</mark> meorum,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>30</td><td>Cresce in perpetuam splendenti lumine famam,</td><td class=o>Crefce in perpetuam fplendenti lumine famam,</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W12419_Hartmann_Exercitatio_philosophica_qua_eorum_qui_juventuti_ed_1740.pdf#page=20' target=_blank>scan 20</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Crescant ingenii</mark> vires, &amp; <mark>docta facultasSic ut</mark></td><td class=o><mark>( a» _ ingemi</mark> vires, &amp; <mark>doda facultas</mark></td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>semper honos,</mark> semper laudesque perennent.</td><td class=o><mark>,</mark> femper laudesque perennent.</td><td class=s>81%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Dottij/ime Domine</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>3</td><td>Ita, <mark>Nobilissime</mark> ac <mark>Doctissime Domine Re-</mark></td><td class=o>Ita <mark>, Nobilijjime</mark> ac</td><td class=s>56%</td></tr>
+<tr class=goed><td class=n>4</td><td>spondens, gratulabundus amorem <mark>lætitiam-</mark></td><td class=o>fpondens. gratulabundus amorem <mark>Utitiam-</mark></td><td class=s>94%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>aue (immeari voluit,</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>5</td><td>que significare voluit.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>6</td><td>JOH. RUD. ANT. PIDERIT,</td><td class=o>JOH. RUD. ANT. PIDERIT,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>Homberga-Hassus.</mark></td><td class=o><mark>Hombcrga- Haras.</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Ut vigilans Sophiæ</mark> incumbas, hoc pagina <mark>docta,Quam</mark></td><td class=o><mark>Sophix</mark> incumbas <mark>,</mark> hoc pagina <mark>do Ta U</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>9</td><td>tradis, monstrat, certaque signa <mark>refert.Hoc</mark></td><td class=o>tradis, monftrat, certaque figna <mark>refert.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>dum</mark> præclaro nunc ausu, Dulcis <mark>Amice,Impiger</mark></td><td class=o>praeclaro nunc aufu, Dulcis <mark>Amice,</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>ostendis;</mark> gratulor ex <mark>animo.Pergito</mark></td><td class=o>gratulor ex <mark>animo.</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>sic Musis intendere,</mark> pergito <mark>amareArtes</mark></td><td class=o><mark>oftendis ;</mark> pergito <mark>amare</mark></td><td class=s>63%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Palladias,</mark> gloria quas <mark>sequiturQuæ</mark></td><td class=o>gloria quas <mark>fequitur</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>14</td><td>pretiosa ferens, Tibi præmia, largaque <mark>tandemPræmia</mark></td><td class=o>pretiofa ferens. Tibi praemia, largaque <mark>tandem</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>15</td><td>divitiis utiliora vagis.</td><td class=o>divitiis utiliora vagis.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>Ita <mark>Doctissimo</mark> Domino <mark>Respondenti,</mark> Amico</td><td class=o>Ita <mark>Doih(jimo</mark> Domino <mark>Relpondenti ,</mark> Amico</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>suosuavissimo accinere</mark> voluit, <mark>debuit.</mark></td><td class=o><mark>(ucmltmo accinert</mark> voluit <mark>, J</mark></td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>C.</mark> v. ROHDE.</td><td class=o>v. ROHDE/</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>Cassel. Hassus.</mark> SS. <mark>Theol. Studiosus,</mark> opponens.</td><td class=o><mark>CaiTel. HalTus.</mark> SS. <mark>Thcol. Scudiofus,</mark> opponens.</td><td class=s>83%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>bu eintf nad) abflelebten 3abren</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>JjimmelU ©tuet unb ©unft nnb @«g&lt;n mdgfl erfafjrm</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>ftobunb ftanbbaft fepn , roenn jicb nat twebrig*</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>0etne Srcube bev bcx</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>ttrefjtn eineawchrtgelcfcaijtertSreiiiM</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>t&gt;ee ju bejetgen/ feste biefce tytxfytx</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>20</td><td>Vergnügter Freund! die Musen sind dir hold,Daß du die reine Milch der Wahrheit eingesogen,Du suchtest nur Verstand, der Weißheit achtest Gold,Und bliebst der Tugend stets, Trotz Müh und Schweißgewogen,Drum hast du auch nunmehr das schöne Ziel erreicht,Wir wünschen daß du einst nach abgelebtem JahrenDes</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>21</td><td>Himmels Glück und Gunst und Seegen mögest erfahrenUnd</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>22</td><td>froh und standhaft seyn, wenn sich was wiedrigs zeigt.Seine Freude bey der glücklichen</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>23</td><td>Pro-gressen eines wehrgeschätzten Freundsdes zu bezeigen/ setzte dieses</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>hierherH.</mark> F. SCHUCHARD, <mark>Elberfelda-Montanus-</mark></td><td class=o>F. SCHUCHARD, <mark>fclbcrfclda-Montaous</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>25</td><td>S. S. Stud. Opponens.</td><td class=o>S, S, Stud. Opponens.</td><td class=s>100%</td></tr>
+</table></section>
