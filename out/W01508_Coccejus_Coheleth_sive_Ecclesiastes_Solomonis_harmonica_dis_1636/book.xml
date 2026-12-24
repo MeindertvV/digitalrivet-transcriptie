@@ -125,8 +125,23 @@
     </bottom_margin>
     <notes>The small mark "4." in the left margin, below the "prov. 1:" note and beside the line "interpretationem", is not transcribed as a note: it is doubtful whether it is a note reference or a section mark. The left-margin note "prov. 1:" is beside "ad intelligendum", and is placed at the start of that line. No page number, running head or signature is printed. The page begins mid-paragraph and runs on to the end of the scan.</notes>
   </page>
-  <page type="missing" n="13">
-    <warning type="missing_page">page 13 was not transcribed: invalid XML: not well-formed (invalid token): line 4, column 75</warning>
+  <page type="text" lines="none" n="13" model="subscription/claude-haiku-5-5">
+    <warning type="catchword_in_text">catchword taken out of the main text: fore,</warning>
+    <warning type="line_split">no usable OCR layer: paragraphs could not be split into printed lines</warning>
+    <layout>One page of running text in one column. Right margin holds four small Hebrew notes, each beside a text line. No running head, page number, catchword or signature is printed.</layout>
+    <main_text>
+      <l n="1">mataipsorum. Est enim a divina clementia ita provisum nostro bono, ut, quicquid ad vitam illuminationem que animarum nostrarum requiritur, virorum Dei spiritu (qui ducit in omnem veritatem) actorum "dicteriis ac sententiis, ad πνπιν[?] omnis sanae cogitationis, omnis recti affectus &amp; laudandae actionis,comprehensum, "alibi ad institutionem infantium perspicuae explicationis luce illustratum," passim firmissimis certissimisq; rationum fulcris extructum," nonnullibi etiam ad exercitium probationemq; docilis avidiq; spiritus alis efficae animi obscurioribus involutum significationibus palam universis exponeretur. Id minime fallaci [illegible, ~6 letters] in rem nostram &amp; aedificationem plurium convertendum est. Huc scilicet omnium, quamvis tenuium, studiorum meditationumque nostrarum conatus perpetuo spectat atque contendit. Quorum studiorum specimen hoc tempore non sine prudentum consilio edimus, Ecclesiasten. Quod ne absq; magnifici nominis vestri praescriptione faceremus, multae nobis &amp; graves causae fuerunt. Primo, Vobis Patriae rectoribus publici officii, quo sextum annum fungor, fidem &amp; debui &amp; volui approbare: quodq; eo modo consilioque facerem, id a temeritatis accusatione immune</l>
+    </main_text>
+    <marginalia>
+      <note side="right" at="actorum &quot;dicteriis ac" line_from="1" line_to="1">משל</note>
+      <note side="right" at="laudandae actionis,comprehensum, &quot;alibi" line_from="1" line_to="1">מליצה</note>
+      <note side="right" at="fulcris extructum,&quot; nonnullibi" line_from="1" line_to="1">הכמים</note>
+      <note side="right" at="exercitium probationemq; docilis" line_from="1" line_to="1">חירותם[?]</note>
+    </marginalia>
+    <notes>The Hebrew marginal notes read as משל, מליצה and הכמים; the fourth, beside "exercitium", is uncertain. The Greek word after "fallaci" and the Greek word "πνπιν" after "ad" are not clearly legible. A small ornament ")( )(" stands below "fore," and is not transcribed. The first word "mataipsorum." is a fragment of a sentence that began on the previous page.</notes>
+    <bottom_margin>
+      <catchword>fore,</catchword>
+    </bottom_margin>
   </page>
   <page type="text" lines="none" n="14" model="subscription/claude-haiku-5-5">
     <warning type="merged_lines">2 line(s) contain several printed lines merged together (longest 977 chars, median 14); line numbering is unreliable</warning>

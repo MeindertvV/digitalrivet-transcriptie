@@ -310,13 +310,57 @@
   },
   {
    "n": 13,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 13 was not transcribed: invalid XML: not well-formed (invalid token): line 4, column 75"
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: fore,"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "mataipsorum. Est enim a divina clementia ita provisum nostro bono, ut, quicquid ad vitam illuminationem que animarum nostrarum requiritur, virorum Dei spiritu (qui ducit in omnem veritatem) actorum \"dicteriis ac sententiis, ad πνπιν[?] omnis sanae cogitationis, omnis recti affectus & laudandae actionis,comprehensum, \"alibi ad institutionem infantium perspicuae explicationis luce illustratum,\" passim firmissimis certissimisq; rationum fulcris extructum,\" nonnullibi etiam ad exercitium probationemq; docilis avidiq; spiritus alis efficae animi obscurioribus involutum significationibus palam universis exponeretur. Id minime fallaci [illegible, ~6 letters] in rem nostram & aedificationem plurium convertendum est. Huc scilicet omnium, quamvis tenuium, studiorum meditationumque nostrarum conatus perpetuo spectat atque contendit. Quorum studiorum specimen hoc tempore non sine prudentum consilio edimus, Ecclesiasten. Quod ne absq; magnifici nominis vestri praescriptione faceremus, multae nobis & graves causae fuerunt. Primo, Vobis Patriae rectoribus publici officii, quo sextum annum fungor, fidem & debui & volui approbare: quodq; eo modo consilioque facerem, id a temeritatis accusatione immune",
+     "heading": 0
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "right",
+     "at": "actorum \"dicteriis ac",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "משל"
+    },
+    {
+     "side": "right",
+     "at": "laudandae actionis,comprehensum, \"alibi",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "מליצה"
+    },
+    {
+     "side": "right",
+     "at": "fulcris extructum,\" nonnullibi",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "הכמים"
+    },
+    {
+     "side": "right",
+     "at": "exercitium probationemq; docilis",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "חירותם[?]"
+    }
+   ],
+   "catchword": "fore,",
+   "notes": "The Hebrew marginal notes read as משל, מליצה and הכמים; the fourth, beside \"exercitium\", is uncertain. The Greek word after \"fallaci\" and the Greek word \"πνπιν\" after \"ad\" are not clearly legible. A small ornament \")( )(\" stands below \"fore,\" and is not transcribed. The first word \"mataipsorum.\" is a fragment of a sentence that began on the previous page."
   },
   {
    "n": 14,
