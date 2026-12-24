@@ -24495,7 +24495,7 @@
    "warnings": [
     {
      "type": "missing_page",
-     "text": "page 260 was not transcribed: invalid XML: not well-formed (invalid token): line 10, column 316"
+     "text": "page 260 was not transcribed: invalid XML: not well-formed (invalid token): line 10, column 313"
     }
    ]
   },
@@ -33432,13 +33432,202 @@
   },
   {
    "n": 345,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 345 was not transcribed: invalid XML: duplicate attribute: line 18, column 166"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "HYMNORUM LIBER SECUNDUS",
+     "heading": 1,
+     "caput": "2",
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "ARGUMENTUM PSALMI QUADRAGESIMI SECUNDI.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "<i>Canit ut abstinentus coniuratione Abesholomi filij, a sacro coetu & festo Domini, tum uocibus impiorum, qui frustraneum religionis studium cui fuerat dedit us blasphemabant, exagitatus doluerit, ardentissimisq; questibus, animam suam coram Domino effuderit.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "PSALMUS XLII. in genere mixto ψαλτιασικὸς [?] ψυκτικὸς.",
+     "heading": 1,
+     "caput": "42",
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "Resuli erudiens, filiorum Korach.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "Tanquàm cerua inhians profluetì [?] glocitat, sic glocitat anima mea inhians Deo.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "Sitit anima mea Deum, Deum uiuum, quando demum ueniam uisurus faciem Dei.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "Fuerunt mihi lachrymæ meæ pro cibo dies noctesq; [?] ctesq;, dum mihi diceretur quotidie, ubinam est Deus tuus?",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "Hæc cum recordarer, molestiam animi effundebam, ut cumulo illos ouantes & collaudantes, festiuantem scilicet turbam ad domum Dei adducebam, molestis intra me cogitationibus frena laxabā. Rursus animum resumens sic me appellabam.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "Quid deiecta es anima mea, & infremis in me? spera in Deum, adhuc celebrabo eum de ope quam feret præsenti fauore suo.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "Mi Deus, in me ipso anima mea deiecta est, propterea quòd tui recordor in terra Iordanè, à môtibus Chermon, à môte {*}Mizaar.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 12,
+     "text": "{*} Vel exiguo.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 13,
+     "text": "Abyssus abyssum aduocat, perstrepentibus iugiter cataractis tuis cuncti fluctus tui & procellæ tuæ in me irruerunt.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 14,
+     "text": "Die dabas ō Iehouah benignitate tua frui, nocte cantibus incumbere, & precationi ad Deum uiuum.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 15,
+     "text": "Dicam ego Deo ō rupes mea, quare obliuisceris mei, quare pullatus ingredior, opprimente usq; hoste?",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 16,
+     "text": "Sectio est desquiens in ossibus meis, opprobriū quo me afficiunt cum dicunt ad me cottidie, ubi est Deus tuus?",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "Tanquàm cerua inhians",
+     "line_from": 6,
+     "line_to": 6,
+     "text": "1"
+    },
+    {
+     "side": "left",
+     "at": "glocitat anima mea",
+     "line_from": 6,
+     "line_to": 6,
+     "text": "2"
+    },
+    {
+     "side": "left",
+     "at": "demum ueniam uisurus",
+     "line_from": 7,
+     "line_to": 7,
+     "text": "3"
+    },
+    {
+     "side": "left",
+     "at": "ctesq;, dum mihi",
+     "line_from": 8,
+     "line_to": 8,
+     "text": "4"
+    },
+    {
+     "side": "left",
+     "at": "Deus tuus?",
+     "line_from": 8,
+     "line_to": 8,
+     "text": "D"
+    },
+    {
+     "side": "left",
+     "at": "Hæc cum recordarer,",
+     "line_from": 9,
+     "line_to": 9,
+     "text": "5"
+    },
+    {
+     "side": "left",
+     "at": "Quid deiecta es",
+     "line_from": 10,
+     "line_to": 10,
+     "text": "6"
+    },
+    {
+     "side": "left",
+     "at": "Mi Deus, in",
+     "line_from": 11,
+     "line_to": 11,
+     "text": "7"
+    },
+    {
+     "side": "left",
+     "at": "Abyssus abyssum aduocat,",
+     "line_from": 13,
+     "line_to": 13,
+     "text": "8"
+    },
+    {
+     "side": "left",
+     "at": "Die dabas ō",
+     "line_from": 14,
+     "line_to": 14,
+     "text": "9"
+    },
+    {
+     "side": "left",
+     "at": "Dicam ego Deo",
+     "line_from": 15,
+     "line_to": 15,
+     "text": "10"
+    },
+    {
+     "side": "left",
+     "at": "Sectio est desquiens",
+     "line_from": 16,
+     "line_to": 16,
+     "text": "11"
+    }
+   ],
+   "catchword": "Sed",
+   "notes": "Top left, above the title: a printed letter \"C\" (apparently a signature-type mark placed at the head, not at the foot; left out of the text). The woodcut initial shows a decorative R/P-type letter with putti; not transcribed as text. Doubtful readings: \"profluetì\", \"infremis\", \"noctesq;\", the Greek line (the middle word and the accents are unclear), \"desquiens\". The Greek word after \"mixto\" is only partly legible. Verse numbers in the left margin are placed beside the nearest text line below them."
   },
   {
    "n": 346,
@@ -60048,6 +60237,10 @@
    "running_head": "IN PSALMVM XCVIII.",
    "warnings": [
     {
+     "type": "catchword_in_text",
+     "text": "catchword taken out of the main text: in"
+    },
+    {
      "type": "merged_lines",
      "text": "2 line(s) contain several printed lines merged together (longest 628 chars, median 62); line numbering is unreliable"
     },
@@ -60143,7 +60336,7 @@
     },
     {
      "n": 15,
-     "text": "Psalmus cantate Jchouæ Canticu nouum, quia mirabilia fecit, seruauit sibi dextera sua, & brachio sanctitatis suæ. Notam fecit Jchouah opem suam, ad oculos gentium reuelauit iustitiam suam. Memor fuit bonitatis suæ, & fidei domui Israelis, uiderunt omnes fines terræ, opem dei nostri.) Quantum ad typum attinet, canit salutem, quâ Deus præclarè tulit populo suo, regnante Dauide, quantũ ad ueritatem, quâ patrauit Seruator & Deus noster Jesus Christus. Hanc Deus sua sibi dextera & brachio suo perfecit, id est, sola sua uirtute, quia per unigenitum suũ per Verbum suum, non per angelos, aut ullam aliam creatutam. Omnia quidé in",
+     "text": "Psalmus cantate Jchouæ Canticu nouum, quia mirabilia fecit, seruauit sibi dextera sua, & brachio sanctitatis suæ. Notam fecit Jchouah opem suam, ad oculos gentium reuelauit iustitiam suam. Memor fuit bonitatis suæ, & fidei domui Israelis, uiderunt omnes fines terræ, opem dei nostri.) Quantum ad typum attinet, canit salutem, quâ Deus præclarè tulit populo suo, regnante Dauide, quantũ ad ueritatem, quâ patrauit Seruator & Deus noster Jesus Christus. Hanc Deus sua sibi dextera & brachio suo perfecit, id est, sola sua uirtute, quia per unigenitum suũ per Verbum suum, non per angelos, aut ullam aliam creatutam. Omnia quidé",
      "heading": 0,
      "para": true,
      "merged": true
@@ -60198,13 +60391,74 @@
   },
   {
    "n": 542,
-   "type": "missing",
+   "type": "text",
+   "model": "subscription/claude-haiku-5-5",
+   "number": "259",
+   "running_head": "FAMILIARIS EXPLANATIO",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 542 was not transcribed: invalid XML: not well-formed (invalid token): line 10, column 290"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "in omnibus, per hoc uerbū Dei, per quod omnia quoq; condidit, perficiuntur, hoc tamē opus redēptionis nostrę, ideo peculiariter ipsi tribuit, quia nō nisi ipso incarnato potuit perfici. Hic uero loquēdi modus: <i>הוֹשִׁיעָה־לּוֹ יְמִינוֹ</i> [?], id est, serua uit sibi dextera sua, pro, sola sua dextera, legit & apud Iesh. 59. Et uidit quòd nemo adesset, stupuitq; quòd nemo intercederet, et seruauit sibi brachio suo, et iustitia eius ipsa sustētatio ipsius. Id uero est: Cū nemo adesset, qui inoxios defēderet, et iusto patrocinaretur, ipse Dominus sua uirtute opē tulit. Eundē sensum habet, quod idem Vates ait cap. 63. Et uidi quòd non esset opitulator, stupui quòd non esset susten<i>tans</i>, & seruauit mihi brachium meū, & indignatio mea ipsa sustētabit me. Propterea quia Deus per Christum suum nouo & inaudito modo rebus humanis opē tulit, ut electi eius iam peccatis, ac inde malis omnibus liberi, æternum uiuant, sufficiq;, illum cunctis mortalibus per Euāgelion offerri, rectè cum Emphasi subiecit Psalmes, quod habet uersus secundus: Notam fecit Dominus salutem suam, reuelauit iustitiam suam coram gentibus. Nam & si sæpe uirtutem suam, in salutem suorum, antea quoq; Deus exeruerit, nihil tamen unq; præstitit, quod huic saluti queat conferri. Tum sane quando unigenitum dedit, & cum hoc omnia, præclarius q; unq; antea bonitatis suæ, Israeli populo selecto memor fuit. Nam ad fines orbis usq; hanc salutem protulit. <i>Iubilate Ichoue omnis terra, resonate, & ouâte & canite. Canite Ichouæ in cythara, in cythara & uoce cantici. In tubis, & uoce buccinæ iubilate coram rege Ichouah.</i>) Communis est omnium gentiū salus facta per Christum, merito igitur omnem terram ad laudes Dei inuitat, & quidē studiosam, quod per id, ꝗ omne fere genus organorum musicorum requirit, adhiberi iubet, significat. Nam ab hac opę quam tulit Christus, pendent omnia. De usu organorum dixi in uer. 2. Psal. 33. De studio cantandi Deo, cum uoce, tum organis ante arcā Dei, dictum est in Psal. 47. <i>Fremat mare, & quo refertum est, orbis & habitantes in eo.</i>",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "<i>Flumina plaudant manu, simul montes ouent.</i>) In his uersibus habetur profopopeia, quæ & 11. & 12, uer. Psal. 96. nisi quòd hic etiam fluminibus plausum manuum, & montibus ouationem tribuit. Monent autem hæc, non solum, ꝗ ad cunctas creaturas hæc salus peruenire, de quo illic dixi, sed etiam, quantum nos ea debeat afficere. Ita sane, ut haud satis nobis sit, uniuersos mortales, qui hūc modo ad duci possunt, ad laudis Dei soliditatem perduxisse, sed si fieri liceat, cupiamus ad pariter læetandum, & exultandum nobiscū permouere creaturas uniuersas. Qui enim solide gaudent, congaudere sibi quicquid uspiam est, percupiūt. Sed deest proh dolor nobis salutis huius, quam hic Psalmus canit, iustus sensus, atque ideo ipsa quoq; adhuc tenuiter adest, alioqui dici non potest, quātopere in Domino & exultaremus ipsi, & ad gaudii huius consortium perducendi quoslibet arderemus. <i>Coram Ichouah, nam uenit iudicare terram, iudicabit orbem in iustitia, & populos in æquitatibus.</i>) Istuc quantum ad tyzum attinet, de arca fœderis intelligendū est, de quo dixi in uersum septimum Psalmi uigesimi quarti, quantum ad ueritatē Christi, de præsentia Dei, quæ fide Christi habetur, dum spiritus noster solide sacie Dei, nobis adeo præsentis, & ut filijs, in omnibus consulentis, contēplatur. De regno Dei per Christum mundo illato, plæraq; dixi in Psalmum septuagesi mumsecundum & alibi.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "ARGVMENTVM PSALMI XCIX.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "CAnit & hic Psalmus bonitatem & potentiam Dei, per arcam fœderis olim repræsentatam, & Israeli multis portentis pro ipso editis declaratam, atq; hinc ad colendum Deum, ac prædicandum inuitat.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "in omnibus, per",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "A"
+    },
+    {
+     "side": "right",
+     "at": "ad fines orbis",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "Ver. 4.5.6. ad uerbum"
+    },
+    {
+     "side": "right",
+     "at": "dictum est in",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "Versus 7.8. ad uerbum."
+    },
+    {
+     "side": "right",
+     "at": "arderemus. Coram Ichouah,",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Versus 9. ad æquitatibus."
+    }
+   ],
+   "catchword": "Psal",
+   "signature": "Xx",
+   "notes": "<note side=\"left\" line=\"quæ &11.\">B</note> The Hebrew phrase in the first line of the text is read approximately and marked [?]. The word \"ouâte\" in the Iubilate quotation is uncertain. The reading of the large initial C in the argument paragraph is \"CAnit\", joined as printed. The running head and page number are read as printed; the page number is uncertain at the top right. Note B in the left margin is a section letter, placed beside the line \"quæ & 11.\" The signature \"Xx\" and catchword \"Psal\" at the foot are read from the scan and may be partly obscured."
   },
   {
    "n": 543,
