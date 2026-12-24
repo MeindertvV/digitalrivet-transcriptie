@@ -1,0 +1,846 @@
+{
+ "work": "W14592_Bertius_Hymenaeus_desertor_sive_De_sanctorum_apostasia_probl_1601",
+ "made": "2026-12-24T20:53:55",
+ "model": "claude-haiku-5-5",
+ "prompt": "655260ce46aa8978",
+ "candidates": 107,
+ "cost_usd": 0.03556,
+ "dropped": [
+  "title 'Τὰ ἀδόμενα, siue Axiomata confessa' moved from 'TA ΔIΔOMENA καὶ ἄξιω πάσης διαλέξεως [?]' to 'AXIOMA INDUBITATUM. II. Sancti possunt perseverare.'",
+  "title 'Τὰ ζητούμενα, Controuersa' is not in 'TA ZHTOYMENA.': to the scan",
+  "title 'Ἀνασκευή' is not in 'ANAΣKEYH.': to the scan",
+  "order: {'ids': [23, 24], 'level': 3, 'title': 'Axioma indubitatum I. Sancti debent perseverare.'}",
+  "'Τὰ ζητούμενα, Controuersa' found on scan 37",
+  "'Ἀνασκευή' found on scan 136",
+  "'I. Nullam esse Electionem & reprobationem absolutam.' found on scan 39",
+  "'II. Regeneratos habere in se carnem & spiritum, principia opposita.' found on scan 39",
+  "'III. Dona spiritus dari ad luctam & ad victoriam, sed ad luctam prius' found on scan 39",
+  "'IV. Dona spiritus intendi, augeri, & multiplicari posse.' found on scan 40",
+  "'V. Peccata posse capere incrementum.' found on scan 40",
+  "'VI. Fortiorem esse gratiam spiritus, quam sit caro.' found on scan 40",
+  "'VIII. Dona spiritus ejusque instrumenta sufficere quidem ad victoriam siquis ijs utatur, siquis vero non utatur, non sequi euentum illis donis respondentem.' found on scan 42",
+  "'I. Apostasia alia est universalis, alia particularis.' found on scan 44",
+  "'III. Ex Catechef. Quæst. LIII.' found on scan 157"
+ ],
+ "toc": [
+  {
+   "scan": 12,
+   "line": 1,
+   "lines": [
+    [
+     12,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Reverendis pietate, eruditione, prudentiâ conspicuis viris, pastoribus & doctoribus Ecclesiæ Christi in Germaniâ, Galliâ, Britanniâ, Hungariâ, Bohemiâ, Daniâ, Poloniâ, Sueciâ, &c. sub Imperatore, Regibus, Principibus, aliisque Europæ Rebusp. fidem Iesu Christi secundum Evangelium profitentibus,"
+  },
+  {
+   "scan": 13,
+   "line": 0,
+   "lines": [
+    [
+     13,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Praefatio"
+  },
+  {
+   "scan": 14,
+   "line": 0,
+   "lines": [
+    [
+     14,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Ad lectorum"
+  },
+  {
+   "scan": 24,
+   "line": 2,
+   "lines": [
+    [
+     24,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Index rerum ordine propositarum"
+  },
+  {
+   "scan": 26,
+   "line": 1,
+   "lines": [
+    [
+     26,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index"
+  },
+  {
+   "scan": 28,
+   "line": 1,
+   "lines": [
+    [
+     28,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Problemata theologica duo. De sanctorum apostasiâ"
+  },
+  {
+   "scan": 28,
+   "line": 3,
+   "lines": [
+    [
+     28,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Περιοχή"
+  },
+  {
+   "scan": 29,
+   "line": 2,
+   "lines": [
+    [
+     29,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Examen tituli"
+  },
+  {
+   "scan": 32,
+   "line": 2,
+   "lines": [
+    [
+     32,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Τὰ ἀδόμενα, siue Axiomata confessa"
+  },
+  {
+   "scan": 32,
+   "line": 2,
+   "lines": [
+    [
+     32,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Axioma indubitatum II. Sancti possunt perseverare."
+  },
+  {
+   "scan": 36,
+   "line": 5,
+   "lines": [
+    [
+     36,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Axioma indubitatum III. Soli illi salvantur qui perseverant."
+  },
+  {
+   "scan": 36,
+   "line": 8,
+   "lines": [
+    [
+     36,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Axioma indubitatum IV. Perseverantia in fide est donum Dei."
+  },
+  {
+   "scan": 37,
+   "line": 0,
+   "lines": [],
+   "level": 2,
+   "title": "Ta zhtoymena."
+  },
+  {
+   "scan": 37,
+   "line": 4,
+   "lines": [
+    [
+     37,
+     4
+    ],
+    [
+     37,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Problema prius. An justus possit justitiam suam deserere?"
+  },
+  {
+   "scan": 38,
+   "line": 2,
+   "lines": [
+    [
+     38,
+     2
+    ],
+    [
+     38,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Theorema prius. Iustus potest iustitiam suam deserere."
+  },
+  {
+   "scan": 39,
+   "line": 2,
+   "lines": [
+    [
+     39,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Postulata"
+  },
+  {
+   "scan": 39,
+   "line": 3,
+   "lines": [
+    [
+     39,
+     3
+    ]
+   ],
+   "level": 4,
+   "title": "I Nullam esse electionem aut reprobationem absolutam."
+  },
+  {
+   "scan": 39,
+   "line": 5,
+   "lines": [
+    [
+     39,
+     5
+    ]
+   ],
+   "level": 4,
+   "title": "II. Regeneratos habere in se carnem & spiritum, principia opposita."
+  },
+  {
+   "scan": 39,
+   "line": 7,
+   "lines": [
+    [
+     39,
+     7
+    ]
+   ],
+   "level": 4,
+   "title": "III. Dona spiritus dari ad luctam & ad victoriam, sed ad luctam prius quam ad victoriam."
+  },
+  {
+   "scan": 40,
+   "line": 2,
+   "lines": [
+    [
+     40,
+     2
+    ]
+   ],
+   "level": 4,
+   "title": "IV. Dona spiritus intendi posse, & augeri, & multiplicari."
+  },
+  {
+   "scan": 40,
+   "line": 4,
+   "lines": [
+    [
+     40,
+     4
+    ]
+   ],
+   "level": 4,
+   "title": "V. Peccata posse incrementum capere."
+  },
+  {
+   "scan": 40,
+   "line": 6,
+   "lines": [
+    [
+     40,
+     6
+    ]
+   ],
+   "level": 4,
+   "title": "VI. Fortiorem esse gratiam spiritus, quam sit caro."
+  },
+  {
+   "scan": 41,
+   "line": 2,
+   "lines": [
+    [
+     41,
+     2
+    ]
+   ],
+   "level": 4,
+   "title": "VII. Regeneratos posse agere ex utroque principio."
+  },
+  {
+   "scan": 42,
+   "line": 0,
+   "lines": [],
+   "level": 4,
+   "title": "VIII. Dona ista spiritus eiusque instrumenta sufficere quidem ad victoriam si quis ijs utatur: si quis vero ea vel negligat vel spernat, non sequi eventum illis donis respondentem."
+  },
+  {
+   "scan": 44,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "I. Duplex est apostasia; una particularis, altera universalis."
+  },
+  {
+   "scan": 47,
+   "line": 3,
+   "lines": [
+    [
+     47,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "II. Apostasia vel est totius gentis, vel personae alicuius singularis."
+  },
+  {
+   "scan": 52,
+   "line": 0,
+   "lines": [
+    [
+     52,
+     0
+    ]
+   ],
+   "level": 3,
+   "title": "Adsertio prioris theorematis"
+  },
+  {
+   "scan": 52,
+   "line": 2,
+   "lines": [
+    [
+     52,
+     2
+    ]
+   ],
+   "level": 4,
+   "title": "I. A formulis scripturæ, quibus apostasia varie designatur."
+  },
+  {
+   "scan": 54,
+   "line": 12,
+   "lines": [
+    [
+     54,
+     12
+    ]
+   ],
+   "level": 4,
+   "title": "II. A testimonio scripturarum."
+  },
+  {
+   "scan": 57,
+   "line": 7,
+   "lines": [
+    [
+     57,
+     7
+    ]
+   ],
+   "level": 4,
+   "title": "III. A naturâ finis, qui condicionaliter proponitur."
+  },
+  {
+   "scan": 60,
+   "line": 2,
+   "lines": [
+    [
+     60,
+     2
+    ]
+   ],
+   "level": 4,
+   "title": "IV. A justo metu sanctorum."
+  },
+  {
+   "scan": 62,
+   "line": 7,
+   "lines": [
+    [
+     62,
+     7
+    ]
+   ],
+   "level": 4,
+   "title": "V. A caussis apostasiam conciliantibus per se vel per accidens."
+  },
+  {
+   "scan": 69,
+   "line": 1,
+   "lines": [
+    [
+     69,
+     1
+    ]
+   ],
+   "level": 4,
+   "title": "VI. A caussis apostasiam auertentibus."
+  },
+  {
+   "scan": 71,
+   "line": 8,
+   "lines": [
+    [
+     71,
+     8
+    ]
+   ],
+   "level": 4,
+   "title": "VII. Accedant argumenta alia secundum scripturas."
+  },
+  {
+   "scan": 75,
+   "line": 3,
+   "lines": [
+    [
+     75,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "ΟΜΑΣ ΑΠΟΔΕΙΞΕΩΝ"
+  },
+  {
+   "scan": 76,
+   "line": 2,
+   "lines": [
+    [
+     76,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Exceptio cum responsione"
+  },
+  {
+   "scan": 77,
+   "line": 2,
+   "lines": [
+    [
+     77,
+     2
+    ],
+    [
+     77,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Problema posterius. An justitia illa quam justus deserit, fuerit vera justitia?"
+  },
+  {
+   "scan": 90,
+   "line": 2,
+   "lines": [
+    [
+     90,
+     2
+    ],
+    [
+     90,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Theorema posterius. Iustitia quam iustus deserit est vera iustitia?"
+  },
+  {
+   "scan": 91,
+   "line": 2,
+   "lines": [
+    [
+     91,
+     2
+    ]
+   ],
+   "level": 4,
+   "title": "Ex prima demonst."
+  },
+  {
+   "scan": 91,
+   "line": 4,
+   "lines": [
+    [
+     91,
+     4
+    ]
+   ],
+   "level": 4,
+   "title": "Ex secunda demonst."
+  },
+  {
+   "scan": 91,
+   "line": 6,
+   "lines": [
+    [
+     91,
+     6
+    ]
+   ],
+   "level": 4,
+   "title": "Ex tertia demonst."
+  },
+  {
+   "scan": 92,
+   "line": 2,
+   "lines": [
+    [
+     92,
+     2
+    ]
+   ],
+   "level": 4,
+   "title": "Ex quarta demonst."
+  },
+  {
+   "scan": 92,
+   "line": 4,
+   "lines": [
+    [
+     92,
+     4
+    ]
+   ],
+   "level": 4,
+   "title": "Ex quinta demonst."
+  },
+  {
+   "scan": 93,
+   "line": 2,
+   "lines": [
+    [
+     93,
+     2
+    ]
+   ],
+   "level": 4,
+   "title": "Ex sexta demonst."
+  },
+  {
+   "scan": 93,
+   "line": 4,
+   "lines": [
+    [
+     93,
+     4
+    ]
+   ],
+   "level": 4,
+   "title": "Ex septima demonst."
+  },
+  {
+   "scan": 93,
+   "line": 6,
+   "lines": [
+    [
+     93,
+     6
+    ]
+   ],
+   "level": 4,
+   "title": "Demonstratio singularis."
+  },
+  {
+   "scan": 94,
+   "line": 2,
+   "lines": [
+    [
+     94,
+     2
+    ]
+   ],
+   "level": 4,
+   "title": "Demonstratio."
+  },
+  {
+   "scan": 94,
+   "line": 5,
+   "lines": [
+    [
+     94,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "I. Consectaria ex sententiâ nostrâ."
+  },
+  {
+   "scan": 101,
+   "line": 1,
+   "lines": [
+    [
+     101,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Absurda quæ oppositam sententiam sequuntur."
+  },
+  {
+   "scan": 116,
+   "line": 4,
+   "lines": [
+    [
+     116,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Orthodoxus consensus Ecclesiæ in hac doctrinâ."
+  },
+  {
+   "scan": 130,
+   "line": 4,
+   "lines": [
+    [
+     130,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Acta scholæ Parisiensis. Forma & modus revocationis factæ Parisiis per Fratrem Guidonem ordinis beremitarum sancti Augustini actu legentis Parisiis in Scholis dicti ordinis Anno Domini 1354. die XVI mensis Maij."
+  },
+  {
+   "scan": 136,
+   "line": 0,
+   "lines": [],
+   "level": 2,
+   "title": "Ἀνασκευή"
+  },
+  {
+   "scan": 137,
+   "line": 2,
+   "lines": [
+    [
+     137,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Ad exceptiones responsio"
+  },
+  {
+   "scan": 137,
+   "line": 3,
+   "lines": [
+    [
+     137,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Testimon. Rom. xi. 20. Ipsi per incredulitatem defracti sunt."
+  },
+  {
+   "scan": 146,
+   "line": 3,
+   "lines": [
+    [
+     146,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "VI. Ad verba Apostoli ex ep. ad Hebr. iii. 6."
+  },
+  {
+   "scan": 156,
+   "line": 0,
+   "lines": [
+    [
+     156,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Conclusio & demonstratio"
+  },
+  {
+   "scan": 156,
+   "line": 6,
+   "lines": [
+    [
+     156,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Obiectiones ex Confess. & Catechesi"
+  },
+  {
+   "scan": 156,
+   "line": 7,
+   "lines": [
+    [
+     156,
+     7
+    ]
+   ],
+   "level": 4,
+   "title": "I. Ex Articulo xxiv."
+  },
+  {
+   "scan": 156,
+   "line": 9,
+   "lines": [
+    [
+     156,
+     9
+    ]
+   ],
+   "level": 4,
+   "title": "II. Ex Catecheseos Quæst. xxviii."
+  },
+  {
+   "scan": 157,
+   "line": 2,
+   "lines": [
+    [
+     157,
+     2
+    ]
+   ],
+   "level": 4,
+   "title": "III. Ex catechef. quæst. LIII."
+  },
+  {
+   "scan": 157,
+   "line": 6,
+   "lines": [
+    [
+     157,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Ex scripturis sacris"
+  },
+  {
+   "scan": 179,
+   "line": 1,
+   "lines": [
+    [
+     179,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Conclusio continens meditationem practicam totius superioris doctrinæ"
+  },
+  {
+   "scan": 182,
+   "line": 3,
+   "lines": [
+    [
+     182,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Unum expetii a Domino"
+  },
+  {
+   "scan": 186,
+   "line": 2,
+   "lines": [
+    [
+     186,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Commissa"
+  }
+ ],
+ "book": "Single-work theological treatise in Latin (Hymenaeus desertor, Problemata theologica duo, Leiden 1601) with front matter (dedication, preface, reader's address, two indexes), a main text in two problems with theorems, postulates, arguments and replies, and back matter (testimonies, errata).",
+ "series": [
+  {
+   "label": "Axioma indubitatum",
+   "first": "I",
+   "last": "IV",
+   "count": 4,
+   "level": 3,
+   "found": 18
+  },
+  {
+   "label": "Distinctio",
+   "first": "I",
+   "last": "II",
+   "count": 2,
+   "level": 3,
+   "found": 18
+  },
+  {
+   "label": "Postulata",
+   "first": "I",
+   "last": "VIII",
+   "count": 8,
+   "level": 4,
+   "found": 27
+  },
+  {
+   "label": "Argumenta",
+   "first": "I",
+   "last": "VII",
+   "count": 7,
+   "level": 4,
+   "found": 27
+  },
+  {
+   "label": "Ex demonst.",
+   "first": "prima",
+   "last": "septima",
+   "count": 7,
+   "level": 4,
+   "found": 27
+  },
+  {
+   "label": "Obiectiones",
+   "first": "I",
+   "last": "III",
+   "count": 3,
+   "level": 4,
+   "found": 27
+  }
+ ],
+ "taste": 50,
+ "doubt": "",
+ "input": 19165,
+ "output": 43037
+}
