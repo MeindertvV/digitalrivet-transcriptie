@@ -1,0 +1,706 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592</h1>
+<p>28 scans met tekst, 27 met bruikbare OCR, waarvan 4 waar de OCR de pagina slecht volgt. 583 regels vergeleken, gemiddelde overeenkomst 83%.</p>
+<div class=bar><i style='width:68.95368782161235%;background:var(--goed)' title='goed: 402'></i><i style='width:24.1852487135506%;background:var(--redelijk)' title='redelijk: 141'></i><i style='width:0.5145797598627787%;background:var(--afwijkend)' title='afwijkend: 3'></i><i style='width:6.346483704974271%;background:var(--geen)' title='geen: 37'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 402</span><span style='color:var(--redelijk)'>redelijk: 141</span><span style='color:var(--afwijkend)'>afwijkend: 3</span><span style='color:var(--geen)'>geen: 37</span><span>OCR-regels zonder transcriptie: 12</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=1' target=_blank>scan 1</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=3' target=_blank>scan 3</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>DIGNISSIMO AC <mark>CONIVNCTIS-</mark></td><td class=o>DIGNISSIMO: AC:</td><td class=s>71%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>SIMO SVO efFUFNCYLO</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>2</td><td>SIMO SVO AVVNCVLO THOMÆ-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>CAVO ARMIGERO, BAGGR-</mark></td><td class=o><mark>CAYVO eARMIGERO, &#x27;B AGGR</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>AVI-</mark></td><td class=o><mark>AV If</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>ÆCOMITATV LECESTRIAE, BRIANVS-</mark></td><td class=o><mark>COMITATV LECESTRIAE,BRIANVS</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>CAVVS NEPOS</mark> SVVS DEVINCTISSIMVS-</td><td class=o><mark>CAVVSNEPOS</mark> SVVS DEVINCTISSIMVS</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>VIRTVTIS PRÆMIVM-</td><td class=o>VIRTVTIS PRAEMIVM</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>OPTAT.</td><td class=o>OPTAT:.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>Rouerbinum</mark> hoc <mark>(prædulciter morti proximum</mark></td><td class=o><mark>Roxerbinms</mark> hoc <mark>(predvlciter worti pro</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>olor canit)</mark> mihi in <mark>mentem reuocauit</mark></td><td class=o><mark>A ms ofor cant)</mark> mihi in <mark>mentemrenocant</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>iucundam illam harmoniam,</mark> qua <mark>clariss-</mark></td><td class=o><mark>Tj incundens &#x27;iHem harmonians,</mark> qua <mark>arifſ-.</mark></td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>imus noster consanguineus tot</mark> mille</td><td class=o><mark>[ PII 1 mus noiter conſangueneus ror</mark> mille</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>hominum animos delectauit,</mark> ut <mark>rectè de eo iam</mark></td><td class=o><mark>num animor delettanit ,</mark> vt <mark>reftd atreoianm</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>defuncto</mark> dicitur, <mark>præsens prosperitas futura calamitatis</mark></td><td class=o><mark>de funito</mark> dicitur, <mark>preſeneprofjeritas future culamliatis</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>augurium</mark> fuit; <mark>tuus</mark> etiam <mark>mihi</mark> in <mark>animo cogitanti</mark></td><td class=o><mark>augurinm</mark> ſuit; <mark>tuws</mark> etiam <mark>mibi</mark> in <mark>atime copitanti wit</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>maximam</mark> virtutis <mark>partem in</mark> agentem <mark>redire, non potui licet</mark></td><td class=o><mark>ximam</mark> virtutis <mark>partemin</mark> agentem <mark>redire,noufetuilices</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>in <mark>teneris meis annis, huic opusculo</mark> verbum addere,</td><td class=o>in <mark>t-aer1 meld anni , htc opuſculs</mark> verbum addere;</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>18</td><td>&amp; sub <mark>nominis tui tutela hunc</mark> de <mark>studiorum delectu</mark> dia-</td><td class=o>&amp; ſub <mark>nomini tuitutela hune</mark> de <mark>ſiudiorum delefin</mark> dia-</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>19</td><td>logum diuulgare, <mark>olim tibi</mark> ab ipso <mark>Authore commenda-</mark></td><td class=o>logum divulgare; <mark>olimtibi</mark> ab ipſo <mark>Aurbore commends...</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>20</td><td>tum, <mark>iamque</mark> ut cetera opera <mark>eius omnia vehementer</mark> de-</td><td class=o>tum <mark>tampque</mark> vt cetera opera <mark>ein omniavebementes</mark> de-</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>sideratum, quæ</mark> cum <mark>nominis</mark> sui splendore <mark>nunquam sunt</mark></td><td class=o><mark>fideratums, que</mark> cum <mark>nomins</mark> ſui ſplendore <mark>nunquans ſung</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>peritura, quum bonis</mark> artibus veram gloriam parta <mark>esse nouerint</mark></td><td class=o><mark>Peritare , quam bens</mark> artibus veram gloriam parta <mark>offs _— 12 LU</mark></td><td class=s>79%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=4' target=_blank>scan 4</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>ac minime latere puto; Si particulatim vitæ suæ celebrita- tem, morum integritatem, aut egregia doctrinæ præstan- tiam commendare studeam, nimium præ mea pueritia famæ suæ detraham aut præ consanguinitate verecundiæ</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>fines transeam,</mark> hoc tamen <mark>affirmare liceat: se</mark></td><td class=o><mark>_ _— ,</mark> hoc tamen <mark>effirmare liceas : fon</mark></td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>origine</mark> generosum, sermone <mark>affabilem, omnibus benignum,</mark></td><td class=o>generoſum, ſermone <mark>affabilem,omnibua</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>in cu- Etos urbanum, in actionibus</mark> clarum, <mark>morum</mark> probitate</td><td class=o><mark>Hes urbannm,inattionibu</mark> clarum (probitate</td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>in- signem, musis scriptisque assiduum, vitæ sanctitate</mark></td><td class=o><mark>fxvem , muſic ſcripriſqne «ſilaum, vite ſanttitate</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>cele- brem; atq;</mark> (ut <mark>uno verbo</mark> dicam) morte <mark>maximè pium,</mark></td><td class=o><mark>em;atg;</mark> (vt <mark>vvo verbs</mark> dicam )morte <mark>wv</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>his</mark> virtutibus <mark>floruit, hisque jam</mark> fruitur, <mark>nihilo indigens,</mark></td><td class=o><mark>Il</mark> virtutibus <mark>flornit , biſque lam</mark> fruitur <mark>nibilo on</mark></td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>si nos illo non indigeremus.</mark> Hoc <mark>itaq;</mark> solum <mark>restat, ut</mark></td><td class=o><mark>905 ills won indigeremne.</mark> Hoc <mark>itag;</mark> ſolum <mark>la—_— v8g</mark></td><td class=s>70%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>quem Authorem</mark> summa tibi <mark>observantiæ habuisti devinctum,</mark></td><td class=o><mark>Amthorens</mark> ſumma tibi <mark>obſeruantia habufticdevinth</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>10</td><td>hoc sui opusculum in clientelam <mark>tuam recipere digneris,</mark></td><td class=o>hoc ſui opuſculum in clientelam <mark>tnam reciyere digue</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>præsipuè quum</mark> virtuti <mark>nunquam</mark> defuisse <mark>patronum</mark></td><td class=o><mark>precipue qunm</mark> virtuti <mark>nungquam</mark> defuiſſe <mark>p&lt;tronue</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>ac- cepimus, atque</mark> ut hoc Symbolum primitias <mark>studi-</mark></td><td class=o><mark>cepimus,atgue</mark> vt hoc Symbolum primitias <mark>fiudier,</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>orum su- orum</mark> lata fronte <mark>excepisti hanc</mark> meam <mark>dedicationem, a-</mark></td><td class=o><mark>orunm</mark> lata fronte <mark>excipilty banc</mark> meam <mark>ha</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>ditum quasi, &amp; <mark>tantummodo</mark></td><td class=o>ditum quaſi, &amp; <mark>tantunmoile</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>mei</mark> in <mark>bonis literis profec-</mark></td><td class=o><mark>rei</mark> in <mark>bonss literi; progrefe</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>sus judicium</mark> boni consulas vehementer rogo, <mark>quod</mark></td><td class=o><mark>ſue indicium</mark> boni conſulas vehementer rogo <mark>,</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>mihi instar</mark> erit stimuli <mark>quo posthac plura tibi pro viribus,</mark></td><td class=o><mark>dnflar</mark> erit ſtimuli <mark>que peſtbac plaratibipro wind. rl</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>(ut officium postulas) reddere conabor. Vale Callandis</mark></td><td class=o><mark>officinm poſinlat)reddere conahor Yale Colman)</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>Maj</mark> 1592. <mark>Stanfordiæ.</mark></td><td class=o>459 <mark>4. Stanfordia.</mark></td><td class=s>83%</td></tr>
+<tr class=geen><td class=n>20</td><td>Dignitatis tuæ studiosissimus,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>21</td><td>Brianus Cavus.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>STUDIOSIS</mark></td><td class=o><mark>TV.DIO.S.LS</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>LECTORIBUS</mark></td><td class=o><mark>ECTARTBUS</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>3</td><td>PERSUASIO.</td><td class=o>PERSVASIO,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>EN tibi deduxit SMITHÆI cura loquentes,</mark></td><td class=o><mark>PE dednt $11 THE | curaloqmentes</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Cuius ab inscriptis, commoda</mark> multa fluunt.</td><td class=o><mark>Cuiusab inſcriptis.commodia</mark> multa fluunt, <mark>*</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Ergo laborandum est Iuvenes,</mark> incumbite remis,</td><td class=o><mark>Ergolaborandumeſt Jauines,</mark> incumbite remis,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td>Adversus <mark>fluctus vestra carina secet.</mark></td><td class=o>Aduerſus <mark>fluftus veſtracarinaſecet.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td>Vox vera <mark>est, summus labor est, nisi</mark> summa <mark>voluptas,</mark></td><td class=o>Vox vera <mark>eſt,ſummus laboreft;nifi</mark> fumma <mark>volu frag</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Hæc capiat, cupiens esse</mark> beatus iter.</td><td class=o><mark>Fas capiat,cupiens elle</mark> beatus iter,</td><td class=s>85%</td></tr>
+<tr class=geen><td class=n>10</td><td>Finis. T. G.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>AVTHORIS <mark>QVÆDAM</mark></td><td class=o>AVTHORIS <mark>oreD aut</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>2</td><td>EPIGRAMMATA.</td><td class=o>EPIGRAMMATA..</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>3</td><td>REX.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>TOlle malos; extolle bonos;</mark> cognosce <mark>teipsum;I-</mark></td><td class=o><mark>Olte males, oxtole bones,</mark> cognoſce <mark>reipſumry</mark></td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>ura tene; paci</mark> consule; <mark>disce mori.</mark></td><td class=o><mark>Inra tene;paci</mark> conſule <mark>diſet</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>6</td><td>IVREDICVS.</td><td class=o>IVREDICVS. <mark>©</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>VIue probus; defende</mark> bonos; fuge <mark>præmia; litesC-</mark></td><td class=o><mark>Ine probusidefende</mark> bonos, fuge <mark>premia;lites</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>omprime; <mark>Iustitiam Iustiniane</mark> cole.</td><td class=o><mark>(</mark> omprime; <mark>Inftitiam awry</mark> cole,</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>9</td><td>MEDICVS.</td><td class=o>MEDICVS.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>QVI læsum sanare</mark> potest, sanumque <mark>tueri,</mark></td><td class=o><mark>leſum ſanaxe</mark> poteſt, ſanumque <mark>tuerh,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>11</td><td>Ille <mark>mihi</mark> Medicus, <mark>si ingulator eris.</mark></td><td class=o>Ille <mark>mibi</mark> Medicus, <mark>(5 ingulater « erit.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>12</td><td>THEOLOGVS.</td><td class=o>THEOLOGVS.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>NOsce Deum; notumque doce; doctumque verere;Hoc</mark></td><td class=o><mark>Oſce Deum;notimque doce;doftumgue vertrt;</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>satis; atque</mark> hoc est posse <mark>placere Deo.</mark></td><td class=o><mark>Hoe ſatis,atque</mark> hoc eft poſſe <mark>platere Des.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>15</td><td>IVDEX.</td><td class=o>IVDEX.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>SIT</mark> tua <mark>manca manus, Iudex; sint</mark> lumina <mark>cæca,</mark></td><td class=o><mark>IT</mark> tua <mark>mance mans, Indexy fi ſont</mark> lumina <mark>cata</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>17</td><td>Dextera ne <mark>capiat, lumina ne faveant.</mark></td><td class=o>Dextera ne <mark>Capias, luminane fancant.</mark></td><td class=s>90%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>AGRICOLA.</mark></td><td class=o><mark>AGRICO 4</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>MAne</mark> tibi Gallus, <mark>somnum</mark> tibi <mark>noctua</mark></td><td class=o><mark>&quot;Ant</mark> tibi Gallus, <mark>ſommem</mark> tibi <mark>notus fey,</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>suadet, Ingentes curæ rustica cura</mark> dabit.</td><td class=o><mark>Tngentes ; rauftica cara</mark> dabit</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>4</td><td>DVX.</td><td class=o>DVX.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>VNicus est belli &amp; pacis</mark> moderator <mark>Iesus,</mark></td><td class=o><mark>Nicw eff bell + pacts</mark> moderator <mark>leſwa,</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Quo duce, quo</mark> sole Dux <mark>petis esse Deo.</mark></td><td class=o><mark>Quoduce,quo</mark> ſole Dux <mark>peticeſſe Des.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>7</td><td>DE EISDEM EIVSDEM</td><td class=o>DE EISDEM EIVSDEM</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>DISTICHON.</td><td class=o>DISTICHON,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>TV</mark> Rege, <mark>tu Seda, tu</mark> Sana, tuque <mark>Propheta,</mark></td><td class=o><mark>V</mark> Rege, <mark>t Seda,tu</mark> Sana, tuque <mark>Propbeta,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td>Tu <mark>roprime fures,</mark> tu Rus, <mark>tu prælium Duces.</mark></td><td class=o>Tu <mark>reprime fares,</mark> tu Rus <mark>tnprelium Ducts,</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>11</td><td>HENRICVS. SMITH.</td><td class=o>HENRICVS. SMITH.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=9' target=_blank>scan 9</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>DIALOGVS DE</td><td class=o>[Di1aLOGVS DE</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>STVDIORVM DELECTO.</mark></td><td class=o><mark>STVDIORV M DELECTY.</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>Interlocutores, Author. Iurisprudentia.</mark></td><td class=o><mark>Yluriſprudentia,</mark></td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>4</td><td>Medicina.</td><td class=o>Medicina.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Theologia.</td><td class=o>Theologia,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Author incipit.</mark></td><td class=o><mark>eAnthorincipit,</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>Vò me</mark> Musa <mark>vocas? quò me fortuna relinquis?</mark></td><td class=o><mark>Vdme</mark> Muſa <mark>vocasiqud EE ha relinquiy</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>8</td><td>Quo duce? qua <mark>vitæ conditione fruar?</mark></td><td class=o>Quo duce? qua <mark>vitz conditionefruan - ;</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>9</td><td>Haud <mark>secus, adversis</mark> agitatus nauta procellis</td><td class=o><mark>=O</mark> Haud <mark>ſecus,aduerhis</mark> agitatus nauta procellis.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Errat, &amp; incerta fluctuat arte timor.</mark></td><td class=o><mark>Errat,&amp; incertaflucuatarte tion; .,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Quàm mens</mark> multarum <mark>iactata Cupidine rerum</mark></td><td class=o><mark>Quimmens</mark> multarum <mark>iaQata Cupidinererym</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Hæsitat, &amp; certum nescit inire statum.</mark></td><td class=o><mark>Hzſitar,&amp; certumneſcitinire Ratumz,. - ..</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>13</td><td>Nunc etiam studiis <mark>venit maturior ætas,</mark></td><td class=o>Nunc etiam ſtudijs <mark>venit-maturior #tas,, | + 297</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Et tempus</mark> vires, <mark>ingeniumque dedit.</mark></td><td class=o><mark>Exctempus</mark> vires, <mark>ingenkimquededit.,</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Attamen</mark> ancipiti <mark>Musarum navigio fluctu,</mark></td><td class=o><mark>Artamen</mark> ancipiti <mark>Muſarumnatigo Rudy, . a7</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Nulla patet curis meta futura</mark></td><td class=o><mark>Nullapatetcurismetafiunira</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>17</td><td>meis.</td><td class=o>meis. <mark>:</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Quò me Musa vocas? quò me fortuna relinquis?</mark></td><td class=o><mark>Qudme Muſayocas? quame bxruareliquit a0</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>Quo</mark> duce? <mark>qua vitæ conditione fruar?</mark></td><td class=o>duce? <mark>quanitit corditioneBunt «tr</mark></td><td class=s>66%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Iurisprudentia.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td>POne <mark>metus, adsum</mark> meliorum <mark>nuntia rerum,</mark></td><td class=o>POne <mark>metus,adſum</mark> meliorum <mark>nuntiarerum;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Nuntia iustitiæ</mark> iura <mark>datura</mark> viris.</td><td class=o><mark>Nuntiaiuſtitiz</mark> jura <mark>ditura</mark> viris.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Pone colende metum, si te Podalirius</mark> odit,</td><td class=o><mark>Pane colendemetum,fi tePodalirius</mark> odit,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>At Lycurgus</mark> amat : <mark>pone colende metum.</mark></td><td class=o><mark>ArLycurgus</mark> amat : <mark>ponc colendememm,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Eloquar, an notæ</mark> non est <mark>opus iudice laudis?</mark></td><td class=o><mark>Eloquar;annotz</mark> non eſt <mark>oprs iudicelaudiss,</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Et satis</mark> ad cultum nomen inane facit.</td><td class=o><mark>Erfatis</mark> ad cultum nomen inane facit,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td>Eloquar <mark>usque licet, minor</mark> est mea <mark>gloria iusto,</mark></td><td class=o>Eloquar <mark>yſquelicet,minor</mark> eſt mea <mark>gloriaiuſto,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Scilicet à iusto nomina</mark> iura <mark>trahunt.</mark></td><td class=o><mark>Scilicer a1a{ſtonomina</mark> jura <mark>trahuat,.</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>10</td><td>Quin <mark>ego iactati moderatrix optima</mark> mundi,</td><td class=o>Quin <mark>egoiatati moderatrixoptima</mark> mundi,</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>11</td><td>Pars <mark>etiam nostri mundus honoris</mark> erat.</td><td class=o>Pars <mark>ctiam noſtn mundushonoris</mark> erat. <mark>-</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>12</td><td>Si merui, si digna <mark>precor, precor</mark> annue votis,</td><td class=o>Si merui, fi digna <mark>precor,precor</mark> annue votis,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>Quod petimus <mark>vestrum</mark> est, dilige</td><td class=o>Quod petimus <mark>yeſtrum</mark> eſt, dilige</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>iure tuum.</td><td class=o>jure tuum,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>Fructus <mark>maior erat, non maior</mark> cura futura,</td><td class=o>Fructus <mark>miior crat,non niaior</mark> cura futura,</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Si quod</mark> quisque <mark>facit, quisque</mark> docere velit.</td><td class=o><mark>Siquod</mark> quiſque <mark>facit,quiſque</mark> docere velit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Quæ fieri debent, eadem quoque noscere debes,</mark></td><td class=o><mark>Quzheridebent,cadem quoquenoſcere debeyg&#x27;?</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>Quod <mark>minimè noui,</mark> nemo cauere <mark>potest.</mark></td><td class=o>Quod <mark>minimenouit,</mark> nemo cauere</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>Ille suus non est, quisquis dependet</mark> ab <mark>illo,</mark></td><td class=o><mark>He tuus noneft,quiſquis depender</mark> ab</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Ut sit quisque suus, sit</mark> quoque <mark>quisque meus.</mark></td><td class=o><mark>ſir</mark> quoque <mark>quiſquemens,</mark></td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Disce quod</mark> efficias, <mark>disces</mark> simul inde docere,</td><td class=o><mark>Diſcequod</mark> efficias, <mark>diices</mark> ſimul inde docere, <mark>&#x27;</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td>Hoc opus <mark>officij est, illud honoris erit.</mark></td><td class=o>Hoc opus <mark>officijelt,illudhonoris crit.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td>Nec faciat mea laus, <mark>videar tibi laudis egens,</mark></td><td class=o>Nec faciat mea laus, <mark>videartibilaudis egenay</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Vera loquor, vero debet adesse</mark> fides.</td><td class=o><mark>loquer,verodeber adeſle</mark> fides.</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>Tollite Galenum, minor est quoque</mark></td><td class=o><mark>Gelenum,minor</mark></td><td class=s>55%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>iure Galenus,</mark> Proximus <mark>à</mark> Christo <mark>Iustinianus erit.</mark></td><td class=o>Proximus4 Chriſto <mark>Tuſtinianuserir,</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Ille fidem curat, illi fiducia curæ,</mark></td><td class=o><mark>Jliefidemcurat; illifiduciacurz;- ir 5 io</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Ille ferit pacem, quam ferit, ille fouet.</mark></td><td class=o><mark>Jlleſern pacew,quamierit,ille</mark></td><td class=s>79%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Quantum</mark> nos illi <mark>patri debemus</mark></td><td class=o><mark>Quanttim</mark> nos illi <mark>patridebemus</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>honorem,</mark></td><td class=o><mark>honorerty</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>3</td><td>Tantum patronis <mark>patria nostra suis.</mark></td><td class=o>Tantum patronis <mark>patrianoſtraſuis,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Assurgunt</mark> nobis nudato <mark>vertice cives,</mark></td><td class=o><mark>A ſſurgynt</mark> nobis nudato <mark>verticeciues,, AL.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>5</td><td>Succumbit <mark>flexo rustica</mark> turba genu.</td><td class=o>Succumbit <mark>flexo.ruſtica</mark> turba genu, <mark>___</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Audis <mark>ut ipsa meos, summa pietate meorum,</mark></td><td class=o>Audis <mark>vtipla meos,fummapictate meorumy,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>7</td><td>Terrarum dominos libera terra <mark>vocet.</mark></td><td class=o>Terrarum dominos libera terra <mark>yocet, |</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td>Sub me <mark>pacis honor, sub me reverentia justi</mark></td><td class=o>Sub <mark>mepacis honor,ſub</mark> me <mark>reyercatiaiuſh</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Floret, &amp;</mark> ambiguos <mark>dividit</mark> arbor agros.</td><td class=o><mark>- Floret,&amp;</mark> ambiguos <mark>ditiidit</mark> arbor agros.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td>Sub me <mark>litis amor, sub me violentia Martis</mark></td><td class=o>Sub <mark>melitis amor,ſub</mark> me <mark>yiolentia Marrtis</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Friget, &amp; alterius</mark> denegat alter opes.</td><td class=o><mark>Friget,&amp; alters</mark> denegat alter opes.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>Nil opus est <mark>armis, redeunt Saturnia regna,</mark></td><td class=o>Nil opus eſt <mark>artmis,redeunt Satumniaregua;</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Florida pacificæ</mark> crescit <mark>oliva Deæ.</mark></td><td class=o><mark>F.orida pacihez</mark> creſcit <mark>oliuaDex;</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>14</td><td>Nil opus est <mark>armis, pacis</mark> sunt omnia plena,</td><td class=o>Nil opus eſt <mark>armis;pacis</mark> ſunt omnia plena,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>Cantat Io populus, patria cantat <mark>Io.</mark></td><td class=o>Cantat Io populus, patria cantat</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Quid</mark> faciat <mark>princeps, quid plebs, quid vterq; capescat</mark></td><td class=o><mark>uid</mark> faciat <mark>princeps,quid plebs,quid vt&amp;rq;</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>17</td><td>Quid <mark>præstet civis, quidq;</mark> colonus agat.</td><td class=o>Quid <mark>przſter ciuis,quidqz</mark> colonus agat.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>18</td><td>Denique quo <mark>medicus, quo</mark> vivat <mark>iure sacerdos,</mark></td><td class=o>Denique quo <mark>medicus,quo</mark> viuat <mark>ire lacerdos,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Quilibet ad leges quælibet acta refert. P-</mark></td><td class=o><mark>Quilibetadlegesquz!iber aftarefert..</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>arua vident, ut</mark> magna regant, <mark>sic maxima curant</mark></td><td class=o><mark>Para vident,vt</mark> magna regant,</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Ut subeant curas inferiora suas.</mark></td><td class=o><mark>Vtſubeant curasinferioraſuas;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Hoc est cum seruis</mark> pariter <mark>commune</mark> magistris,</td><td class=o><mark>Hoceſt cumſcruis</mark> pariter <mark>conumune</mark> magiſtris,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Lege pari pœnas soluit vterque</mark> pares.</td><td class=o><mark>Legeparipcenasſoluit yrerque</mark> pares, <mark>_ .</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Quisquis</mark> rebus <mark>inops, &amp;</mark> quisquis inutilis <mark>annis,</mark></td><td class=o><mark>. Quiuis</mark> rebus <mark>inops,&amp;</mark> quiſquis inutilis <mark>anms,</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>Viribus</mark> inferior, vincere lege <mark>potest.</mark></td><td class=o><mark>V vibus</mark> inferior, vincere lege</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Illud</mark> enim <mark>pia iura volunt, ne fortis inermem</mark></td><td class=o><mark>Jilnd</mark> enim <mark>piaiura yolunt,ne fortisjaermen}</mark></td><td class=s>86%</td></tr>
+<tr class=geen><td class=n>27</td><td>Lædat, &amp; imperium pro ratione regat. Regis ad exemplum populo sua facta probantur, Regis ad exemplum rex sua facta probat.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>STvprotvit Tatva</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=goed><td class=n>1</td><td><mark>Turpiter insultat</mark> quisquis <mark>parere recusat,</mark></td><td class=o><mark>Turpiterinſultat</mark> quiſquis <mark>parererecuſae, &#x27;</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td>Solus <mark>erat liber, qui mihi</mark> servus erat.</td><td class=o>Solus <mark>erathber,quimihi</mark> ſeruus erat,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Quin etiam iudex</mark> legum <mark>præcepta ministrat,</mark></td><td class=o><mark>Quinn etianiiudex</mark> legum <mark>praceptaminiſtraty//i-&#x27;:</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>4</td><td>Estque simul <mark>iudex, iuridicúsque simul.</mark></td><td class=o>Eſtque ſimul <mark>udex,uridicuſqueſtmul,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>5</td><td>Nemo sibi <mark>parcit, nemo</mark> se <mark>iudice vincit,</mark></td><td class=o>Nemo fibi <mark>parcit,nemo</mark> ſe <mark>tudicevincit, i / 119</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>6</td><td>Nec nisi <mark>iudicium</mark> iure probante <mark>fuit.</mark></td><td class=o>Nec niſi <mark>indichum</mark> jure probante <mark>fue;</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>7</td><td>Sunt etiam in <mark>bello leges, &amp;</mark> ab hoste <mark>probantur,</mark></td><td class=o>Sunt etiam in <mark>belloleges,&amp;</mark> ab hoſte <mark>pon</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>8</td><td>Mars <mark>quoque quæ</mark> sanxit fœdera <mark>sancta</mark> tenet.</td><td class=o>Mars <mark>quoquequz</mark> fanxit foedera <mark>ſana</mark> tenet;</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td>Deme viris leges, <mark>vitæ</mark> quoque crimina <mark>demes,</mark></td><td class=o>Deme viris leges, <mark>vitz</mark> quoque crimina <mark>demey, &quot;\/</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Quælibet iniustis iusta</mark> futura viris.</td><td class=o><mark>Quzlibet Pinſtisiuſſa</mark> futura viris,</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>11</td><td>Quid <mark>pecudes referam? quarum (nisi carmina fallunt)</mark></td><td class=o>Quid <mark>pecudesreferam? quarum(nifi canninaihan)</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Quælibet</mark> officium <mark>discit agitque suum.</mark></td><td class=o><mark>Qurzliibet</mark> officium <mark>dilcit agitqueſuum, -- &#x27;+ &gt;</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>13</td><td>Et volucres <mark>aquilæ parent, pecus omne leoni,</mark></td><td class=o>Et volucres <mark>aquilz parent,pecus omneleoni; /*</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>Et vigiles <mark>certa lege reguntur</mark> apes.</td><td class=o>Et vigiles <mark>certalegerevuritur</mark> apes,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Parua dat</mark> exemplum magni formica laboris:</td><td class=o><mark>arua dar</mark> exemplum magni formica laboris:</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>Non pudet ingenium tardius esse viri-</td><td class=o>Non pudet ingenium tardius eſſe viri?</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>s? Siue iuuat causas</mark> coram <mark>tractare forenses,</mark></td><td class=o><mark>Siucamartcauſas</mark> coram <mark>tratareforenſes,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Quælibet eloquio</mark> sit bona causa bono,</td><td class=o><mark>zlibet clquio</mark> fit bona cauſa bono, <mark>* 4</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Siue furens animis</mark> ruat in contraria <mark>vulgus,</mark></td><td class=o><mark>Siuefurens animns</mark> ruat in contraria <mark>yulgus, Wry</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Vulgus ab admonitu discit amare</mark> meo.</td><td class=o><mark>Vulgusabadmonitudiſcitamare</mark> meo, <mark>&#x27; | /</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Si quæ sæpe mouet</mark> populo mouet arma <mark>Cupido,</mark></td><td class=o><mark>Stquz ſpe mou</mark> populo mouet arma <mark>Cupidey ms</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Sæuus</mark> &amp; ingrato militat <mark>ore furor.</mark></td><td class=o><mark>Szxuus</mark> &amp; ingrato militat <mark>orefuror,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td>Tum si forte virum legum <mark>virtute potentem</mark></td><td class=o>Tum fi forte virum legum <mark>virtutepotentem £ 2.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Conspexere, statim</mark> numen <mark>adesse</mark> putant. I-</td><td class=o>numen <mark>adeſfle</mark> putant, i! <mark>/</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>lle velut summa</mark> confidens Aeolus arce,</td><td class=o><mark>Ille velurfuamma</mark> conſidens Aeolus arce,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Temperat</mark> armatas in sua <mark>fata manus.</mark></td><td class=o><mark>Temyperat</mark> armatas in ſua <mark>fatamanus, 57+!</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Ille cuique suum statuit pro legibus, ille</mark></td><td class=o><mark>Illecuiqueſuum ſtatuitproJegibus,ille</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>28</td><td>Quod <mark>statuit, nulli</mark> fas <mark>prohibere fuit.</mark></td><td class=o>Quod <mark>ſtatuit,nulli</mark> fas <mark>projuberstuir, FTIR, $2</mark></td><td class=s>88%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>DIALOGVS.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td>Instruit ut fratres, premit ut <mark>peruersa sequentes,</mark></td><td class=o>Inſtruit vt fratres, premit vt <mark>peruerſaſequentes,</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>Sic probat exemplis, <mark>sic ratione docet.</mark></td><td class=o>Sic probat exemplis,</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>4</td><td>Morte <mark>fugat vitium, virtutem incendit honore,</mark></td><td class=o>Morte <mark>fugatvitium, yittutemincendithonore,</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>Sic <mark>timuere</mark> mali, <mark>sic coluere boni.</mark></td><td class=o>Sic <mark>tiuere</mark> mali,</td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>6</td><td>Nec <mark>premit iratus, nec cæco</mark> parcit amori,</td><td class=o><mark>}</mark> Nec <mark>premitiratus,neccrco</mark> parcit amori,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Iusta sed affectu non renuente facit.</mark></td><td class=o><mark>Juſtaſedaffeftunonxenuentefacit.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Iura nec euadunt, nec summo iure premuntur,</mark></td><td class=o><mark>Juraneccuadunt,necſummoiurepremuntur,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td>Sed simul <mark>euadunt iura,</mark> simulque luunt.</td><td class=o>Sed ſimul <mark>cuaduntiura,</mark> ſimulque luunt,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Finge graues cædes, quicquid miserabile</mark> visu,</td><td class=o><mark>Þ} Fingegraues cxd&amp;,quicquid milerabile</mark> viſu,</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>11</td><td>Et <mark>quicquid fieri</mark> possit, id esse puta,</td><td class=o>Et <mark>quicquidfieri</mark> poſſit, id eſſe puta,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Finge dolos hominum, patriæ patrúmque ruinam,</mark></td><td class=o><mark>| Finzedolos hominum,patriz patrimqueruinain,</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Ciulii sparsas</mark> finge cruore <mark>manu-</mark></td><td class=o><mark>Cuuiliſparſas</mark> finge cruore <mark>manus;. .</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td>s; Patribus orbatam prolem, sine <mark>prole parentem,</mark></td><td class=o>&#x27;F Patribus orbatam prolem, fine <mark>proleparentem,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Ignibus exustas finge videre casas;</mark></td><td class=o><mark>Jgnibusexuſtasfingeviderecalas,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td>Clamantes <mark>viduas, &amp; qui modò fouit egenos,</mark></td><td class=o>Clamantes <mark>viduas,&amp;; quitmmodd fouitegenos,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td>Nunc mendicato <mark>viuere finge</mark> cibo.</td><td class=o>Nunc mendicato <mark>ywerefinge</mark> cibo.. <mark>,,-</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Viua reuiuiscat Troiæ pereuntis imago,</mark></td><td class=o><mark>VmarcuuiſcatTroiepereuntisimago,: },-,.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>19</td><td>Maior <mark>erit quouis lege iacente</mark> furor;</td><td class=o>Maior <mark>crit quoyislegeiacente</mark> furor;</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>20</td><td>Sola <mark>potest tantas ratio componere strages,</mark></td><td class=o>Sola <mark>poreſt tantayratiocomponereſtrages,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Qua sine, quod fieri fingimus, esse potest.</mark></td><td class=o><mark>Quaſine,quodfierifivgimus,cllepoteſt;</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>22</td><td>Finge vel <mark>æterni conceptum sordus amoris,</mark></td><td class=o>Finge vel <mark>xtern:conceptum fordusamioris,. ...</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>Contemptumque</mark></td><td class=o><mark>© Contentiimque</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>suis</mark> quemlibet <mark>esse bonis.</mark></td><td class=o><mark>ſins</mark> quemlibet <mark>eſſebanis.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Sola potest tantum ratio defendere pacem,</mark></td><td class=o><mark>Solapoteſttantararatio defenderepacem,,.</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>Qua <mark>sine, quod fieri fingimus, esse nequit.</mark></td><td class=o>Qua <mark>ſine,quodfietthygimus,elle npquit. ..;-*,</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>Et <mark>navis rectore carens, &amp; patria lege,</mark></td><td class=o>Et <mark>nausreRorecarats, &amp;pandiege,,” -</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Fluctibus illa ruit, litibus ista cadit.</mark></td><td class=o><mark>Flufibus illangt, ktibusiſts cadir,</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>29</td><td>Si meritas <mark>dederit, quæ dat mihi patria voc-</mark></td><td class=o>Si meritas <mark>degieritepuedat nuhipatmavoccs,</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>es, Junctáque si virtus nobilitate fuit.</mark></td><td class=o><mark>Junaaquefivyyusnobilicatefulg!</mark></td><td class=s>71%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>STVDIORVM TRIVM</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Si nihil est nostrum, quod</mark> non licet esse <mark>meorum,</mark></td><td class=o><mark>Sinihileftnoftrum,quod</mark> non licet effe <mark>meotun</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>3</td><td>sique nihil nostris <mark>cernis abesse bonis,</mark></td><td class=o>ſique nihil noſtris <mark>cernisabeſſebonis,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>Cur bona fastidis? cur me <mark>fugis optime, cur te</mark></td><td class=o>Cur bona faſtidis? cur me <mark>fygis optime,curty</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>5</td><td>Despicis? <mark>amissas non</mark> habiturus opes?</td><td class=o>Deſpicis? <mark>amuſfasnon</mark> habiturus opes?</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td>Est <mark>Deus, &amp;</mark> vereor, <mark>video meliora, probóque,</mark></td><td class=o>Eſt <mark>Deus,&amp;</mark> vereor, <mark>videameliora,prob6que,&#x27;</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Deteriora tamen, sed</mark> magis apta <mark>sequor.</mark></td><td class=o><mark>Detertora tamen,ſed</mark> magis &#x27;apta <mark>ſeqyor.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>8</td><td>Plus <mark>noeet</mark> inuita summum tentare <mark>Minerva,</mark></td><td class=o>Plus <mark>noect</mark> inuita ſummum tentare <mark>Minerus;&#x27;</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td>quam iuuat exiguis <mark>inuigilasse modis.</mark></td><td class=o><mark>—--</mark> quam juuat exiguis <mark>inuipgilaſſe mpdis,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>10</td><td>Qui satis est <mark>nobis, forsan</mark> maiora volentem</td><td class=o>Qui ſatis eſt <mark>nobis,forſan</mark> maiora volentem”</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Discere, conantem debilitabit</mark> onus.</td><td class=o><mark>Diſcere,conantem debilitabie</mark> onus,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>Non est conueniens <mark>grauitas iuuenilibus</mark> annis,</td><td class=o>Non eſt conveniens <mark>grauiras 1uvenilibus</mark> annis,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>Illa magis <mark>poterit cura decere</mark> senes.</td><td class=o>Illa magis <mark>poteritcura deeere</mark> fenes,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>Estque mihi <mark>grauitas, &amp; honestæ gratia vitæ,</mark></td><td class=o>Eftque mihi <mark>grawicas,&amp; honeſte geatia vice,</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>15</td><td>Lex <mark>etiam legi proxima</mark> nostra <mark>Dei.</mark></td><td class=o>Lex <mark>etiamlepgi prouma</mark> noſtra <mark>Det.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>16</td><td>Haud ignara <mark>mali, miseros dignata quiete,</mark></td><td class=o>Haud ignara <mark>mali,miſeros dignataquicte,”</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Inque pias causas ingeniosa fui.</mark></td><td class=o><mark>Inquepias canfas in enioſafull ©</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Maxima</mark> quid prodest <mark>à</mark> patre relicta supellex,</td><td class=o><mark>Maama</mark> quid prodeſt <mark>a</mark> patre relicta ſupellex;</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>19</td><td>si <mark>minus ingeniem, quo tuearis, habes?</mark></td><td class=o>fi <mark>minusingeniem,quo tuearis;habes?&#x27; -</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>Turpe <mark>fuit victum</mark> proprio <mark>decedere</mark> iure,</td><td class=o>Turpe <mark>fuirvictum</mark> proprio <mark>decedete</mark> ivre,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>21</td><td>Turpe <mark>fuit, sed</mark> quo <mark>turpior ira fuit. Et</mark></td><td class=o>Turpe <mark>fuic,ſed</mark> quo <mark>turpioriira fuir.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>22</td><td>tamen <mark>ut cedat legum</mark> mens <mark>nescia</mark> cogit,</td><td class=o><mark>Ex</mark> tamen <mark>vx cedatiegum</mark> mens <mark>neſeia</mark> cogit,”</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>23</td><td>Cedentique iram <mark>palma coacta mouet.</mark></td><td class=o>Cedentique jram <mark>paltna coata mouct,</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>24</td><td>Quid <mark>facit ut pascat</mark> suspensus <mark>in arbore coruon?</mark></td><td class=o>Quid <mark>facic vtpaſcar</mark> ſuſpenſus <mark>inarbore coruog&#x27;&#x27;&#x27;?</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Nescivit licitis quæ</mark> licuere minus.</td><td class=o><mark>Neſciuitliatis que</mark> licuere minus,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Hinc simul officium discit, pœnamque reportat,</mark></td><td class=o><mark>Hincfimul officiam diſcir, peenimquereportary#!</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Qui</mark> simul illorum <mark>nescius ante fuit.</mark></td><td class=o><mark>Qi</mark> fimul illorum <mark>neſciusante foie,”</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Fata velut certo mortales funere tollunt,</mark></td><td class=o><mark>Pata velutcerto morcales funcretollung,</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>Sic tollit certa lex male facta nece.</mark></td><td class=o><mark>Sictollit certalexmalefaianecey”</mark></td><td class=s>93%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Nonne dolet vidisse tuos, hostesque</mark></td><td class=o><mark>Nenngdolet videos, ho lout ora</mark></td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>tuorum</mark> Impune fusos <mark>sanguine nonne dolet?</mark></td><td class=o>Impune fuſos <mark>ſanguinenonne</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Et dolet, utque magis doleat, natura</mark> repugnat,</td><td class=o><mark>Erdolct,vtquemagis doleat,natura</mark> repugnat,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Et</mark> tacite nostri <mark>pectus</mark> amore rapit.</td><td class=o><mark>Er</mark> tacite noſtri <mark>pe&amp;tus</mark> amore rapit, <mark>|</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Quid</mark> memore <mark>Cræsum? malè</mark> quem <mark>meminisse meorum</mark></td><td class=o><mark>Quo</mark> memore <mark>Crzſum?male</mark> quem <mark>meminifle</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Fecit ut</mark> in mediis sit <mark>memor inde rogis:</mark></td><td class=o><mark>ecitvt</mark> in medijs fit <mark>memorinderogis:</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>O Solon, Solon,</mark> Solon; nec plura loquutus,</td><td class=o><mark>| OSolon,Solon,</mark> Solon; nec plura loquutus,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Quam grave fert</mark> secum lex <mark>violata malum.</mark></td><td class=o><mark>Quamegrauefert</mark> ſecum lex <mark>violatamalum.</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Et periit</mark> Solon, perierunt &amp; <mark>sua iura,</mark></td><td class=o><mark>| Ec pe:1jt</mark> Solon, perierunt &amp; <mark>ſuamra,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Furaque iustitia</mark> sub <mark>meliore</mark> regunt.</td><td class=o><mark>-Furaqueiuſtitia</mark> ſub <mark>me!jore</mark> regunt,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Non referunt</mark> fragiles quas fingit aranea <mark>telas,</mark></td><td class=o><mark>| Nonreferunt</mark> fragiles quas fingjt aranea <mark>telag,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>12</td><td>Parua quibus capitur musca recedit opes.</td><td class=o>Parua quibus capitur muſca recedit opes.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Nec minus est vitium vitio defendere</mark></td><td class=o><mark>| Necminuseſt vitiumvitio defend</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>legum, Quam facinus [illegible,</mark> ~2 <mark>letters] in lege vetante fuit —</mark></td><td class=o><mark>um, uam ficims Aanlege yetantefuit</mark> —</td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>15</td><td>Credite discentes; satis est <mark>dixisse Lycurgum</mark></td><td class=o>Credite diſcentes; ſatis eſt <mark>dixiſle</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Qui dederit iuri crimina, iure luit.</mark></td><td class=o><mark>Quidederit wuricrimina, iureluit.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td>Atque <mark>utinam scires, quæ</mark> iam quoque credere</td><td class=o>Atque <mark>vtinamſcres, quz</mark> iam quoque credere</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>debes, Fœlix fortunæ nescius ipse tuæ.</mark></td><td class=o><mark>x. Feeiix fortunz neſciusiple tut. -</mark></td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>19</td><td>Sunt <mark>mihi diuitiæ, quis enim negat arua tueri?</mark></td><td class=o>Sunt <mark>milidiyitize,quis enum negataruatuen?</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>20</td><td>Ingenium, &amp; <mark>summæ</mark> nobilitatis honos.</td><td class=o>Ingenium, &amp; <mark>ſuminz</mark> nobilitatis honos, <mark>_.,_</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Hæc cape nate Deum, si quæ his</mark> meliora videntur,</td><td class=o><mark>| Hzxccapenate Deum,fi quzhis</mark> meliora videntur,</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Hæc cupe nate, mea non minor arte fides.</mark></td><td class=o><mark>Hzccupenxte,meanon minorartefides...</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>O quàm sit pulchrum dicendi ferre coronam,</mark></td><td class=o><mark>Oquam fat pulchrumdicendiferre coronaim,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>24</td><td>Pulchrius <mark>ô</mark> studium quod <mark>bona tanta</mark> ferat. <mark>—</mark></td><td class=o>Pulchrius <mark>6</mark> ſtudium quod <mark>bonatanta</mark> ferat.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>25</td><td>O quoties <mark>dices, redeat lux prospera semper,</mark></td><td class=o>O quoties <mark>dices;redeatlux proſperaſemper,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Qua primum <mark>in leges erudiendus eram.</mark></td><td class=o>Qua primum <mark>inleges erudicndus cram.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>27</td><td>Non <mark>deerit, qui nos</mark> nimium mercedis amantes</td><td class=o>Non <mark>deerit,quinos</mark> nimium mercedis amantes</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>28</td><td>Dixerit, &amp; nullum rebus inesse modum.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Quisquis emit, soluat; quæruntur sumptibus</mark></td><td class=o><mark>ermt;ſoluat; queruntur ſum</mark></td><td class=s>71%</td></tr>
+<tr class=afwijkend><td class=n>2</td><td><mark>artes; Estque</mark> aliquid <mark>raptam restituisse domum.</mark></td><td class=o><mark>&quot;om</mark> aliquid <mark>GAS reſtituiſle rien</mark></td><td class=s>54%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Nec quia iudici peccant, contemnere iura</mark></td><td class=o><mark>Necquia mridici peccant,contemnereiura</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Expedit, hoc hominis non suit</mark> artis opus.</td><td class=o><mark>F_ Expcdit,hoc homihis noitfuit</mark> artis opus,</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Quicquid delirant homines,</mark> sine <mark>crimine leges;</mark></td><td class=o><mark>Quicquiddcliranthomnes,</mark> fine <mark>crime lege</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Fallitur</mark> interpres; <mark>ius sua iura</mark> tenet.</td><td class=o><mark>Faliitur</mark> interpres; <mark>Wsſua mra</mark> tenet.</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Dura licet</mark> videar, (quamuis me <mark>Scæuola</mark> duram</td><td class=o><mark>Duralicet</mark> videar, (quamuis me <mark>Scxuola</mark> duram</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Denegat)</mark> &amp; Geticam barbara <mark>lingua sonet:</mark></td><td class=o><mark>Dcnegat)</mark> &amp; Geticam barbara <mark>linguaſonet:</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Sæpe sub hirsuta latitat sapientia veste.</mark></td><td class=o><mark>Sxpe ful hirſutalatitatſapientia velte.</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Difficiléque</mark> aditus <mark>præbet honoris</mark> iter.</td><td class=o><mark>_Difticle(ue</mark> aditus <mark>prebethonoris</mark> iter.</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Adde quòd</mark> ipse <mark>Deus, cuius</mark> super omnia <mark>numen</mark></td><td class=o><mark>Addequdd</mark> ipſe <mark>Dens,cums</mark> ſuper omnia <mark>mumen</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Eminet, inuidiam</mark> comparet <mark>arte sua.</mark></td><td class=o><mark>Eminer,inuidiarh</mark> comparet <mark>arteſua,” -</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Pharmaca dant vitam, vitam quoque iura tuentur,</mark></td><td class=o><mark>Pharmaca&#x27;dantvitam,vitamquoqueiuratuentur””*</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Liber &amp; <mark>euadit</mark> qui moriturus erat.</td><td class=o>Liber &amp; <mark>cuadit</mark> qui moriturus erat,</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Popilius vitæ Ciceroni debet honorem,</mark></td><td class=o><mark>Popilmus vire-Cicerontdcebet honorcin,</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>16</td><td>Popilio mortis debet &amp; ipse <mark>malum.</mark></td><td class=o>Popilio mortis debet &amp; ipſe <mark>malun,</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Sufficit vnius medico curare salutem,</mark></td><td class=o><mark>Suffictt ynms rhedico curareſalutem,</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Hoc quoque</mark> vel <mark>medico quisque</mark> tacente <mark>potest.</mark></td><td class=o><mark>Hocquoque</mark> vel <mark>medieoquiſque</mark> tacente <mark>poteſts</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td>Patria <mark>se</mark> totam curandam <mark>legibus offert; S-</mark></td><td class=o>Patria <mark>ſc</mark> totam curandam <mark>ogibus oftert:</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>oláque ius</mark> ciuis <mark>ciuica iura</mark> dabunt.</td><td class=o><mark>Solaque ms</mark> ciuis <mark>auicatura</mark> dabunt..</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Quanto</mark> maior erat solo <mark>Respublica ciue,</mark></td><td class=o><mark>Quitito</mark> maior erat ſolo <mark>Reſpublicaciue,&#x27;-*</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>22</td><td>Tanto maior <mark>erat laus</mark> mea <mark>laude sua.</mark></td><td class=o>Tanto maior <mark>erathaus</mark> mea <mark>laudefua;/ f 5077</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Si parit</mark> inuentis <mark>pretium reuerenda vetustas,</mark></td><td class=o><mark>Siparit</mark> inuentis <mark>pretinttrrevererida veruftas,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>In pretio semper iura fuere</mark> viris.</td><td class=o><mark>Inpretiofemper jurafnere</mark> viris. <mark>/i-// ©</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>25</td><td>Siquid ab <mark>exculta venit virtute</mark> fauoris,</td><td class=o>Siquid ab <mark>excultayenit virtate</mark> fauoris,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>26</td><td>Nulla magis <mark>pacem, iustitiamque fouet.</mark></td><td class=o>Nulla magis <mark>pacemiuſtittarnquefourt,</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Si quæ muneribus</mark> debetur <mark>gratia, nullæ</mark></td><td class=o><mark>$: quzx nuneribus</mark> debetur <mark>gratia,nulle”,</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Tam bene de patriæ commeuere statu.</mark></td><td class=o><mark>Jam benedepatriz conmerueroſtara.</mark></td><td class=s>77%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=17' target=_blank>scan 17</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Si</mark> quod difficile <mark>est, tanto quoque pulchrius</mark></td><td class=o>quod difficile <mark>eſt,tantoquoquepulchrius</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>extet,</mark> Multa sub obscura traditione tegit.</td><td class=o>Multa ſub obſcura traditione tegit.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Si laudes, laus</mark> ipsa <mark>sibi, si commoda, rerum</mark></td><td class=o><mark>Sil:udes,laus</mark> ipſa <mark>fibi,ficommoda,rerum</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>4</td><td>Fonte natat, <mark>si</mark> vim, sana <mark>monere putes.</mark></td><td class=o>Fonte natat, <mark>ft</mark> vim, fana <mark>monerepures.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>5</td><td>Constituit pacem, <mark>pellit vim, diuidit</mark> agros,</td><td class=o>Conſtituit pacem, <mark>pellitvim;diuidit</mark> agros,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Furta <mark>fugat, miseris consulit, arua colit.</mark></td><td class=o>Furta <mark>fugar,miſeris conſulic,aruacolit, ___</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>7</td><td>Tantus <mark>honor legum, tanto dignatus honore,</mark></td><td class=o>Tantus <mark>honorlegum,tantodignatus hrs</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>8</td><td>Accipe <mark>pars nostri non reticenda</mark> chori.</td><td class=o>Accipe <mark>parsnoſtri nonreticenda</mark> chori,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>Alter <mark>eris Solon, alter</mark> facundus <mark>Vlysses,</mark></td><td class=o>Alter <mark>cris Solon,alter</mark> facundus <mark>VIyſles,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>10</td><td>Aut <mark>nouus, aut</mark> maior <mark>Iustinianus</mark> eris.</td><td class=o>Aut <mark>nouus,aut</mark> maior <mark>luſtinianus</mark> eris.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Ad te confugient ciues, pacemque</mark> rogabunt,</td><td class=o><mark>Adtecontugient ciues,pacemque</mark> rogabunt,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>A <mark>te iustitiam consiliumque petent.</mark></td><td class=o>A <mark>tc1uſtitiam confilumquepetenr.</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Te patriæ patrem, te</mark> fautoremque vocabunt,</td><td class=o><mark>Tepatrizpatrem,te</mark> fautoremque vocabunt,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Teque colent omnes, tu quia iura</mark> coles.</td><td class=o><mark>Tecuecolent omnes,tuquiaiura</mark> coles,/</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Si quis</mark> amor <mark>recti, si quæ</mark> tibi <mark>cura tuorum,</mark></td><td class=o><mark>Siquis</mark> amor <mark>re&amp;i,ft quz</mark> tibi <mark>curatuorutnh,</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Si quæ</mark> cura <mark>tui, sit tibi cura mei.</mark></td><td class=o><mark>$i1quz</mark> cura <mark>tui,fit tibicuramei, /</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Medicina.</mark></td><td class=o><mark>Medicine,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>O Fili, fili, tua te charissima</mark> mater</td><td class=o><mark>Fili,fili,tua re charifhma</mark> mater</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>19</td><td>Aduocat, &amp; mammas explicat ipsa</td><td class=o>Aduocat, &amp; mammas explicat ipfa</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>suas. O fili, fili, qui te malè fascinat ardor?</mark></td><td class=o><mark>Ofilifili quite male faſtmatardor?</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>21</td><td>Cur meliora <mark>fugis, dum meliora cupis?</mark></td><td class=o>Cur meliora <mark>fugis;dam metora cupizd</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>An tibi scripturæ arrident, an ciuica iura?</mark></td><td class=o><mark>Antibi ſcriprurz arrident,an ciuicaiura?”</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td>Iura quid appello, <mark>quæ sine iure trahunt?</mark></td><td class=o>Jura quid appello, <mark>quz finciuretrahune?</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Et tamen</mark> illa <mark>trahant, tanto minus</mark> ipse <mark>sequantur?</mark></td><td class=o><mark>Ertamen</mark> illa <mark>trahane,tanro mins.</mark> ipſe <mark>lequarus;</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Disce puer dotes, meque</mark> docente tuas.</td><td class=o><mark>Diſcepuer dotes,mbque</mark> docente tuas.</td><td class=s>97%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Borg mclusvnz viacrevigulibig?</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>26</td><td>Nos dabimus quod amas, longæuæ munera vitæ, Quid melius vitæ viuere vita dubit?</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=18' target=_blank>scan 18</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Ex medio medicina vocor; mediocria <mark>prosunt,</mark></td><td class=o>Ex medio medicina vocor; mediocria <mark>ng</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Si me</mark> contemnas discere, disce modum.</td><td class=o><mark>Sime</mark> contemnas diſcere, diſce modum, <mark>+</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Nec te pœniteat Phœbo didicisse magistro;</mark></td><td class=o><mark>Necte porniteat Phorbo didiciſle magiltro; --</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>4</td><td>Phœbus erat <mark>medicæ</mark> primus <mark>Apollo scholæ.</mark></td><td class=o>Phoebus erat <mark>medicz</mark> primus <mark>Apolleſchote:..</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>Phœbus amat medicos, <mark>Phœbus sanare dolores</mark></td><td class=o>Phoebus amat medicos, <mark>Phocbus Laedebnats:</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>6</td><td>Edocuit, Phœbus fautor &amp; <mark>autor erat.</mark></td><td class=o>Edocuit, Phoebus fautor &amp; <mark>aurorerat,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td>De <mark>cœlo</mark> medicina venit, <mark>Deus</mark> optimus illam</td><td class=o>De <mark>cce!o</mark> medicina venit, <mark>Dcrs</mark> optimus illam-:</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>8</td><td>Edidit, &amp; <mark>justo jussit</mark> honore coli.</td><td class=o>Edidit, &amp; <mark>iyſtomfſit</mark> honore coli.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Extremis</mark> obstare malis, <mark>vitæque labantis</mark></td><td class=o><mark>Exrremis</mark> obſtare malis, <mark>vitzquelabantis</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td>Arte gravescentes <mark>multiplicare dies;</mark></td><td class=o>Arte graueſcentes <mark>multiplicaredies;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>Non hominum censetur opus tam nobile, <mark>partem</mark></td><td class=o>Non hominum cenſetur opus tam nobile, <mark>partes</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>Mens <mark>quoque naturæ</mark> nobilioris habet.</td><td class=o>Mens <mark>quoquenaturz</mark> nobilioris habet. <mark>_ -</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>13</td><td>Quanta mihi <mark>Phœbus naturæ</mark> vertere cursus,</td><td class=o>Quanta mihi <mark>Phoebusznaturz</mark> vertere curſus;.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Quæque latent alijs, scire futura</mark> dedit.</td><td class=o><mark>Quzquelatentalijs,ſcire furura</mark> dedit.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Ille mihi rerum causas, artemque medendi,</mark></td><td class=o><mark>Illemilurerum cauſas,artemque medendis.....:</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>quæ</mark> valet ad certas temporis herba <mark>vices.</mark></td><td class=o><mark>quz</mark> valet ad certas temporis herba <mark>vicess -</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td>Ille potestatem fugientem <mark>sistere</mark> vitam:</td><td class=o>Jlle poteſtatem fugientem <mark>liftere</mark> vitam:</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td>O <mark>quàm sim Phœbo</mark> proxima Diva meo.</td><td class=o>O <mark>quimſim Phocbo</mark> proxima Diua meo.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>19</td><td>Omnia <mark>quid referam? neq;</mark> enim <mark>bona nouimus</mark></td><td class=o>Omnia <mark>quidreferam?neq;</mark> enim <mark>bonanouimus</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>illa;</mark> Nulla potest artes ars celebrare <mark>satis.</mark></td><td class=o>Nulla poteſt artes ars celebrare <mark>ſacis.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Si quæ sunt</mark> hominum similes <mark>factura Deorum,</mark></td><td class=o><mark>Siquzſunt</mark> hominum ſimiles <mark>fatura Deoruml</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>si quid in hac vita, vincere fata</mark> valet.</td><td class=o><mark>fiquidin bacyita, vincerefata</mark> valet.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Hæc</mark> mortale genus <mark>facit immortale videri,</mark></td><td class=o><mark>Hzc</mark> mortale genus <mark>facitimmorrale vider),</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>24</td><td>Longam etiam formam vita perennis <mark>habet.</mark></td><td class=o>Longam etiam formam vita perennis <mark>babes,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>25</td><td>Sicut enim Deus <mark>est, cuius</mark> stat <mark>munere vita,</mark></td><td class=o>Sicut enim Deus <mark>eft,cuius</mark> ſtat <mark>munerevita, |</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>sic</mark> medicus <mark>vitam</mark> qui <mark>tueatur, adest.</mark></td><td class=o><mark>fie</mark> medicus <mark>vieam</mark> qui <mark>tveatur,adeft, 1 —-1):f</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Multa quidem tribuit, multis</mark> fortuna beavit,</td><td class=o><mark>Multsquidem cribuit,multcis</mark> fortuna beauit,</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Ad placitum casu</mark> suppeditante <mark>bonis.</mark></td><td class=o><mark>mens caſy</mark> ſuppeditante <mark>bonie,</mark></td><td class=s>71%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=19' target=_blank>scan 19</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Multa</mark> tamen <mark>lædunt, quorum dolor abstrahit usum</mark></td><td class=o><mark>Multz</mark> tamen <mark>tkedune,quorum doſorabftrahievſunt</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>si minus infirmo corpore membra valent.</mark></td><td class=o><mark>ſimmusinfirmocorporemembravalent,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>3</td><td>Ut maneas <mark>sanus, sanum medicina</mark> tuetur;</td><td class=o>Vt maneas <mark>ſanus,ſanum medicing</mark> tuetur</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Ut sanus sias</mark> Pharmaca sana <mark>dabit,</mark></td><td class=o><mark>Vr ſanusfias</mark> Pharmaca fana <mark>dabir,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Hæc</mark> docet <mark>immodicos modicè</mark> tentare labores,</td><td class=o><mark>F Hzc</mark> docet <mark>immodicosmodice</mark> tentare labores,</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Hæc monet ut mæsto pectore cura migret.</mark></td><td class=o><mark>}Y Hzcmonetvt mzlto pettorecura migrer,</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>7</td><td>Attollit morbos, reddit pro morte salutem,</td><td class=o><mark>JF</mark> Attollit morbos, reddit pro morte ſalutem,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>quod cupis attribuit, quod fugis illa fuga-</mark></td><td class=o><mark>| quodcupisatrribuir,quod fugisillafugar,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>t, Tot</mark> medicinales comitantur <mark>lucra labores,</mark></td><td class=o><mark>&amp; Tor</mark> medicinales comitantur <mark>lucralabores,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td>Tanta tibi nostri commoda <mark>cura dabit.</mark></td><td class=o>Tanta tibi noſtri commoda <mark>curadabie.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td>Cum fugiunt <mark>socij, quando te quisque relinquit,</mark></td><td class=o><mark>}</mark> Cum fugiunt <mark>ſociz,quandote quiſquerelinquie,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Unicus est medicus qui mala tanta manet.</mark></td><td class=o><mark>V nicuseſt medicusquimalatanta maner,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Hic tecum quæcunque feret, quis</mark> talis amici</td><td class=o><mark>Hictecum quzcunqueferet,quis</mark> talis amici</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>Non eget? &amp; <mark>talem rebus egere sinet.</mark></td><td class=o>Non eget? &amp; <mark>talemrebusegerefince.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>Tam facile &amp; <mark>tutum est</mark> medicorum iura tenere,</td><td class=o><mark>JF</mark> Tam facile &amp; <mark>rutureſt</mark> medicorum iura tenere,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>16</td><td>quam facile <mark>à crudis abstinuisse cibis.</mark></td><td class=o>quam facile <mark>a crudisabſtinuiſlecibis.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td>Scire iuvat motus <mark>cœli faciémque ruentis?</mark></td><td class=o>Scire iuuat motus <mark>ch faciemqueruentis?</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Me sciat,</mark> &amp; notum credat <mark>utrumque</mark> sibi.</td><td class=o><mark>Medſciat,</mark> &amp; notum credat <mark>virumque</mark> fibi,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Scire iuvat terræ latebras, pelagíque profundum,</mark></td><td class=o><mark>Scirc iunarterrzlatebras, pelagiqueprofundum,</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>20</td><td>Me sciat: <mark>ô nostri qui modò funis erat.</mark></td><td class=o>Me ſciat: <mark>© nofte1quimodds finis erars,;</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>21</td><td>Quot sunt <mark>morborum species, quot nomina rerum,</mark></td><td class=o>Quot ſunt <mark>morborumſpecies,quot nomioarerumy/</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td>Tam varia <mark>medicus cognitione valet.</mark></td><td class=o>Tam varia <mark>medicuscognitione yalet.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Debet</mark> &amp; ipse <mark>suos</mark> nobis <mark>chirurgus honores,</mark></td><td class=o><mark>Deber</mark> &amp; ipſe <mark>ſaos</mark> nobis <mark>chirurgushanores,</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>24</td><td>Hei quod <mark>Lycurgus dicere</mark> fata <mark>vetant.</mark></td><td class=o>Hei quod <mark>Lycurgusdicere</mark> fata <mark>verant.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td>Deficiant <mark>sensus, corpus</mark> sit viribus <mark>expers,</mark></td><td class=o>Deficiant <mark>ſenſus,corpus</mark> fit viribus <mark>experts,</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>26</td><td>Expertes <mark>solito</mark> finge vigore manus.</td><td class=o>Expertes <mark>ſolitq</mark> finge vigore manus,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td>Nemo <mark>dabit sensum, nemo vim, nemo</mark> vigorem,</td><td class=o>Nemo <mark>dabinſenſum,nems vim,nemo</mark> vigorem,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Si</mark> medici demas <mark>pharmaca, nemo dabit.</mark></td><td class=o><mark>$i</mark> medici demas <mark>phaxmacagneme debit,</mark></td><td class=s>87%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=20' target=_blank>scan 20</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Nec tamen yllias vires magis admit vine) ki</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>1</td><td>Sunt qui dum valeant, laudant diversa sequentes, Turpe putant medicas contaminasse manus. Nec tamen ullius vires magis adiuuat usus,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td>Nullius <mark>mentes plus meminisse iuuat.</mark></td><td class=o>Nullius <mark>mentesplusmentiniſe unit,”</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>Sunt qui cum doleant,</mark> faciunt <mark>adversa saluti,</mark></td><td class=o><mark>Sun quicum dotcant,</mark> faciunt <mark>adncifatalutt; »6Y</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Et tamen auxilium, quod renuere, petunt. Qui</mark></td><td class=o><mark>Ettamenauxihum,quodreniere,petunt; /” _</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>precibus fidit, medici tamen abnuit</mark></td><td class=o><mark>jy. coma fidit,medicitamenabnuit</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>6</td><td>artem,</td><td class=o>artem; <mark>#1</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>Quamuis de cœlo viuatur, æger erit.</mark></td><td class=o><mark>uamoisde cedloviuitur,zgererit.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>8</td><td>Quis <mark>neget innumeros sumpto periisse veneno,</mark></td><td class=o>Quis <mark>negetinnumeros ſumpro perijſſevencnoz &quot;+ 1;</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td>Si <mark>medicinalem non paterentur</mark> opem.</td><td class=o>Si <mark>medicinaletrinon paterencur</mark> opem,” <mark>&#x27; 1 46tF</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>10</td><td>Constat <mark>Alexandrum suprema morte grauatum,</mark></td><td class=o>Conſtat <mark>Al:xandrumfupremamorte om</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>11</td><td>Vt <mark>valeat, nostris obtinuisse modis.</mark></td><td class=o>Vt <mark>valcat,noſtris obtingiſſemodis; -:</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>12</td><td>Piscibus <mark>inter se, quidam medicamina præbent,</mark></td><td class=o>Piſcibus <mark>mterſe,quidam medicaninaprebent,-: &quot;A</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>13</td><td>Alter in <mark>alterius morte peritus erit, Et</mark></td><td class=o>Alter in <mark>alterjusmorteperituserae,&#x27; / +1527</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>volucris curatur aquis,</mark> &amp; <mark>quadrupes herbis,</mark></td><td class=o><mark>Er volncriscuraturaquis,</mark> &amp; <mark>quadrupesherbis, ye</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Et natura</mark> bonum <mark>scire cuique dedit.</mark></td><td class=o><mark>Etnatura</mark> bonum <mark>fare cuſque dedir, &#x27;</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>16</td><td>Sic viue ut valeas; quid <mark>enim fuit vtile nasci,</mark></td><td class=o>Sic viue vt valeas; quid <mark>enmmhfuir veſlenaſci, :i/:</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Qui minus</mark> ad <mark>vitam nouerit apta suam?</mark></td><td class=o><mark>Quiminus</mark> ad <mark>vitamnoueritapraſaam? .*/ 9M] &gt;!</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Sæpius ante diem rapiunt mala fata statutam,</mark></td><td class=o><mark>Szpjusante diemra junt mal</mark></td><td class=s>72%</td></tr>
+<tr class=geen><td class=n>19</td><td>Quòd minime nostros consuluere libros.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>20</td><td>Omne <mark>malum medicæ non</mark> est <mark>medicabile curæ,</mark></td><td class=o><mark>&#x27;</mark> Omne <mark>malums medicanon</mark> eſt <mark>medicabileccuray 1c!</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Omne tamen medica</mark> mitius <mark>arte malum.</mark></td><td class=o><mark>Omnetamernmedica</mark> mitius <mark>artemalunm,: **</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Nec mihi corporibus tantum datur arte mederi,</mark></td><td class=o><mark>Necmihicorporibusrantym daturarre mode</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>23</td><td>Mens <mark>quoque sub</mark> nostra <mark>cognitione venit.</mark></td><td class=o>Mens <mark>quoqueſub</mark> noſtra <mark>cognitipne velit.” &quot;p WH:</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>24</td><td>Nemo <mark>magis curæ, nemo magis abstinet</mark></td><td class=o>Nemo <mark>magise@ta;hems NIN ed</mark></td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>iræ, Quàm qui lætitia me docet esse aliter.</mark></td><td class=o><mark>Quamquilztitiame rape 99m a</mark></td><td class=s>55%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>Sic etenim corpus menti coniungitur, ut</mark></td><td class=o><mark>Sicetenim corptivnietiticoniutig]</mark></td><td class=s>72%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>| Alterutruin enter (ret redhaoRlaR a</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>27</td><td>qui Alterutrum curet, curet utrúmque simul.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=21' target=_blank>scan 21</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Sæpe graves animo manant de corpore morbi, Ex animo vitium corpora sæpe trahunt. Corpore fac valeas, si vis quoque mente valere,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td>Fac valeas <mark>animo, corpore sanus eris.</mark></td><td class=o>Fac valeas <mark>animo;corporeſ{aguseris.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>Tempus <mark>erat</mark> quando</td><td class=o>Tempus <mark>crat</mark> quando</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td>me principis <mark>aula recepit,</mark></td><td class=o>me principis <mark>aularecepit,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Cum fuerant meritis quæque</mark> minora meis.</td><td class=o><mark>Cumnfuerantmeritisquzque</mark> minora meis,..</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Atq; iterum pulsare meas</mark> fortuna premendo,</td><td class=o><mark>Arq; iccrum pulſaremeas</mark> fortuna premendo,</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Atque iterum nostras</mark> coget adire fores,</td><td class=o><mark>-» Atqueiterumnoſtras</mark> coget adire fores,”</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Occurrent longo</td><td class=o>Occurrent longo <mark>|</mark></td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>9</td><td>properantes agmine turbæ,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>10</td><td>Et metuent <mark>tardos in sua</mark> vota</td><td class=o>Et metuent <mark>tardosin {ua</mark> vota</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>pedes.</mark> Exige cur veniant? clamabit <mark>turba salutem:</mark></td><td class=o>Exige cur veniant? clamabit <mark>turbaſalutem:</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>12</td><td>Donec monstratis dixerit <mark>unus aquis.</mark></td><td class=o>Donec monſtratis dixerit <mark>vnusaquis.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>Est <mark>mihi nata domi morbo confecta furenti,</mark></td><td class=o>Eſt <mark>milu natadomimorboconfetafurenti,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>14</td><td>Nec patitur <mark>somnum, nec capit ore cibum,</mark></td><td class=o>Nec patitur <mark>ſomnum,nec capitorecibum,”</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>Qui potes, obtestor tanto <mark>succurre dolori,</mark></td><td class=o>Qui potes, obteſtor tanto <mark>fuccurredolori,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>Sic <mark>erit auxilijs</mark> debita vita tuis.</td><td class=o>Sic <mark>entauxalijs</mark> debita vita tuis, <mark>-</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>17</td><td>Estque mihi <mark>pater, &amp; podagra</mark> remorante gravatur, <mark>Nec licet ire foras,</mark></td><td class=o>Eſtque mihi <mark>pater,&amp;</mark> remorante grauatur,-</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>nec libet esse domi,</mark> Si poteris tanti cruciatus tollere</td><td class=o>Si poteris tanti cruciatus tollere</td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>pœnam, Non</mark> erit <mark>ingrati crede laboris</mark></td><td class=o>erit <mark>ingraticrede = tae 5% att</mark></td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>opus.</mark> Hinc aliquis postquam dederis solatia <mark>vitæ,</mark></td><td class=o>Hinc aliquis poſtquam dederis ſolatia <mark>vitz,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>21</td><td>A tergo plenas iunxerit <mark>ære</mark> manus.</td><td class=o>A tergo plenas iunxerit <mark>zre</mark> manus,</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>Si mittes lætos, sic quæ lætissimus ibis,</mark></td><td class=o><mark>Sicmittes lztos, fic&#x27;tu lxtifhmusibis,</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>23</td><td>Cui levis <mark>ingentes cura ministret opes.</mark></td><td class=o>Cui leuis <mark>ingentescura miniſtreropes.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>24</td><td>Ardua <mark>præterquam</mark></td><td class=o>Ardua <mark>przterquam</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>25</td><td>magni <mark>sunt iura</mark> laboris,</td><td class=o>magni <mark>ſuntiurs</mark> laboris,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>26</td><td>Exigui <mark>fructus, si præit alter, erunt.</mark></td><td class=o>Exigui <mark>frutus,fipreitalter,erunt.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Dextera de sacris raro gravis ære redibit,</mark></td><td class=o><mark>Dexrerade ſacrisrard grauisxrexedibit,</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Consilium precio nemo libenter</mark> emit.</td><td class=o><mark>Con(ilmm precionemolibenter</mark> emit.</td><td class=s>93%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=22' target=_blank>scan 22</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Pauca meis multas producunt semina messes, Ah, ah, quàm vitæ viuere dulce fuit. Adde, quod ingenuas contemnat Barbarus artes, Nec cupiunt leges, qui sine lege ruunt. Nulla tamen medicos, dum mors &amp; morbus adhæret, Negliget auxilium gens furibunda suum.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td>Quantum quisq; <mark>suæ</mark> credit debere saluti,</td><td class=o>Quantum quiſq; <mark>ſuz</mark> credit debere ſaluti,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>3</td><td>Tantum quisq; suo <mark>debet habere duci.</mark></td><td class=o>Tantum quiſq; ſuo <mark>debethabereduci.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>Ex me <mark>disce puer, qui sit curare seipsum,</mark></td><td class=o>&quot;Ex me <mark>dh{ce pucr,qui ic curareſaplum,</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Non eget alterius</mark> cognitionis <mark>ope.</mark></td><td class=o><mark>None egctaltcrius</mark> cognitionis <mark>opcs.</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Theologia.</mark></td><td class=o><mark>heolog REL:</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>QVi cupit indignas pl&#x27;uris diuendere</mark></td><td class=o><mark>Vicupiti ind: gras p! Ie IG: Wai</mark></td><td class=s>59%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>merces, Commendat; vero laus meliora facit. Hinc nimis immeritos</mark></td><td class=o><mark>AMIE. 2x0 tzverolaus melorafacit,</mark></td><td class=s>56%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>iactat medicina labores, Et sua plus æquo commoda</mark> iura</td><td class=o><mark>Er ſuaplus Xqu9commoda</mark> jura</td><td class=s>64%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>probant.</mark> Ars sua <mark>discenti quo possit</mark> mira videri,</td><td class=o>Ars ſua <mark>diſcentiquopoſſit</mark> mira videri, <mark>| +</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Censebant licitum transsilijssesidem.</mark></td><td class=o><mark>Cenſcbant lictumrranſihj(ſefidem, /</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>12</td><td>Plurima <mark>promittunt,</mark> sed qui <mark>promissa rependant,</mark></td><td class=o>Plurima <mark>promictunt,</mark> fed qui <mark>promiſlar Pt</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Omnia diuina cum tribuantur ope.</mark></td><td class=o><mark>o__ diuinacumtribuantur o</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Quicquid habet Solon, quicquid</mark> Galenus <mark>honoris,</mark></td><td class=o><mark>uicquid haber Solon,quieq aid</mark> Galenus <mark>honoring</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Non sibi, sed</mark> Christo laus <mark>referenda fuit. Si qua</mark></td><td class=o><mark>on fibi,ſed</mark> Chriſto laus <mark>ferenda fult, EA</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>salus hominum, si quæ concordia rerum,</mark></td><td class=o><mark>Sqhonims quz concordiarerumy</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Omnia quis nescit muneris esse Dei?</mark></td><td class=o><mark>Oania quisneſcir manceis dfoDeb 083</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>18</td><td>Nate <mark>cape moneo, ne te Dialectica fallat,</mark></td><td class=o>Nate <mark>cayemoneo,nete Diale&amp;ticafallat, &#x27; &#x27;:</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Néue trahat</mark> laqueis <mark>Philosophia suis.</mark></td><td class=o><mark>Neuctrahat</mark> laqueis <mark>Philoſophiaſuis, TUM</mark></td><td class=s>90%</td></tr>
+<tr class=afwijkend><td class=n>20</td><td><mark>Adsum relligio, superum regione</mark></td><td class=o><mark>Adſumreljig</mark></td><td class=s>53%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>profecta, Pectore sinceram compositura fidem.</mark></td><td class=o><mark>Pcctore luceramcompolituratidem. -,</mark></td><td class=s>75%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=23' target=_blank>scan 23</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>prexduxere ons von</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>1</td><td>Qui sis, qui fueras, &amp; qui post fata futurus, Sæpe mihi monitus, sæpe monendus eris. Tempora iam verè, iam sunt ea ferrea secla, In quibus ut ferrum, ferrea corda stupent. Hæc est illa dies, quam prædixere Prophetæ,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td>In <mark>qua nemo</mark> Dei curet ouile gregis.</td><td class=o>In <mark>quanemo</mark> Dei curet ouile gregis.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>Hæc est illa dies</mark> multis <mark>deflenda</mark></td><td class=o><mark>Heceſtill dics</mark> multis <mark>me rg</mark></td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>ruinis, Iustitiæ finis, nequitizæq;</mark></td><td class=o><mark>luflitix fanis,nequitizq; c</mark></td><td class=s>67%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>caput. Multa tibi</mark> multi humano <mark>de more</mark></td><td class=o><mark>Mulitatibi</mark> multi humano <mark>tang</mark></td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>loquentur, Quaq; licet captos in sua iure trahent.</mark></td><td class=o><mark>Qraqzlicetcaptos infuajuretzahent,</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Nec me contemnas, quoniam</mark> contemnor</td><td class=o><mark>| Necmecontemnas,quoniam</mark> contemnor</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>iniquis, Hoc est, quòd nobis non licet esse</mark> pares.</td><td class=o><mark>Hoceſt,quddnobisnonlicereſſe</mark> pares,</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Et</mark> quamuis <mark>pudor est, non me latuisse verebor,</mark></td><td class=o><mark>Er</mark> quamuis <mark>pudoreſt,aon melaudaſſeverebor,</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>10</td><td>Quam cecinit nemo, me licet <mark>ipsa</mark> canam.</td><td class=o>Quam cecinit nemo, me licet <mark>ipia</mark> canam;</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Nec tamen inuideo, nostris quoque laudibus</mark></td><td class=o><mark>{| Nectamen inuideo,noftris quoquelaudibus</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>obsto,</mark> Laus mihi, quam <mark>merui, non retulisse, fuit.</mark></td><td class=o>Laus mihi, quam <mark>menu,non retuliſle, fuic.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>13</td><td>Sum <mark>mitis, quoniam</mark></td><td class=o>Sum <mark>mitis,quoniam</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Deus est <mark>placabilis</mark></td><td class=o>Deus eft <mark>placabilizirz,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>iræ, Et quia sum mitis, lædere quisque cupit.</mark></td><td class=o><mark>Etrquiaſummitis,ladcre quiſquecupir,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Haud secus</mark> aduersum <mark>quàm quæ prænuntiat omen</mark></td><td class=o><mark>Haudſecus</mark> aduerſum <mark>quam quz prenuatiatomen:-</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Inter inexpletas noctua versor aues. Me ferus Herodes</mark></td><td class=o><mark>Interinexpletas noQuavyerſoraues,</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>patria decedere gente Cogit, &amp; electos increpat</mark></td><td class=o><mark>MP SIP ery we goes ms -F Cogit,&amp;eledtosincrepat wy</mark></td><td class=s>68%</td></tr>
+<tr class=geen><td class=n>19</td><td>vsque meos. Increpet vsque licet, ne te mea fata retardent,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Spes</mark> mihi <mark>de cœlo tota petenda fuit.</mark></td><td class=o><mark>fs</mark> mihi <mark>decorlorota perendafuit,</mark></td><td class=s>86%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>c pucTvirtuten exme,verimq, ſabutem,</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>21</td><td>Disce puer virtutem ex me, verámq; salutem, Fortunam ex alijs, diuitiásq; pete. Per mala, per mortem, per mille pericula vitæ, Vita periclosa[?] meta futura venit.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=24' target=_blank>scan 24</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Sed Deus est mitis, Deus est quoque iustus, &amp; ille</mark> Non sinit <mark>immeritò quemque nocere suis. Despice risores, breuis est quoque vita malorum, Et</mark> sequitur <mark>multis vita repleta malis. Christus erit vindex, quid non speremus in illo?</mark> Nemo <mark>pios lædit, quos pia cura tegit.</mark> Ut <mark>valeas, primùm placato numinis</mark> iram, Omnis ab irato numine plaga venit. <mark>Ut</mark> sis <mark>causidicus, leges edisce supremas,</mark> Nam <mark>quæ</mark> sunt <mark>Divum,</mark> sunt <mark>quoque iura</mark> virum. <mark>Qui benè</mark> me <mark>nouit, reliquas benè nouit</mark> &amp; artes, <mark>Qui malè me, nescit quæ benè scire putat. Sæpe bonæ</mark> leges prauis <mark>ex moribus ortæ,</mark> O quanto <mark>melius</mark> nos tamen esse bonos? Qui <mark>mea iura tenet, iustum</mark> sine iure sequetur, Qui <mark>mea iura fugit, per sua iura ruet. Nulla diu florent mortalia, spreta senescuntOmnia, virtutem cuncta sequuntur heræm.Est aliquid fateor vitam revocare cadentem,Sæpe tamen melius non revocasse fuit.Est aliquid populo rerum dare jura suarum,Præsentémque viris ferre doloris opem.Sed morbis animos, animas à morte tueri,Maior erit medica cognitione labor.Nititur humanam medicus defendere vitam,Fortunámque docent jura tenere suam.Nititur humanam pietas contemnere vitam,Fortunámque suo subdere posse jugo.</mark></td><td class=o>Non finit <mark>immerito que Deſpiceriſores,breuiseſtquoque vitamaly | Fr</mark> ſequitur <mark>mulltis vicarepletamalis;- +7. Chriſtug crit vindex,quidnon fperemutinlley</mark> Nemo <mark>pios[zdit,quos piacurategit; ©</mark> Vt <mark>valcas,primum placatonuminis</mark> iram, <mark>|: &#x27;&#x27;- 7</mark> Omnis ab irato numine plaga venit;/ <mark>*: ls 77 Ve</mark> fis <mark>conGieiogmidea upremas;: :-: 1</mark> Nam <mark>quz</mark> ſunt <mark>Duum</mark> ſunt <mark>quoqueiura</mark> virum;.” <mark>ui bene</mark> me <mark>nount,reliquas benenouit</mark> &amp; artes,; <mark>ui maleme,neſcit quz bene (cire pucat;”. #7 Szpe bonz</mark> leges prauis <mark>exmoribus or, -</mark> O quanto <mark>meltus</mark> nos tamen eſſe bonos? Qui <mark>incaiuratener,juſtum</mark> fine jure ſequetur, <mark>wo” &lt;4 = - .</mark> Qui <mark>meaiura fugit,per ſun juraruet,</mark></td><td class=s>60%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=25' target=_blank>scan 25</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>DIALOGUS</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>2</td><td>Iustinianus agros, Galenus corpora curat, Diuinus mentis religione colit. Si valcant homines, si vulgus pace fruatur, Quid prosunt leges? quid medicina iuvat? Mendicat medicus passim florente salute, Sordet Causidicus</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>3</td><td>si sit ubique</td><td class=o>fi fit vbique</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>quies.</mark> Alter alit morbos,</td><td class=o>Alter alit morbos</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>alter <mark>civilia bella</mark></td><td class=o>alter <mark>ciuitia be!</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Concitat, alterius</mark> gaudet <mark>uterque malis:</mark></td><td class=o><mark>Concitat,alterius</mark> gaudet <mark>veerquemalis,</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>Ille fugat</mark> morbos, bellis <mark>civilibus obstat,</mark></td><td class=o><mark>INtefugar!</mark> morbos, bellis <mark>exnlibus obſtar;</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Captat in</mark> alterius <mark>gaudia summa</mark></td><td class=o><mark>Captatin</mark> alterius <mark>rpmieerons ee</mark></td><td class=s>65%</td></tr>
+<tr class=afwijkend><td class=n>9</td><td><mark>bonis. Pharmaca Galenus, Lycurgus iurgia tractat,</mark></td><td class=o><mark>PharmacaGalenus, b</mark></td><td class=s>53%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Diuinus Dominum tradit amatque</mark></td><td class=o><mark>DivnusDominum ra Taku won</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>suum. Causidicus iuris specie producit inani,</mark></td><td class=o><mark>Caufidicusiuris ſpecieproducitinani,”</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Fortunæ medicus</mark> spe melioris alit.</td><td class=o><mark>Fortunz mcdicus</mark> ſpe melioris alit,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>13</td><td>Diuinus fratrum cui <mark>maior cura suorum,</mark></td><td class=o>Diuinus fratrum cui <mark>majorcurs ſworum,</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>Intendit</mark> vera, vera <mark>docere fide.</mark></td><td class=o><mark>NE</mark> vera, vera <mark>docercfide,</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Causidicus sævit, quando</mark> Bellona quiescit,</td><td class=o><mark>Cauſdicus fxuir,quando</mark> Bellona quieſcit,</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>Tum <mark>malè</mark> se <mark>medicus, cùm benè vulgus habet.</mark></td><td class=o>Tum <mark>male</mark> ſe <mark>medicus,cim bene ralguihabety</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Viuite concordes, diuina scientia suadet:</mark></td><td class=o><mark>Viuiteconcordes, divinaſcientiaſuadet;</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Diuinus, populus</mark> cum <mark>valet, ipse valet.</mark></td><td class=o><mark>Diuinus,populus</mark> cum <mark>valer, ipſevalet;</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>Alter <mark>in æternis solatur litibus, alter</mark></td><td class=o>Alter <mark>inrermsſoJaturlitibus,aſter</mark></td><td class=s>83%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Dumpromittir pen loner pine</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>20</td><td>Dum promittit opem, tollit auarus</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>opem. Multa Sophi iactant, multi quoque multa loquuntur,</mark></td><td class=o><mark>MultaSophiiaQant,multi</mark></td><td class=s>60%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>Sed quæ Philosophus disputat, iste facit.</mark></td><td class=o><mark>Sedquz Philoſophusdiſpurar</mark></td><td class=s>73%</td></tr>
+<tr class=geen><td class=n>23</td><td>Ille canit pacem, pacem, canit ille</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>salutem,</mark> Nec <mark>tamen oppressos ille, vel ille levat. Causidicus</mark></td><td class=o>Nec <mark>tamenoppreſſosille, vell illeleuar,</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>leges, diuina scientia pacem, Pharmaca dat</mark></td><td class=o><mark>diuinaſcientiapacem, -</mark></td><td class=s>70%</td></tr>
+<tr class=geen><td class=n>26</td><td>medicus, posse valere Deus.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=26' target=_blank>scan 26</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Lex æquum spondet, medicina remedia, præstat Utraque divinæ cognitionis amor. Cedat lex paci, cedat medicina saluti,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Causidicus, medicus</mark></td><td class=o><mark>| Caufidicus,medicus</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>cedat uterque mihi.</mark></td><td class=o><mark>cedae vterquemihi,</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>DAT GALENVS opes, dat Iustinianus honores,</mark></td><td class=o><mark>Dar Gapanvs opes,datTuſtiniatiug</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>dat Christus</mark> vitam <mark>maius utrisque</mark> bonum.</td><td class=o><mark>datChriſtux</mark> vitam <mark>maiu3 ytriſque</mark> bonum,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>6</td><td>Quis mihi <mark>divitias? quarum mihi</mark> copia <mark>Christus, Non</mark></td><td class=o>Quis mihi <mark>divitias?quarum nuhi</mark> copia <mark>Chriſtug</mark></td><td class=s>89%</td></tr>
+<tr class=geen><td class=n>7</td><td>eget humanis qui bona sacra tenet.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Quis</mark> dabit ulla <mark>mihi, quorum dedit omnia</mark></td><td class=o>dabit vlla <mark>miki,quorum</mark></td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>Christus,</mark> Nemo <mark>Deo, nobis nemo</mark> daturus <mark>erit.</mark></td><td class=o>Nemo <mark>Deo,nobis =—_</mark> daturus <mark>cric,</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Cui satis</mark> est quodcunque satis natura rependit,</td><td class=o>eſt quodcunque ſatis natura rependit,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>11</td><td>Huic satis est summum <mark>participare</mark> bonum.</td><td class=o>Huic ſatis eſt ſummum <mark>parcicipare</mark> bonum.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>Dispereant quicunque sua bonitate <mark>probandas</mark></td><td class=o>Diſpereant quicunque ſua bonitate <mark>probandes,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Artifices, artes vilitate probant.</mark></td><td class=o><mark>Artifices,artes viihicate probanr,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>14</td><td>Esse bonos facile <mark>est, quales optamus haberi,</mark></td><td class=o>Eſſe bonos facile <mark>eſt,quales opramus</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Esse</mark> bonos <mark>medicos, causidicósque bonos.</mark></td><td class=o><mark>Eflebonos medicos,caufidicoſque</mark> bonos,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>At quantum hæc bonitas</mark> vera <mark>bonitate recedit,</mark></td><td class=o><mark>Ar quantuymhzc boniras</mark> vera <mark>bonitaterecedit,</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Esse</mark> bonos <mark>medicos, nec tamen esse bonos.</mark></td><td class=o><mark>Edtebonos medicos,nec tameneſſe</mark> bonos.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>18</td><td>Attamen <mark>esse bonos alia ratione</mark> fatemur,</td><td class=o>Attamen <mark>eſle bonosaliaratione</mark> fatemur,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Esse bonis fortis, non</mark> bonitate bonos.</td><td class=o><mark>Efle bonisſortis,non</mark> bonitate bonos.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td>Nunc medicina sua <mark>iactet</mark> bonitate <mark>superba,</mark></td><td class=o>Nunc medicina ſua <mark>iaQter</mark> bonitate <mark>ſuperb,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>21</td><td>Esse <mark>bonos</mark> medicos, <mark>Christicolásque malos.</mark></td><td class=o>Eſſe <mark>bogos</mark> medicos, <mark>Chriſticolaſque malog</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Ah quanto melior, quanto fœlicior illis,</mark></td><td class=o><mark>Aliquanto melior,quanto foeliciorilhs, &#x27;</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Quæ facit esse bonis,</mark> &amp; <mark>bonitate</mark> bonos?</td><td class=o><mark>&#x27;Qurfaciteſſe bois,</mark> &amp; <mark>bonicate</mark> bonos?</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>24</td><td>Denique <mark>quid prodest</mark> nummis onerare <mark>crumenam?</mark></td><td class=o>Denique <mark>quidptodeſt</mark> nummis onerare <mark>crumenamy.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Divitiásque animæ</mark> morte parare graves?</td><td class=o><mark>Divitiaſque animz</mark> morte parare graues?</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>26</td><td>Non honor huius erit <mark>studij, non</mark> copia rerum</td><td class=o>Non honor huius erit <mark>ſtudij,non</mark> copia rerum-</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Fructus erit, quamuis</mark> hic quoque fructus <mark>erit.</mark></td><td class=o><mark>Frucuverit,quamuis</mark> hic quoque fructus <mark>cite</mark></td><td class=s>91%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=27' target=_blank>scan 27</a></h3>
+<p class=no>de OCR volgt deze scan slecht (kolommen?): regels die alleen in de OCR staan worden hier niet gemeld</p>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Sed quod utrisque fuit melius, cum utrisque salutem Unà dando feres, atque ferendo dabis. Disce igitur semper, semper didicisse juvabit, Quæ magis, hæc, quo sunt cognitiora, juvant, Quid precor infœlix? forsan juvenilior ætas Retrahit, &amp; mores non sinit esse probos. At si tantus</mark> amor medicas <mark>cognoscere vires,</mark> Seu <mark>potius legum</mark> tanta Cupido tenet. <mark>J rue</mark> ventosus, rue <mark>quò te</mark> duxerit error, <mark>Jngratúsque</mark> meos <mark>linque, relinque lares. J fuge delitias;</mark> miserum <mark>fortuna reducet,</mark> Cum fuerint satis <mark>quæque probata tuis. Ah quoties</mark> monui; <mark>quoties</mark> me <mark>recta monentem Despicie, s</mark> falsi captus amore <mark>boni?</mark> Cedit &amp; ipse mihi <mark>Phœbus, mihi maxima</mark> Pallas, <mark>Pallas amatrices vincere</mark> digna Deas. Cedit <mark>&amp; ipse suas nobis Prometheus</mark> artes, <mark>Non illi cœlum, sed</mark> mihi scire datur. <mark>Quid referam vates? vates quoque numen adorant, Et quæcunque</mark> docent, Lege <mark>favente</mark> docent. <mark>Vt nulli cedam, mihi quæque</mark> scientia <mark>cedit, Vt cedant reliquæ</mark> proximitate mei. <mark>Sunt qui Diuinum voluentes nomen in</mark> ore, Hac saltem vitij suspitione <mark>vacant,</mark> Hoc <mark>tamen</mark> ut <mark>faciant, nunquam peccasse fatentur,</mark> Sed semper Domini <mark>nomen in</mark> ore sonan t <mark>Hos Deus irridet, vetat hæc exempla tenere, Quorum omnis pietas nomine sita suo.</mark></td><td class=o><mark>Atfitantus</mark> amor medicas <mark>cognoſcerevizes, - |.</mark> Seu <mark>potiusJegum</mark> tanta Cupido tenet,.; <mark>,, TJ Jruc</mark> ventoſus, rue <mark>quote</mark> duxerit error, <mark>Jogra:tiſque</mark> meos <mark>linquezrelinque lareg Jfugedelicias;</mark> miſerum <mark>fortunareducer,,... 5</mark> Cum fuerjnt fatis <mark>quzque probatatuis.,.,, Ahquoties</mark> monuj; <mark>quotes</mark> me <mark>rectamonentern. Deſpicie,s</mark> falfi captus amore <mark>bon? 11) » }</mark> Cedit &amp; ipſe mihi <mark>Phorbus,mihi maxamaPallas,</mark> Pallas <mark>amatricesvincere</mark> digna Deas. <mark>TIRE</mark> Cedit <mark>&amp;ipſeſuasnobisPrometheus</mark> artes, <mark>5 Nonilliceelum,ſed</mark> mihi ſcire datur, <mark>1 Quidreferamyates? yates quoquenumen adoranty Ec quzcunque</mark> docent, Lege <mark>faucnte</mark> docent, <mark>Vrnulli cedam,milzi quzque</mark> ſcientia <mark>cedity / &gt; - Vrcedautreliquz</mark> proximitate mei, <mark>224 SunequiDiuinum yoluentes nomenin</mark> ore, <mark>_ n</mark> Hac ſaltem vitij ſuſpitione <mark>yacant,</mark> Hoc <mark>tameu</mark> vt <mark>faciant,nunquam peccaſſefatentur,</mark> Sed ſemper Domini <mark>nomenin</mark> ore ſonan t</td><td class=s>75%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=28' target=_blank>scan 28</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Nomen habet numen, qui sacro nomine gaudet,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>2</td><td>Hunc etiam sancto vivere</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>3</td><td>more decet. Quòd si talis erit, sic-</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>ut sunt mille malorum, Non erat hæc verbi culpa, docentis erat. Vive velut moriens, qui dicis</mark> vivere <mark>Christo,</mark></td><td class=o><mark>talizerir,fic Vue vtlut moriens,qui difcis</mark> viuere <mark>Chiiſto;</mark></td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Disce prius mundo</mark> pro ratione mori.</td><td class=o><mark>Diſceprius mands</mark> pro ratione mori.</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Spiritus ut primum</mark> cum corpore <mark>fœdus iniret,</mark></td><td class=o><mark>Spiriresyrprimam</mark> cum corpore <mark>fixdasiniret,</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>7</td><td>Omnipotens <mark>terram fecit utrisque domum,</mark></td><td class=o>Omnipotens <mark>terramfecit ytriſquedomam,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>8</td><td>Scilicet ut <mark>vani</mark> videant ludibria mundi,</td><td class=o>Scilicet vt <mark>yani</mark> videant ludibria mundi,</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>Quò mens maiori flagret amore</mark> poli.</td><td class=o><mark>Quomens maiorifla jones</mark> poli,</td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Pauci temporibus Christum sapuere peractis,</mark> In <mark>tenebris latuit</mark></td><td class=o><mark>Paucicemporibus Gpuere perattis, A $</mark> In</td><td class=s>65%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>cendbele hulk levhanermda dit,</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>lex veneranda diù.</mark> Iam <mark>primùm lucere</mark> dies mortalibus orta</td><td class=o><mark>V &amp; -</mark> Jam <mark>prmimlncere</mark> dies mortalibus orta</td><td class=s>77%</td></tr>
+<tr class=geen><td class=n>12</td><td>Cœpit,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>13</td><td>ut <mark>à tenebris sit</mark> vigilasse satis.</td><td class=o>vt <mark>Jtcnebris fie</mark> vigilaſſe ſatis.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>14</td><td>Iam fructus <mark>spectate novos, iam</mark> condite <mark>messes,</mark></td><td class=o>Jam fructus <mark>ſpetate nouos,tam</mark> condite <mark>mellex,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Condite, non</mark> semper <mark>tempora solis erunt.</mark></td><td class=o><mark>Condite;hon</mark> ſemper <mark>temporaſohs erune,</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>Hæc tamen ut minimè moveant, quæ</mark> credo</td><td class=o><mark>Hzetamienvrminims moueatit,quz</mark> credo</td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>movere Plurimum, &amp; à nostro sordeat</mark></td><td class=o><mark>Plyrimum,$ 2 rioſtroſordeat</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>18</td><td>ore decus.</td><td class=o>ore decus,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>Venturæ moveat melioris</mark> gloria <mark>vitæ,</mark></td><td class=o><mark>«Vere moucarmelioris</mark> gloria <mark>vitz,</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Commoueatque salus, commoueatque Deus.</mark></td><td class=o><mark>Commoucaxtque ſalus,commouecatqueDeug,</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>Quis <mark>lucem illius lucis, quis gaudia</mark></td><td class=o>Quis <mark>icemilliuslacis,quis A</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>fando Commemoret, quorum</mark> pars meminisse <mark>fuit?</mark></td><td class=o><mark>Commemoret,quorum</mark> pars meminiſſe <mark>fait?</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>23</td><td>Quum <mark>tuus ex alto</mark> per me, pater, <mark>alta petentem,</mark></td><td class=o>Quum <mark>tyus exalto</mark> per me, pater <mark>altaperctitem,</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>Talibus excipiet voce favente Deus.</mark></td><td class=o><mark>Talibys cxc1pier yoce fanenteDetis,</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Salve chara mei soboles, mea gloria salve,</mark></td><td class=o><mark>Saluechara mciſobolcs,mea gloriafalne, *</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>Cœlorumque decus, delitiæque patris.</mark></td><td class=o><mark>Codonmyquedecus,delitixque parris,””</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Accipe mercedem, tantorum</mark> digna <mark>laborum</mark></td><td class=o><mark>Accipemercedem,tantoram</mark> digna <mark>1ibortih</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Præmia, quæ nemo</mark> me <mark>nisi dante dabit.</mark></td><td class=o><mark>Premia,quznecms,</mark> me <mark>nifdantedab. *</mark></td><td class=s>83%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=29' target=_blank>scan 29</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Est mihi cura tui, quoniam tibi</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>cura meorum, Doctrina vitij damna rependo</mark></td><td class=o><mark>Do&amp;rinavity damnar</mark></td><td class=s>60%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>tua. Ecce tibi cœlum, regno succede paterno,</mark> Non <mark>meruit talem</mark></td><td class=o><mark>EccetibicorJumgregno ſuceedepaterno,...._.:.....,.._-</mark> Non <mark>fry 35/14&quot; 15k</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>sordida terra virum.</mark> Maximus <mark>electos inter celebrare fideles,</mark></td><td class=o><mark>yium,,..</mark> Maximus <mark>ele&amp;osinter celebrerefideles,</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>Vt celebres nomen <mark>semper in ore meum.</mark></td><td class=o>Vt celebres nomen <mark>ſe</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Fortunatæ puer, multo fœlicior olim,</mark></td><td class=o><mark>Fortunate puer,multofoelicioroli,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Cūm fuerint oculis ista notata</mark> tuis.</td><td class=o><mark>Cymfuerintoculis iſtanoraca</mark> tuis,</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>I</mark> modo natorum charissime nate meorum,</td><td class=o><mark>]</mark> modo natorum chariffime nate meorum,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>I bone, quò studij vela reflectat amor.</mark></td><td class=o><mark>Jbone,quoſtudij velareflefatamor, &#x27;</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>Seu <mark>curantis opes, seu iam dicentis honores,</mark></td><td class=o>Sev <mark>curantisopes,ſcu</mark></td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>11</td><td>Seu, vitam <mark>malis, elige, vita tua</mark> est.</td><td class=o>Seu, vitam <mark>malis,clige,vira toa</mark> eſt,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>12</td><td>Author.</td><td class=o>Author <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Pace precor, quoniam</mark> fas est succumbere</td><td class=o><mark>(PAceprecor,quoniam</mark> fas eſt ſuccumbere</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>iussis, Nec valeo ad</mark> varios <mark>unus arator</mark> agros,</td><td class=o><mark>Necvalcoad</mark> varios <mark>vnusarator</mark> agros,</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Vos, inquam, Dominæ</mark> iuueni concedite <mark>vestro,</mark></td><td class=o><mark>m, Dominz</mark> iuveni concedite <mark>veltro,</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Vt sit fas</mark> Dominam sponte notare <mark>suam.</mark></td><td class=o><mark>Veſicfas</mark> Dominam ſponte notare <mark>ſuarn,</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Egregios verò cunctæ meruistis honores,</mark></td><td class=o><mark>egios vero cuntz mermiſtishonores, -</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Quæque</mark> placet <mark>vestrum, cuique placere</mark></td><td class=o>placet <mark>yveltrum, cuiqueplacere</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>velim.</mark></td><td class=o><mark>velims,</mark></td><td class=s>91%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W36480_Smith_Jurisprudenti_medicinae_et_theologiae_dialogus_dulcis_1592.pdf#page=30' target=_blank>scan 30</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Opacer, Fcufxearz bezta ther,</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Lex, edict Mt, Roden</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Firwat pus abit Tres</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>1</td><td>Sed tamen {e}vobis (liceat modo verius uti) Una magis mentem commouet usque meam. Iura probo, medicos laudo, sed numen honoro Christe</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>2</td><td>tuum. Satis est posse placere Deo. Adijce seruatis unum pater optime serum: O pater, ô curæ cura beata meæ.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>3</td><td>FINIS.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>4</td><td>Lex, medicina, [illegible, ~5 letters], fortes animæ, corpora, mentes, Firmat, curat, alit, pascit, saluata fide.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
