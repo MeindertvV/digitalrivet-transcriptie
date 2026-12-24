@@ -32,7 +32,7 @@ Two sessions may share a shard, the second with --reverse: each takes the other'
 they meet in the middle. At its start it merges origin/main into results-<shard>, so the code of backend/ is main's, not that of the day
 the branch began.
 """
-import argparse, os, subprocess, sys, time, urllib.request
+import argparse, os, signal, subprocess, sys, time, urllib.request
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
@@ -43,6 +43,9 @@ DEFAULT_BASE = os.environ.get("PDF_BASE", "")
 DONE = ("book.json", "ocr_regels.json", "toc_context.json", "translation_en.json")   # a work with all of these is skipped
 WAIT = 600          # --follow: seconds between two looks at main for new works
 WAIT_MAX = 48 * 3600   # --follow: stop after this long without a new work
+HALT = "haiku_stop"    # --via claude: this file on main stops every run, also halfway a work (owner, 24-12: "ga door tot
+                       # weektegoed op 85%"); the server puts it there (testset/work/haiku_dicht/rem.sh), see halted()
+HALT_EVERY = 300       # seconds between two looks for it
 
 
 def spent(cache: dict) -> float:
@@ -159,13 +162,36 @@ def dense(work: str, pdf: Path) -> int | None:
     return int(v)
 
 
-def step(work: str, name: str, cmd: list[str], env: dict) -> int:
-    """One step for one work, from backend/, its output in out/<work>/<name>.log."""
+class Halt(Exception):
+    """The file HALT is on main."""
+
+
+def halted() -> bool:
+    """HALT is on main now. When main cannot be fetched, the last look counts."""
+    sh("git", "fetch", "-q", "origin", "main", check=False)
+    return sh("git", "cat-file", "-e", f"origin/main:{HALT}", check=False).returncode == 0
+
+
+def step(work: str, name: str, cmd: list[str], env: dict, watch: bool = False) -> int:
+    """One step for one work, from backend/, its output in out/<work>/<name>.log. watch: look for HALT meanwhile; when
+    it is there the step is stopped with all its children, and Halt goes up. The pages read are kept (raw/)."""
     log = OUT / work / f"{name}.log"
     log.parent.mkdir(parents=True, exist_ok=True)
     with open(log, "a") as fh:
-        return subprocess.run([sys.executable, *cmd], cwd=ROOT / "backend", env=env,
-                              stdout=fh, stderr=subprocess.STDOUT).returncode
+        p = subprocess.Popen([sys.executable, *cmd], cwd=ROOT / "backend", env=env, stdout=fh,
+                             stderr=subprocess.STDOUT, start_new_session=watch)
+        while True:
+            try:
+                return p.wait(HALT_EVERY if watch else None)
+            except subprocess.TimeoutExpired:
+                if halted():
+                    os.killpg(p.pid, signal.SIGTERM)
+                    try:
+                        p.wait(30)
+                    except subprocess.TimeoutExpired:
+                        os.killpg(p.pid, signal.SIGKILL)
+                        p.wait()
+                    raise Halt(work)
 
 
 def main() -> None:
@@ -275,6 +301,10 @@ def main() -> None:
             print(f"budget reached: ${s:.2f} of ${a.budget:.2f}; stopping", flush=True)
             stop = True
             break
+        if not sail and halted():
+            print(f"{HALT} on main: stopping", flush=True)
+            stop = True
+            break
         tried.add(w)
         pdf = PDFS / f"{w}.pdf"
         t0 = time.time()
@@ -306,7 +336,7 @@ def main() -> None:
         profile = ["--profile"] if w in special else []
         # --geen-proef: the check whether the library has the text already needs the server's index and books, not here
         via = ["--via", "sail", "--poll", "60"] if sail else ["--via", "claude", "--workers", str(a.workers)]
-        rc = step(w, "transcribe", ["transcription/transcribe.py", str(pdf), *via, "--geen-proef", *profile], env)
+        rc = step(w, "transcribe", ["transcription/transcribe.py", str(pdf), *via, "--geen-proef", *profile], env, not sail)
         own_layer = sail and w not in layered
         push(w, branch, own_layer)
         failed = OUT / w / "failed.txt"
@@ -315,16 +345,16 @@ def main() -> None:
         pages = ",".join(dict.fromkeys(f for f in (l.split("\t")[0].strip() for l in failed.read_text().splitlines())
                                        if f.isdigit())) if failed.exists() else ""
         if pages:
-            step(w, "repair", ["transcription/transcribe.py", str(pdf), *via, "--pages", pages, *profile], env)
+            step(w, "repair", ["transcription/transcribe.py", str(pdf), *via, "--pages", pages, *profile], env, not sail)
         if (OUT / w / "book.json").exists():
             if not (OUT / w / "ocr_regels.json").exists():
-                step(w, "ocr_regels", ["ocr_check/line_compare.py", str(OUT / w), "--pdf", str(pdf)], env)
+                step(w, "ocr_regels", ["ocr_check/line_compare.py", str(OUT / w), "--pdf", str(pdf)], env, not sail)
             ask = ["--via", "sail"] if sail else ["--via", "claude"]   # owner, 18-12: "alles via Deepseek sail"
             if not claude_off and not (OUT / w / "toc_context.json").exists():
-                step(w, "toc_context", ["contents/toc_context.py", wid, *ask], env)
+                step(w, "toc_context", ["contents/toc_context.py", wid, *ask], env, not sail)
             if not claude_off and not a.no_translate and not (OUT / w / "translation_en.json").exists():
                 step(w, "translate", ["translation/translate.py", str(OUT / w), "--lang", "en", *ask,
-                                      "--workers", str(a.workers)], env)
+                                      "--workers", str(a.workers)], env, not sail)
             if (OUT / w / "translation_en.json").exists() and not (OUT / w / "interlinear_en" / "links.json.gz").exists():
                 step(w, "interlinear_links", ["sentences/interlinear.py", "--src", str(OUT / w / "translation_en.json"),
                                               "--out", str(OUT / w / "interlinear_en"), "--via", "none", "--pair",
@@ -374,4 +404,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Halt as e:                      # halfway a work: its pages so far go to the branch, a next run goes on
+        push(str(e), sh("git", "rev-parse", "--abbrev-ref", "HEAD").stdout.strip())
+        print(f"{HALT} on main: stopped halfway {e}", flush=True)
