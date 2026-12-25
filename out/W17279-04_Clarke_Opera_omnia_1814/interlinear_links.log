@@ -1,0 +1,104 @@
+W17279: 9077 units; loading LaBSE and Whitaker's Words
+   LaBSE on nothing (--pair lexical); 0 pairings in the cache
+   100/9077 units aligned and analysed
+   200/9077 units aligned and analysed
+   300/9077 units aligned and analysed
+   400/9077 units aligned and analysed
+   500/9077 units aligned and analysed
+   600/9077 units aligned and analysed
+   700/9077 units aligned and analysed
+   800/9077 units aligned and analysed
+   900/9077 units aligned and analysed
+   1000/9077 units aligned and analysed
+   1100/9077 units aligned and analysed
+   1200/9077 units aligned and analysed
+   1300/9077 units aligned and analysed
+   1400/9077 units aligned and analysed
+   1500/9077 units aligned and analysed
+   1600/9077 units aligned and analysed
+   1700/9077 units aligned and analysed
+   1800/9077 units aligned and analysed
+   1900/9077 units aligned and analysed
+   2000/9077 units aligned and analysed
+   2100/9077 units aligned and analysed
+   2200/9077 units aligned and analysed
+   2300/9077 units aligned and analysed
+   2400/9077 units aligned and analysed
+   2500/9077 units aligned and analysed
+   2600/9077 units aligned and analysed
+   2700/9077 units aligned and analysed
+   2800/9077 units aligned and analysed
+   2900/9077 units aligned and analysed
+   3000/9077 units aligned and analysed
+   3100/9077 units aligned and analysed
+   3200/9077 units aligned and analysed
+   3300/9077 units aligned and analysed
+   3400/9077 units aligned and analysed
+   3500/9077 units aligned and analysed
+   3600/9077 units aligned and analysed
+   3700/9077 units aligned and analysed
+   3800/9077 units aligned and analysed
+   3900/9077 units aligned and analysed
+   4000/9077 units aligned and analysed
+   4100/9077 units aligned and analysed
+   4200/9077 units aligned and analysed
+   4300/9077 units aligned and analysed
+   4400/9077 units aligned and analysed
+   4500/9077 units aligned and analysed
+   4600/9077 units aligned and analysed
+   4700/9077 units aligned and analysed
+   4800/9077 units aligned and analysed
+   4900/9077 units aligned and analysed
+   5000/9077 units aligned and analysed
+   5100/9077 units aligned and analysed
+   5200/9077 units aligned and analysed
+   5300/9077 units aligned and analysed
+   5400/9077 units aligned and analysed
+   5500/9077 units aligned and analysed
+   5600/9077 units aligned and analysed
+   5700/9077 units aligned and analysed
+   5800/9077 units aligned and analysed
+   5900/9077 units aligned and analysed
+   6000/9077 units aligned and analysed
+   6100/9077 units aligned and analysed
+   6200/9077 units aligned and analysed
+   6300/9077 units aligned and analysed
+   6400/9077 units aligned and analysed
+   6500/9077 units aligned and analysed
+   6600/9077 units aligned and analysed
+   6700/9077 units aligned and analysed
+   6800/9077 units aligned and analysed
+   6900/9077 units aligned and analysed
+   7000/9077 units aligned and analysed
+   7100/9077 units aligned and analysed
+   7200/9077 units aligned and analysed
+   7300/9077 units aligned and analysed
+   7400/9077 units aligned and analysed
+   7500/9077 units aligned and analysed
+   7600/9077 units aligned and analysed
+   7700/9077 units aligned and analysed
+   7800/9077 units aligned and analysed
+   7900/9077 units aligned and analysed
+   8000/9077 units aligned and analysed
+   8100/9077 units aligned and analysed
+   8200/9077 units aligned and analysed
+   8300/9077 units aligned and analysed
+   8400/9077 units aligned and analysed
+   8500/9077 units aligned and analysed
+   8600/9077 units aligned and analysed
+   8700/9077 units aligned and analysed
+   8800/9077 units aligned and analysed
+Traceback (most recent call last):
+  File "/home/user/digitalrivet-transcriptie/backend/sentences/interlinear.py", line 685, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/digitalrivet-transcriptie/backend/sentences/interlinear.py", line 541, in main
+    built.append(prepare_unit(u, aligner, analyzer))
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/digitalrivet-transcriptie/backend/sentences/interlinear.py", line 290, in prepare_unit
+    for li, ei in (aligner.align(la_s, en_s) if la_s and en_s else [(list(range(len(la_s))), [])]):
+                   ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/user/digitalrivet-transcriptie/backend/sentences/link.py", line 577, in align
+    prev = best[at][1]
+           ~~~~^^^^
+KeyError: (2, 51)
