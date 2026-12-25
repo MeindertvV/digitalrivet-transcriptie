@@ -1,0 +1,870 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608</h1>
+<p>24 scans met tekst, 24 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 753 regels vergeleken, gemiddelde overeenkomst 90%.</p>
+<div class=bar><i style='width:83.26693227091633%;background:var(--goed)' title='goed: 627'></i><i style='width:13.811420982735724%;background:var(--redelijk)' title='redelijk: 104'></i><i style='width:0.796812749003984%;background:var(--afwijkend)' title='afwijkend: 6'></i><i style='width:2.1248339973439574%;background:var(--geen)' title='geen: 16'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 627</span><span style='color:var(--redelijk)'>redelijk: 104</span><span style='color:var(--afwijkend)'>afwijkend: 6</span><span style='color:var(--geen)'>geen: 16</span><span>OCR-regels zonder transcriptie: 3</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=2' target=_blank>scan 2</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr><td class=n>1</td><td>De</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>2</td><td>VERA RELIGIONE</td><td class=o>VERA RELIGIONE</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>seu</mark> PIETATE</td><td class=o><mark>fcu</mark> PIETATE</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>4</td><td>THESES THEOLOGICAE</td><td class=o>THESES THEOLOGICAE</td><td class=s>100%</td></tr>
+<tr><td class=n>5</td><td>AB</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>6</td><td>AMANDO POLANO</td><td class=o>AMANDO PoLANO</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>A POLANSDORF</td><td class=o>A POLANSDORF</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>propositæ</mark></td><td class=o><mark>propotitz</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>9</td><td>De quibus</td><td class=o>De quibus</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Ad diem 21. Januarii,</mark> DOMINO <mark>JESU</mark></td><td class=o><mark>di rd £m zr. Japnuarit,</mark> DOMINO <mark>JESAH</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>11</td><td>benedicente, <mark>interrogantibus</mark></td><td class=o>benedicente <mark>tnterrogautibus</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>12</td><td>respondebit</td><td class=o>refpondebit</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>M. JOHANNES WOLLEBIUS</mark></td><td class=o><mark>M.JoHaNNEes WorrsBis</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>14</td><td>Basiliensis.</td><td class=o>Bafilienfis.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>15</td><td>BASILEÆ,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>Typis CONRADI WALDKIRCHI.</mark></td><td class=o><mark>CoNRApI WarpkiRcHl.</mark></td><td class=s>67%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>Jnno ela Iocpzilr.</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>17</td><td>Anno cIↄ Iↄ CVIII.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=3' target=_blank>scan 3</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>ILLUSTRIBUS</mark> AC <mark>VERE</mark> GENEROSIS</td><td class=o><mark>ILLASTRIBHS</mark> AC <mark>FERE</mark> GENEROSIS</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>2</td><td>DOMINIS</td><td class=o>DoMINIS</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>DN. JOHANNI ET <mark>DN. ANDREAE</mark></td><td class=o>DN. JOHANNI ET</td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>FYRLEIIS</mark> BARONIBUS <mark>A Dam-</mark></td><td class=o><mark>FxarLEHS</mark> BARONIBUS</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>5</td><td>brovvicza,&amp;c.</td><td class=o>brovvicza,&amp;c.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>AMANDUS</mark> POLANUS <mark>A POLANSDORE</mark></td><td class=o><mark>AnuANDusS</mark> POLANuS</td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>pacis &amp; gratiæ</mark> Christi incrementa</td><td class=o><mark>pacis&amp; gratie</mark> Chrifti incrementa</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>precatur.</td><td class=o>precatur.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>ΜΕΤΙΣΤΟΝ ἀληθῶς κ[?] παμμυρί[?] ἀγαθὸν, τὸν Θεὸν ἡ γνῶσις, ait</mark> Theodoretus Sermone duodecimo <mark>de Græcarum</mark> affectionum</td><td class=o><mark>te ]</mark> &quot;Theodoretus Sermone duodecimo <mark>dc Gracarum</mark> affectionum</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>curatione,id</mark> est, Maximum <mark>verè &amp; omnino ingens bonum est, divi-</mark></td><td class=o><mark>curationc;id</mark> eft, Maximum <mark>ver?d omninoingensbonum eff drvi¬</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>11</td><td>narum rerum cognitio. <mark>Verùm</mark> non <mark>sufficit hæc, neque consum-</mark></td><td class=o>narum rerum cognitio. <mark>Verüm</mark> non <mark>fufficithec,nequeconfum¬</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>matum hominem reddit, sed <mark>oportet ad</mark> cognitionem adjungi</td><td class=o>matum hominem reddit, fed <mark>oportetad</mark> cognitionem adjungi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>constantem operationem. Necesse est igitur <mark>non solùm</mark> scire quid de <mark>Deo</mark></td><td class=o>conftantem operationem. Neceffe eft igitur <mark>nonfolüm</mark> fcire quid de <mark>Dco</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>sentiendum sit, verùm</mark> etiam ad illius Legem vitam <mark>moresq; instituere.</mark> U-</td><td class=o><mark>fenticndum fit,verüm</mark> etiam ad illius Legem vitam <mark>moresd; inftituerc.</mark> U¬</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>tramque complectitur RELIGIO VERA, Græcis θεοσέβεια dicta, quæ</mark> ut</td><td class=o><mark>tràmque complc&amp;titur Rz L1610 v ka, Gracis /siGeisdita , qua</mark> ut</td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>Clemens Alexandrinus libro secundo Stromatum definit, est <mark>πράξις ἐπιστήμη[?]</mark></td><td class=o>Clemens Alexandrinus libro fecundo Stromatum definit, eft <mark>area due empdpn o</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>ἀκόλουθος Θεῷ, operatio Deum sequens &amp;</mark> imitans. De <mark>ea</mark> theses hasce vobis, <mark>Il-</mark></td><td class=o><mark>Denm fequensQ</mark> imitans. De <mark>ca</mark> thefes hafce vobis, <mark>II¬</mark></td><td class=s>72%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>lustres &amp; Generosi</mark> Domini <mark>Barones, inseribere visum fuit, tum</mark> quia exem-</td><td class=o>Domini <mark>Baroncs,infcribere vifumfuit,tum</mark> quia exem¬</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>19</td><td>plo vestro aliis in religionis <mark>veræ</mark> amore &amp; exercitio in hac <mark>Academia</mark> ve-</td><td class=o>plo veftro aliis in religionis <mark>verz</mark> amore &amp; exercitio in hac <mark>Academica</mark> ve¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>stra peregrinatione prælucetis, &amp; ut fiduciam</mark> de vobis concipio, in patria</td><td class=o><mark>ftraperegrinationepralucetis , &amp;utfiduciam</mark> de vobis concipio, in patria</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>prælucere non desinetis,</mark> quum <mark>veræ</mark> religionis ingenium sit non deficere:</td><td class=o><mark>pralucerenon éefinetis,</mark> quum <mark>vera</mark> religionis ingenium fit non deficere:</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td>tum quia <mark>meæ</mark> quoque in vos <mark>observantiæ testimonium</mark> exstare <mark>cupio, natæ</mark></td><td class=o>tum quia <mark>mez</mark> quoque in vos <mark>obfervantiateftimonium</mark> exftare <mark>cupio,na¬</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>ex vestra pietate</mark> &amp; virtute, ad <mark>quam domesticus autor</mark> &amp; assiduus hor-</td><td class=o><mark>cx veftrapietate</mark> &amp; virtute; ad <mark>quamdomefítrcusautor</mark> &amp; affiduus hor¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>tator</mark> vobis <mark>exstitit præstantissimus Vir Dn. Salomon Neugebauerus, Epho-</mark></td><td class=o><mark>zator</mark> Vobis <mark>cxfiftit pr(tatiffimus VirDn.Salomon Neugebauetus,Epho¬</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>rus</mark> vester fidissimus. <mark>Supplex autem veneror DOMINUM JESUM</mark> ut vos</td><td class=o><mark>sus</mark> vefter fidiffimus. <mark>Supplexautem vencros Dou ruM ]xsuw</mark> ut vos</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>non tantùm</mark> hoc <mark>incunte novo anno, verùm etiam</mark> toto <mark>vitæ</mark> hujus curricu-</td><td class=o><mark>nontantüm</mark> hoc <mark>ineuntenovoanno,verüm ctiam</mark> toto <mark>vite</mark> hujus curricu¬</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>lo gratiose regat, potenter servet <mark>&amp; omni vero bono σωτηρίᾳ[?]</mark></td><td class=o>lo gratiose regat, potenter fervet</td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>καὶ δόξῃ</mark> cumulet. Perscriptum <mark>Basileæ die</mark></td><td class=o><mark>éiriGea)</mark> cumulet. Perfcriptum <mark>Bafilez dic</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>29</td><td>undecimo Januarii, An-</td><td class=o>undecimo Januarii, An¬</td><td class=s>100%</td></tr>
+<tr><td class=n>30</td><td>no 1608.</td><td class=o></td><td class=s></td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=4' target=_blank>scan 4</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>THESIS I.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>VERAM Religionem &amp; pietatem omnes in ore habent,</mark></td><td class=o><mark>De vera Religione eu Pietate</mark></td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>pauci in corde, pauci in opere, quum eam nec intelligant, nec</mark> ament, nec</td><td class=o><mark>Péquumcamnecintelliganonec</mark> ament, nec</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>4</td><td>exerceant. <mark>Nobis jam</mark> propositum est <mark>declarare</mark></td><td class=o><mark>A2</mark> exerceant. <mark>Nobisjam</mark> propofitum eft <mark>de¬</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>essentiam &amp; affectiones ejus, cum</mark> serio voto, ut</td><td class=o><mark>ddr effentiamc affecitonesejus,cum</mark> ferio voto, ut</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>6</td><td>Deus ille benignissimus <mark>veræ</mark> religionis &amp; pietatis au-</td><td class=o>Deus ille benigniffimus <mark>vere</mark> religionis &amp; pietatis au¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>tor, eam</mark> in corde <mark>nostro gignat, corroborat,</mark> conservet;</td><td class=o><mark>tor,eam</mark> in corde <mark>no(trogignat,corroboret,</mark> confervet;</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td>&amp; ad opus <mark>ejus</mark> nos informet &amp; confirmet.</td><td class=o>&amp; ad opus <mark>cjus</mark> nos informet &amp; confirmet.</td><td class=s>97%</td></tr>
+<tr><td class=n>9</td><td>II.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>10</td><td>Essentiam <mark>veræ</mark> religionis <mark>seu pietatis monstrat</mark> defi-</td><td class=o>Effentiam <mark>veta</mark> religionis <mark>fcu pietatismonftrat</mark> defi¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>11</td><td>nitio, <mark>quæ hujusmodi est:</mark> VERA RELIGIO seu <mark>PIE-</mark></td><td class=o>nitio, <mark>quz hujufmodiiet:</mark> VERA RELIGIO feu <mark>PrE¬</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>TAS, est virtus</mark> animis nostris <mark>à Deo per Spiritum San-</mark></td><td class=o><mark>TAS$,eftvirtus</mark> animis noftris</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>ctum indita</mark> seu <mark>infusa, quâ</mark> religiosi &amp; pii <mark>effecti,</mark> Deum</td><td class=o><mark>&amp;umindita</mark> feu <mark>infuífa,quà</mark> religiofi &amp; pii <mark>effeii,</mark> Deum</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>rectè agnoscimus</mark> &amp; colimus, id est, ex ipsius voluntate</td><td class=o><mark>re&amp;éagnofcimus</mark> &amp; colimus, id eft, ex ipfius voluntate</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td>in scriptis Propheticis &amp; Apostolicis revelata. <mark>Græcè</mark></td><td class=o>in fcriptis Propheticis &amp; Apoftolicis revelata. <mark>Gracé</mark></td><td class=s>97%</td></tr>
+<tr class=afwijkend><td class=n>16</td><td><mark>θεοσέβεια</mark> Jac. 1. <mark>27.</mark> item, <mark>εὐσέβεια</mark> 1. Tim. <mark>4. 7, 8.</mark> aut pro-</td><td class=o><mark>Benexéo</mark> Jac. 1.27. item, <mark>ci6ea</mark> 1 Tim.4.7,8. aut pro»</td><td class=s>53%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>priissimè</mark> &amp; <mark>pleniùs θεοσέβεια</mark> appellatur, ut ait Augusti-</td><td class=o><mark>priiffimé</mark> &amp; <mark>pleniüs UITAE</mark> appellatur, ut ait Augufti¬</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>nus <mark>epistolâ</mark> vigesima nona: item <mark>τιμὴ θεοῦ, honor</mark> Dei</td><td class=o><mark>-</mark> nus <mark>epiftolà</mark> vigefima nona: item <mark>qiu 9169, bonor.</mark> Dei</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>19</td><td>Joh. 5. <mark>23. θεοσέβεια vocatur à</mark> Clemente Alexandrino</td><td class=o><mark>-</mark> Joh. 5.25. <mark>uS HE vocaturà</mark> Clemente Alexandrino</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>20</td><td>libro septimo <mark>Stromatum. Eandem Justinus</mark> Martyr, &amp;</td><td class=o>libro feptimo <mark>Stromatum.Eandem uftinus</mark> Martyr, &amp;</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>idẽ</mark> Clemens Alexandrinus passim vocarunt <mark>καὶ φιλοσοφίαν</mark></td><td class=o><mark>- idé</mark> Clemens Alexandrinus paffim vocarunt <mark>xa]&#x27;efox là</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>22</td><td>Philosophiam: <mark>Chrysostomus</mark> in oratione <mark>de</mark> libello re-</td><td class=o>Philofophiam <mark>: Chry(oftomus</mark> in oratione <mark>dc</mark> libello re¬</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>pudii <mark>altiorem</mark> Philosophiam; ut <mark>Græcorum</mark> tollerent <mark>su-</mark></td><td class=o><mark>p</mark> pudii <mark>z/ziezeza</mark> Philofophiam; ut <mark>Grxcorum</mark> tollerent <mark>fü¬</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>percilium qui philosophiæ suæ</mark> tantum tribuebant.</td><td class=o><mark>p perciliumqui philofophiz tuz</mark> tantum tribuebant.</td><td class=s>90%</td></tr>
+<tr class=geen><td class=n>25</td><td>III.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Est ergo religio</mark> habitus infusus; seu virtus <mark>infusa: non</mark></td><td class=o><mark>Eftergorcligio</mark> habitus infufus; feu virtus <mark>infufa:non</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td>autem status.</td><td class=o><mark>.</mark> autem ftatus.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=5' target=_blank>scan 5</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>IV.</mark> Differentia est <mark>rectus</mark> de <mark>Deo</mark> sensus &amp; cultus divinus</td><td class=o>Differentia eft <mark>re&amp;us</mark> de <mark>Dco</mark> fenfus &amp; cultus divinus:</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>secundum</mark> Deum &amp; verbum ipsius.</td><td class=o><mark>fecundàm</mark> Deum &amp; verbum ipfius.</td><td class=s>96%</td></tr>
+<tr><td class=n>3</td><td>V.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Proinde falsa est</mark> definitio <mark>religionis, quam Bellarmi-</mark></td><td class=o><mark>Proindefalía e(t</mark> definitio <mark>religionis,quamBellarmi¬</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>5</td><td>nus tradit <mark>controversiarum primo tomo,</mark> controversia</td><td class=o>nus tradit <mark>controverfiarumprimotomo,</mark> controverfia</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>generali quinta, libro secundo, capite secundo: <mark>Religio,</mark></td><td class=o>generali quinta, libro fecundo, capite fecundo: <mark>Re//gro,.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>est status hominum ad perfectionem Christianam, per</mark> pauper-</td><td class=o><mark>eiflatus bominum adperfectionem Chrisitanam»per</mark> pauper¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>tatis, continentiae &amp; obedientiae vota tendentium.</mark></td><td class=o><mark>tati.continentia C obedientia votatendentium.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>VI. Affectiones verae</mark> Religionis <mark>sunt multae, è quibus istae:</mark></td><td class=o><mark>Affethiones vere</mark> Religionis <mark>fant multz,é quibusifta:</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>nimirum divinitas &amp; unitas, utilitas &amp;</mark> necessitas, <mark>subjectū,</mark></td><td class=o><mark>nmirum dr/ut€ttas C unitasutilitas C</mark> neceffitas <mark>,fubjectz,</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>11</td><td>antiquitas, <mark>sanctitas,</mark> vis, perfectio, <mark>deformatio &amp; reformatio,</mark></td><td class=o>antiquitas <mark>fantlitas,</mark> vis, perfectio, <mark>deformatioC veformatio,</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>propagatio &amp; defensio, firmitas insuperabilis, dissentanea</mark></td><td class=o><mark>, fritas infuperabulis, diffentanta</mark></td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>ejus, differentia à falsa religione, comparata, conjugatū; partes.</mark></td><td class=o><mark>ejus.differentia àfalfa relugwne, cüparata, con)ngatuspartes.</mark></td><td class=s>87%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>orta, materia, forma, fined</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=afwijkend><td class=n>14</td><td><mark>VII.</mark> Religio <mark>vera est DIVINA ortu, materiâ, formâ, sine &amp;</mark></td><td class=o>Religio <mark>veraeft</mark></td><td class=s>47%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>effectis.</mark></td><td class=o><mark>effecta.</mark></td><td class=s>80%</td></tr>
+<tr class=afwijkend><td class=n>16</td><td><mark>VIII. Ortu, quia ϑεόδοτος,</mark></td><td class=o><mark>Ortuquia9eécd</mark></td><td class=s>50%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>id est, à Deo</mark> data &amp; de <mark>cælo</mark> est,</td><td class=o><mark>àDeo</mark> data &amp; de <mark>calo</mark> eft,</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>non à terrena aliqua civitate</mark> aut <mark>potestate instituta, Jac-</mark></td><td class=o><mark>nonàterrenaaliquacivitate</mark> aut <mark>potceflare inftituta;Ja¬</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>ob. 1. 17. Omnis donatio bona, &amp; omne perfectum</mark> donum <mark>est</mark></td><td class=o><mark>ci&quot; omneperfeélum</mark> donum <mark>esl</mark></td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>supernè, descendens</mark> à Patre <mark>luminū, apud</mark> quem non est trans-</td><td class=o><mark>Jnperné,defcendens</mark> à Patre <mark>lumtumapud</mark> quem non est trans¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>mutatio aut vicissitudinis obumbratio.</mark> 2. Petr. <mark>1. v. 2, 3. Gratia</mark></td><td class=o><mark>mutatioaut vicifftudintsobumbratio.</mark> 2. Petr</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>vobis &amp;</mark> pax <mark>multiplicetur in</mark> agnitione Dei <mark>&amp;</mark> Jesu Domini</td><td class=o><mark>qoba ci</mark> pax <mark>multplceturin</mark> agnitione Dei <mark>C</mark> Jefu Domini</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>nostri:</mark> Prout <mark>divina vis ipsius</mark> omnia <mark>nobis</mark> donavit <mark>quae</mark> ad vi-</td><td class=o><mark>mostri:</mark> Prout <mark>divipa vts ipftus</mark> omnia <mark>uobis</mark> donavit <mark>qua</mark> ad vi.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>24</td><td>tam <mark>&amp; pietatem</mark> pertinent, per agnitionem <mark>illius</mark> qui vocavit</td><td class=o>Tam <mark>Cypietatem</mark> pertinent <mark>,</mark> per agnitionem <mark>illins</mark> qui vocavit</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>nos ad gloriam</mark> ac virtutem.</td><td class=o><mark>20$ Adgloriam</mark> ac virtutem.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>IX.</mark> Proinde religio vera <mark>ex jure</mark> divino &amp; naturali pro-</td><td class=o>Proinde religio vera <mark>exjure</mark> divino &amp; naturali pro¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>27</td><td>manat &amp; <mark>facilè</mark> primas in <mark>eo</mark> obtinet: <mark>unde à solius Dei</mark></td><td class=o>manat &amp; <mark>facilé</mark> primas in <mark>co</mark> obtinet: <mark>undeà</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>28</td><td>autoritate pendet. <mark>Item, qui</mark> veram <mark>religionem non</mark> sus-</td><td class=o>autoritate pendet. <mark>Item;qui</mark> veram <mark>religionemnon</mark> fuf¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>cipiunt, terreni sunt.</mark></td><td class=o><mark>cipiunt,terrenifunt.</mark></td><td class=s>100%</td></tr>
+<tr><td class=n>30</td><td>X.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>31</td><td><mark>Materiâ</mark> est divina, quia <mark>constat</mark> veri Dei cognitione</td><td class=o><mark>Materid</mark> eft divina, quia <mark>conítat</mark> veri Dei cognitione</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>32</td><td>&amp; cultu.</td><td class=o>&amp; cultu.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=6' target=_blank>scan 6</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>XI.</mark> Forma est divina, quia ad solius Dei voluntatem no-</td><td class=o>Forma est divina <mark>,</mark> quia ad solius Dei voluntatem no¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td>bis in <mark>Sacra Scriptura</mark> patefactam &amp; declaratam ceu ad</td><td class=o>bis in <mark>SacraScriptura</mark> patefactam &amp; declaratam ceu ad</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>perpetuam regulam congruit, &amp; ad eam <mark>semper con-</mark></td><td class=o>perpetuam regulam congruit <mark>,</mark> &amp; ad eam <mark>sempercon¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>formari debet.</td><td class=o>formari debet.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>XII.</mark> Fine est divina, tum principali, quia ad solius <mark>Dei glo-</mark></td><td class=o>Fine est divina <mark>,</mark> tum principali, quia ad solius <mark>Deiglo -</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>riam pertinet:</mark> tum <mark>subordinato,</mark> quia ad veram beatitu-</td><td class=o><mark>:</mark> tum <mark>subordmato</mark> ,quia ad veram beatitu <mark>-</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>dinem, hoc est, ad communionem cum Deo homines</mark></td><td class=o><mark>- dinem,hocest,adcommunionemcumDeo</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>perducit</mark> 1. Joh. 1. v. <mark>3. 7.</mark> unde <mark>à</mark> veteribus religio</td><td class=o><mark>i</mark> . Joh . <mark>i .</mark> v.3,7» unde <mark>ä</mark> veteribus religio</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>via ad</mark> Deum dicta.</td><td class=o><mark>[</mark> Deum dicta.</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>10</td><td>XIII.</td><td class=o>XIII <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=afwijkend><td class=n>11</td><td><mark>Effectis</mark> est divina. 1. <mark>quia hominem Deo, à quo se-</mark></td><td class=o><mark>Fsseäis</mark> est divina .</td><td class=s>53%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>mper</mark> peccatum abruperat, reconciliatione religat &amp; ob-</td><td class=o><mark>per</mark> peccatum abruperat <mark>,</mark> reconciliatione religat &amp; ob¬</td><td class=s>99%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>stringit, unde</mark> religio dicta. <mark>2. quia divinam &amp; solidam</mark></td><td class=o><mark>stringit,unde</mark> religio dicta.</td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>14</td><td>consolationem in Christo exhibet. 3. <mark>quia virtutum</mark></td><td class=o>consolationem in Christo exhibet -</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>omnium,</mark> quibus <mark>similes Deo simus, mater</mark> est, sicut di-</td><td class=o><mark>,</mark> quibus <mark>similesDeo fimus,mater</mark> est <mark>,</mark> sicut di-</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>16</td><td>citur Jacob 1. 27. <mark>Religio pura</mark> &amp; <mark>incontinamata apud Deum</mark></td><td class=o>citur Jacob 1 .27 <mark>. Religiopura</mark> &amp; <mark>incontaminataapudDeum</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>&amp; <mark>Patrem hæc est, invisiere orphanos</mark> &amp; viduas <mark>in afflictione</mark></td><td class=o>&amp; <mark>Patremhac esi , invisereorphanos</mark> &amp; viduas <mark>tn affliflione</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>18</td><td>ipsorum &amp; <mark>immaculatū sese conservare à</mark> mundo. <mark>Et cap.</mark> 3. 17.</td><td class=o>ipsorum &amp; <mark>immaculatuseseconservare a</mark> mundo. <mark>Etcap</mark> . <mark>^.ij</mark> .</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Quæ</mark> superne <mark>est sapientia, primùm quidem casta est, deinde</mark></td><td class=o><mark>&lt;sua</mark> superne <mark>esisapientia , prtmitm quidemcasia esi,deinde</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>pacifica, æqua, obsequens,</mark> plena <mark>misericordiæ &amp; fructuum</mark> bo-</td><td class=o><mark>\ pacifica,aqua,obsequens ,</mark> plena <mark>misericordia (ssrusluum</mark> bo¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>21</td><td>norum <mark>absque disceptatione</mark> &amp; <mark>minimè simulata.</mark></td><td class=o>norum <mark>absquedisceptattone</mark> &amp; <mark>minimeßmulata.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>22</td><td>XIV.</td><td class=o>XIV <mark>.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>Religio vera duntaxat <mark>UNA est. 1. quia unicus est</mark></td><td class=o>Religio vera duntaxat <mark>u na</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>24</td><td>Deus cui religione obstricti sumus &amp; qui salutis æternæ</td><td class=o><mark>[•</mark> Deus cui religione obstricti fumus &amp; qui salutis aeternae</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>autor est:</mark> unica via ad Deum per unicum Mediatorem</td><td class=o><mark>‘ autorest :</mark> unica via ad Deum per unicum Mediatorem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Christum Jesum: unicum corpus doctrinæ veram reli-</td><td class=o>Christum Jesum <mark>:</mark> unicum corpus doctrinae veram reli¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>gionem <mark>docens perfectissimè</mark> &amp; <mark>perspicuè,</mark> Scriptura Sa-</td><td class=o>gionem <mark>doces perfectissime</mark> &amp; <mark>perspicue ,</mark> Scriptura Sa-</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>cra: unica</mark> fides, quæ ab unica &amp; æterna Dei veritate</td><td class=o>fides <mark>,</mark> quae ab unica &amp; aeterna Dei veritate</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>29</td><td>profecta agnoscit unum corpus mysticum totius Ec-</td><td class=o>profecta agnoscit unum corpus mysticum totius Ec¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>clesiæ Catholicæ: unus Spiritus nos illuminans &amp; vi-</td><td class=o>clesiae Catholicae <mark>:</mark> unus Spiritus nos illuminans &amp; vi^</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>vificans: unum baptisma in quo Christum induimus:</td><td class=o>vificans <mark>:</mark> unum baptisma in quo Christum induimus <mark>:</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>una vocationis nostræ spes &amp; <mark>meta, Eph. 4.</mark> v. 4, 5, <mark>6.</mark></td><td class=o>una vocationis nostrae spes &amp; <mark>meta,Eph</mark> .4.v . 4,5,6.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=7' target=_blank>scan 7</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr><td class=n>1</td><td>XV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>2</td><td>2. <mark>Quia unica</mark> est <mark>tantùm ratio rectè colendi Deum.</mark></td><td class=o>2. <mark>Quiaunica</mark> eft <mark>tantüm ratioredé colendiDeum.</mark></td><td class=s>91%</td></tr>
+<tr class=geen><td class=n>3</td><td>XVI.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>4</td><td>3. <mark>Quia verum &amp; unum</mark> inter se convertuntur, ut <mark>uno</mark></td><td class=o>3. <mark>Quiaverum &amp;unum</mark> inter fe convertuntur, ut <mark>u¬</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>5</td><td>plus verum esse non <mark>possit. Ideo in Scripturis San-</mark></td><td class=o><mark>10</mark> plus verum effe non</td><td class=s>56%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>ctis</mark> vera religio <mark>κατ’ ἐξοχὴν vocatur ἀλήθεια,</mark> Veritas, Tit.</td><td class=o><mark>&amp;is</mark> vera religio <mark>x&amp;] i£ex/aevocatur à^48ea,</mark> Veritas, Tit.</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>7</td><td>1.v.1. <mark>Joh.17.v.17.</mark></td><td class=o>1.V.1 <mark>]oh.17.v.17.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>XVII.</mark></td><td class=o><mark>XVIii</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Proinde vera</mark> religio sola <mark>propriè est, aliæ non sunt, sed</mark></td><td class=o><mark>Proindevera</mark> religio fola <mark>proprieeff,alie non(untfed</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td>dicuntur esse: sicut <mark>etiamsi sint</mark> qui dicantur dii, <mark>&amp; in cælo</mark></td><td class=o>dicuntur effe: ficut <mark>eziazfifent</mark> qui dicantur dii, <mark>Cb tn celo</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>&amp;</mark> in terra <mark>(sicut sunt dii</mark> multi <mark>&amp;</mark> domini multi) Nobis <mark>tamen</mark></td><td class=o><mark>e</mark> in terra <mark>(ficutfunt du</mark> multi <mark>i</mark> domini multi <mark>)</mark> Nobis <mark>ta¬</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>12</td><td>unus <mark>est</mark> Deus, <mark>&amp;c.</mark> 1. Cor.8.6.</td><td class=o><mark>gueu</mark> unus <mark>e$</mark> Deus, <mark>Qc.</mark> 1. Cor.4 <mark>6.</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>X I I X.</mark></td><td class=o><mark>X1IX.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>14</td><td>Religio <mark>vera est summè NECESSARIA &amp; UTILIS,</mark></td><td class=o>Religio <mark>veraeftfummé NECESSARIA&amp;uTILIS,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>tum <mark>unicuique</mark> homini pro se, tum in tota societate hu-</td><td class=o>tum <mark>unicuiq;</mark> homini pro fe, tum in tota focietate hu¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>mana sive Magistratum sive subditos communiter <mark>spe-</mark></td><td class=o>mana five Magiftratum five fubditos communiter <mark>fpc¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>ctes:</mark> tum <mark>peculiariter in</mark> Magistratu.</td><td class=o><mark>&amp;es:</mark> tum <mark>peculiariterin</mark> Magiftratu.</td><td class=s>97%</td></tr>
+<tr class=geen><td class=n>18</td><td>XIX.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>19</td><td>Quod ad unumquemque hominum <mark>pro</mark> se attinet,</td><td class=o>Quod ad unumquemque hominum <mark>pto</mark> fe attinet,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>est</mark> ei vera religio seu pietas <mark>necessaria,</mark> quia à <mark>Deo præ-</mark></td><td class=o><mark>e(t</mark> ei vera religio feu pietas <mark>seceffar;a,</mark> quia à</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>21</td><td>cepta 1. Tim.4.7. <mark>Exerce teipsum ad pietatem: est</mark> ei <mark>ad om-</mark></td><td class=o>cepta 1. Tim.4.7. <mark>Exerceteipfum adpretatem: ek</mark> ei</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>22</td><td>nia <mark>utilis,</mark> habens promissiones hujus &amp; <mark>futuræ vitæ,</mark></td><td class=o>nia <mark>s£i/a,</mark> habens promiffiones hujus &amp; <mark>futura vitz,</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>23</td><td>1. Tim.4.8. Psal.1.v.1,2,3. <mark>Matth.6.33. Proverb.3.1.</mark> &amp; mul-</td><td class=o>1. Tim.4.8. Pfal.1.v.1,2,3 <mark>.Matth.6.35.Proverb.3.1.</mark> &amp; mul</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>tis per totum</mark> caput. Econtrario <mark>contemptus veræ</mark> reli-</td><td class=o><mark>tispertotum</mark> caput. Econtrario <mark>contemtus vera</mark> reli^</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>25</td><td>gionis est <mark>valde</mark> noxius, Rom.1.v.21,22,23.</td><td class=o>gionis eft <mark>valdc</mark> noxius, Rom.1.v.21,2 <mark>2,25.</mark></td><td class=s>96%</td></tr>
+<tr><td class=n>26</td><td>XX.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Necessitas verò</mark> &amp; utilitas <mark>veræ</mark> religionis &amp; pietatis</td><td class=o><mark>Neceffitàs veró</mark> &amp; utilitas <mark>verz</mark> religionis &amp; pietatis</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>28</td><td>amœnissimis similitudinibus passim in Scriptura de-</td><td class=o>amoeniffimis fimilitudinibus paffim in Scriptura de¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>claratur. Exempli <mark>gratiâ, Proverb.3.v.8. Salutare id</mark> erit</td><td class=o>claratur, Exempli <mark>gratiá, Provetb. 3. v. 8. Sa/uzare 1d</mark> erit</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>umbilico tuo, &amp;</mark> irrigatio <mark>ossibus tuis, &amp;c.</mark></td><td class=o><mark>Cr</mark> irrigatio <mark>ofibustuts Ce.</mark></td><td class=s>68%</td></tr>
+<tr class=geen><td class=n>31</td><td>XXI.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>32</td><td>Quod ad totam humanam <mark>societatem attinet,</mark> reli-</td><td class=o>Quod ad totam humanam <mark>focietatemattinet,</mark> reli.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td>gio vera est <mark>necessaria ac utilis,</mark> quia <mark>est</mark> vinculum hu-</td><td class=o>gio vera eft <mark>tzceffaria acutilis;</mark> quia <mark>e(t</mark> vinculum hu¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>manæ societatis,</mark> ac firmamentum <mark>Reipublicæ</mark> &amp; velut</td><td class=o><mark>manz(o:ietatis ,</mark> ac firmamentum <mark>Reipublicz</mark> &amp; velut</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>35</td><td>basis <mark>ejus.</mark></td><td class=o>bafis <mark>cjus.</mark></td><td class=s>89%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=8' target=_blank>scan 8</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>XXII.</td><td class=o>XXII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>Sine religione enim societas non erit, quia <mark>nō</mark> fides,</td><td class=o>Sine religione enim focietas non erit, quia <mark>nó</mark> fides,</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>non <mark>justitia, non</mark> humanitas, <mark>non virtus ulla; sed fraus,</mark></td><td class=o>non <mark>juftitia,non</mark> humanitas,</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>licentia, injustitia, crudelitas,</mark> protervitas, <mark>&amp; ut uno ver-</mark></td><td class=o><mark>licentia.injuftitia,crudelitas,</mark> protervitas,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>bo dicam, confusio hominum ac rerum;</mark> ut Paulus A-</td><td class=o><mark>- bodicam, confufiohominum acrerum</mark> ;ut Paulus A¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>postolus testatur Rom. 1. v. <mark>24.</mark> &amp; <mark>sequentibus usque</mark> ad</td><td class=o>poftolus teftatur Rom. 1. v.24. &amp; <mark>fequentibusufque</mark> ad</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>finem capitis; ubi docet religionis <mark>veræ contemptum</mark></td><td class=o><mark>.</mark> finem capitis; ubi docet religionis <mark>vere contemtum</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>esse originem omnium vitiorum, <mark>flagitiorum, scelerū,</mark></td><td class=o><mark>.</mark> effe originem omnium vitiorum, <mark>flagitiorum.fcelerü,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>9</td><td>calamitatum: Id docent exempla, nempe <mark>mundi impii</mark></td><td class=o><mark>.</mark> calamitatum: Id docent exempla, nempe <mark>mundiimpii</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>ante diluvium Gen. <mark>6.</mark> Regni <mark>Aegyptij sub Pharaone Is-</mark></td><td class=o>ante diluvium Gen.6. Regni <mark>Aegypti; fubPharaoncIf¬</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>rælitarum persecutore Exod. 1. <mark>&amp; sequentibus capiti-</mark></td><td class=o><mark>-</mark> raelitarum perfecutore Exod. 1.</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>12</td><td>bus. <mark>Reipublicæ Isræliticæ post</mark> mortem <mark>Simsonis</mark> Jud.</td><td class=o>bus. <mark>Reipublicz lIfracliticepoft</mark> mortem <mark>Simíonis</mark> Jud.</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>17.</mark> capite &amp; sequentibus. Regni <mark>Judaici, ut &amp; Isrælitici</mark></td><td class=o>17.capite &amp; fequentibus. Regni <mark>Judaici,ut &amp;lIfradlitici</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>sub regibus impiis &amp; falsam religionem <mark>defendētibus,</mark></td><td class=o>fub regibus impiis &amp; falfam religionem <mark>defendetibus,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>ut videre <mark>est in libris Regum</mark> &amp; Chronicorum. Rerum-</td><td class=o><mark>:</mark> ut videre <mark>eftinlibrisRegum</mark> &amp; Chronicorum. Rerum- <mark>¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>publicarum <mark>Græcarum &amp; Romani imperii Ethnici, Ro-</mark></td><td class=o>publicarum <mark>Grzcarum &amp;Romaniimperii Ethnici;Ro¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>man.</mark> 1. <mark>v. 21. &amp; sequentibus usque</mark> ad finem capitis.</td><td class=o>€ <mark>fequentibusufque</mark> ad finem capitis.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>18</td><td>XXIII.</td><td class=o>XXIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Illa <mark>subditos meliores trāquillosq;</mark> facit: nulla enim</td><td class=o>Illa <mark>fübdites meliorestráquillosq;</mark> facit: nulla enim</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>res magis</mark> animos &amp; <mark>mores componit, quàm</mark> religio: &amp;</td><td class=o><mark>Ics mzgis</mark> animos &amp; <mark>morescomponit,quàm</mark> religio: &amp;</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>21</td><td>illa <mark>ubi in pectus</mark> demissa, virtutum <mark>agmen sequitur, in-</mark></td><td class=o><mark>-</mark> illa <mark>ubiin peQus</mark> demiffa, virtutum <mark>agmenfequiturin¬</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td>primis <mark>mansuetudo quædam</mark> animi &amp; tranquillitas,</td><td class=o><mark>|</mark> primis <mark>man(uetudo quzdam</mark> animi &amp; tranquillitas,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>quæ</mark> faciles bona <mark>imperantibus obnoxiosq; edictis</mark> red-</td><td class=o><mark>quz</mark> faciles bona <mark>imperantibusobnoxiosq; edidis</mark> red¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>24</td><td>dit. Illa <mark>frænum est</mark> peccaturis <mark>Prov. 2. 1. &amp;</mark> sequentibus,</td><td class=o><mark>:</mark> dit. Illa <mark>frznum cít</mark> peccaturis <mark>Prov.2.1.&amp;</mark> fequentibus,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>25</td><td>&amp; <mark>cap. 8. v. 13. illa</mark> metum satis <mark>validum ingenerat qui</mark> co-</td><td class=o>&amp; <mark>cap.8.v.1;.illa</mark> metum fatis <mark>validumingeneratqui</mark> co¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>hibeat à</mark> maleficijs <mark>Psal</mark> 119. v. <mark>120.</mark> Nam <mark>externū</mark> illum</td><td class=o><mark>- hibeatà</mark> maleficijs <mark>Píal</mark> 119. v120. Nam <mark>externü</mark> illum</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>27</td><td>metum <mark>qui à</mark> pœnis aut morte <mark>est,</mark> multi contemnunt:</td><td class=o>metum <mark>quià</mark> poenis aut morte <mark>cít,</mark> multi contemnunt:</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>&amp; <mark>desperatio, impetus aut iracundia eò ducūt, ut exem-</mark></td><td class=o><mark>|</mark> &amp; <mark>defperatio,impetusaut iracundiaeo ducüt,ut excm^</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>29</td><td>plum ostendit Benjaminitarum religionem divinam</td><td class=o><mark>|</mark> plum oftendit Benjaminitarum religionem divinam</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>non</mark> curantium <mark>Jud. 20.</mark></td><td class=o><mark>Lnon</mark> curantium <mark>Jud.2o.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>31</td><td>XXIV.</td><td class=o>XXIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>Sine eâ nec Magistratus, nec</mark> subditi officium facient,</td><td class=o><mark>Sinecánec Magiftratus;nec</mark> fubditi officium facient,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>ut</mark> docet <mark>exemplum Jarobeami</mark> Regis <mark>Isrælitarū 1. Reg.</mark></td><td class=o><mark>Lut</mark> docet <mark>exemplumJarobcami</mark> Regis <mark>Ifraélitarü i.Reg.</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>34</td><td><mark>2. v. 16.</mark> &amp; sequentibus. Achazi Regis <mark>Judæ &amp; subdito-</mark></td><td class=o>&amp; fequentibus. Achazi Regis <mark>Juda</mark></td><td class=s>84%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=9' target=_blank>scan 9</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>rum ejus <mark>2.</mark> Reg. <mark>16.</mark> Manassis <mark>Regis Judæ</mark> &amp; subditorum</td><td class=o>rum ejus 2.Reg.16. Manaffis <mark>RegisJude</mark> &amp; fubditorum</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>2</td><td>ejus 2. Reg. 21. <mark>&amp; subditorum</mark> Amonis Regis Judaici <mark>2.</mark></td><td class=o>ejus 2. Reg. 21 <mark>&amp;fubditorum</mark> Amonis Regis Judaici</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td>Reg. <mark>21.</mark> v. <mark>23. Sedeciæ</mark></td><td class=o>Reg.21. v. <mark>23.Sedechiz</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>4</td><td>item <mark>&amp; subditorum</mark> ejus 2. Reg.</td><td class=o>item <mark>&amp;fübditorum</mark> ejus 2. Reg.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>25.</mark> &amp; <mark>2. Chron. 36. v. 11. &amp;</mark> sequentibus, <mark>Jerem. 36. c. &amp;</mark> seq.</td><td class=o>25.&amp; <mark>2.Chron.36.v.11.&amp;</mark> fequentibus, <mark>Jerem.36.c.&amp;</mark> feq.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>XXV.</td><td class=o>XXV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Utinam hæc</mark> considerarent Reges, Principes &amp; Ma-</td><td class=o><mark>tinam hzc</mark> confiderarent Reges, Principes &amp; Ma¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>8</td><td>gistratus omnes qui <mark>veræ Religionis curam</mark> nihil ad se</td><td class=o>giftratus omnes qui <mark>verz Religionis.curam</mark> nihil ad fe</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>pertinere putant,</mark> &amp; propositis solis <mark>politicis legibus, fie-</mark></td><td class=o>&amp; propofitis folis <mark>politicislegibus.fie¬</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>10</td><td>ri posse sperant, <mark>ut justitia, ac proinde</mark> pax &amp; tranquilli-</td><td class=o>ri poffe fperant <mark>, utjuftitia,acproinde</mark> pax &amp; tranquilli¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>tas inter cives suos <mark>conservetur:</mark> quasi <mark>priùs</mark> exhauriri</td><td class=o>tas inter cives fuos <mark>confetvetur:</mark> quafi <mark>priüs</mark> exhauriri</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>possint rivi quàm <mark>fons ipse obstruatur.</mark></td><td class=o>poffint rivi quàm <mark>fonsipfeob(truatur.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>XXVI.</td><td class=o>XXVI</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Magistratui imprimis vera religio est <mark>amplectenda:</mark></td><td class=o>Magiftratui imprimis vera religio eft <mark>ample&amp;enda:</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>ut ex argumentis sequentibus planum sit.</td><td class=o>ut ex argumentis fequentibus planum fit.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>XXVII.</mark></td><td class=o><mark>XXVIL</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>17</td><td>Primum <mark>est, quia</mark> Magistratui illam Deus ipse peculia-</td><td class=o>Primum <mark>cft,quia</mark> Magiftratui illam Deus ipfe peculia¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>riter imperat, ut constat</mark> ex <mark>subjectis testimoniis. Gen. 17.</mark></td><td class=o><mark>riterimperat,utconftat</mark> ex <mark>fubjeis te(timoniis.Genag.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>1,</mark> 2. apparuit <mark>Jehova Abrahamo, &amp;</mark> dixit ei; <mark>Ego sum</mark> Deus</td><td class=o>1,2. apparuit <mark>Jebova Abrabamo ,Q</mark> dixit ei <mark>Egofum</mark> Deus</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>fortis omnipotens, indesinenter</mark> ambula coram me <mark>&amp; esto inte-</mark></td><td class=o><mark>forti ommipotensndefinenter</mark> ambula coram me <mark>qj esito tnte¬</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>ger; &amp; disponam fœdus meum inter</mark> me <mark>&amp; te; &amp; multiplica-</mark></td><td class=o><mark>difponamfedus meuminter</mark> me <mark>C tei</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>bo</mark> te quàm <mark>plurimùm.</mark> Deut. <mark>17.</mark> v. <mark>18, 19, 20.</mark> Rex <mark>describat</mark></td><td class=o><mark>o</mark> te quàm <mark>plurimiim.</mark> Deut.17. v.18,19,20. Rex <mark>deferibatJf</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>sibi</mark> exemplum <mark>hujus</mark> Legis <mark>in</mark> libro, ex eo qui erit in <mark>conspectu</mark></td><td class=o><mark>bi</mark> exemplum <mark>bujus</mark> Legis <mark>1n</mark> libro <mark>,</mark> ex eo qui erit in <mark>confpettu</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>24</td><td>Sacerdotum <mark>Leviticorum; eritq́; penes eum, &amp;</mark> leget in eo om-</td><td class=o>Sacerdotum <mark>Levuticorum yeritá, peneseum,</mark> leget in eo om¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>25</td><td>nibus diebus <mark>vitæ suæ;</mark> ut discat timere <mark>Jehovam Deum suum</mark></td><td class=o>nibus diebus <mark>vite fuas</mark> ut difcat timere <mark>Jebovam Deum[uum</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>&amp;</mark> observare <mark>omnia verba hujus</mark> Legis <mark>&amp; statuta</mark> ista <mark>facien-</mark></td><td class=o><mark>C</mark> obfervare <mark>omnta verbabujus</mark> Legis <mark>cbflatuta</mark> ifta <mark>faczen&quot;</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>do ea: Ne efferatur</mark> animus <mark>ejus præ fratribus suis, &amp;</mark> ne rece-</td><td class=o><mark>doea : Neefferatur</mark> animus <mark>ejusprafratribusfuts,</mark> ne rece.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>dat ab <mark>hoc præcepto</mark> dextrorsum <mark>aut sinistrorsum: ut</mark> prolonget</td><td class=o>dat ab <mark>hocprecepto</mark> dextrorfum <mark>autfimsirorum:nt</mark> prolonget</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>29</td><td><mark>dies in</mark> regno <mark>suo,</mark> ipse <mark>&amp; filii</mark> ejus in medio <mark>Israëlis. Jos 1</mark> v. <mark>7, 8.</mark></td><td class=o><mark>diest</mark> regno <mark>fao</mark> Ipfe <mark>ei fila</mark> ejus in medio <mark>Ifrael. ]os Y</mark> v.7,8.</td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>Tantummodo confirma</mark> &amp; <mark>fortis esto valde, ut</mark> cum <mark>obser-</mark></td><td class=o>&amp; <mark>forti eslo valdó,ut</mark> cum <mark>cbyer¬</mark></td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>31</td><td>vantia <mark>prorsus facias secundum</mark> Legem illam, quam <mark>præcepit</mark></td><td class=o>vantia <mark>proríus factasfecundum</mark> Legem illam <mark>,</mark> quam <mark>pracepit</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>tibi Moses</mark> servus meus, ne recede ab eo dextrorsum aut <mark>sini-</mark></td><td class=o><mark>4ibà Mofés</mark> fervus meus <mark>,</mark> ne recede ab eo dextrorfum aut <mark>[rni¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>strorsum: ut secunderis quocunque iveris.</mark> Ne <mark>discedito liber</mark></td><td class=o><mark>ffrorfum: utféecunderts quacunque ivers.</mark> Ne <mark>difcedirober</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>iste</mark> ex <mark>ore tuo, sed meditaberis de eo interdiu</mark> ac <mark>nocte:</mark> ut cum</td><td class=o><mark>4He</mark> ex <mark>oretuo fedmeditaberts deco interdus</mark> ac <mark>noclu :</mark> ut cum</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>35</td><td><mark>observantia facias omnino prout scriptum est</mark> in eo: <mark>tunc enim</mark></td><td class=o><mark>ebfervautiafacias omniuoproutjcriptum eid</mark> in eo: <mark>timc euim</mark></td><td class=s>82%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=10' target=_blank>scan 10</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td>prosperaberis <mark>in viis tuis, &amp; tunc secundaberis. Psal.</mark> 2. <mark>v. 10, 11,</mark></td><td class=o>profperaberis <mark>im vitstutsyt tuncfeeumdaberts.P(al</mark> 2..10,11,&#x27;</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>2</td><td>12. <mark>Nunc</mark> ergo Reges <mark>animadvertite, eruditionem percipite ô</mark></td><td class=o>12. <mark>Numc</mark> ergo Reges <mark>antmaduertite,eruditionempercipiteà</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td>Judices terra! colite Jehovam <mark>cum</mark> reverentia <mark>&amp; exsultate</mark></td><td class=o>Judices terra <mark>!</mark> colite Jehovam <mark>eum</mark> reverentia <mark>ej ex[ultate</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>4</td><td>cum tremore. Osculamini Filium ut <mark>non irascatur, &amp; pereatis</mark></td><td class=o>cum tremore. Ofculamini Filium ut <mark>nonirafcatur</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>in</mark> via <mark>cum</mark> exarserat <mark>vel minimūm ira</mark> ejus: <mark>beati omnes qui</mark></td><td class=o><mark>án</mark> via <mark>cm</mark> exarferat <mark>velminimüm tra</mark> ejus <mark>: beats omnesqui</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>se recipiunt ad eum Psal. 29. v. 1, 2.</mark> Cedite <mark>Jehovæ filii fortium,</mark></td><td class=o><mark>fé recipiuntadeum Píal.29.v.1,2.</mark> Cedite <mark>Jehovefilifortium,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>7</td><td>cedite <mark>Jehovæ gloriam &amp;</mark> laudem. <mark>Cedite Jehovæ gloriam</mark> no-</td><td class=o>cedite <mark>Jehovagloriame</mark> laudem. <mark>CediteJebovegloriam</mark> no¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>minis</mark> ejus, incurvate vos <mark>honorem</mark> exhibentes <mark>Jehovæ</mark> in <mark>dec-</mark></td><td class=o><mark>guinis</mark> ejus <mark>,</mark> incurvate vos <mark>bonorem</mark> exhibentes <mark>Jebove</mark> in <mark>de¬</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>oro sanctitatis.</mark></td><td class=o><mark>orofauctstatas.</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>10</td><td>XXIIX.</td><td class=o>XXIIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>Secundum, quia Magistratus à Deo habet potestatem</td><td class=o>Secundum, quia Magiftratus à Deo habet poteftatem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>quamcunq; habet, ac proinde <mark>gratus in</mark> Deum esse de-</td><td class=o>quamcunq; habet, ac proinde <mark>gratusin</mark> Deum effe de¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>bet. <mark>Psal. 75. v. 5, 6. Non</mark> enim <mark>ab exortu aut ab occasu, neque à</mark></td><td class=o>bet. <mark>Píal.75.v.5,6. Nom</mark> enim <mark>abexortuautaboccafu,nequeà</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>deserto est</mark> exaltatio: sed <mark>Deus Judex hunc deprimit, &amp; illum</mark></td><td class=o><mark>deferta esi</mark> exaltatio :fed <mark>DeusJudex bunc deprimtt,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td>extollit. Dan. 4. v. 17, <mark>34, 35. eò quòd dominatus ejus sit dominatus</mark></td><td class=o>extollit, Dan. 4. v.17,34535. €0 <mark>quóddominatus ejusfit domi¬</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>aeternus, &amp;</mark> regnum ejus in <mark>omnes generationes: omnes</mark></td><td class=o><mark>mattis aternusi&quot;</mark> regnum ejus in <mark>omnesgenerationes : ommes</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>verò habitatores terræ</mark> ut <mark>nihil reputentur, &amp; pro</mark> voluntate</td><td class=o><mark>verà babitatores terre</mark> ut <mark>nibilireputentur,cpro</mark> voluntate</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>sua faciat in exercitu cæli &amp;</mark> habitatoribus <mark>terræ:</mark> neque <mark>est</mark></td><td class=o><mark>cy</mark> habitatoribus <mark>terra :</mark> neque <mark>es</mark></td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>19</td><td>qui <mark>prohibeat manum ejus, aut dicat ei, quid facis?</mark> Prover. <mark>8.</mark></td><td class=o>qui <mark>probibeat manumejus.autdicat ei,quidfacis?</mark> Prover.8.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>14, 15, 16,</mark> ait <mark>æterna</mark> Dei Patris sapientia: Meum <mark>est, meum</mark></td><td class=o>1455.16,ait <mark>eterna</mark> Dei Patris fapientia: <mark>Mesz ei,</mark> meum</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>est consilium, &amp; quicquid est: mea est prudentia,</mark> meum <mark>ro-</mark></td><td class=o><mark>eit con[ibum, e? quicquideit:mea ei?prudentia ,</mark> meum <mark>vo»</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>22</td><td>bur. Per me <mark>Reges regnant &amp;</mark> dominatores <mark>decernunt justitiā.</mark></td><td class=o>bur. Per me <mark>Regesregnantc</mark> dominatores <mark>decernuntjushitia,.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td>Per me <mark>Principes gerunt principatum, &amp;</mark> ingenui omnes Ju-</td><td class=o>Per me <mark>Princtpesgerunt principatum,e</mark> ingenui omnes Ju-¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>24</td><td>dices <mark>terræ. Proinde si</mark> Magistratus <mark>es, à</mark> Deo <mark>habes: &amp; quò</mark></td><td class=o>dices <mark>terra.Proinde(i</mark> Magiftratus <mark>es,à</mark> Deo <mark>habes:&amp; quo</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>25</td><td>major <mark>altiorq;, plura benefico</mark> illi Numini debes: <mark>&amp; per</mark></td><td class=o>major <mark>altiords,plurabenefico</mark> illi Numini debes:</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>26</td><td>cultum igitur <mark>venerationemq;</mark> ejus agnosce.</td><td class=o>cultum igitur <mark>venerationemgq;</mark> ejus agnofce.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>27</td><td>XXIX.</td><td class=o>XXIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Tertium, quia Magistratum Deus loco</mark> movere &amp; de-</td><td class=o><mark>Tertium,quia Magi(tratum Deusloco</mark> movere &amp; de¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>ponere potest. Jesa</mark> 40. v. 23, 24. <mark>Disponit dominatores</mark> in <mark>ni-</mark></td><td class=o>- <mark>ponerepoteft.Jeía</mark> 40.v.2 3,2 4. <mark>Difonitdominatores</mark> in <mark>gi¬</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>hilum, judices terræ sicut rem inanem</mark> efficit. <mark>Neque plantantur</mark></td><td class=o><mark>| hilum,judices terreficut verninanem</mark> efficit. <mark>Nequeplantan¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>neque seruntur,</mark> neque radicatur in <mark>terra succisus trunc-</mark></td><td class=o><mark>gur aequeferuntur ,</mark> neque radicatur in <mark>terrafuccifus trun¬</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>32</td><td>us eorum: quia <mark>etiam sufflante eo</mark> in <mark>illis</mark> exsiccantur, ac tur-</td><td class=o><mark>-</mark> €us eorum <mark>:</mark> quia <mark>etiamfufflanteeo</mark> in <mark>tls</mark> exficcantur, ac tur.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>33</td><td>bo <mark>quasi stipulam</mark> tollit eos. <mark>Job. 12. v. 21, 24,</mark> 25. Effundit <mark>con-</mark></td><td class=o><mark>t</mark> bo <mark>quaft[hputam</mark> tollit eos. <mark>)ob.12.v.21,24,2</mark> 5. Effundit <mark>com¬</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>temptum</mark> in <mark>Principes &amp; zonā</mark> validos <mark>destituit:</mark> amovet ani-</td><td class=o><mark>LZemtum</mark> in <mark>Princtpes C zoná</mark> validos <mark>desiituit :</mark> amovet ani¬</td><td class=s>87%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=11' target=_blank>scan 11</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>mum</mark> primoribus populi <mark>terræ, &amp; facit ut</mark> aberrent in loco in-</td><td class=o><mark>mut</mark> primoribus populi <mark>terre, eif&#x27;acitut</mark> aberrent in loco in¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td>anitatis <mark>avio,</mark> palpantes in <mark>tenebris</mark> deficiente luce, <mark>quum facit</mark></td><td class=o>anitatis <mark>auto</mark> palpantes in <mark>tenebrés</mark> deficiente luce, <mark>quumfacit</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>3</td><td>ut <mark>errent sicut</mark> ebrius. <mark>Psal.</mark> 76. <mark>13. Vindemiat spiritum</mark> Princi-</td><td class=o>ut <mark>errentficut</mark> ebrius. <mark>Píal.76.</mark> 13. <mark>Vindemtatfharttum</mark> Princi¬</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>4</td><td>pum, <mark>formidabilis est</mark> Regibus terra. Proinde si Magistratus</td><td class=o>pum, <mark>formidabilisest</mark> Regibus terra. Proinde fi Magiftratus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>es,</mark> ut diu &amp; <mark>feliciter esse</mark> possis, datori <mark>supplica: &amp;</mark> scito</td><td class=o><mark>.€s,</mark> ut diu &amp; <mark>felicitereffe</mark> poffis, datori <mark>fuplica:&amp;</mark> fcito</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>tollere posse qui <mark>tribuit, &amp;</mark> evertere qui sublimavit.</td><td class=o>tollere poffe qui <mark>tribuit,&amp;</mark> evertere qui fublimavit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>XXX.</td><td class=o>XXX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Quartum, quia <mark>Magistratum</mark> religio reddit felicem,</td><td class=o>Quartum, quia <mark>Magi(tratum</mark> religio reddit felicem,</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>venerabilem &amp;</mark> tutiorem. Nam veris virtutibus illum</td><td class=o><mark>venerabilem&amp;</mark> tutiorem. Nam veris virtutibus illum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>imbuit, &amp; maximè humilitate</mark> coram <mark>Deo, &amp; justitiâ</mark> cle-</td><td class=o><mark>imbuit,&amp; maximé humilítate</mark> coram <mark>Dco,&amp; juftitià</mark> cle</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>mentiâque in</mark> homines. Tum amor ex illa &amp; veneratio</td><td class=o><mark>mentiàduein</mark> homines. Tum amor ex illa &amp; veneratio</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td>erga ipsum <mark>animis aliorum</mark> innascitur: nec <mark>facilè</mark> exteri</td><td class=o>erga ipfum <mark>animisaliorum</mark> innafcitur: nec <mark>facilé</mark> exteri</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>aut subditi <mark>lædent,</mark> cui Numen amicum &amp; propitium</td><td class=o>aut fubditi <mark>ledent,</mark> cui Numen amicum &amp; propitium</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>14</td><td>arbitrantur. Quin externam quoque <mark>felicitatem reli-</mark></td><td class=o>arbitrantur. Quin externam quoque <mark>fclicitatem rcli¬</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td>gio Magistratui adfert: <mark>quia ab omni ævo</mark> observatum,</td><td class=o>gio Magiftratui adfert: <mark>quiaab omnizvo</mark> obfervatum,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td>Deum <mark>cultores suos</mark> attollere, &amp; inprimis piis religio-</td><td class=o>Deum <mark>cultorcsfuos</mark> attollere, &amp; inprimis piis religio»</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>sisq;</mark> Magistratibus prospera plurima largiri. Quod us-</td><td class=o><mark>fisd;</mark> Magiftratibus profpera plurima largiri. Quod uf¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td>que <mark>adeò</mark> certum est, ut Deus etiam <mark>imaginem &amp;</mark> spe-</td><td class=o>que <mark>adco</mark> certum eft, ut Deus etiam <mark>imaginem&amp;</mark> fpe¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td>ciem religionis in <mark>Gentilibus Principib’</mark> &amp; populis ho-</td><td class=o>ciem religionis in <mark>GentilibusPrincipib?</mark> &amp; populis ho¬</td><td class=s>100%</td></tr>
+<tr class=afwijkend><td class=n>20</td><td><mark>nestarit</mark> &amp; munerarit. <mark>1. Reg. 2. 1, 2, 3, 4. Quumq; prope es-</mark></td><td class=o>&amp; munerarit.</td><td class=s>49%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>sent</mark> dies Davidis, ut moreretur; <mark>Præcepit Salomoni filio suo,</mark></td><td class=o><mark>fé</mark> dies Davidis, ut moreretur <mark>5 Pracepit Salomonfiliofuà,</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>22</td><td>dicendo: ego <mark>decessurus sum brevi</mark> pro consuetudine totius ter-</td><td class=o>dicendo: ego <mark>dece[[urusfumbrevi</mark> pro confuetudine totius ter¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>ræ: tu verò confirmaberis, &amp; vir futurus</mark> es: <mark>&amp; observabis</mark></td><td class=o><mark>ya : iu vero confirmabert , C virfuturus</mark> es <mark>: e$ obfervabts</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>observationes Jehovæ Dei tui, ambulando in viis ejus, servan-</mark></td><td class=o><mark>ebfervationes Jehova Deitut,ambulandoim viss ejus,fervan¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>do statuta</mark> ejus, <mark>&amp; præcepta</mark> ejus, <mark>judiciaq;</mark> ejus <mark>&amp; testimonia</mark></td><td class=o><mark>doflatuta</mark> ejus, <mark>€precepta</mark> ejus <mark>,judiciad,</mark> ejus <mark>C teslimonia</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>ejus, sicut scriptum est</mark> in lege <mark>Mosis: ut secundes quicquid fe-</mark></td><td class=o><mark>ejus,ficutfcriptum eil</mark> in lege <mark>Mofís : utfecundes quiequidfeo</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>ceris, &amp;</mark> quocunque te <mark>verteris. &amp; cap. 3. v. 14.</mark> ait Jehova ad</td><td class=o><mark>ceri.</mark> quocunque te <mark>verteri.&amp; cap.3.v.14.</mark> ait Jehova ad</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>Salomonem: <mark>Quod si ambulaveris per</mark> vias meas <mark>observã-</mark></td><td class=o>Salomonem <mark>: 9»[iambulaverisper</mark> vias meas <mark>obfer</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>do statuta</mark> mea <mark>&amp; præcepta mea, quemadmodum</mark> ambulavit</td><td class=o><mark>doffatuta mta Cpracepta</mark> mea <mark>, quemadmadum</mark> ambulavit</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>David pater tuus,</mark> etiam <mark>prolongabo dies</mark> tuos. <mark>&amp; cap 6. v. 12,</mark></td><td class=o><mark>Davidpatertuus ,</mark> etiam <mark>prolongabodtes</mark> tuos.</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>31</td><td>13. <mark>Si</mark> ambulaveris <mark>(ô</mark> Salomon) <mark>in statutis</mark> meis <mark>&amp; statuta mea</mark></td><td class=o>13. <mark>S</mark> ambulaveris <mark>(à</mark> Salomon <mark>)tuflatutis</mark> meis <mark>Qjffatutamea</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>exercueris, ac observaveris omnia præcepta</mark> mea ambulando</td><td class=o><mark>exercuerit,ac obfervavertsomuia pracepta</mark> mea ambulando</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>33</td><td>in <mark>eis,</mark> utique <mark>præstabo verbũ meum</mark> erga te, <mark>quod locutus sum</mark></td><td class=o>in <mark>eit,</mark> utique <mark>prasiabo verbumeum</mark> erga te <mark>, quodlocutusfu»</mark></td><td class=s>92%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=12' target=_blank>scan 12</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Davidi <mark>patrituo; &amp;</mark> habitabo inter <mark>Israëlitas, neq; derelinquā</mark></td><td class=o>Davidi <mark>patrituos</mark> habitabo inter <mark>Ifrazlitas neg,derelinqu&amp;</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>populum</mark> meum <mark>Israëlem.</mark></td><td class=o><mark>opulum</mark> meum <mark>IffAélem.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>3</td><td>Exempla Principum piorum, quos Deus felicitate</td><td class=o>Exempla Principum piorum <mark>,</mark> quos Deus felicitate</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>ornavit, sunt plurima <mark>tum</mark> in Sacra <mark>Scriptura, tum</mark> in hi-</td><td class=o>ornavit funt plurima <mark>trum</mark> in Sacra <mark>Scriptura,tum</mark> in hi</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>5</td><td>storia Ecclesiastica.</td><td class=o>ftoria Ecclefiaftica.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>XXXI.</td><td class=o>XXXI</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>Quintum, quia <mark>Magistratus</mark> debet exempla piorum</td><td class=o>Quintum, quia <mark>Magiítratus</mark> debet exempla piorum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td>regum &amp; Principum imitari in vera religione amanda,</td><td class=o>regum &amp; Principum imitari in vera religione amanda,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>colenda, conservanda, atque ad posteros propaganda,</td><td class=o>colenda, confervanda, atque ad pofteros propaganda,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>ut <mark>Mosis, Josuæ, Davidis, Ezechiæ, Josiæ.</mark></td><td class=o>ut <mark>Mofis,Jofuz,Davidis,Ezechiz ;Jofiz.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>XXXII.</mark></td><td class=o><mark>XXXI.</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>Si consideremus subjectum, vera religio est Chr-</mark></td><td class=o><mark>C TuM,verareligioeft Cri.</mark></td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>istiana,</mark> &amp; interna <mark>potiùs quàm</mark> externa. <mark>Christiana</mark> est, tum</td><td class=o><mark>Jlhiana,</mark> &amp; interna <mark>potiàs quà</mark> externa, <mark>Chriffzaza</mark> eft, tum</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>respectu objecti circa</mark> quod <mark>præcipuè versatur,</mark> quod <mark>est</mark></td><td class=o><mark>refpe&amp;u objecii cirea</mark> quod <mark>precipue ver(íatur,</mark> quod <mark>cft</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>CHRISTUS JESUS, seu per Christum</mark> DEUS omnipo-</td><td class=o><mark>CHnis Tus Esus,feuper Chrittum</mark> DEus omnipo¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>tens, cui uni</mark> religio nos religat; <mark>quia inter</mark> mentem no-</td><td class=o><mark>tens,cuiuni</mark> religio nos religat <mark>; quiainter</mark> mentem no¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>stram, quà</mark> illum <mark>intelligimus &amp; veritatem, id est, lucem</mark></td><td class=o><mark>ftram;quá</mark> illum <mark>intelligimus&amp; veritatem,ideft.lJucem</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td>interiorem per quam illum <mark>agnoscimus, quâque illum</mark></td><td class=o>interiorem per quam illum <mark>agnofcimus,quáqueillum</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>colimus, nulla interposita creatura est, Joh. 20. 31. Act.</mark></td><td class=o><mark>colimus,nullainterpofita creaturaeft,Joh.20.31.A</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>9.</mark> v. <mark>20. 1. Cor. 2. v. 2. tum respectu subjecti cui inest,</mark> quod</td><td class=o>9.V.20. <mark>1.Cor.2.v.2.tum refpe&amp;tu /ubjecli cuiineft,</mark> quod</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>21</td><td>est <mark>Christianus populus, qui induit Christum</mark> ejusque</td><td class=o><mark>-</mark> eft <mark>Chriftianuspopulus, quiinduitChriftum</mark> ejusQue</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>particeps</mark> &amp; imitator <mark>est,</mark> hoc est, <mark>verè</mark> Christiana, Ca-</td><td class=o><mark>patticeps</mark> &amp; imitator <mark>e(t,</mark> hoc eft, <mark>veré</mark> Chriftiana, Ca¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td>tholica atque orthodoxa Ecclesia, in qua sola est vera</td><td class=o>tholica atque orthodoxa Ecclefia, in qua fola eft vera</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>religio, cùm ipsa</mark> sola in mundo sit columna <mark>&amp; stabilit-</mark></td><td class=o><mark>-rcligio, cim ipía</mark> fola in mundo fit columna</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>amentum veritatis, 1. Tim. 3. 15.</mark></td><td class=o><mark>&quot;mentum veriratis,1.Tim.3.15.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>26</td><td>XXXIII.</td><td class=o>XXXIII</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>Eadem <mark>est interna potiùs</mark> quàm externa, quia <mark>in ani-</mark></td><td class=o>Eadem <mark>eft/zreraza potiüs</mark> quàm externa, quia <mark>inani¬</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>mis</mark> Christianorum sita est, <mark>Jes.</mark> 1. <mark>v. 11. &amp; sequentibus:</mark></td><td class=o><mark>mmis</mark> Chriftianorum fita eft <mark>,Jefa.1. v.11. &amp; (equentibus</mark> :</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>29</td><td>quia non in <mark>litera, sed</mark> in spiritu <mark>consistit,</mark> hoc est, non in</td><td class=o>quia non in <mark>litera(ed</mark> in fpiritu <mark>con(iftit</mark> hoc eft, non in</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>30</td><td>externa tantummodo sacramentorum acceptione, ex-</td><td class=o>externa tantummodo facramentorum acceptione, ex¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>terna verbi <mark>divini auscultatione</mark> &amp; <mark>ceremoniarum</mark> ob-</td><td class=o>terna verbi <mark>diviniau(ícultatione</mark> &amp; <mark>ceremoniatum</mark> ob¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>servatione; sed in</mark> interiore &amp; vera cordis pietate, Rom.</td><td class=o><mark>fervatione;fedin</mark> interiore &amp; vera cordis pietate, Rom.</td><td class=s>100%</td></tr>
+<tr><td class=n>33</td><td>2. v. 27, 28, 29.</td><td class=o></td><td class=s></td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=13' target=_blank>scan 13</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Si <mark>ADIUNCTA</mark> expendamus, <mark>religio vera est</mark> prima</td><td class=o>Si <mark>ADIuNCTÁ</mark> expendamus, <mark>religioveraeft</mark> prima</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>&amp; antiquissima, hoc est, quæ</mark> in <mark>paradiso cœpit</mark> &amp; per</td><td class=o><mark>€ antiquifima,hoc eft,qua</mark> in <mark>paradiíocoepit</mark> &amp; per <mark>(an¬</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>sanctos Patriarchas continuata</mark> est <mark>&amp; à Mose deinde literis</mark></td><td class=o><mark>&amp;os Patriarchascontinuata</mark> eft</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>4</td><td>consignata, &amp; postmodum à Prophetis &amp; Apostolis il-</td><td class=o>confignata, &amp; poftmodum à Prophetis &amp; Apoftolis il¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>lustrata, &amp;</mark> in <mark>Scriptura Sacra comprehensa : ac</mark> proinde</td><td class=o><mark>luftrata,&amp;</mark> in <mark>ScripturaSacracomprehenfa:ac</mark> proinde</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>testimonium</mark> habet &amp; approbatur à Lege &amp; à Prophe-</td><td class=o><mark>te(timonium</mark> habet &amp; approbatur à Lege &amp; à Prophe¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>tis</mark> &amp; ab Apostolis <mark>in Scriptura Sancta.</mark> 2. Petr. 1. 19. &amp;</td><td class=o>&amp; ab Apoftolis <mark>inScriptura Sand.</mark> 2. Petr. 1. 19. &amp;</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>cap. 3. 2. 1</mark> Joh. <mark>2. 24.</mark></td><td class=o><mark>Cap.i.2.1</mark> Joh.2.24.</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>9</td><td>XXXV.</td><td class=o>XXXV.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>10</td><td>Est <mark>sola sancta.</mark></td><td class=o>Eft <mark>/2la fantla.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>11</td><td>1. quia sola autorem habet Deum <mark>qui sanctus est. Le-</mark></td><td class=o>1. quia fola autorem habet Deum <mark>quifan&amp;us eft.Lc¬</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>vit. 19. v. 21.</mark></td><td class=o><mark>Vit.19.V.21«</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>2. quia <mark>doctrina</mark> illius solius <mark>sancta</mark> est, <mark>quæ huc spe-</mark></td><td class=o>2. quia <mark>doGrina</mark> illius folius <mark>fanda</mark> eft, <mark>quz hucfpe¬</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>ctat,</mark> ut <mark>per agnitionem Jesu Christi</mark> fugiamus inquina-</td><td class=o><mark>&amp;at,</mark> ut <mark>peragnitionem JefuChrifti</mark> fugiamus inquina¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>15</td><td>menta <mark>mundi, 2. Petr. 2. 20, 21.</mark></td><td class=o>menta <mark>mundi;2.Petr.2.20,21.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>3. quia genti sanctæ</mark> divinit9 <mark>patefacta est. 1. Petr. 2. v. 9.</mark></td><td class=o><mark>3.quiagentifane</mark> divinit? <mark>patefadta eft.1.Petr.2.v.9¬</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>XXXVI.</mark></td><td class=o><mark>XXXVII</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Est sola salutaris,</mark> hoc est, in <mark>ea sola homines æternùm</mark></td><td class=o>,hoc eft, in <mark>eafolahomineszternuüm</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>19</td><td>servantur: <mark>quia Christum Jesum</mark> solum agnoscit <mark>esse</mark> sa-</td><td class=o>fervantur: <mark>quiaChriftumJefüm</mark> folum agnofcit <mark>cffe</mark> fa¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td>lutem Dei quam paravit <mark>in oculis</mark> omnium <mark>populorū</mark></td><td class=o>lutem Dei quam paravit <mark>inoculis</mark> omnium <mark>populorü</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Luc. 2. v. 30, 31.</mark> Nec <mark>est in alio quoquam salus, nec enim</mark> aliud</td><td class=o><mark>Luc2.v.30;31.</mark> Nec <mark>esinalio quoquamVfalus,necenim</mark> aliud</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>nomen <mark>est sub cælo quod datum sit</mark> inter <mark>homines, per quod</mark> o-</td><td class=o>nomen <mark>ejfubcaloquoddatumfit</mark> inter <mark>bomines,perquod</mark> o¬</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>porteat nos servari. Acto[r?].</mark> 4. <mark>v. 12.</mark></td><td class=o><mark>porteatnosférvari. XQor.</mark> 4.12.</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>24</td><td>XXXVII.</td><td class=o>XXXVII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>Est sola perfecta, cui nihil omnino deest,</mark> ac proinde</td><td class=o><mark>Eftfola perfecia, cuinihilomninodeeft,</mark> ac proinde</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>nihil à quoquam ei addendum,</mark></td><td class=o><mark>nihilàquoquamciaddendum,</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>nihil adimendum.</mark></td><td class=o><mark>nihiladimendum.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td>XXXIIX.</td><td class=o>XXXIIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>Deformatur vel additione</mark> humanarum opinionum</td><td class=o><mark>Defórmaturvel additionc</mark> humanarum opinionum</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>30</td><td>&amp; traditionum : vel <mark>detractione</mark> ejus quod Deus <mark>pr-</mark></td><td class=o>&amp; traditionum : vel <mark>detra&amp;ione</mark> ejus quod Deus <mark>prz¬</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>æscripsit,</mark> Deut. <mark>4. 2.</mark> &amp; <mark>cap. 12. v. 32,</mark> vel <mark>perversitate morū</mark></td><td class=o>Deut.4.2. &amp; <mark>cap.12.v.32,</mark> vel <mark>perverfitatemorit</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>32</td><td>religioni <mark>veræ</mark> non respondentium Rom. 2. vers. 17. &amp;</td><td class=o>religioni <mark>verz</mark> non refpondentium Rom. 2. verf. 17. &amp;</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>33</td><td>sequentibus.</td><td class=o>fequentibus.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>XXXIX.</td><td class=o>XXXIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Reformatur vel pseudochristianismi abrogatione, ab-</mark></td><td class=o><mark>Reformaturvel pfeudochriftianifmiabrogatione,ab¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>olitis tum opinionibus cum verbo Dei pugnantibus,</td><td class=o>olitis tum opinionibus cum verbo Dei pugnantibus,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>tum ceremoniis vero Christianismo <mark>humanâ audaciâ-</mark></td><td class=o>tum ceremoniis vero Chriftianifmo <mark>humaná audacià</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>5</td><td>adspersis in Sacramentis &amp; reliquo cultu Dei: vel veri-</td><td class=o>adfperfis in Sacramentis &amp; reliquo cultu Dei: vel veri</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Christianismi instauratione, tum</mark> in <mark>theoria tum in</mark> pra-</td><td class=o><mark>Chriftianifmiinftauratione,tum</mark> in <mark>theoriatumin</mark> pra«</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>xi illius, revocatis omnibus ad prudentiam justorum,</td><td class=o>xi illius <mark>,</mark> revocatis omnibus ad prudentiam juftorum,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>ut omnes <mark>pendeãt toti à patribus illis</mark> justis qui <mark>verâ</mark> sa-</td><td class=o>ut omnes <mark>pendcát totià patribusillis</mark> juftis qui <mark>verá</mark> fa¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>pientiâ divinitus instructi per Spiritum Sanctũ loquuti-</mark></td><td class=o><mark>pientiá divinitusinftru&amp;i perSpiritum Sanàüloquuti</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>sunt, id est, Prophetis &amp; Apostolis, Luc. 1. v. 17. 1.</mark> Petr. <mark>1. 10.</mark></td><td class=o><mark>funt,id eft,Prophetis&amp; Apoftolis,Luc.t.y.17.</mark> 1.Petr.116.</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>2. <mark>Petr. 1. 19. &amp; 3, 1, 2.</mark></td><td class=o><mark>2.Pett.119.&amp;</mark> 31,2.</td><td class=s>83%</td></tr>
+<tr><td class=n>12</td><td>XL.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>13</td><td>In reformanda autem <mark>religione</mark> non est <mark>exspectãdus-</mark></td><td class=o>In reformanda autem <mark>rcligiane</mark> non eft <mark>exfpedádus</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Politici Magistratus consensus ut</mark> nec populi.</td><td class=o><mark>PoliticiMagiftratusconfenfusut</mark> nec populi.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>XLI.</td><td class=o>XLI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>1. quia religio est <mark>Dei, non</mark> Magistratus Politici, ut-</td><td class=o>1. quia religio eft <mark>Dei,non</mark> Magiftratus Politici, ut</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>nec populi.</td><td class=o>nec populi.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>XLII.</td><td class=o>XLII</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>2. Quia Apostoli</mark> &amp; alij Christiani <mark>in primitiva</mark> Ec-</td><td class=o>&amp; alij Chriftiani <mark>inprimitiva</mark> Ec¬</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>20</td><td>clesia non <mark>exspectarunt</mark> consensum Magistratus politi-</td><td class=o>clefia non <mark>exfpe&amp;arunt</mark> confenfum Magiftratus politi¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>21</td><td>ci &amp; populi, <mark>Actor. 2. v. 4.</mark> &amp; sequentibus, <mark>ut &amp; in sequen-</mark></td><td class=o>ci &amp; populi, <mark>AQor.z.v.</mark> 4.&amp; fequentibus,</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>22</td><td>tibus capitibus per totum librum.</td><td class=o>tibus capitibus per totum librum.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>XLIII.</mark></td><td class=o><mark>XLIIL</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Imò</mark> nec <mark>Ecclesiæ</mark> ipsius aut <mark>Episcoporum ejus con-</mark></td><td class=o><mark>Imo</mark> nec <mark>Ecclefiz</mark> ipfius aut <mark>Epifcoporumejuscon¬</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>25</td><td>sensus est <mark>exspectandus.</mark></td><td class=o>fenfus eft <mark>exipe&amp;andus.XLIV.</mark></td><td class=s>83%</td></tr>
+<tr class=geen><td class=n>26</td><td>XLIV.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>27</td><td>1. quia <mark>talẽ consensum Christus exspectare nõ</mark> jussit.</td><td class=o>1. quia <mark>taléconfenfum Chriftusex(peQare nó</mark> juffit.</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>28</td><td>XLV.</td><td class=o>XLV.:</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>2. Quia quisque pro <mark>seipso</mark> in solidum <mark>adstringitur-</mark></td><td class=o>2. Quia quifque pro <mark>feipío</mark> in folidum <mark>ad(tringitur</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>Legi Dei, sive alii consentiant, sive</mark> dissentiant.</td><td class=o><mark>LegiDei/fivealii confentiant.five</mark> diffentiant.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>XLVI.</td><td class=o>XLVI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>32</td><td>3. Quia Apostoli &amp; alii <mark>fideles Ecclesiæ</mark> &amp; Pontificum-</td><td class=o>3. Quia Apoftoli &amp; alii <mark>idelesEcclefig</mark> &amp; Pontificum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>summorum atque Sacerdotum consensum</mark> non exspe-</td><td class=o><mark>fümmorumatqueSacerdotum coníeníum</mark> non exfpe¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>ctaverunt.</mark></td><td class=o><mark>&amp;averunt.</mark></td><td class=s>89%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>4. quia si <mark>Ecclesiæ nomine</mark> intelligantur Pontifices</td><td class=o>4. quia fi <mark>Ecclefie nominc</mark> intelligantur Pontifices</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Romani, Cardinales</mark> &amp; <mark>cæteri</mark> Clerici Romanenses, illi</td><td class=o>&amp; <mark>ceteri</mark> Clerici Romanenfes, illi</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>3</td><td>reformationem nunquam <mark>approbabunt,</mark> nunquam in</td><td class=o>reformationem nunquam <mark>approbabunrt,</mark> nunquam in</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>4</td><td>eam consentient: quanquam ipsi vera <mark>Ecclesia Christi</mark></td><td class=o>eam confentient: quanquam ipfi vera <mark>EcclefiaChrifti</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>non <mark>sunt.</mark></td><td class=o>non <mark>íunt.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>6</td><td>XLIIX.</td><td class=o>XLIIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Præterea</mark> vera religio <mark>est spontanea.</mark></td><td class=o><mark>Preterea</mark> vera religio <mark>eft/fozzanea.</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>8</td><td>XLIX.</td><td class=o>XLIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>1. Quia non imperatur ab hominibus, <mark>sed</mark> ex <mark>præce-</mark></td><td class=o>1. Quia non imperatur ab hominibus, <mark>(ed</mark> ex <mark>prece¬</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td>pta veritatis <mark>opinione, accedente divini Numinis gratiâ,</mark></td><td class=o>pta veritatis <mark>opinione,accedéredivini Numinisgratíá,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>11</td><td>bene <mark>præparatis</mark> mentibus infunditur.</td><td class=o>bene <mark>przparatis</mark> mentibus infunditur.</td><td class=s>95%</td></tr>
+<tr><td class=n>12</td><td>L.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>13</td><td>2. Quia cogi non <mark>vult,</mark> sed doceri expetit.</td><td class=o>2. Quia cogi non <mark>vulc,</mark> fed doceri expetit.</td><td class=s>97%</td></tr>
+<tr><td class=n>14</td><td>LI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>15</td><td>3. <mark>Quia immanitate</mark> non stabilitur, sed evertitur.</td><td class=o>3. <mark>Quiaimmanitate</mark> non ftabilitur, fed evertitur.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>16</td><td>LII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>17</td><td>Proinde armis <mark>corporalibus non</mark> est <mark>propaganda: sed</mark></td><td class=o>Proinde armis <mark>corporalibusnon</mark> eft <mark>propaganda:fed</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>verbi Dei prædicatione, sed <mark>doctrinâ</mark> &amp; <mark>sedulâ</mark> institu-</td><td class=o>verbi Dei praedicatione, fed <mark>do&amp;triná</mark> &amp; <mark>fedulà</mark> inftitu.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>tione quæ in animum</mark> leniter <mark>instillata descendit.</mark></td><td class=o><mark>tionequ: inanimum</mark> leniter <mark>inítillatadefcendit.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>LIII.</td><td class=o>LIII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>Armis tamen defendi atq; asseri <mark>potest adversus</mark> vim</td><td class=o>Armis tamen defendi atq; afferi <mark>paret.adverfus</mark> vim</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>publicam atque</mark> injustam:</td><td class=o><mark>publicamatque</mark> injuftam:</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>LIV.</td><td class=o>LIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>1. Quia vim <mark>vi repellere etiam jure naturæ</mark> licet.</td><td class=o>1. Quia vim <mark>virepellereetiam jurenaturz</mark> licet.</td><td class=s>96%</td></tr>
+<tr><td class=n>25</td><td>LV.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>26</td><td>2. Quia id cum laude <mark>æterna fecerūt olim pii</mark> Reges</td><td class=o>2. Quia id cum laude <mark>eterna fecerüt olimpii</mark> Reges</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>27</td><td>&amp; Duces populi Dei adversus <mark>Philistæos</mark> &amp; alios hostes</td><td class=o>&amp; Duces populi Dei adverfus <mark>Philiftzos</mark> &amp; alios hoftes</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>28</td><td>populum Dei &amp; religionem divinam odio <mark>habentes</mark> &amp;</td><td class=o>populum Dei &amp; religionem divinam odio <mark>habcates</mark> &amp;</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>exstirpare conantes:</mark> idem <mark>fecerūt Macchabæi</mark> adversus</td><td class=o><mark>ex(lirpareconantes:</mark> idem <mark>fecerütMacchabzi</mark> adverfus</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>30</td><td>Antiochum <mark>Epiphanem: Christiani</mark> Imperatores &amp; <mark>Re-</mark></td><td class=o>Antiochum <mark>Epiphanem:Chriftiani</mark> Imperatores &amp; <mark>I.e.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>31</td><td>ges, ut <mark>Constantinus</mark> Magnus, Theodosius Magnus, &amp;</td><td class=o>ges, ut <mark>Conítantinus</mark> Magnus <mark>,</mark> Theodofius Magnus, &amp;</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>alii adversus Gentiles; &amp;</mark> jam à multis seculis <mark>adversus</mark></td><td class=o><mark>X</mark> jam à multis feculis <mark>adverfiss</mark></td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>33</td><td>Turcas.</td><td class=o>Turcas.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=16' target=_blank>scan 16</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>LVI.</mark></td><td class=o><mark>LVWVI</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>2</td><td>Est <mark>firma ac insuperabilis:</mark> nam ad eam extorquendam</td><td class=o>Eft <mark>frma acinfuperabil :</mark> nam ad eam extorquendam</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>verè</mark> fideli &amp; <mark>regenerato, nihil valẽt cruciatus, carceres,</mark></td><td class=o><mark>veré</mark> fideli &amp; <mark>regenerato,nihil</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>multæ, facultatum</mark> ereptiones, proscriptiones, <mark>exilia,</mark></td><td class=o><mark>mul&amp;z,facultatum</mark> ereptiones profcriptiones, <mark>exfilia,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>perversa consilia, pravæ suafiones, aureorum montium</mark></td><td class=o><mark>perverfà confilia,prava fuafiones,aureorummontium</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td>promissiones, dignitates &amp; honores mundi istius <mark>&amp; si</mark></td><td class=o>promiffiones, dignitates &amp; honores mundi iftius</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>quæ aliæ</mark> sunt tentationes à <mark>dextris vel</mark> sinistris. <mark>Certè</mark></td><td class=o><mark>quz aliz</mark> funt tentationes à <mark>dextrisvel</mark> finiftris. <mark>Certé</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>8</td><td>quod de sua illa sapientia tam <mark>magnificè prædicavêre</mark></td><td class=o>quod de fua illa fapientia tam <mark>magnificé predicavére</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td>Stoici, hoc nos <mark>multò</mark> justius de religione <mark>verâ</mark> dixeri-</td><td class=o>Stoici, hoc nos <mark>multo</mark> juftius de religione <mark>verá</mark> dixeri¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td>mus. Nam ubi quis veram religionem Spiritus divini</td><td class=o>mus. Nam ubi quis veram religionem Spiritus divini</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>gratiâ</mark> infusam animo penitus hausit &amp; <mark>tenet, in eo</mark> nul-</td><td class=o><mark>gratià</mark> infufam animo penitus haufit &amp; <mark>tenetjin co</mark> nul¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td>lum habent momentum vexatio &amp; dolor; &amp; quicquid</td><td class=o>lum habent momentum vexatio &amp; dolor; &amp; quicquid</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>aliud incommodi <mark>est, virtute &amp; alacritate quæ à religio-</mark></td><td class=o>aliud incommodi <mark>eftvirtute</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>14</td><td>ne <mark>præcepta</mark> ingeneratur, superatur: Nihil illi eorum</td><td class=o>ne <mark>przcepta</mark> ingeneratur, fuperatur: Nihil illi eorum</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>quæ</mark> ferenda sunt displicet: <mark>quicquid cadere in hominẽ</mark></td><td class=o><mark>quz</mark> ferenda funt difplicet: <mark>quicquidcaderein homine</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>16</td><td>potest, in se <mark>cecidisse</mark> non queritur: vires suas novit,</td><td class=o>poteft, in fe <mark>cecidifle</mark> non queritur <mark>;</mark> vires fuas novit,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>dumq; se <mark>Dei gratiâ</mark> fretum <mark>persuasus</mark> est, oneri ferendo</td><td class=o>dumq; fe <mark>Deigratid</mark> fretum <mark>perfua(us</mark> eft, oneri ferendo</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>18</td><td>se quoque parem <mark>futurum</mark> confidit: stet illic <mark>licèt</mark> car-</td><td class=o>fe quoque parem <mark>futarum</mark> confidit: ftet illic <mark>licét</mark> car¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>nifex, licèt tortor ferrum</mark> &amp; flammam <mark>admoveat, perse-</mark></td><td class=o><mark>nifex,licét tortocferrum</mark> &amp; flammam <mark>admovear,perfe¬</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>verabit; nec quid passurus,</mark> sed <mark>quid facturus</mark> sit cogita-</td><td class=o>fed <mark>quidfa&amp;urus</mark> fit cogita¬</td><td class=s>66%</td></tr>
+<tr class=goed><td class=n>21</td><td>bit. Felicitas illi <mark>quippe domestica</mark> est: &amp; si quid extrin-</td><td class=o><mark>-</mark> bit. Felicitas illi <mark>quippedomeftica</mark> eft: &amp; fi quid extrin^</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>secus <mark>intervenit, leve est &amp; summã tantùm</mark> cutem <mark>strin-</mark></td><td class=o><mark>-</mark> fecus <mark>intervenit.leve eft&amp;fümmà tantüm</mark> cutem <mark>(trin¬</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>23</td><td>git. <mark>Docet hoc Jobi</mark> exemplum, cujus religionem ac in</td><td class=o><mark>-</mark> git. <mark>Docethoc]Jobi</mark> exemplum, cujus religionem ac in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>Deum pietatem nulla calamitas potuit expugnare, &amp;</td><td class=o>Deum pietatem nulla calamitas potuit expugnare <mark>,</mark> &amp;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>eum ab illa dimovere, Job. 1. v. 8. &amp; sequẽtibus</mark> tum ver-</td><td class=o><mark>eumabilla dimovere,]ob.i.v.8.&amp; (equétibus</mark> tum ver¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>sibus, tum</mark> capitibus: Exemplum <mark>item</mark> septem fratrum</td><td class=o><mark>: fibus.tum</mark> capitibus: Exemplum <mark>irem</mark> feptem fratrum</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>in Macchabæorum historia:</mark> Johannis <mark>Hussii,</mark> Hierony-</td><td class=o><mark>Lin Macchabzorumhiftoria:</mark> Johannis <mark>Huffi,</mark> Hierony¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>mi Pragensis &amp; aliorum</mark> Martyrum, quos nulla damna</td><td class=o><mark>miPragenfis &amp;aliorum</mark> Martyrum, quos nulla damna</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>29</td><td>rei <mark>familiaris, nulli carceres, nulli</mark> cruciatus, <mark>nullæ</mark> mor-</td><td class=o><mark>:</mark> rei <mark>familiaris,nulli carceres,nulli</mark> cruciatus, <mark>nullz</mark> mor¬</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>30</td><td><mark>tes potuerũt superare &amp;</mark> à vera religione dimovere, sed</td><td class=o>à vera religione dimovere, fed</td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>ipsi cùm victi</mark> per supplicia putarentur, <mark>victores constã-</mark></td><td class=o><mark>Eipfi cüm vidi</mark> per fupplicia putarentur, <mark>vidores conftá-</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>ter omnia perferendo evaserunt.</mark></td><td class=o><mark>| teromnia perferendocvaferunt.</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>33</td><td><mark>LVII.</mark></td><td class=o><mark>LVIL</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>Quòd si DISSENTANEA spectemus,</mark> nulla</td><td class=o><mark>DISSE NTANEA fpedtemus,</mark> nulla</td><td class=s>86%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=17' target=_blank>scan 17</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>planè</mark> vera religio homini animali tribui potest:</td><td class=o><mark>glané</mark> vera religio homini animali tribui poteft:</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>L I I X.</mark></td><td class=o><mark>LiIlX.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>3</td><td>1. <mark>quia illa</mark> cum <mark>veritate conjuncta</mark> est; <mark>hic autē mendax est.</mark></td><td class=o>1. <mark>quiailla</mark> cum <mark>veritateconjun &amp;a</mark> eft; <mark>hicauté men.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>LIX.</mark></td><td class=o><mark>LiIX.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>5</td><td>2. quia vera religio non <mark>solùm</mark> in agnitione Dei po-</td><td class=o>2. quia vera religio non <mark>folüm</mark> in agnitione Dei po^</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td>sita <mark>est,</mark> sed <mark>etiam</mark> in ardentissima charitate erga eum,</td><td class=o>fita <mark>cft,</mark> fed <mark>ctiam</mark> in ardentiffima charitate erga eum,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>studioq;</mark> summo <mark>ei obediendi;</mark> neutrum autem homi-</td><td class=o><mark>ftudiod;</mark> fummo <mark>eiobediendi;</mark> neutrum autem homi»</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>ni ψυχικῷ competit. 1. Cor. 2. v. 6. &amp; seq. Eo</mark> nomine Pau-</td><td class=o><mark>nipvx«o competit.i.Cor. 2.v.6.&amp; feq.Eo</mark> nomine Pau¬</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>lus</mark> dicit Gentes <mark>fuisse ἀθέους,</mark> servijsse iis <mark>qui naturâ non</mark></td><td class=o><mark>1us</mark> dicit Gentes <mark>fuitfe62; ,</mark> fervijffe iis <mark>quinaturánon</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>10</td><td>sunt dii, <mark>Gal. 4. v. 8.</mark></td><td class=o>funt dii, <mark>Gal.4.v.8.</mark></td><td class=s>100%</td></tr>
+<tr><td class=n>11</td><td>LX.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>12</td><td>Religio <mark>vera</mark> non <mark>est ἐμπορική,</mark> hoc est, <mark>institutoria</mark> seu</td><td class=o>Religio <mark>vcra</mark> non <mark>e(t à»meyi,</mark> hoc eft, <mark>inftitoria</mark> feu</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>mercatoria, in</mark> qua nimirum <mark>turpis lucri cōpendia</mark> que-</td><td class=o><mark>mercatoria,in</mark> qua nimirum <mark>turpislucri cópendia</mark> que¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td>runtur nundinatione &amp; venditione <mark>gratiæ divinæ,</mark> re-</td><td class=o>runtur nundinatione &amp; venditione <mark>gratia divinz,</mark> re¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td>missionis peccatorum, <mark>cæli</mark> &amp; salutis <mark>æternæ, dignitatū</mark></td><td class=o>miffionis peccatorum, <mark>cali</mark> &amp; falutis <mark>eternz, dignitati</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>16</td><td>&amp; functionum Ecclesiasticarum, dispensationis <mark>de Le-</mark></td><td class=o>&amp; functionum Ecclefiafticarum, difpenfationis <mark>deLc¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>17</td><td>ge divina in <mark>conjugiis, rerum consecratarū,</mark> veluti <mark>sphærularum precatoriarum quibus Deo</mark> preces <mark>adnumerā-</mark></td><td class=o>ge divina in <mark>conjugiisirerum confecratar(i,</mark> veluti <mark>Ipha¬ rularum precatoriarumquibusDeo</mark> preces <mark>adnumerá¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>tur, rosarum</mark> aurearum, gladiorum &amp; pilcorum à Papa</td><td class=o><mark>turrofarum</mark> aurearum, gladiorum &amp; pilcorum à Papa</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>nocte</mark> Nativitatis Domini <mark>consecratorum, &amp;c. item</mark> re-</td><td class=o><mark>no&amp;e</mark> Nativitatis Domini <mark>coníecratorum, &amp;c.item</mark> re¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td>liquiarum &amp; aliarum rerum sacrarum.</td><td class=o>liquiarum &amp; aliarum rerum facrarum,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>LXI.</td><td class=o>LXI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>Religio <mark>enim nundinatoria</mark> est <mark>propria seductorum,</mark></td><td class=o><mark>;</mark> Religio <mark>enimnundiaatoria</mark> eft <mark>propríafedu&amp;orum,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>hæreticorum</mark> &amp; Antichristi, Matth. 21. <mark>v. 12, 13. Act. 8.</mark></td><td class=o><mark>hzreticorum</mark> &amp; Antichrifti, Matth.21 <mark>v.12,13. AQtor.</mark> 8.</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>v. 18. &amp; sequentibus. Tit. 1. v. 11. 2. Petr. 2. v. 3 Apoc. 18. v. 11.</mark></td><td class=o><mark>v.18.&amp; fequétibus.Tit.1.</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>25</td><td>&amp; sequentibus.</td><td class=o>&amp; fequentibus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>LXII.</td><td class=o>LXII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Et prohibetur Episcopis Ecclesiæ,</mark> 1. Tim. 3. <mark>v. 3. &amp; 8.</mark></td><td class=o><mark>- EtptohibeturEpifcopis Ecclefiz,</mark> 1, Tim. 3.</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>28</td><td><mark>Tit.</mark> 1. <mark>vers. 7.</mark></td><td class=o><mark>Tita. vert.</mark> 7.</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>LXIII.</mark></td><td class=o><mark>LXIILI</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>Præterea</mark> vera <mark>religio</mark> non est apud <mark>Philosophos Gen-</mark></td><td class=o><mark>Praterea</mark> vera <mark>rcligio</mark> non eft apud <mark>PhilofophosGen.|</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>31</td><td><mark>tiles quærenda,</mark> qui sunt in rebus divinis <mark>cæci, Rom. 1.</mark></td><td class=o>qui funt in rebus divinis <mark>ceci, Rom.t1.|</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>v. 21.</mark> &amp; sequentibus. 1. <mark>Corint. 1. v. 19, &amp; sequentibus. Co-</mark></td><td class=o><mark>v.21.&amp; fequentibus.i.Corint.v.19,</mark> &amp; fequentibus. <mark>Cox</mark> |</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>33</td><td>loss. <mark>2.</mark> v. <mark>8.</mark></td><td class=o>loff.2. v.8.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=18' target=_blank>scan 18</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>LXIV.</td><td class=o>LXIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>Non habet pro <mark>regula ac norma nostram voluntatẽ</mark></td><td class=o>Non habet pro <mark>regulacnormanoftram voluntaté</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>3</td><td>aut intentionem bonam; aut aliorum <mark>exempla. Ezech.</mark></td><td class=o>aut intentionem bonam <mark>;</mark> aut aliorum <mark>exempla.Ezech.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>20. <mark>vers.</mark> 18, <mark>19.</mark></td><td class=o>20. <mark>ver.</mark> 18,19.</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>LXV.</mark></td><td class=o><mark>LX V.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>Non est <mark>æstimanda qualicunque antiquitate</mark> &amp; dura-</td><td class=o>Non eft <mark>e(timandaqualicunqueantiquitate</mark> &amp; dura¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>tione, nec</mark> consuetudine quantumvis diuturna.</td><td class=o><mark>tione,nec</mark> confuetudine quantumvis diuturna.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>LXVI.</td><td class=o>LXVI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>Neque ex hominum eam <mark>amplectentium &amp; sectan-</mark></td><td class=o>Neque ex hominum eam <mark>ampleGentium&amp; fe&amp;an¬</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>10</td><td>tium <mark>aut ad</mark> eam <mark>deficientium autoritate, dignitate, po-</mark></td><td class=o>tium <mark>autad</mark> eam <mark>dcficientiumautoritate, dignitatepo</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>tentia, multitudine,</mark> eruditione.</td><td class=o><mark>tentià,multitudine,</mark> eruditione.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>LXVII.</td><td class=o>LXVII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>Neque ex felicitate externa ac temporali, neque <mark>ex</mark></td><td class=o>Neque ex felicitate externa ac temporali, neque <mark>cx</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>14</td><td>ubertate &amp; tranquillitate rerum.</td><td class=o>ubertate &amp; tranquillitate rerum.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>LXIIX.</mark></td><td class=o><mark>LXTIX.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>16</td><td>Eadem non pendet à <mark>Romani Pontificis</mark> aut sedis</td><td class=o>Eadem non pendet à <mark>RomaniPontificis</mark> aut fedis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Romanæ autoritate, judicio, testimonio, cõfirmatione.</mark></td><td class=o><mark>Romanzautoritatejudicio,teftimonio, cófirmatione.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td>LXIX.</td><td class=o>LXIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Neque per Romanorum duntaxat Pontificum, sed</td><td class=o>Neque per Romanorum duntaxat Pontificum, fed</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>etiam aliorum Episcoporum <mark>successiones &amp; cõsensum</mark></td><td class=o>etiam aliorum Epifcoporum <mark>fucceffiones.&amp; cofen(uns</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>21</td><td>olim ostendebatur.</td><td class=o>olim oftendebatur.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>LXX.</mark></td><td class=o><mark>LX</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Neque ab hominum</mark> aliorum cujuscunque sint or-</td><td class=o><mark>Nequeabhominum</mark> aliorum cujuscunque fint or¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>dinis, dignitatis &amp;</mark> status <mark>autoritate &amp;</mark> approbatione <mark>pẽ-</mark></td><td class=o><mark>dinis;dignitatis&amp;</mark> ftatus <mark>autoritate.&amp;</mark> approbatione <mark>p&amp;¬</mark></td><td class=s>97%</td></tr>
+<tr class=geen><td class=n>25</td><td>det.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>26</td><td>LXXI.</td><td class=o>LXXI</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>Neque ejus <mark>prædicandæ</mark> potestas &amp; <mark>libertas nititur</mark></td><td class=o>Neque ejus <mark>przdicandz</mark> poteftas &amp; <mark>libertasnititur</mark></td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>28</td><td>privilegiis &amp; concessionibus humanis, <mark>sed Christi aut</mark></td><td class=o>privilegiis &amp; conceffionibus humanis,</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>29</td><td>Dei <mark>solius mandato</mark> &amp; autoritate, <mark>Matth. 10. v. 7, 23, 27, &amp;</mark></td><td class=o>Dei <mark>foliusmandato</mark> &amp; autoritate, <mark>Matth.10.v.7,23,27,&amp;</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>30</td><td>cap. <mark>28. 18, 19. Actor.</mark> 5. v. <mark>20. &amp; cap. 10. 42.</mark></td><td class=o>Cap.28.18,19. <mark>Aor.</mark> 5. v.</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>LXXII.</mark></td><td class=o><mark>XXII</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>32</td><td>Neque ejus <mark>exercitium intermitti</mark> à piis debet pro-</td><td class=o>Neque ejus <mark>exercitiumintermitti</mark> à piis debet pro¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>33</td><td>pter edicta severa Regum, <mark>Principum vel</mark> aliorum Ma-</td><td class=o>pter edicta fevera Regum <mark>, Principumvel</mark> aliorum Ma¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>34</td><td><mark>gistratuum. Dan. 6. v. 11. Act. 4. v. 18, 19. &amp; cap. 5. 28, 29.</mark></td><td class=o><mark>giftratuum.Dan.6.v.1.</mark></td><td class=s>76%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=19' target=_blank>scan 19</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>LXXIII.</mark></td><td class=o><mark>LXXIIIL</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>2</td><td>Ita enim Deus imperat, ratio suadet, exempla proba</td><td class=o>Ita enim Deus imperat, ratio fuadet, exempla proba</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>firmant.</td><td class=o>firmant.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>LXXIV.</td><td class=o>LXXIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Mandatum Dei</mark> est Matth. 10. v. <mark>26, 27.</mark> Ne <mark>eos timete:</mark></td><td class=o><mark>MandatumDei</mark> eft Matth. 10. v.26,27. Ne <mark>eostémete</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>nihil enim est</mark> opertum <mark>quod non sit retependum, &amp; nihil oc-</mark></td><td class=o><mark>uibilenim esl</mark> opertum <mark>quodnonfit vetegendum, e&amp; nibiloc¬</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>cultum quod <mark>non</mark> sit <mark>cognoscendum. Quod dico vobis in tene-</mark></td><td class=o>cultum quod <mark>mon</mark> fit <mark>ecenofcendum.</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>8</td><td>bris, dicite in luce: &amp; <mark>quod in aurem auditis, praedicate in</mark> so-</td><td class=o>bris, dicite in luce <mark>:</mark> &amp; <mark>quodin auremauditis , pradicatetm</mark> fo.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>laris.</mark> Et cap. <mark>28. 19.</mark> Docete <mark>omnes</mark> gentes. Marc. <mark>16. v. 15.</mark> pra-</td><td class=o><mark>lartés.</mark> Et cap.28.19. Docete <mark>opes</mark> gentes. Marc.16. <mark>v.s.</mark> pra¬</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>edicate</mark> Euangelium <mark>omni creatura. Hebr. 10. 25. Non deserentes</mark></td><td class=o><mark>dicate</mark> Euangelium <mark>omnicreature. Webr.10.25. Noz deferem¬</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>aggregationem nostri</mark> mutuam, <mark>sicut mos</mark> est quibusdam,</td><td class=o><mark>Z€5 agoregationem nofiri</mark> mutuam <mark>,ficuti mus</mark> est quibufdam,</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>12</td><td>sed <mark>adhortantes alii</mark> alios.</td><td class=o>fed <mark>adhortantesalii</mark> alios.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>LXXV.</td><td class=o>LXXV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>Ratio <mark>est, quia</mark> quicquid eo facit, ne in <mark>Deum, in</mark> na-</td><td class=o>Ratio <mark>eft,quia</mark> quicquid eo facit, ne in <mark>Deum,in</mark> na¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>turam, <mark>in religionem veram, in</mark> patriam &amp; gentem no-</td><td class=o>turam, <mark>inrcligionem veram,in</mark> patriam &amp; gentem no¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>stram, in nos ipsos, &amp; <mark>in libertatem</mark> publicam <mark>Ecclesiae</mark></td><td class=o>ftram <mark>,</mark> in nos ipfos, &amp; <mark>inlibertatem</mark> publicam <mark>Ecclefia</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>peccamus;</mark> id nequaquam <mark>ob interdicta potentum</mark> in-</td><td class=o><mark>peccemus;</mark> id nequaquam <mark>obinterdidapotentum</mark> in¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>termitendum.</mark></td><td class=o><mark>termittendum.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Atqui religionis verae</mark> exercitium <mark>eo</mark> facit.</td><td class=o><mark>Atquireligionisverz</mark> exercitium <mark>co</mark> facit.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>20</td><td>LXXVI.</td><td class=o>LXXVI</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>Erga Deum enim religionis <mark>verae</mark> exercitio officium</td><td class=o>Erga Deum enim religionis <mark>verz</mark> exercitio officium</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td>fieri oportere constat ex reipsa &amp; ex contrario.</td><td class=o>fieri oportere conftat ex reipfa &amp; ex contrario.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>LXXVII.</mark></td><td class=o><mark>LXXwVv1ii.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>24</td><td>Ex reipsa: <mark>quia omnes</mark> sciunt Dei cultum rebus om-</td><td class=o>Ex reipfa: <mark>quiaomnes</mark> fciunt Dei cultum rebus om¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>nibus anteponendum esse: unde fuit vetus illud ada-</td><td class=o>nibus anteponendum effe: unde fuit vetus illud ada¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>gium, USQUE</mark> AD ARAS.</td><td class=o><mark>gium;usSQuE</mark> AD ARAS.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>LXXIX.</mark></td><td class=o><mark>LXXIIX.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>28</td><td>Ex <mark>contrario; quia impium</mark> est &amp; in Deum opinione</td><td class=o>Ex <mark>contrario;quia impiuni</mark> eft &amp; in Deum opinione</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>29</td><td>etiam Gentium contumeliosissimum <mark>verae</mark> religionis</td><td class=o>etiam Gentium contumeliofiffimum <mark>verz</mark> religionis</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>30</td><td>exercitium vetare: impiis autem mandatis ne specie</td><td class=o>exercitium vetare <mark>:</mark> impiis autem mandatis ne fpecie</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>quidem, pia</mark> &amp; proba mens assentiri debet.</td><td class=o><mark>quidem,pia</mark> &amp; proba mens affentiri debet.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>32</td><td>LXXIX.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>33</td><td>Erga <mark>naturam religionis verae</mark> exercitio officium fa-</td><td class=o>Erga <mark>naturamreligionis verz</mark> exercitio officium fa.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>ciendum:</mark> quia illud ipsum officium juris naturalis est,</td><td class=o>quia illud ipfum officium juris naturalis eft,</td><td class=s>92%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=20' target=_blank>scan 20</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>quod jus naturale <mark>non</mark> homines genuerunt, sed homi-</td><td class=o>quod jus naturale <mark>pon</mark> homines genuerunt, fed homi¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td>nibus natura ingeneravit, <mark>eosque tantisper obstrictos</mark></td><td class=o>nibus natura ingeneravit <mark>, cofquerantifper obftridos</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>tenet, dum in</mark> rerum natura sunt.</td><td class=o><mark>tenet,dunt&#x27;in</mark> rerum natura funt.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td>LXXX.</td><td class=o>LXXx.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>Propter ipsam religionem veram <mark>præstandum</mark> hoc</td><td class=o>Propter ipfam religionem veram <mark>preftandum</mark> hoc</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>6</td><td>officium: quia <mark>præter</mark> illum religionis naturalem sen-</td><td class=o>officium. quia <mark>prater</mark> illum religionis naturalem fen¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>sum imbuti</mark> sunt Christiani jure <mark>supernaturali gratiæ,</mark></td><td class=o><mark>fum.imbuti</mark> funt Chriftiani jure <mark>fupernaturaligratiz,</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>quo jure tam <mark>obstringuntur</mark> singuli <mark>pii in conscientia,</mark></td><td class=o>quo jure tam <mark>obfítringuntur</mark> finguli</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>quâ conscientiâ</mark> pii sunt, quàm obstringuntur singuli</td><td class=o><mark>quá confcientiá</mark> pii funt, quàm obftringuntur finguli</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>homines in natura</mark> sua quà <mark>homines</mark> sunt.</td><td class=o><mark>hominesinnatura</mark> fua quà <mark>homincs</mark> funt.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td>LXXXI.</td><td class=o>LXXXI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>Propter patriam &amp; gentem nostram officium hoc</td><td class=o>Propter patriam &amp; gentem noftram officium hoc</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>præstandum:</mark> quia <mark>patriæ</mark> &amp; gentis <mark>nostræ præcipuum</mark></td><td class=o><mark>praftandum:</mark> quia <mark>pátriz</mark> &amp; gentis <mark>noftrz precipaum</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>14</td><td>ornamentum &amp; decus est vera religio, ac proinde ad</td><td class=o>ornamentum &amp; decus eft vera religio, ac proinde ad</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>hanc <mark>conservandam</mark> exemplo prælucendum populari-</td><td class=o>hanc <mark>coníervandam</mark> exemplo praelucendum populari¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>bus, etiamsi</mark> certum dignitatis, <mark>facultatum</mark> &amp; <mark>vitæ discri-</mark></td><td class=o><mark>bus,etiamíi</mark> certum dignitatis <mark>, facultatü</mark> &amp; <mark>vite diícri¬</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>17</td><td>men <mark>subeundum foret.</mark></td><td class=o>men <mark>fubeundumforet.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>LXXXII.</td><td class=o>LXXXII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Propter nos ipsos officium</mark> hoc faciendum: <mark>quia etsi</mark></td><td class=o><mark>Propternosipfosofficium</mark> hoc faciendum: <mark>quiaetfi</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>quantum ad corpus &amp; vitam <mark>præsentem</mark> attinet expe-</td><td class=o>quantum ad corpus &amp; vitam <mark>prefentem</mark> attinet expe¬</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>21</td><td>dire videatur, si <mark>interdicto religionis</mark> pareatur; tamen</td><td class=o>dire videatur, fi <mark>interdi &amp;o rcligionis</mark> pareatur <mark>;</mark> tamen</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>nos</mark> docet <mark>conscientia id</mark> magis <mark>expedire, quod Deo, na-</mark></td><td class=o><mark>10s</mark> docet <mark>conícientiaid</mark> magis <mark>expedire,quod Deo,na.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>turæ,</mark> religioni ipsi, <mark>patriæ</mark> &amp; saluti <mark>æternæ animarum</mark></td><td class=o><mark>turz,</mark> religioni ipfi, <mark>patriz</mark> &amp; faluti <mark>eternz animaruna</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>nostrarum</mark> debemus.</td><td class=o><mark>no(trarum</mark> debemus.</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>LXXXIII.</mark></td><td class=o><mark>DXXXIiII.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Propter libertatem</mark> publicam <mark>Ecclesiæ præstandum</mark></td><td class=o><mark>Propterlibertatem</mark> publicam <mark>Ecclefiz prz(tandum</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>27</td><td>hoc officium: quia <mark>non est præjudicandum</mark> aliis fideli-</td><td class=o>hoc officium <mark>:</mark> quia <mark>nori e(t prejudicandum</mark> aliis fideli</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>28</td><td>bus ubicunq; <mark>terrarum</mark> versantur, qui exemplo nostro</td><td class=o>bus ubicunq; <mark>terraram</mark> verfantur, qui exemplo noftro</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>si impio</mark> edicto pareamus, oppugnari,</td><td class=o><mark>fiimpio</mark> edicto pareamus ,oppugnari</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>30</td><td>urgeri, premi &amp;</td><td class=o><mark>,</mark> urgeri, premi &amp;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>opprimi possent: <mark>nec libertas Christiana</mark> in <mark>bonum</mark> com-</td><td class=o>opprimi poffent <mark>: neclibertasChriftiana</mark> in <mark>bonü</mark> com</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>32</td><td>mune <mark>data, servituti impiæ</mark></td><td class=o>mune <mark>data,fervitutiimpiz</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>33</td><td>in malum subjicienda. Etsi</td><td class=o>in malum fubjicienda. Etfi</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>34</td><td>Ecclesia <mark>Christi, partibus</mark> in multa &amp; <mark>diversa loca distri-</mark></td><td class=o>Ecclefia <mark>Chri(ti,partibus</mark> in multa &amp; <mark>diverfaloca diítri¬</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>35</td><td>buta <mark>sit, uno</mark> tamen Spiritu fovetur, <mark>una charitatis &amp; li-</mark></td><td class=o>buta <mark>fit;yuno</mark> tamen Spiritu fovetur.</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>36</td><td>bertatis <mark>conscientiarum</mark> lege <mark>continetur.</mark></td><td class=o>bertatis <mark>conícientiarum</mark> lege <mark>continctur.</mark></td><td class=s>94%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=21' target=_blank>scan 21</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>LXXXIV.</td><td class=o>LXXXIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Quapropter</mark> religionis <mark>veræ</mark> exercitium ob interdi-</td><td class=o><mark>Quepropter</mark> religionis <mark>verz</mark> exercitium ob interdi¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>cta Regum, Principum, aliorúmve Magistratuum neu-</mark></td><td class=o><mark>&amp;aRegum,Principum ,aliorimyeMagiftratuumneu¬</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>tiquam intermittendum.</mark></td><td class=o><mark>tiquamintermittendum.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td>LXXXV.</td><td class=o>LXXXV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Exempla eaque</mark> proba idem firmant. <mark>DANIEL Pro-</mark></td><td class=o><mark>Exemplaeaque</mark> proba idem firmant.</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>7</td><td>pheta perrexit <mark>quottidie in precibꝰ</mark> ad Deum Jehovam</td><td class=o>pheta perrexit <mark>quottidieinprecib?</mark> ad Deum Jehovam</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>8</td><td>habendis, non curato <mark>edicto</mark> regio quo invocatio Dei</td><td class=o>habendis ,non curato <mark>edi&amp;to</mark> regio quo invocatio Dei</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td>ad dies triginta vetita fuerat Dan. 6. Apostoli <mark>&amp; alii fi-</mark></td><td class=o>ad dies triginta vetita fuerat Dan. 6. Apoftoli</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>10</td><td>deles <mark>Christiani continuarunt conventus in</mark> templo Je-</td><td class=o>deles <mark>Chriftianicontinuarunt conventusin</mark> templo Je¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>rosolymitano ad docendum &amp; audiendum <mark>Euangeliū</mark></td><td class=o>rofolymitano ad docendum &amp; audiendum <mark>Euangceliü</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Jesu</mark> Christi <mark>cōtra interdictum summorum Pontificū,</mark></td><td class=o><mark>je(u</mark> Chrifti <mark>cotra interdidum(ummorum Pontifici,</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>13</td><td>primorum &amp; Seniorum populi Judaici, <mark>Actor</mark> 4. &amp; 5.</td><td class=o>primorum &amp; Seniorum populi Judaici, <mark>AQor</mark> 4. &amp; 5.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Catholici in civitate</mark> Edessa non <mark>intermiserūt congre-</mark></td><td class=o><mark>€atholici in:civitate</mark> Edeffa non <mark>intermiferütcongre</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>gationes sacras,</mark> quamvis Imperator Valens eas <mark>severis-</mark></td><td class=o><mark>gationcsfacras,</mark> quamvis Imperator Valens eas <mark>feverife</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>simè prohibuisset,</mark> ut refert <mark>Theodoretus Historiæ</mark> Eccle-</td><td class=o><mark>fimé prohibuiflct,</mark> ut refert <mark>7/eodoretuHiftorie</mark> Eccle¬</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>siasticæ quarto libro, capite</mark> decimosexto.</td><td class=o><mark>fiafticequarto libro;capite</mark> decimofexto.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>18</td><td>LXXXVI.</td><td class=o>LXXXVI</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>Insuper religio vera non <mark>formidat homines quantū-</mark></td><td class=o>Infuper religio vera non <mark>formidathomincsquanti.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>vis potentes</mark> &amp; crudeles, Matth. <mark>10.</mark> v. <mark>28.</mark></td><td class=o><mark>vispotentes</mark> &amp; crudeles, Matth.10. v.28.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>LXXXVII.</td><td class=o>LXXXVII</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>Non <mark>debet mutari à</mark> quoquam regum &amp; Principum,</td><td class=o>Non <mark>debetmutarià</mark> quoquam regum &amp; Principum;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>imò nec à toto</mark> genere humano, <mark>imò ne</mark> quidem ab An-</td><td class=o><mark>imónecàtoto</mark> genere humano, <mark>imone</mark> quidem ab An»</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>gelis,</mark> Gal. <mark>1. 8, 9.</mark></td><td class=o><mark>elis,</mark> Gal.1.8,9.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>25</td><td>LXXXIIX.</td><td class=o>LXXXIIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Non <mark>potest impediri humana autoritate, edictis,</mark> po-</td><td class=o>Non <mark>poteftimpedirihumanaautoritate,edidis,</mark> po¬</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>tentiâ, astu, Matth. 10. v. 26. Actor. 4. v. 18. &amp; 19. &amp; c. 5. v. 29.</mark></td><td class=o><mark>tentiá;aítu, Matth.16.v.26. ACtor.a4.v.18.</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>28</td><td>LXXXIX.</td><td class=o>LXXXIX.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>29</td><td>Non potest consistere <mark>cū</mark> hypocrisi <mark>&amp; falsitate, quibus</mark></td><td class=o>Non poteft confiftere <mark>cá</mark> hypocrifi</td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>30</td><td>in <mark>religione nihil</mark> est <mark>exsecrabilius, Psal. 32.</mark></td><td class=o>in <mark>religionenihil</mark> eft <mark>exfecrabilius,Pfal.32.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td>2. Matt. 23. <mark>13.</mark></td><td class=o>2. Matt. 23.13.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>XC.</mark> Non <mark>est inconstans.</mark></td><td class=o>Non <mark>cft inconítans.</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>33</td><td>XCI.</td><td class=o>XCI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>34</td><td>Non <mark>est</mark> in multas <mark>sectas dissecta:</mark> quia est unica. Si</td><td class=o>Non <mark>cft</mark> in multas <mark>fcáas diffeQa:</mark> quia eft unica, Si</td><td class=s>90%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=22' target=_blank>scan 22</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>accescunt sectæ,</mark></td><td class=o><mark>accrefcuntfeQz,ez</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>eæ</mark> non <mark>sunt</mark> de religione. Adventitia</td><td class=o>non <mark>fünt</mark> de religione. Adventitia</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td>sunt vitia <mark>hæc,</mark> non innata bona.</td><td class=o>funt vitia <mark>hzc,</mark> non innata bona.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td>XCII.</td><td class=o>XCII</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Religioni veræ</mark> seu pietati opponuntur tum falsa re-</td><td class=o><mark>Rdigioniverz</mark> feu pietati opponuntur tum falfa re¬</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>ligio</mark> &amp; <mark>superstitio, tum ἀσέβεια i. irreligio seu impietas.</mark></td><td class=o>&amp; <mark>füperftitioitunravsCer.i. irreligiofeuimpietas.</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>7</td><td>XCIII.</td><td class=o>XCIII</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>Religio vera differt à falsa.</td><td class=o>Religio vera differt à falfa.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>1. <mark>Vera est à</mark> Deo. <mark>2.</mark> Petr. 1. v. <mark>3. falsa à diabolo, Jac. 3. 15.</mark></td><td class=o>1. <mark>Veta eftà</mark> Deo.2. Petr. 1. v.5. <mark>falfaà diabolo,Iac.3. r$.</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>XCIV.</mark></td><td class=o><mark>XCIlVY.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>11</td><td>2. Vera colit verum Deum; falsa <mark>fingit alium</mark> Deum</td><td class=o>2. Vera colit verum Deum; falfa <mark>fingitalium</mark> Deum</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>ab eo qui se patefecit verbo &amp; operibus.</mark></td><td class=o><mark>abeoquifepatefecitverbo</mark></td><td class=s>82%</td></tr>
+<tr class=geen><td class=n>13</td><td>XCV.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>14</td><td>3. Vera <mark>habet Legem Dei integram: falsa doctrinam</mark></td><td class=o>3. Vera <mark>babetLegem Deiintegram:falfa dodtrinam</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Legis integram</mark> non habet, &amp; <mark>quicquid ex</mark> ea habet, id</td><td class=o><mark>. Legisintegram</mark> non habet, &amp; <mark>quicquid.ex</mark> ea habet <mark>,</mark> id:</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>multis modis corrumpit.</td><td class=o>multis modis corrumpit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>XCVI.</td><td class=o>XCVI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>4. Vera habet Euangelium, <mark>idq; perfectum: falsa</mark> il-</td><td class=o>4. Vera habet Euangelium, <mark>idd;perfedum; falía</mark> il¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>19</td><td>lud <mark>vel ignorat, vel</mark> depravat.</td><td class=o>lud <mark>velignorat,vcl</mark> depravat.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td>XCVII.</td><td class=o>XCVII.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>5. Sola vera religio habet testimonia &amp; solatia <mark>quæ</mark></td><td class=o>$. Sola vera religio habet teftimonia &amp; folatia <mark>qua</mark></td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>22</td><td>pacatas &amp; quietas reddunt conscientias: <mark>falsa</mark> non ha-</td><td class=o>pacatas &amp; quietas reddunt confcientias <mark>:falía</mark> non ha¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td>bet. Sola enim <mark>Christiana religio</mark> docet, <mark>quòd</mark> sit illud</td><td class=o>bet. Sola enim <mark>Chriftianareligio</mark> docet, <mark>quód</mark> fit illud:</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>remedium,</mark> per quod perpetuum illud dissidium inter</td><td class=o>per quod perpetuum illud diffidium inter</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>25</td><td>Deum &amp; nos per &amp; propter peccata ortum <mark>Jes.</mark> 59. 2.</td><td class=o>Deum &amp; nos per &amp; propter peccata ortum <mark>Jefa.</mark> 59. 2.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>26</td><td>tollitur, &amp; vera <mark>εἰρήνη,</mark> hoc est, <mark>tranquillitas animi no-</mark></td><td class=o>tollitur, &amp; vera <mark>&amp;9vpío,</mark> hoc eft, <mark>tranquillitasanimino¬</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>27</td><td>bis restituitur. <mark>De illo</mark> remedio dicitur Rom. <mark>5. 1, 2.</mark></td><td class=o>bis reftituitur. <mark>Deillo</mark> remedio dicitur Rom.;.1,2.74/7;»</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Justificati ex fide pacem habemus apud</mark> Deum per Dominum no-</td><td class=o><mark>ffcati exfidepacem babemusapud</mark> Deum per Dominum no¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>strum Jesum Christum:</mark> Per quem <mark>etiam fide</mark> adducti <mark>fuimus</mark></td><td class=o><mark>ffrumJefum Chriffum :</mark> Per quem <mark>etiamfide</mark> adducti <mark>fuimtm</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>in hanc gratiam in</mark> qua <mark>stamus.</mark></td><td class=o><mark>n bancgratiamin</mark> qua <mark>flamus:</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>31</td><td>XCIIX.</td><td class=o>XCIIX.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>32</td><td><mark>Superstitio, Græcè δεισιδαιμονία, est certis</mark> rebus vel ob-</td><td class=o><mark>Superflitio, Grece dlpid&#x27;euporín, eftcertis</mark> rebus vel ob¬</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>servationibus gestuum aut</mark> verborum <mark>tribuere effectus,</mark></td><td class=o><mark>| fervationibusgeftuumaut</mark> verborum <mark>tribuereeffe&amp;us,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>qui neque</mark> rationibus <mark>physicis</mark> aut politicis, neque ver-</td><td class=o><mark>quineque</mark> rationibus <mark>phy(icis</mark> aut politicis, neque ver¬</td><td class=s>99%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=23' target=_blank>scan 23</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>bo Dei <mark>nituntur, &amp;</mark> vel non <mark>sequuntur, vel à</mark> diabolo aut</td><td class=o>bo Dei <mark>nituntur.&amp;</mark> vel non <mark>fequuntur,vclà</mark> diabolo aut</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>2</td><td>aliis causis <mark>fiunt, quàm</mark> existimatur.</td><td class=o>aliis caufis <mark>fiunt,quàm</mark> exiftimatur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td>XCIX.</td><td class=o>XCIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td>Ejus species sunt auguria, <mark>observationes somniorum,</mark> di-</td><td class=o>Ejus fpecies funt auguria, <mark>obférvationesfomniorum,</mark> di¬</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>vinationes, signa &amp; prædictiones ariolorum, Astrologia judi-</mark></td><td class=o><mark>vinatiouts ,framaetrpradichionesartolorum, Affrolooíajudi¬</mark></td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>6</td><td>ciaria ac in <mark>primis Genethlialogia,</mark> &amp;c.</td><td class=o>ciaria ac in <mark>primus Genethlialogta,</mark> &amp;c.</td><td class=s>94%</td></tr>
+<tr><td class=n>7</td><td>C.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>8</td><td>Errat in <mark>eligendo cultu Dei vel iis quibus cultum</mark> di-</td><td class=o>Errat in <mark>eligendocultu Deiveliis quibuscultum</mark> di¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>vinum impendit: vel modum excedit in colendo, <mark>&amp; ser-</mark></td><td class=o>vinum impendit: vel modum excedit in colendo,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>viliter, muliebriter,</mark> pueriliter <mark>se gerit.</mark></td><td class=o><mark>viliter,mulicbriter,</mark> pueriliter</td><td class=s>86%</td></tr>
+<tr><td class=n>11</td><td>CI.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>12</td><td>Proprius ei timor sinistrorum eventuum in vita &amp; a-</td><td class=o>Proprius ei timor finiftrorum eventuum in vita &amp; a.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>ctionibus, &amp;</mark> hinc inquietudo: <mark>quæ</mark> animos <mark>deprimūt,</mark></td><td class=o><mark>&amp;ionibus,&amp;</mark> hinc inquietudo: <mark>quz</mark> animos <mark>deprimüt,</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>14</td><td>&amp; ad nullam rem seriam aut altam <mark>patiuntur</mark> applicari.</td><td class=o>&amp; ad nullam rem feriam aut altam <mark>patiantur</mark> applicari.</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>CII.</mark></td><td class=o><mark>C1I.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>16</td><td>Itaque <mark>cùm omnibus, tum maximè</mark> Principi &amp; Magi-</td><td class=o>Itaque <mark>cüm omnibus,tum maximé</mark> Principi &amp; Magi¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>stratui cuivis</mark> fugienda: <mark>etsi in rebus tristibus aut</mark> adver-</td><td class=o><mark>ftratuicuivis</mark> fugienda: <mark>etfiin rebustriftibusaut</mark> adver¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>sis <mark>sæpè se insinuat, in frivol is</mark> aut parvis se ostendit.</td><td class=o>fis <mark>fxpé feinfinuat,in frivolis</mark> aut parvis fe oftendit.</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>CIII.</mark></td><td class=o><mark>CIIL</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>20</td><td>Nec populo utilis: quia tum viles &amp; formidolosos</td><td class=o>Nec populo utilis: quia tum viles &amp; formidolofos</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td>animos <mark>reddit, tum</mark> ad <mark>motus aut rebellionē</mark> proniores.</td><td class=o>animos <mark>reddit,tum</mark> ad <mark>motusaut rebellioné</mark> proniores.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>CIV.</td><td class=o>CIV.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Nec Principi aut</mark> Magistratui <mark>Christiano fas</mark> illam ap-</td><td class=o><mark>NecPrincipiaut</mark> Magiftratui <mark>Chriftianofas</mark> illam ap¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>probare aut fovere.</td><td class=o>probare aut fovere.</td><td class=s>100%</td></tr>
+<tr><td class=n>25</td><td>CV.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>Ἀσέβεια,</mark> id est, Irreligio, <mark>Impietas seu atheismus, est cùm</mark></td><td class=o><mark>A&#x27;ctGaan,</mark> id eft Irreligio, <mark>zuptetas féu atbetsmus, cft cüm</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>beluinæ quædam</mark> hominum <mark>naturæ,</mark> Deum aut <mark>saltem</mark></td><td class=o><mark>beluinz quzdam</mark> hominum <mark>naturz,</mark> Deum aut <mark>falteta</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>28</td><td>providentiam <mark>Dei</mark> esse negant, aut quamvis Deum se</td><td class=o>providentiam <mark>Dci</mark> effe negant, aut quamvis Deum fe</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>nosse</mark> verbis <mark>profiteantur, factis</mark> tamen suis abnegant.</td><td class=o><mark>nofle</mark> verbis <mark>profiteantur,fadis</mark> tamen fuis abnegant.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>30</td><td>CVI.</td><td class=o>CVI.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>31</td><td><mark>Eaq;</mark> est vera <mark>fatuitas, stultitia, stoliditas, insania, ejús-</mark></td><td class=o><mark>Ead;</mark> eft vera <mark>fatuitas,(tultitia,ftoliditas,infania,ejuC</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>32</td><td>que sectatores sunt <mark>fatui, stulti, stolidi,</mark> insani, qui <mark>ratio-</mark></td><td class=o>que fectatores funt <mark>fatui,ftult, (tolidi,</mark> infani, qui <mark>rati.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>33</td><td>ne sua abutuntur ad <mark>insaniam, Prov.</mark> 1. <mark>v. 22. Psal 14. 1.</mark></td><td class=o>ne fua abutuntur ad <mark>iníaniam, Prov.i.v.22.Pfal</mark> 14.1.</td><td class=s>96%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=24' target=_blank>scan 24</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Impietas</mark> est omnibus modis fugienda.</td><td class=o><mark>Impictas</mark> eft omnibus modis fugienda.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>I.</mark> Quia <mark>prohibetur à Deo. Prov. 1. v. 22.</mark></td><td class=o><mark>L</mark> Quia <mark>prohibeturà Deo.Prov.1.v.22.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>3</td><td>CIIX.</td><td class=o>CIIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>II.</mark> Quia Deo <mark>displicet. Psal. 5.</mark> v. <mark>5, 6, 7.</mark></td><td class=o><mark>H.</mark> Quia Deo <mark>difplicet.Pfal.</mark> 5.v.5,6,7.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>5</td><td>CIX.</td><td class=o>CIX.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>III. Quia est</mark> infelix. Attrahit enim impiis calamita-</td><td class=o><mark>IIL. Quiaeft</mark> infelix. Attrahit enim impiis calamita¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>tes magnas. Prov.</mark> 1.</td><td class=o>| <mark>tesmagnas.Proy.1.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>8</td><td>v. <mark>24.</mark> &amp; sequentibus.</td><td class=o>v.24. &amp; fequentibus.</td><td class=s>100%</td></tr>
+<tr><td class=n>9</td><td>CX.</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Comparata.</mark> Religio pretiosior &amp; melior est omnibus</td><td class=o><mark>Comp4rata.</mark> Religio pretiofior &amp; melior eft omnibus</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>11</td><td>hujus mundi <mark>opibus, honoribus, dignitatibus, imò</mark> pa-</td><td class=o><mark>:</mark> hujus mundi <mark>opibus,honoribusdignitatibus, imó</mark> pa^</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>rentibus ipsis,</mark> uxore, liberis; <mark>imò</mark> etiam <mark>vitâ propriâ:</mark></td><td class=o><mark>,</mark> uxore, liberis; <mark>imo</mark> etiam <mark>vità propriá:</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>ideo illis longè</mark> anteponenda.</td><td class=o><mark>ideoillis longé</mark> anteponenda.</td><td class=s>96%</td></tr>
+<tr class=geen><td class=n>14</td><td>CXI.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Conjugatum. A</mark> religione dicuntur <mark>religiosi, θρησκεῖς,</mark></td><td class=o><mark>Conjugatim. N</mark> religione dicuntur <mark>reZigioff, 4 Aa Gas,</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>θεοσεβεῖς, quatenus observationi primæ tabulæ Decalogi</mark></td><td class=o><mark>(osGég.quatenusobfervationi.primz tabulz Oecaloyi</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>sunt addicti, ut fuit Simeon ille senex de quo Luc. 2. 25</mark> &amp;</td><td class=o><mark>funtaddi&amp;diutfuit SimeonillefenexdequoLuc.2.2;</mark> &amp;</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>18</td><td>Cornelius Centurio, <mark>Act. 10. 2. σεβόμενοι,</mark> id est, <mark>religiosi</mark></td><td class=o>Cornelius Centurio, <mark>AGor.10.2. eeGóposoi</mark> id eft, <mark>religmofr</mark></td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>proselyti verò dicuntur</mark> à Luca <mark>Act. 13.</mark> 43. extranei <mark>seu</mark></td><td class=o>à Luca <mark>AGtor.</mark> 13.43. extranei <mark>fcu</mark></td><td class=s>56%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>p&#x27;ofébyti veró dicuntur</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=redelijk><td class=n>20</td><td>gentiles <mark>Judaïsmum</mark> amplexi <mark>&amp; circumcisi: sic &amp;</mark></td><td class=o>gentiles <mark>Judaiimum</mark> amplexi</td><td class=s>68%</td></tr>
+<tr class=afwijkend><td class=n>21</td><td><mark>σεβο- μένας γυναῖκας, religiosas fœminas</mark> v. 50. <mark>vocat mulieres</mark></td><td class=o><mark>pobotg syuncaisots,velioiofas faminas</mark> v. 50. <mark>vOCcat müliercs</mark></td><td class=s>53%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Mosaicam Legem</mark> amplexas quibus tamen incognitus</td><td class=o><mark>&quot;MofaicamLegem</mark> amplexas quibus tamen incognitus</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>erat</mark> Christi <mark>adventus.</mark></td><td class=o><mark>Lerat</mark> Chrifti <mark>adventus.CXII</mark></td><td class=s>88%</td></tr>
+<tr class=geen><td class=n>24</td><td>CXII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>25</td><td>Quod denique <mark>partes</mark> attinet, <mark>Religio vera</mark> non <mark>solùm</mark></td><td class=o>Quod denique <mark>paries</mark> attinet; <mark>Religiovera</mark> non <mark>folüm</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>26</td><td>animi sensum vel <mark>conscientiam</mark> continet, <mark>sed cultum</mark></td><td class=o>&#x27;animi fenfum vel <mark>conícientiam</mark> continet, <mark>fcd cultunz</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>quoque Dei</mark> ex <mark>præscripto ejus.</mark></td><td class=o><mark>LquoqucDei</mark> ex <mark>prxfcriproejus.</mark></td><td class=s>85%</td></tr>
+<tr class=geen><td class=n>28</td><td>CXIII.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>29</td><td>Partes proinde <mark>veræ</mark> religionis sunt omnes virtutes,</td><td class=o>Partes proinde <mark>verz</mark> religionis funt omnes virtutes,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>30</td><td><mark>quæ</mark> in prima tabula Decalogi <mark>præcipiuntur, ut</mark> sunt; <mark>fi-</mark></td><td class=o><mark>Equz</mark> in prima tabula Decalogi <mark>przcipiuntur,ut</mark> funt; <mark>f¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>31</td><td>des <mark>quâ</mark> verbo Dei credimus, <mark>cognitio Dei, fiducia in Deo,</mark> spes</td><td class=o>des <mark>qua</mark> verbo Dei credimus <mark>coonitio Dei,fiducia 2 Dea,</mark> fpes</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>32</td><td><mark>in</mark> Deo, <mark>charitas erga</mark> Deum, timor <mark>Dei filialis, humilitas</mark> co-</td><td class=o><mark>gp</mark> Deo <mark>, charitaserga</mark> Deum <mark>,</mark> timor <mark>Deifilial, bumtlitas</mark> co¬</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>33</td><td><mark>ram Deo, patientia, servitus</mark> Deo debita, hoc <mark>est,</mark> oratio religio-</td><td class=o><mark>mars Deo.patietia,fervitus</mark> Deo debita, hoc <mark>e(t,</mark> oratio religio&quot;</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>34</td><td><mark>sa</mark> ad <mark>Deum, confessio veritatis, rituum</mark> à <mark>Deo institutorum de-</mark></td><td class=o>ad <mark>Deurm,confefito veritatisorituum</mark> à <mark>Deotn[fhitutorum</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>35</td><td><mark>bita</mark> observatio, <mark>&amp;c.</mark></td><td class=o><mark>ita</mark> obfervatio,</td><td class=s>87%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W20588394_Polanus_von_Polansdorf_De_vera_religione_seu_pietate_theses_theologicae_ab_Amando_P_1608.pdf#page=25' target=_blank>scan 25</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Synecdochecè autem servitutis, item</mark> timoris <mark>Dei voca-</mark></td><td class=o><mark>Synecdochicé autemfervitutá,item</mark> timoris <mark>Deivoca¬</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>2</td><td>bulo tota religio comprehenditur passim in Scriptura.</td><td class=o>bulo tota religio comprehenditur paffim in Scriptura.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>3</td><td>Ἐπίλογος.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>4</td><td>Quemadmodum alicubi in his thesibus sententias</td><td class=o>Quemadmodum alicubi in his thefibus fententias</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>J. Lipsi</mark> &amp; Jac. Augusti Thuani <mark>usurpavi deditâ operâ ob</mark></td><td class=o><mark>$.Lipsl</mark> &amp; Jac Augufti Thuani <mark>ufürpavi deditàoperàob</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>6</td><td>earum veritatem &amp; elegantiam: Ita easdem concludo</td><td class=o>earum veritatem &amp; elegantiam: Ita eafdem concludo</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>sententiis <mark>L. Cælii Lactantii Firmiani,</mark> &amp; <mark>quæstione qua-</mark></td><td class=o>fententiis <mark>L.Czlii LaGantiiFirmiani,</mark> &amp; <mark>quaeftionequa.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>8</td><td>dam. Ille libro primo divinarum institutionum, cap.</td><td class=o>dam. Ille libro primo divinarum inftitutionum, cap.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>primo ait: <mark>Nullus suavior animo</mark> cibus <mark>est, quàm cognitio</mark> ve-</td><td class=o>primo ait: <mark>Nullus[uavior amimo</mark> cibus <mark>eff,quàm cognita</mark> ve¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>10</td><td>ritatis. <mark>Et paulò</mark> post: <mark>Multi superstitionibus vanis</mark> pertina-</td><td class=o>ritatis. <mark>Ec paulo</mark> poft: <mark>Multifaperjlutionibus vantá</mark> pertina¬</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>11</td><td>citer <mark>inhaerentes obdurant se</mark> contra <mark>manifestam</mark> veritatem,</td><td class=o>citer <mark>inbarentes obdurantfé</mark> contra <mark>manifeflam</mark> veritatem,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>non</mark> tam <mark>de suis religionibus, quas pravè asserunt, bene</mark> meriti;</td><td class=o><mark>eon</mark> tam <mark>defuts veligiontbus,quaspravi afferunt,bene</mark> meriti <mark>s</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>13</td><td>quàm <mark>de se male. Et in fine capitis: Nec ulla sine</mark> religione</td><td class=o>quàm <mark>defé malt. Étin finecapitis : Nee ullafine</mark> religione</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>probanda sapientia.</mark></td><td class=o><mark>probandafapientia.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>QUÆSTIO verò</mark> est:</td><td class=o><mark>QuarsTIO vero</mark> eft:</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>An nobis</mark> liberum &amp; fas sit quamcunque velimus re-</td><td class=o><mark>Annobis</mark> liberum &amp; fas fit quamcunque velimus re^</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>ligionem <mark>amplecti?</mark> Negatur: quia <mark>illa tantùm</mark> ample-</td><td class=o>ligionem <mark>ampledi?</mark> Negatur: quia <mark>illatantüm</mark> ample.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>ctenda, quæ</mark> nobis in Scripturis <mark>Sanctis præscripta</mark> &amp;</td><td class=o><mark>&amp;enda , quz</mark> nobis in Scripturis <mark>San&amp;is prafcripta</mark> &amp;</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>mandata est à Deo</mark> Patre, Filio &amp; Spiritu <mark>Sancto:</mark></td><td class=o><mark>àDeo</mark> Patre, Filio &amp; Spiritu <mark>Sando:</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>CUI</mark> LAUS, HONOR ET GLORIA-</td><td class=o><mark>Cul</mark> LAuS, HONOR ET GLORIA</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>21</td><td>in omne <mark>ævum.</mark></td><td class=o>in omne <mark>zvum.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>22</td><td>AMEN.</td><td class=o>AMEN.</td><td class=s>100%</td></tr>
+</table></section>
