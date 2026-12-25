@@ -1,0 +1,1062 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCR per regel</title><style>
+:root{--bg:#fffdf8;--ink:#2a241c;--muted:#857a69;--rule:#e4dccc;--goed:#2f7d32;--redelijk:#a07000;
+--afwijkend:#b3261e;--geen:#7a5aa8;--mark:#f7d77a}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b15;--ink:#e9e1d2;--muted:#9a8f7d;--rule:#383126;
+--goed:#7cc47f;--redelijk:#e0b54a;--afwijkend:#f08a80;--geen:#b9a0e0;--mark:#6b5414}}
+body{font:15px/1.45 Georgia,serif;max-width:1300px;margin:2em auto;padding:0 16px;color:var(--ink);background:var(--bg)}
+h1{font-size:1.4em} h3{margin:1.6em 0 .3em;font-size:1.05em} a{color:inherit}
+table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--rule);padding:3px 6px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui;color:var(--muted)} td.n,td.s{font:12px system-ui;white-space:nowrap;color:var(--muted)}
+td.s{text-align:right;font-weight:600} td.o{font-family:ui-monospace,monospace;font-size:13px;color:var(--muted)}
+tr.goed td.s{color:var(--goed)} tr.redelijk td.s{color:var(--redelijk)} tr.afwijkend td.s{color:var(--afwijkend)}
+tr.geen td.s{color:var(--geen)} tr.alleen td.s{color:var(--afwijkend)} td.gap{color:var(--muted);font-style:italic}
+tr.afwijkend td:first-child,tr.geen td:first-child,tr.alleen td:first-child{box-shadow:inset 3px 0 var(--afwijkend)}
+mark{background:var(--mark);color:inherit;border-radius:2px} .sum span{margin-right:1.4em;font:13px system-ui}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:.5em 0 1em;max-width:600px}
+.bar i{display:block} p.no{color:var(--muted);font-style:italic}
+label{font:13px system-ui;color:var(--muted)} body.weak tr.goed,body.weak tr.redelijk{display:none}
+body.weak section:not(:has(tr.afwijkend,tr.geen,tr.alleen)){display:none}
+</style>
+<h1>OCR per regel: W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625</h1>
+<p>39 scans met tekst, 38 met bruikbare OCR, waarvan 0 waar de OCR de pagina slecht volgt. 918 regels vergeleken, gemiddelde overeenkomst 87%.</p>
+<div class=bar><i style='width:71.56862745098039%;background:var(--goed)' title='goed: 657'></i><i style='width:25.70806100217865%;background:var(--redelijk)' title='redelijk: 236'></i><i style='width:0.10893246187363835%;background:var(--afwijkend)' title='afwijkend: 1'></i><i style='width:2.6143790849673203%;background:var(--geen)' title='geen: 24'></i></div>
+<p class=sum><span style='color:var(--goed)'>goed: 657</span><span style='color:var(--redelijk)'>redelijk: 236</span><span style='color:var(--afwijkend)'>afwijkend: 1</span><span style='color:var(--geen)'>geen: 24</span><span>OCR-regels zonder transcriptie: 1</span></p>
+<label><input type=checkbox onchange="document.body.classList.toggle('weak',this.checked)"> alleen afwijkende regels</label>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=10' target=_blank>scan 10</a></h3>
+<p class=no>geen bruikbare OCR op deze scan</p></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=14' target=_blank>scan 14</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>ARTIS LOGICÆ rudimenta.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>LOgica, est ars bene</mark> disse-</td><td class=o><mark>S O etc aeftarsbene</mark> disfe¬</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>rendi. [Vulgò etiam Diale-</mark></td><td class=o><mark>[ Vulgó etiamDzzie¬</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>ctica appellatur.]</mark></td><td class=o><mark>? &amp;icaappellatur]</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>5</td><td>Bene disserere, est, rem</td><td class=o>Bene disferere, eft, rem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>quamque propositam cum</td><td class=o>&quot;quamque propofitam cum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>ratione explicare; ad illius cognitio-</td><td class=o>ratione explicare <mark>;</mark> ad illius cognitio¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>nem acquirendam.</mark></td><td class=o><mark>nemacquirendam.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>Partes <mark>Logicæ sunt duæ:</mark> Inventio,</td><td class=o>Partes <mark>Logice fant dux:</mark> Inventio,</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>10</td><td>&amp; Dispositio.</td><td class=o>&amp; Dispofitio.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>DE INVENTIONE.</td><td class=o>DE INVENTIONE,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>INVENTIO, est</mark> prior <mark>Logicæ</mark> pars,</td><td class=o><mark>Invsur10,eft</mark> prior <mark>Logica</mark> pars,</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>13</td><td>de <mark>inquirendis</mark> argumentis, ad The-</td><td class=o>de <mark>inquireadis</mark> argumentis, ad The¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>ma <mark>quodcunq;</mark> explicandum idoneis.</td><td class=o>ma <mark>quodcung;</mark> explicandum idoneis,</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>THEMA (sive Propositum) est res quæ-</mark></td><td class=o><mark>Tusua(five Propofizum)eftres que¬</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>16</td><td>cunque; quatenus quidem illa, tan-</td><td class=o>cunque <mark>;</mark> quatenus quidem illa <mark>,</mark> tan¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td>quam cognoscenda, cum ratione in</td><td class=o>quam cognofcenda <mark>,</mark> cum ratione in</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>quæstionem</mark> venit.</td><td class=o><mark>quaftionem</mark> venit.</td><td class=s>97%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=15' target=_blank>scan 15</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>QUAESTIO,</mark> vel est simplex, vel</td><td class=o><mark>2 Quarstr1io ,</mark> vel eft fimplex, vel.&quot;</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td>conjuncta.</td><td class=o>conjuncta.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>SIMPLEX quaestio est, quae de re</mark></td><td class=o><mark>Six»rLszxquefioelt, que dere*</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>4</td><td>quapiam, <mark>ceu themate simplici, quae-</mark></td><td class=o>quapiam, <mark>ceuthemate fimplicijquge-</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>rit, illius declarandi gratia. Ut: Quid</mark></td><td class=o><mark>ritilliusdeclarandi gratià. 44:9f</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>sit</mark> Logica? <mark>Quae partes illius? &amp;c.</mark></td><td class=o>Logica? <mark>Quapartes illus?&amp;c,</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>CONJUNCTA</mark> (sive <mark>Composita) qua-</mark></td><td class=o>(five <mark>Compofrta) quz-</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>estio est, quae</mark> de <mark>sententia dubia,</mark> ceu the-</td><td class=o><mark>ftio eft,quz</mark> de <mark>fentétiàdubia,</mark> ceu the¬</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>9</td><td>mate <mark>composito, quaerit; illius affirmandi</mark></td><td class=o>mate <mark>cópofito, quzrit;illius affirmádi</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>aut negandi gratia. [Alias etiam</mark> Problema</td><td class=o><mark>autnegadi gratià. LAliàsetia</mark> Problema</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>appellatur.] <mark>Ut: An sit</mark> Mortuorum <mark>resurrectio?</mark></td><td class=o>appellatur.) <mark>447: Azfit</mark> Mortuorum <mark>refar¬</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>Num Sancti</mark> de <mark>mortui sint invocandi?</mark></td><td class=o><mark>vettiatNumS4tli</mark> de <mark>mortuifint invacadit</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>ARGUMENTUM, est ratio, rei dubiae fidem</mark></td><td class=o><mark>Axcüurxruuseltratio,rei dubiefidé</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>14</td><td>faciens; ob certum <mark>respectum ad</mark> illam.</td><td class=o>faciens <mark>;</mark> ob certum <mark>refpectüad</mark> illam.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Argumenta inveniuntur in</mark> suis locis.</td><td class=o><mark>Argumétainveniunturin</mark> fuis locis.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>16</td><td>LOCUS, <mark>est sedes argumenti. hoc est,</mark></td><td class=o>Locus, <mark>eftfedesarguméti.hoceft,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>nota seu <mark>titulus, cujus</mark> indicio <mark>argumen-</mark></td><td class=o>nota feu <mark>titulus;cujus</mark> indicio <mark>argumé¬</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td>tum invenitur.</td><td class=o>tum invenitur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Loci argumentorum, tribuuntur</mark> in de-</td><td class=o><mark>Lociargumentor &amp;,tribuütur</mark> in de¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>20</td><td>cem classes generales: Quarum</td><td class=o>cem clasfes generales: Quarum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>1.</mark> est <mark>Causae &amp; Effecti.</mark></td><td class=o>eft <mark>Caufe &amp;Effecti.</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>2. Totius</mark> &amp; Partis.</td><td class=o>&amp; Partis.</td><td class=s>73%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>3. Subjecti</mark> &amp; <mark>Adjuncti.</mark></td><td class=o><mark>Subjcai</mark> &amp; <mark>Adjunai.</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>4. Disentaneorum.</mark></td><td class=o><mark>Dislentaneorum.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>5.</mark> Comparatorum.</td><td class=o>Comparatorum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>6.</mark> Conjugatorum.</td><td class=o>Conjugatorum.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>7. Nominis</mark> &amp; <mark>Notationis.</mark></td><td class=o>&amp; <mark>Notagionis.</mark></td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>28</td><td>8. Distri-</td><td class=o>8. Distri¬</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=18' target=_blank>scan 18</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>8. Distributi &amp; Distributionis.</td><td class=o>..8. Distributi &amp; Distributionis.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>9.</mark> Definiti</td><td class=o><mark>o.</mark> Definiti</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td>&amp; Definitionis.</td><td class=o>&amp; Definitionis.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>10.</mark> Testati</td><td class=o><mark>1o.</mark> Teftati</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>5</td><td>&amp; Testimonii.</td><td class=o>&amp; Teftimonii.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>1. De Causâ &amp; Effecto.</mark></td><td class=o><mark>L DeCauss c Effedlo.</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>7</td><td>Causa <mark>est, cujus</mark> vi effectum est.</td><td class=o>Causa <mark>efbcujus</mark> vi effectum eft.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Causa est quadruplex: Efficiens, Ma-</mark></td><td class=o><mark>&quot;Caufaeftquadruplex:Efficiens,Ma¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>teria, Forma, &amp; Finis.</td><td class=o>&quot;teria, Forma, &amp; Finis.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Efficiens causa est, à quâ esse-</mark></td><td class=o><mark>. Errrcisws caufaeft,àquicft¬</mark></td><td class=s>65%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>ctum exstitit. Ut: Mundus est à</mark> Deo <mark>crea-</mark></td><td class=o><mark>&amp;um exf(iftit.247:CMumdas e 3</mark> Deo <mark>erea¬</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>tore: Liberi sunt à</mark> Parentibus.</td><td class=o><mark>tore:LiberiJuntà</mark> Parentibus,</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Materia, est causa, ex quâ effectū-</mark></td><td class=o><mark>Marii a, eftcaufa,exquàeffe&amp;tü</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>productum est. Ut: Homo primùm cōdi-</mark></td><td class=o><mark>produ&amp;umeft.</mark></td><td class=s>55%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>tus est ex pulvere terræ: Plantæ nascuntur-</mark></td><td class=o><mark>£us eftexpulvereterres Planta na[cuntur</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>16</td><td>ex <mark>Seminibus.</mark></td><td class=o>ex <mark>Semtnibus,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Forma, est causa,</mark> per quam <mark>effectū-</mark></td><td class=o><mark>EonMa, eftcaufa,</mark> per quam <mark>effectü</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>est id, quod esse</mark> dicitur; &amp; quo ab aliis-</td><td class=o><mark>eftid,quodeffe</mark> dicitur; &amp; quo ab aliis</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>rebus differt. [unde etiam <mark>Differentia-</mark></td><td class=o>rebus differt. [unde etiam <mark>Dzfferenría</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>20</td><td>vocatur.] <mark>Ut:</mark> Homo <mark>est per animā ratio-</mark></td><td class=o>vocatur. <mark>4t:</mark> Homo <mark>eifper animaZratin¬</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>nalem: Peccator est per peccatum.</mark></td><td class=o><mark>nmalem:Peceatoreitperpeccatum.</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>Finis, est causa, cujus gratiâ effectū-</mark></td><td class=o><mark>E:xiseftcaula,cujusgratid effectü</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>est. [Dicitur etiam Usus rei.] Ut: Deus o-</mark></td><td class=o><mark>eft.[Dicituretiam Z//zerei.] 44:Deuso¬</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>mnia facit propter gloriam suam: Fœmina-</mark></td><td class=o><mark>uia(faeitproptergloriamfnam: Femina</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>facta est in adjutorium viri.</mark></td><td class=o><mark>faia estinadyutortumviri.</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Hactenus</mark> de <mark>Causâ.</mark></td><td class=o><mark>Hacenus</mark> de <mark>Caufi,</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>Effectum (sive Causatū) est,</mark> quod-</td><td class=o><mark>Brrscruw(five Canfatit)eft,</mark> quod</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>vi causarum exstitit.</mark></td><td class=o><mark>vicaufarumexfiftit.</mark></td><td class=s>89%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=19' target=_blank>scan 19</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Soletq;</mark> itidem <mark>quadriviariàm,</mark> re-</td><td class=o><mark>Solet;</mark> itidem <mark>quadrivariàm,</mark> re¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>spectu</mark> singularum causarum, consi-</td><td class=o><mark>fpe&amp;u</mark> fingularum caufarum, confi¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>derari.</td><td class=o>derari.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Respectu causæ</mark> efficientis, <mark>Effectum</mark></td><td class=o><mark>Refpe&amp;u caufz</mark> efficientis, <mark>Effecfum</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>propriè</mark> sic dicitur. <mark>Ut: Deus est</mark> conditor</td><td class=o><mark>proprie</mark> fic dicitur.244: <mark>Deusefi</mark> conditor</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Mundi: Parentes sunt</mark> progenitores</td><td class=o><mark>cMundi: Parentesfunt</mark> progenitores <mark>Jfuto¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>suorum</mark> Liberorum.</td><td class=o><mark>vum</mark> Liberorum.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Respectu materiæ,</mark> effectum dicitur</td><td class=o><mark>Refpe&amp;u materiz,</mark> effectum dicitur</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>Materiatum. Ut: Ex pulvere terra productum</mark></td><td class=o><mark>cMateriatum.tt:Expulvere terraprada¬</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>10</td><td>est <mark>initiò</mark> Corpus hominis: <mark>Ex semini-</mark></td><td class=o><mark>éfurn</mark> est <mark>initio</mark> Corpus hominis: <mark>Ex[emini</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>bus suis enascuntur Plantæ.</mark></td><td class=o><mark>busfitsenafcunturPlante,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Respectu formæ, effectum</mark> dicitur</td><td class=o><mark>Refpe&amp;u forme , effe&amp;um</mark> dicitur</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>13</td><td>Formatum. <mark>Ut:</mark> Anima rationalis infor-</td><td class=o>Formatum. <mark>tt:</mark> «Anima rationalis infor¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td>mat <mark>Hominem; Peccatum</mark> facit, <mark>ut homo sit</mark></td><td class=o>&quot;mat <mark>HominemPeccatum</mark> facit, <mark>uthomofis</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>peccator.</td><td class=o>peccator.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Respectu</mark> finis, <mark>effectum dicitur</mark></td><td class=o><mark>Reífpe&amp;u</mark> finis, <mark>effe&amp;umdicitur</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Medium</mark> &amp; <mark>Destinatum. Ut: Ad bene loquen-</mark></td><td class=o><mark>dium</mark> &amp; <mark>Deshinatum. ttt: Adbene loquena</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>18</td><td>dum <mark>destinata</mark> est Grammatica: <mark>Ad bene</mark></td><td class=o>dum <mark>deilinata</mark> est Grammatica: <mark>Adbeue</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>dicendum, Rhetorica:</mark> Ad bene disseren-</td><td class=o><mark>dicendum,Rbetorica :</mark> «,A4d bene disferen¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td>dum, Logica.</td><td class=o>dum, Logica,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>II. De Toto &amp;</mark> Parte.</td><td class=o><mark>IL DeTotoc»</mark> Parte.</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>TOTUM est,</mark> quod <mark>partes continet.</mark></td><td class=o><mark>Toruweft,</mark> quod <mark>partescontinet.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>23</td><td>Estq; vel Genus, vel Integrum.</td><td class=o>Eftq; vel Genus, vel Integrum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>GENUS, est totum, speciebus,</mark> ceu</td><td class=o><mark>Gruss, efttotum,fpeciebus</mark> ceu</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>25</td><td>partibus sibi subjectis, essentiale. <mark>Ut:</mark></td><td class=o>partibus fibi fubjectis, esfentiale, <mark>74:</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>Homo est <mark>animal: Justitia est virtus.</mark></td><td class=o><mark>.</mark> Homo <mark>estani inal: uiiitia</mark> est <mark>vtrtus.</mark></td><td class=s>83%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=22' target=_blank>scan 22</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>INTEGRUM, est totū, cui partes suæ,</mark></td><td class=o><mark>Ix vs onuwu,efttotü, cuipartes fuz,</mark></td><td class=s>71%</td></tr>
+<tr class=goed><td class=n>2</td><td>ceu membra <mark>integrātia, sunt essentia-</mark></td><td class=o>ceu membra <mark>integratia, funtesfentia¬</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>les. <mark>Ut:</mark> Anima <mark>&amp;</mark> Corpus <mark>constituunt</mark> Ani-</td><td class=o>les.24: Anima <mark>cb</mark> Corpus <mark>conflituunt</mark> Ani¬</td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>mal:</mark> Ex <mark>Cœlo &amp; Terrâ constat</mark> Mundus.</td><td class=o><mark>sal;</mark> Ex <mark>Celod Terraconflat</mark> Mundus..—</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>PARS est, quæ continetur à</mark> toto.</td><td class=o><mark>PansefGquecontineturà</mark> toto.</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Estque vel Species, vel</mark> Membrum.</td><td class=o><mark>EftquevelSpecies,vel</mark> Membrum.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>SPECIES, est pars generi subjecta,</mark></td><td class=o><mark>Sv»zcizs, eftparsgeneri fubje&amp;ta,</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>totam illius</mark> essentiam participans. <mark>Ut:</mark></td><td class=o><mark>totamillius</mark> esfentiam participans. <mark>24:</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Animalis species quædam</mark> est Homo: <mark>Virtus</mark></td><td class=o><mark>cAnimalisfpeciesquadam</mark> est Homo: <mark>Vire</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>aliqua est Justitia.</mark></td><td class=o><mark>15aliquaest yustttia,</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>MEMBRUM, est pars integri, ad illius</mark></td><td class=o><mark>Mun u;eftparsintegriadillius</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>12</td><td>perfectionem pertinens. <mark>Ut:</mark> Hominis</td><td class=o>perfectionem pertinens. <mark>77 :</mark> Hominis</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>partes sunt,</mark> Anima <mark>rationalis &amp;</mark> Corpus</td><td class=o><mark>partes[unt ,</mark> Anima <mark>vationalis cj</mark> Corpus</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>humanum: Corporis partes sunt,</mark> Caput,</td><td class=o><mark>Jumauum : Corporispartesfunt ,</mark> Caput,</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Venter, Brachia, Pedes, &amp;c.</mark></td><td class=o><mark>Venter,Brachia,Pedes,&amp;c.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>III. De Subjecto &amp; Adjuncto.</mark></td><td class=o><mark>IIL DeSubjedo c» Adjundto.</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>SUBJECTUM</mark> est, quod <mark>subjacet rei</mark></td><td class=o><mark>Susjrscruw</mark> eft, quod <mark>fubjacetret</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>adjunctæ.</mark></td><td class=o><mark>adjunct.</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>19</td><td>Estque <mark>vel recipiens, vel occupans.</mark></td><td class=o>Eftque <mark>velrecipiens, veloccupans.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>RECIPIENS subjectum est,</mark> quod</td><td class=o><mark>. Rseipisws fübje&amp;umeft,</mark> quod</td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>adjunctum</mark> suum in <mark>vel ad</mark> se recipit.</td><td class=o><mark>adjun&amp;tum</mark> fuum in <mark>velad</mark> fe recipit.</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>Ut: Scientia est</mark> in <mark>Animo: Corpus est in</mark></td><td class=o><mark>t4t:Scientiaeil</mark> in <mark>vIAnima . Corpuseid im</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>23</td><td>Loco: <mark>Vestis adjacet Corpori.</mark></td><td class=o>Loco: <mark>Veiitsadyacet Corporz.</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>OCCUPANS subjectum</mark> est, <mark>quod</mark></td><td class=o><mark>Occu»ass fubje&amp;um</mark> eft</td><td class=s>79%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>adjunctum</mark> suum occupat &amp; exercet.</td><td class=o><mark>adjun&amp;um</mark> fuum occupat &amp; exercet.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td>[Dicitur etiam <mark>Objectum.] Ut: Gramma-</mark></td><td class=o>[Dicitur etiam <mark>Obfeium.)tt:Gramma¬</mark></td><td class=s>87%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=23' target=_blank>scan 23</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>tica versatur circa</mark> Orationem: <mark>Logica cir-</mark></td><td class=o><mark>dicaver[aturctrca</mark> Orationem <mark>: Logicaetr¬</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>2</td><td>ca Rationem.</td><td class=o>ca Rationem.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>ADJUNCTUM est, quod rei subjectæ</mark></td><td class=o><mark>Apjuucrum eftquod reifubje&amp;</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>4</td><td>adjungitur.</td><td class=o>adjungitur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>Estq; vel receptum, vel occupatum.</mark></td><td class=o><mark>Eftá;velreceptum, veloccupatum.</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>RECEPTUM adjunctū</mark> est, quod sub-</td><td class=o><mark>Rzczerumadjunctü</mark> eft, quod fub¬</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>jecto</mark> suo <mark>recipienti, seu intrinsecus in-</mark></td><td class=o><mark>je&amp;to</mark> fuo <mark>recipienti,feuintrinfecusin¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>hæret, seu</mark> extrinsecus <mark>adhæret.</mark> [Dici-</td><td class=o><mark>hzret,feu</mark> extrinfecus <mark>adhzret.</mark> [Dici¬</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>tur etiam Adjacens,</mark> &amp; <mark>Circumstantia.]</mark></td><td class=o>&amp; <mark>Cireumslantia.</mark></td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Ut:</mark> Menti inest Notitia: Pedi adjacet Cal-</td><td class=o><mark>7t:</mark> Menti inest Notitia: Pedi adjacet Cal¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>11</td><td>ceus: <mark>Quicquid fit, certo Tempore fit.</mark></td><td class=o>ceus: <mark>Quicquidfit , certoTemporefit.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>OCCUPATUM adjunctum est,</mark> quod</td><td class=o><mark>Occuearunmadjunéumeft,</mark> quod</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>13</td><td>in certo aliquo <mark>subjecto</mark> occupatur <mark>&amp;</mark></td><td class=o>in certo aliquo <mark>fubje&amp;o</mark> occupatur</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td>exercetur. <mark>Ut:</mark> In <mark>Republica administran-</mark></td><td class=o>exercetur. <mark>747;</mark> In <mark>Republicaadminisivan¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>dâ</mark> occupatur <mark>Magistratus:</mark> in Rure colen-</td><td class=o><mark>dà</mark> occupatur <mark>Magiliratus:</mark> in Rure colen¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>16</td><td>do, Agricola.</td><td class=o>do, Agricola.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>IV.</mark> De <mark>Dissentaneis.</mark></td><td class=o><mark>1V.</mark> De <mark>Disfentanese</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>DISSENTANEA sunt, quæ inter se</mark></td><td class=o><mark>DissENTANEAfunt, quz interfe</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>19</td><td>differunt, ità <mark>ut unum</mark> de altero affir-</td><td class=o>differunt, ità <mark>utunum</mark> de altero affir¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>mari nequeat.</mark></td><td class=o><mark>marinequeat.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Suntque vel Diversa, vel</mark> Pugnantia.</td><td class=o><mark>SuntquevelDiverfa, vcl</mark> Pugnantia.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>DIVERSA sunt, quę ità inter se</mark> diffe-</td><td class=o><mark>DivsRnsaA[funtqueitàinteríe</mark> diffe¬</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>23</td><td>runt; ut nihilominus eidem alicui sub-</td><td class=o>runt; ut nihilominus eidem alicui fub¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>jecto</mark> communiter tribui possint. <mark>Ut:</mark></td><td class=o><mark>je&amp;o</mark> communiter tribui poffint. <mark>14r</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>25</td><td>Pium <mark>&amp; Pauperem;</mark> Doctum <mark>item &amp;</mark></td><td class=o>Pium <mark>C Pauperems</mark> Doctum <mark>iem e ¬</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Im-</mark> probum <mark>esse.</mark></td><td class=o>probum <mark>esfeo.</mark></td><td class=s>87%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=26' target=_blank>scan 26</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>PUGNANTIA</mark> sunt, <mark>quæ</mark> ità <mark>inter se</mark></td><td class=o>funt, <mark>quz</mark> ità <mark>interfe</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>2</td><td>differunt, <mark>ut simul eidem alicui subjec-</mark></td><td class=o>differunt, <mark>utfimuleidem alicuifubje¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>to tribui</mark> nequeant.</td><td class=o><mark>&amp;otribui</mark> nequeant.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>Suntq;</mark> vel Disparata, vel Opposita.</td><td class=o><mark>Suntd;</mark> vel Disparata vel Oppofita.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>DISPARATA, sunt pugnantia,</mark> quo-</td><td class=o><mark>DispaRATA,Íuntpugnahtia,</mark> quo¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>rum unum multis ità</mark> repugnat; <mark>ut, illo</mark></td><td class=o><mark>rüm unummultisità</mark> repugnat; <mark>utillo</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>tributo, cætera</mark> omnia <mark>excludantur. Ut:</mark></td><td class=o><mark>tributo,catera</mark> omnia <mark>excludantur,Zz:</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Album, Nigrum,</mark> Viride, Rubrum, <mark>Ceru-</mark></td><td class=o><mark>vlbum.N4erum,</mark> Viride, Rubrum, <mark>Cara¬</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>leum, &amp;c. Sic: Timiditas,</mark> Fortitudo, <mark>&amp; Audacia.</mark></td><td class=o><mark>leum,Gc.Sic-Timiditas,</mark> Fortitudo, <mark>Au¬ did 2</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>OPPOSITA, sunt pugnantia, quorū</mark></td><td class=o><mark>Oerosir Afüntpugnantia , quorü</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>11</td><td>unum uni sic <mark>repugnat; ut alterum</mark> illo-</td><td class=o>unum uni fic <mark>repugnat;utalterum</mark> illo¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>rum <mark>subjecto</mark> tribui oporteat, altero</td><td class=o>rum <mark>fubjedo</mark> tribui oporteat <mark>,</mark> altero</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>13</td><td>excluso. <mark>Ut:</mark> Servus <mark>&amp;</mark> Dominus: Sanitas</td><td class=o>exclufo. <mark>24:</mark> Servus <mark>ci</mark> Dominus: Sanitas</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>&amp;</mark> Morbus: <mark>Visus &amp; Cacitas: Ambulare &amp;</mark></td><td class=o><mark>€</mark> Morbus: <mark>Vifrzs cj» Cecitas; Ambularee</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>15</td><td>Non-ambulare.</td><td class=o>(Non-ambulare</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>V. De <mark>Comparatis.</mark></td><td class=o>V. De <mark>Comparati.</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>COMPARATA sunt, quæ, secundùm</mark></td><td class=o><mark>ConusaRATAÍuntquz,fecundüm</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>18</td><td>collationem cum re <mark>alia,</mark> se invicem</td><td class=o>collationem cum re <mark>alià ,</mark> fe invicem</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>arguunt.</mark></td><td class=o><mark>armuunt;, ^</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>Cæterùm,</mark> Comparatio instituitur,</td><td class=o><mark>Czterüm ,</mark> Comparatio inftituitur,</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>vel secundùm</mark> rerum quantitatem, vel</td><td class=o><mark>velfecundüm</mark> rerum quantitatem, vel</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>secundùm</mark> qualitatem.</td><td class=o><mark>fecundüm</mark> qualitatem.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Secundùm quantitatem, Compara-</mark></td><td class=o><mark>Secundim quantitatem,Compara¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>ta vel sunt paria, vel imparia.</mark></td><td class=o><mark>tavel func paria,velimparia.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>PARIA comparata</mark> sunt, quorum <mark>cō-</mark></td><td class=o><mark>Paniacomparata</mark> funt, quorum <mark>có¬</mark></td><td class=s>92%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=27' target=_blank>scan 27</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>parationis par <mark>est ratio. Ut: Quod tibi nō</mark></td><td class=o>parationis par <mark>eftratio 4/7: Quodtibi</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>vis</mark> fieri, <mark>alteri ne feceris.</mark></td><td class=o><mark>«is</mark> fieri, <mark>alterinefeceris.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Quò</mark> quis majore dignitate <mark>est, eò</mark> humi-</td><td class=o><mark>Quà</mark> quis majore dignitate <mark>eslseb</mark> humi.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>4</td><td>liore animo esse debet.</td><td class=o>liore animo esfe debet.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>IMPARIA comparata sunt,</mark> quorum</td><td class=o><mark>ImsARI:ACOmparatafunt,</mark> quorum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td>comparationis impar est ratio; maxi-</td><td class=o>comparationis impar eft ratio <mark>;</mark> maxi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>mē</mark> quo-ad <mark>verisimilitudinem ac</mark> pro-</td><td class=o><mark>mé</mark> quo-ad <mark>verifimilitudinemac</mark> pro¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>8</td><td>babilitatem.</td><td class=o>babilitatem.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>Suntque vel majora, vel</mark> minora.</td><td class=o><mark>Suntquevelmajora,vel</mark> minora.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>MAJORA imparia sunt,</mark> quorum ma-</td><td class=o><mark>Majonaimpariafunt ,</mark> quorum ma¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>jor est <mark>dignitas aut verisimilitudo; quę</mark></td><td class=o>jor eft <mark>dignitasaut verifimilitudo;que</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>tamen negata, <mark>negare facit</mark> etiam mi-</td><td class=o>tamen negata <mark>, negarefacit</mark> etiam mi¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td>norem. <mark>Ut: Homines multò præstant</mark> vo-</td><td class=o>norem. <mark>447: Hominesmultó prastant</mark> vo¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>lucribus cæli &amp; liliis</mark> agri.</td><td class=o><mark>l]ucribuscelie lilizs</mark> agri,</td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Qui in parvo non est fidelis; multò</mark> mi-</td><td class=o><mark>Quiinparva nan eiifidelis multo</mark> mi¬</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>nùs in magno fidelis fuerit.</mark></td><td class=o><mark>nusin magnofidelisfuerit.</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>Justus vix servatur; multò minùs igitur impius.</mark></td><td class=o><mark>justusvixférvatur s malto minis igi¬ utr Unprus,</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>MINORA imparia sunt, quorum</mark> mi-</td><td class=o><mark>Minozaimpariafuntquorum</mark> mi¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td>nor est dignitas aut verisimilitudo;</td><td class=o>nor eft dignitas aut. verifimilitudo;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>quæ tamen affirmata, etiā</mark> majore affir-</td><td class=o><mark>qua tamenaffirmata, etià</mark> majore affir¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>mare facit. Ut: Vilius</mark> argentum <mark>est auro;</mark></td><td class=o><mark>marefacit. 242: Vzlius</mark> argentum <mark>eitauro;</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>22</td><td>virtutibus <mark>aurū. Volucres cæli Deus enu-</mark></td><td class=o>virtutibus <mark>aurz, VolucresceliDeusenu¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>23</td><td>trit; <mark>multò magis igitur homines.</mark></td><td class=o>trit <mark>multà magtsigitur bomines.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Si Christum persecuti sunt impii; quantò</mark></td><td class=o><mark>$; Christumperfecuttfunt impiisquag¬</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>25</td><td>magis <mark>Discipulos illius?</mark></td><td class=o><mark>t</mark> magis <mark>Difcipulosilliuee</mark></td><td class=s>91%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=30' target=_blank>scan 30</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Hæc de Comparatis secundùm</mark></td><td class=o><mark>Hec deComparatis fecundüm</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>2</td><td>quantitatem.</td><td class=o><mark>. .</mark> quantitatem.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Secundùm</mark> qualitatem comparata,</td><td class=o><mark>... Secundüm</mark> qualitatem comparata,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>4</td><td>sunt <mark>vel similia, vel</mark> dissimilia.</td><td class=o>funt <mark>velfimilia,vel</mark> disfimilia.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>SIMILIA</mark> comparata sunt, quorum</td><td class=o><mark>Srwir1a</mark> comparata funt, quorum</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>qualitas, in quâ cōferuntur,</mark> est eadem.</td><td class=o><mark>qualitas,in quá coferuntur,</mark> eft eadem.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Ut: Justus ut palma florebit.</mark></td><td class=o><mark>9: Mstus utpalsmaflorebit,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>8</td><td>Vita <mark>hominis est ut vapor,</mark> qui <mark>citò</mark> eva-</td><td class=o>Vita <mark>bomintsesiutvapor i</mark> qui <mark>cità</mark> eva¬</td><td class=s>86%</td></tr>
+<tr class=geen><td class=n>9</td><td>nescit.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>DISSIMILIA comparata sunt,</mark> quo-</td><td class=o><mark>DissimiriA comparatafunt,</mark> quo¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>rum qualitas, in <mark>quâ</mark> conferuntur, est</td><td class=o>rum qualitas, in <mark>quá</mark> conferuntur <mark>,</mark> eft</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>12</td><td>diversa. <mark>Ut: Justus, quicquid faciet, pro-</mark></td><td class=o>diverfa. <mark>Ur : uitus,quisquidfaciet.pro¬</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>sperabitur: non sic Impii; sed sicut gluma,</mark></td><td class=o><mark>Jperabitur :nozfe Imnpié sfedficutgluma,</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>14</td><td>quam <mark>dispellit</mark> ventus.</td><td class=o>quam <mark>daüpellit</mark> ventus.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Deo assimilari nemo potest.</mark></td><td class=o><mark>- Deoasfimilarinemopotest.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>VI.</mark> De <mark>Conjugatis.</mark></td><td class=o><mark>V1.</mark> De <mark>Conjugati</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>CONJUGATA</mark> sunt, <mark>quæ</mark> ab eodem</td><td class=o><mark>Conjucara</mark> funt, <mark>quz</mark> ab eodem</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>18</td><td>communi principio denominata, re-</td><td class=o>communi principio denominata <mark>,</mark> re¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td>rum quoque significatarum consen-</td><td class=o>rum quoque fignificatarum confen¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>sionem aliquam arguunt. [Dicuntur</td><td class=o>fionem aliquam arguunt, <mark>t</mark> Dicuntur</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>etiam Paronyma,</mark> &amp; <mark>Denominativa.] Ut:</mark></td><td class=o><mark>ctiam Pzrozyma,</mark> &amp; <mark>Degomtnativa.) ttt;</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>22</td><td>Spiritus <mark>spirat,</mark> ubi <mark>vult.</mark></td><td class=o>Spiritus <mark>[irat</mark> ubi <mark>vault.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Homo sum:</mark> humani <mark>à me nihil alienum puto.</mark></td><td class=o><mark>Homofum:</mark> humani <mark>àme nibilalienum</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>VII.</mark> De Nomine <mark>&amp; Notatione.</mark></td><td class=o>De Nomine <mark>c» Notatioue.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>NOMEN</mark> est, <mark>cujus ratio</mark> notatur.</td><td class=o>eft, <mark>cujusratio</mark> notatur,</td><td class=s>89%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=31' target=_blank>scan 31</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>NOTATIO vicissim, est nominis,</mark> se-</td><td class=o><mark>vicisfim,eftnominis ,</mark> fe¬</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>cundùm</mark> rationem illius, explicatio.</td><td class=o><mark>cundüm</mark> rationem illius, explicatio.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>3</td><td>[Vocatur etiam <mark>Etymologia.] Ut:</mark> Homo</td><td class=o>[Vocatur etiam <mark>Etymolocia,] 441:</mark> Homo</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>sic dicitur,</mark> quia ex <mark>humo factus est.</mark></td><td class=o><mark>fiedicitur,</mark> quia ex <mark>hunofactus esf.</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Jesus, hoc est,</mark> Servator, <mark>dictus est;</mark> quia</td><td class=o><mark>Jefias.boceit,</mark> Servator, <mark>ditluseis</mark> quia</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>liberat populum suum à peccatis ipsius.</mark></td><td class=o><mark>liberatpopulum[uumàpeccatispfe.</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>VIII.</mark> De <mark>Distributo &amp; Distri-</mark></td><td class=o><mark>VIIL</mark> De <mark>Dutributoc Dütri-</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>8</td><td>butione.</td><td class=o>butione.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>DISTRIBUTUM, est multiplex</mark></td><td class=o><mark>DisraisuruM, eftmuluplex</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>10</td><td>quoddam, quod particulatim <mark>explicatur.</mark></td><td class=o>quoddam <mark>,</mark> quod particulatim <mark>expliz</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>DISTRIBUTIO,</mark> est explicatio mul-</td><td class=o><mark>Disr&amp;18u 710,</mark> eft explicatio mul¬</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>12</td><td>tiplicis, <mark>particulatim facta.</mark></td><td class=o>tiplicis, <mark>particulatimfata.</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>Estque vel <mark>vocis, vel</mark> rei.</td><td class=o>Eftque vel <mark>vocis,vel</mark> rei.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>VOCIS <mark>distributio, est distinctio</mark> vo-</td><td class=o>Vocis <mark>distributio,eftdiftin&amp;io</mark> vo¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>15</td><td>cabuli aut phraseos plura-significan-</td><td class=o>cabuli aut phrafeos plura-fignifican¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>tis, in sua significata. Ut: Cancer, signifi-</mark></td><td class=o><mark>tis,in fuafignificata. 447 : Caueer,fignifi¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>17</td><td>cat <mark>vel animal quoddam fluviatile; vel si-</mark></td><td class=o>cat <mark>velanimal quoddamfluviatiles velfr¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td>dus <mark>quoddā cæleste; vel</mark> morbum <mark>quendā.</mark></td><td class=o>dus <mark>quoddacelestesvel</mark> morbum <mark>quenda.</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>19</td><td>Sic, <mark>Quæcunque</mark> dicuntur, <mark>aut secundùm</mark></td><td class=o>Sic, <mark>Quaecumque</mark> dicuntur, <mark>autfecundam</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>externam apparentiam &amp; opinionem; aut</mark></td><td class=o><mark>externamapparentiamGropinunem;aut</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>secundùm internā rei</mark> veritatem <mark>&amp;</mark></td><td class=o><mark>fécundiimipterndrei</mark> veritatem <mark>efaen¬</mark></td><td class=s>77%</td></tr>
+<tr class=geen><td class=n>22</td><td>scientiam.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>REI distributio, est enumeratio par-</mark></td><td class=o><mark>Rzrdistributio;eftenumeratiopar¬</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>24</td><td>tium omnium totius alicujus.</td><td class=o>tium omnium totius alicujus.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>Estque vel partitio, vel divisio.</mark></td><td class=o><mark>Eftquevelpartitio,</mark></td><td class=s>77%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=34' target=_blank>scan 34</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>PARTITIO, est distributio integri in</mark></td><td class=o><mark>. Pan r1710,eftdistributiointegriin</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>sua membra. <mark>Ut: Domus constat ex fun-</mark></td><td class=o>fua membra. <mark>2: Demdws consiat exfun-</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>damento, parietibus, tecto, &amp; conclavibus.</mark></td><td class=o><mark>damentaparietibus , £etlo,</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>4</td><td>Templum <mark>Salomonis constabat ex atrio,</mark></td><td class=o>Templum <mark>Salomoniscon[tabat exatrio,</mark></td><td class=s>98%</td></tr>
+<tr class=afwijkend><td class=n>5</td><td><mark>sanctuario, &amp; sancto sanctorum.</mark></td><td class=o><mark>fautluario,cfanctayfanitorum,</mark></td><td class=s>52%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>DIVISIO, est distributio</mark> generis in</td><td class=o><mark>Divis10, eftdistributio</mark> generis in</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>species, per differentias</mark> oppositas. <mark>Ut:</mark></td><td class=o><mark>fpecies,pcrdifferentias</mark> oppofitas. <mark>74:</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Substantia</mark> alia est <mark>spiritualis, alia corp-</mark></td><td class=o><mark>Subslantia</mark> alia est <mark>[piritualis,alia cor¬</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td>orea.</td><td class=o>orea.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Animal est vel rationale, vel irratio-</mark></td><td class=o><mark>vtpimaleitvelrationale</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>nale.</mark></td><td class=o><mark>zale».</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>12</td><td>IX. <mark>De Definito &amp;</mark> Definitione.</td><td class=o>IX. <mark>DeDefinitoC</mark> Definitione.</td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>DEFINITUM est, quod</mark> oratione de-</td><td class=o><mark>Dzriuiruxeflquod</mark> oratione de¬</td><td class=s>65%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>finitivâ</mark> explicatur.</td><td class=o><mark>finitivà</mark> explicatur.</td><td class=s>94%</td></tr>
+<tr class=geen><td class=n>15</td><td>DEFINITIO, est oratio, quid</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>sit definitum,</mark> explicans.</td><td class=o><mark>finitum ,</mark> explicans.</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Estque etiam vel vocis, vel rei.</mark></td><td class=o><mark>Eftquectiam velvocis, velrei.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>VOCIS</mark> definitio, est <mark>explicatio vo-</mark></td><td class=o><mark>V o cis</mark> definitio, eft <mark>explicatiovo¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>cabuli aut phraseos obscurioris, per a-</mark></td><td class=o><mark>cabuliautphrafeos obfcurioris;pera¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>lia clariora. <mark>Ut:</mark> Tonitru, <mark>est sonus in nu-</mark></td><td class=o>lia clariora. <mark>247:</mark> Tonitru <mark>, estfonuszuzu¬</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>21</td><td>bibus. Sedere ad dextram Dei, <mark>est proximè</mark></td><td class=o>bibus. Sedere ad dextram Dei, <mark>eit proxi¬</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>22</td><td>à Deo <mark>regnare.</mark></td><td class=o><mark>an?</mark> à Deo <mark>vegnare.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>REI definitio est, quâ,</mark> quid <mark>res sit,</mark></td><td class=o><mark>Rzidefinitioeft, quà,</mark> quid <mark>resfit,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>explicatur. ut: Homo, est</mark> animal rationale.</td><td class=o><mark>explicatur.zz:Homo,eft</mark> animal rationale,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>25</td><td>Euangelium, <mark>est potentia</mark> Dei, <mark>ad salu-</mark></td><td class=o>Euangelium <mark>, eitpotentia</mark> Dei, <mark>adfalu¬</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>tem</mark> cuivis credenti.</td><td class=o><mark>zem</mark> cuivis credenti.</td><td class=s>94%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=35' target=_blank>scan 35</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>X. De</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Testato &amp; Testimonio.</mark></td><td class=o><mark>c Teslimonio,</mark></td><td class=s>60%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>TESTATUM est, cui confirmãdo</mark> aut</td><td class=o><mark>Tzsraruwefbcuiconfirmádo</mark> aut</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>4</td><td>refellendo <mark>testimonium adhibetur.</mark></td><td class=o>refellendo <mark>teftimoniumadhibetur.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>TESTIMONIUM, est argumentum,</mark></td><td class=o><mark>TzsriMosiuw,eftargumentum,</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>6</td><td>aliunde extra <mark>quæstionis</mark> naturam as-</td><td class=o>aliunde extra <mark>quafüonis</mark> naturam as¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>sumtum; cui</mark> propter testantis personę</td><td class=o><mark>fumtumicui</mark> propter teftantis perfone</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>auctoritatẽ</mark> fides tribuitur. <mark>[Hinc etiã</mark></td><td class=o><mark>auctoritaté</mark> fides tribuitur. <mark>[Hincetiá</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>aliâs Auctoritas vocatur.]</mark></td><td class=o><mark>aliàs Azéforitasvocatur.]</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Estq́;</mark> vel divinum, <mark>vel humanum.</mark></td><td class=o><mark>Eftque</mark> vel divinum, <mark>velhbumanum,</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>DIVINUM testimonium est,</mark> quod</td><td class=o><mark>&quot; Divrsuntefiimoniumeft,</mark> quod</td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>à</mark> Deo <mark>auctore</mark> proficiscitur. <mark>Ut: Vox</mark></td><td class=o><mark>a</mark> Deo <mark>au&amp;ore</mark> proficifcitur.</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>13</td><td>Dei Patris <mark>cælitus testata est, Christum</mark></td><td class=o>Dei Patris <mark>calitus teshata es , Chrifium</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>esse filium</mark> ipsius dilectum. Nemo novit</td><td class=o><mark>esfefilium</mark> ipfius dilectum. Nemo novit</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>Deum Patrem, <mark>nisi</mark> cui Filius voluerit</td><td class=o>Deum Patrem <mark>, ufi</mark> cui. Filius voluerit</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>16</td><td>revelare.</td><td class=o>revelare».</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>HUMANUM testimonium est, quod</mark></td><td class=o><mark>Huxasüwteftimoniumeft,quod</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>18</td><td>ab homine <mark>auctore</mark> proficiscitur.</td><td class=o>ab homine <mark>au&amp;ore</mark> proficifcitur.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td>Estq́; vel commune, <mark>vel privatum.</mark></td><td class=o>Eftq; vel commune; <mark>velprivatum.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>COMMUNE</mark> testimonium, <mark>est</mark> com-</td><td class=o>teftimonium, <mark>eit</mark> com¬</td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>21</td><td>munis omnium, aut <mark>certè</mark> multorum</td><td class=o>munis omnium, aut <mark>certé</mark> multorum</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>hominum, consensus de re aliquâ.</mark></td><td class=o><mark>hominunm,confenfus derealiquà, Cz¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Cujusmodi est; Lex naturæ, Consuetudo</mark> aut</td><td class=o><mark>usmod esésLex nature , Conftetudo</mark> aut</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Lex publica,</mark> Experientia, Sensus, Fama,</td><td class=o><mark>Lexpublica ,</mark> Experientia, Senfus <mark>,</mark> Fama,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>Proverbium, <mark>Tabulæ publicæ,</mark> Monumen-</td><td class=o>Proverbium, <mark>Tabulepublice,</mark> Monumen¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>ta publicè posita, &amp; similia.</mark></td><td class=o><mark>tapublicepofita,cfimilia.</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>PRIVATUM testimonium, est unius-</mark></td><td class=o><mark>P&amp;RivATUMEICÍUmonium, eftu¬</mark></td><td class=s>77%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=38' target=_blank>scan 38</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>nius-cujusque</mark> aut <mark>paucorum pro-</mark></td><td class=o><mark>fWius-cujusque</mark> aut</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>2</td><td>prium. <mark>Cujusmodi est; Conscientia, Jus-</mark></td><td class=o>prium. <mark>Cujusmodseit3 Confcientia,us¬</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td>jurandum, <mark>Confessio</mark> propria, <mark>Chirogra-</mark></td><td class=o>Jurandum <mark>, Confesfia</mark> propria <mark>, Chiroara-¬</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>phum, Apocha, &amp; similia.</mark></td><td class=o><mark>phum,Apocha,efimilia.</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>5</td><td>Atq; <mark>hæc de priore</mark> Logices <mark>parte; In-</mark></td><td class=o>Atq; <mark>hac depriore</mark> Logices <mark>parte;In¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>6</td><td>ventione nimirum <mark>Argumento-</mark></td><td class=o>ventione nimirum <mark>Argumenco¬</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>rum, hoc loco sufficiant.</mark></td><td class=o><mark>zum, hocloco fütficianr.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Sequitur altera,</mark></td><td class=o><mark>Sequituraltera,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>DE DISPOSITIONE.</td><td class=o>DE DISPOSITIONE.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Dispositio,</mark> est altera <mark>Logicæ</mark></td><td class=o><mark>DisposiTi:0 ,</mark> eft altera. <mark>Logice</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td>pars, de argumentis cum quovis pro-</td><td class=o>pars, de argumentis cum quovis pro¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td>posito themate <mark>ritè</mark> disponendis; ad</td><td class=o>pofito themate <mark>rité</mark> disponendis <mark>;</mark> ad</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>rectè</mark> de <mark>illo judicandum.</mark> [ <mark>Atq; hinc</mark></td><td class=o><mark>recte</mark> de <mark>illojudicandum.</mark> ( <mark>Atq;hinc</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>etiam Judicium</mark> appellatur.]</td><td class=o><mark>edam Jzdicium</mark> appellatur.</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>15</td><td>Dispositio est triplex: enuntiativa,</td><td class=o>Dispofitio eft triplex <mark>:</mark> enuntiativa,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>ratiocinativa, &amp; ordinativa.</td><td class=o>ratiocinativa, &amp; ordinativa.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Enuntiativa dispositio</mark> est, <mark>quâ</mark></td><td class=o><mark>!. Enun r1A 11 vadispofitio</mark> eft, <mark>quà</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>18</td><td>de themate simplici argumentum ità</td><td class=o>de themate fimplici argumentum ità</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>prædicatur, ut indè</mark> Enuntiatio certa</td><td class=o><mark>, ucindé</mark> Enuntiatio certa</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>exsistat.</mark></td><td class=o><mark>exfittat.</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Doctrinæ</mark> de <mark>Enuntiatione, præmit-</mark></td><td class=o><mark>Do&amp;rinz</mark> de <mark>Enuntiatione,premit¬</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>22</td><td>titur distinctio, <mark>cùm</mark> Modorum <mark>prædi-</mark></td><td class=o>titur diftinctio, <mark>cüm</mark> Modorum <mark>predi¬</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td>candi; <mark>quæ Prædicabilia: tum</mark> Rerum</td><td class=o>candi; <mark>quz Przdicabilia:tum</mark> Rerum</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>24</td><td>ipsarum, <mark>quæ</mark> de <mark>se invicem</mark> prædicari</td><td class=o>ipfarum <mark>, quz</mark> de <mark>feinvicem</mark> praedicari</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>25</td><td>possunt; <mark>quæque Prædicamenta vulgò</mark></td><td class=o>posfunt; <mark>quzque Predicamenta vulgo</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>26</td><td>appellari consueverunt.</td><td class=o>appellari confueverunt.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=39' target=_blank>scan 39</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>De Prædicabilibus.</mark></td><td class=o><mark>DePradicabilibus.</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>PRÆDICABILIA, sunt notiones</mark></td><td class=o><mark>PaatpicARILIA,fÍüuntnotiones</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>intellectus secundę</mark></td><td class=o><mark>intelle&amp;üsfecunde</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>4</td><td>&amp; simplices, osten-</td><td class=o>&amp; fimplices, often¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>dentes, quomodo rerum ipsarum no-</mark></td><td class=o><mark>dentes,quomodo rerumipsarumno¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>tiones <mark>primæ</mark> de se invicem <mark>prædi-</mark></td><td class=o>tiones <mark>primz</mark> de fe invicem <mark>przdi¬</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>cantur.</mark></td><td class=o><mark>centur.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Prædicabilia sunt quinque:</mark> Genus,</td><td class=o><mark>Prxdicabiliafuntquinque:</mark> Genus,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td>Species, Differentia, Proprium, &amp; Ac-</td><td class=o>Species, Differentia, Proprium, &amp; Ac¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>cidens.</td><td class=o>cidens.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>GENUS, est prædicabile, quod de</mark></td><td class=o><mark>Gruus,;eftpredicabile , quod.de</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>12</td><td>pluribus specie-differentibus <mark>prædi-</mark></td><td class=o>pluribus fpecie-differentibus <mark>przdi¬</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>catur, in</mark> Quid <mark>est. Ut: Animal, de Homine</mark></td><td class=o><mark>caturjin</mark> Quid <mark>eft.Zz: 4gizal, deHomine</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>&amp; Bestia: Virtus, de Prudentiâ, &amp; Justitiâ,</mark></td><td class=o><mark>Q BeslidVartusdePrudentia,» Justitia,</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>&amp;</mark> Fortitudine, <mark>&amp; Temperantiâ.</mark></td><td class=o>€Fortitudine, <mark>Temperantia.</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>Estq; vel summum, <mark>vel subalternū.</mark></td><td class=o>Eftq; vel fummum,</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>SUMMUM genus est, quo non est a-</mark></td><td class=o><mark>genuseft, quonon efta¬</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>18</td><td>liud superius genus. [Dicitur etiam</td><td class=o>liud fuperius genus. <mark>t</mark> Dicitur etiam</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>Genus generalissimum.]</mark></td><td class=o><mark>Genusgeneralesftmum.)</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>20</td><td>Talia sunt decem: Substantia, <mark>Quan-</mark></td><td class=o>Talia funt decem <mark>:</mark> Subftantia;</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>21</td><td>titas, Qualitas, Relatio, Actio, Passio,</td><td class=o>titas, Qualitas, Relatio, Actio, Pasfio,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Quando, Ubi, Situs, &amp;</mark> Habitus.</td><td class=o><mark>Quando,librSitus,&amp;</mark> Habitus.</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>SUBALTERNUM (sive Mediū) genus</mark></td><td class=o><mark>SusarrsnaNuw (fiveMediz)genus</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>24</td><td>est, <mark>quod respectu inferioris speciei est</mark></td><td class=o><mark>eft;quod refpectuinferiorisfpeciei</mark> eft.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>genus; <mark>respectu alterius superioris ge-</mark></td><td class=o>genus; <mark>refpedtualteriusfuperiorisge-</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td>neris, est species. <mark>Ut: Animal, est</mark> genus</td><td class=o>neris, eft fpecies. <mark>27: Anromaleil</mark> genus</td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>Hominis; species Corporis</mark> animati.</td><td class=o><mark>Homintsslbectes Gorports</mark> animati,</td><td class=s>81%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=42' target=_blank>scan 42</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>SPECIES, est prædicabile,</mark> quod de</td><td class=o><mark>J SeECIE s, eftpredicabile,</mark> quod de</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>2</td><td>pluribus numero-differentibus <mark>præ-</mark></td><td class=o>pluribus numero-differentibus <mark>pra¬</mark></td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>dicatur, in</mark> Quid est. <mark>Ut: Homo, de Petro,</mark></td><td class=o><mark>dicaturin</mark> Quid eft. <mark>Z/:Hoze,de Perro,</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>Paulo, <mark>Johanne, &amp; quibuscunq; aliis sin-</mark></td><td class=o>Paulo <mark>, )obagze, e? quibuscuna,alisfru¬</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>gularibus hominibus. [Dicitur etiã</mark></td><td class=o><mark>gularibusbomizibus. t Dicituretià Spe¬</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Species specialissima: quâ scilicet non est alia</mark></td><td class=o><mark>eespectalisfima:quafciliceenon eftalia</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>inferior species.</mark></td><td class=o><mark>inferiorfpecies.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Quæ verò Species subalterna dicitur,</mark></td><td class=o><mark>Quse vero Speeresfnbaltergadicitur,</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>9</td><td>cum <mark>Genere subalterno</mark> eadem est.]</td><td class=o>cum <mark>Generefubalterno</mark> eadem eft,]</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>Numero-differens, dicitur</td><td class=o>Numero-differens, dicitur <mark>ZzZivz¬</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Individuum, seu Singulare:</mark> quod de nullo a-</td><td class=o><mark>dium, leu Sizeulare:</mark> quod de nullo a¬</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>lio; sed tantùm</mark> de se-ipso <mark>aliter nomi-</mark></td><td class=o><mark>lio;fed tantüm</mark> de fe-ipfo <mark>aliternomi¬</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>nato, prædicatur. Ut: Redemptor noster, est</mark></td><td class=o><mark>nato,przdicatur.Z/z: Redezztor z0Her es£</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Jesus Christus. Romanæ eloquentiæ parens,</mark></td><td class=o><mark>Jefas Christus.Romaue eloquentia parenusa</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>fuit</mark> Cicero.</td><td class=o><mark>ftit</mark> Cicero,</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>DIFFERENTIA, est prædicabile, quod</mark></td><td class=o><mark>DisrzasNTIA Cflpdicabileequod</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>17</td><td>speciem, quam generi <mark>junctum</mark> con-</td><td class=o>fpeciem <mark>,</mark> quam generi <mark>jun&amp;um</mark> con¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>stituit, ab</mark> aliis differre <mark>facit;</mark> deque <mark>illâ</mark></td><td class=o><mark>ftituit;ab</mark> aliis differre <mark>faci;</mark> deque <mark>illà</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td>in Quale quid <mark>prædicatur. Ut: Ratio</mark></td><td class=o>in Quale quid <mark>predicatur. | 24: Aa:50</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>de Homine: Discretum de Numero.</mark> [Vo-</td><td class=o><mark>deHomine: DBeretum de(Numero,</mark> [Vo¬</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>catur etiam Differentia specifica, &amp; pro-</mark></td><td class=o><mark>caturetiam DzfferegtiafBecrfica, &amp;pr¬</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>priissima: ad</mark> discrimen <mark>Differentiæ cō-</mark></td><td class=o><mark>prifrma:ad</mark> discrimen <mark>Differentiz có¬</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>23</td><td>munis, <mark>&amp; propriæ: quibus aliquid ab</mark></td><td class=o>munis, <mark>&amp;propriz:quibusaliquidab</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>altero, secundùm accidens</mark> quoddam,</td><td class=o><mark>altero,fecundumaccidens</mark> quoddam,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td>aut affectionem aliquam propriam,</td><td class=o>aut affectionem aliquam propriam,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>differre dicitur.]</td><td class=o><mark>-</mark> differre dicitur,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>PROPRIUM,</mark> est <mark>prædicabile,</mark> quod</td><td class=o><mark>PaoPra1UM,</mark> eft <mark>przdicabile,</mark> quod</td><td class=s>87%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=43' target=_blank>scan 43</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>de specie aliquâ totâ, &amp; solâ, &amp; semper,</mark></td><td class=o><mark>defpeciealiqui oti</mark></td><td class=s>61%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>prædicatur</mark> in Quale. <mark>Ut: Docilitas</mark> de</td><td class=o><mark>pradicatur</mark> in Quale. <mark>2: Decilitas</mark> de</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td>Homine: <mark>Honestas</mark> de Virtute. [Dicitur</td><td class=o>Homine: <mark>Hogeslas</mark> de Virtute. [Dicitur</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>vulgò</mark> Proprium quarto <mark>modo:</mark> ad discri-</td><td class=o><mark>vulgo</mark> Proprium quarto <mark>moda:</mark> ad discri¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>men aliorum</mark> modorum, quibus quid</td><td class=o><mark>menaliorum</mark> modorum, quibus quid</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>alicui <mark>secundùm</mark> quid <mark>tantùm</mark> Pro-</td><td class=o>alicui <mark>fecundüm</mark> quid <mark>tantüm</mark> Pro¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>7</td><td>prium dicitur.</td><td class=o>prium dicitur.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td>1. <mark>Cùm</mark> quid accidit soli <mark>alicui spe-</mark></td><td class=o>1. <mark>Cüm</mark> quid accidit foli <mark>alicuifpe¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>ciei; sed</mark> non <mark>toti, hoc est, non</mark> omnibus</td><td class=o><mark>cieifed</mark> non <mark>totiy/hoc eftjnon</mark> omnibus</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>10</td><td>illius speciei individuis. <mark>Ut:</mark> Homini,</td><td class=o>illius fpeciei individuis, <mark>4:</mark> Homini,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Medicum</mark> agere.</td><td class=o><mark>cMedicum</mark> agere.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>12</td><td>2. <mark>Cùm</mark> quid <mark>toti alicui</mark> speciei; sed</td><td class=o>2. <mark>Càm</mark> quid <mark>totialicui</mark> fpeciei; fed</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>13</td><td>non <mark>soli, accidit. Ut: Homini, Bipedẽ esse.</mark></td><td class=o>non <mark>foli;accidit. 24: Hominz,Bipedeesfe.</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>14</td><td>3. <mark>Cùm</mark> quid toti &amp; <mark>soli alicui</mark> spe-</td><td class=o>3. <mark>Cüm</mark> quid toti &amp; <mark>folialicui</mark> fpe¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>ciei accidit; verùm non semper, sed ali-</mark></td><td class=o><mark>cici acciditsverümnonfemper,fed aliz</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>quando <mark>tantùm. Ut: Homini, Canescere in senectute.]</mark></td><td class=o>quando <mark>tantum. Z: Boon Aufenetiuteo Cane ftere</mark></td><td class=s>56%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>ACCIDENS, est prædicabile,</mark> quod</td><td class=o><mark>AccipozNs, eftpredicabile</mark> ,quod</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>de subjecto,</mark> cui adest <mark>vel abest citra il-</mark></td><td class=o><mark>defubjeéto,</mark> cui adeft <mark>velabeft citrail¬</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>lius corruptionem, prædicatur in Qua-</mark></td><td class=o><mark>liuscorruptionem;predicaturin</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>le, aut</mark> Quomodocunq; <mark>aliter affectum</mark></td><td class=o><mark>lejaut</mark> Quomodocunq; <mark>aliteraffectum</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>esse. Ut: Eruditio</mark> de <mark>Homine:</mark> Armatura</td><td class=o><mark>esfe.ZtEruditio</mark> de <mark>Homtue:</mark> Armatura</td><td class=s>90%</td></tr>
+<tr class=geen><td class=n>22</td><td>de Milite.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>23</td><td>Estq; <mark>vel separabile, vel inseparabile.</mark></td><td class=o>Eftq; <mark>velteparabile,velinfeparabile,</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>SEPARABILE accidens est, quod re-</mark></td><td class=o><mark>SkPARABIiLEACCIdensceft,quodre¬</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>ipsâ</mark> à suo subjecto <mark>abesse</mark> potest. <mark>Ut:</mark></td><td class=o><mark>ipsá</mark> à fuo fubjecto <mark>abesíe</mark> poteft. <mark>zz:</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>Paupertas ab</mark> Homine.</td><td class=o><mark>Paupertasab</mark> Homine.».</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=46' target=_blank>scan 46</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>INSEPARABILE accidens est,</mark> quod</td><td class=o><mark>INsEPARABILRACCIdenseft ,</mark> quod</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td>non <mark>nisi cogitatione à</mark> suo <mark>subjecto</mark> ab-</td><td class=o>non <mark>nificogitatione</mark> fuo <mark>fübjesto</mark> ab¬</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>3</td><td>esse, &amp; alteri inesse, concipi potest.</td><td class=o>esfe <mark>,</mark> &amp; alteri inesfe <mark>,</mark> concipi poteft,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>Ut: Dulcedo à Melle.</mark></td><td class=o><mark>4: Dulcedoa Meffe L,</mark></td><td class=s>69%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>Hactenus</mark> de <mark>Prædicabilibus.</mark></td><td class=o>de <mark>Przedicabilibus,</mark></td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>6</td><td>Sequitur-</td><td class=o>Sequitur</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>7</td><td>De <mark>Prædicamentis.</mark></td><td class=o>De <mark>Pradicamenti,</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>PRÆDICAMENTUM, est series ordi-</mark></td><td class=o><mark>PRE&amp;DICAMENTU M, eftferiesordi.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>nata rerum homogeneārum, quæ aptę</mark></td><td class=o><mark>patarerumhomogencarum,quzeapte</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>sunt</mark> de aliis <mark>prædicari, secundùm</mark> ge-</td><td class=o><mark>Íunt</mark> de aliis <mark>przdicari , fecundüm</mark> ge¬</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>neralissimū, subalterna, &amp; specialissi-</mark></td><td class=o><mark>neralisimü , füubalterna, ¬ &amp;fpecialisfi.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>12</td><td>ma. <mark>[Græco</mark> nomine appellatur <mark>Cat-</mark></td><td class=o>ma <mark>[Greco</mark> nomine appellatur. <mark>Cz¬</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>egoria.]</mark></td><td class=o><mark>£egoría.]</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Prædicamēta sunt</mark> decem. Quorum</td><td class=o><mark>Predicamérafunt</mark> decem. Quorum</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>1. est Substantię.</mark></td><td class=o><mark>eftSubftantie,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>2.</mark> Quantitatis.</td><td class=o>Quantitatis.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>3. Qualitatis.</mark></td><td class=o><mark>Qualitaus.</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>4.</mark> Relationis.</td><td class=o>Relationis,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>5. Actionis.</mark></td><td class=o><mark>Adionis.</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>6.</mark> Passionis.</td><td class=o>Pasfionis,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>7.</mark> Quando.</td><td class=o>Quando.</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>22</td><td>8. Ubi.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>9. Sitûs.</mark></td><td class=o><mark>Sitüs.</mark></td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>10. Habitûs.</mark></td><td class=o><mark>Io. Habitüs.</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>SUBSTANTIA,</mark> est res per se subsi-</td><td class=o><mark>SussiANTI,</mark> eft res per fe fubfi¬</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>stens, &amp;</mark> sustinens accidentia. <mark>Ut: Spiritus;</mark></td><td class=o><mark>ftens,&amp;</mark> fustinens accidentia. <mark>77. Spi¬ Fs</mark></td><td class=s>90%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=47' target=_blank>scan 47</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>ritus; Corpus: Cælum; Terra: Planta; Ani-</mark></td><td class=o><mark>vittis Corpus:CelumsT:erra:Plantay</mark></td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>2</td><td>mal: <mark>Bestia; Homo.</mark></td><td class=o>mal: <mark>BestzayHomo.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Estque</mark> vel <mark>prima, vel secunda.</mark></td><td class=o><mark>Eitque</mark> vel <mark>prima,velfecunda.¬</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>PRIMA substantia, est singularis, quæ</mark></td><td class=o><mark>fübftáda,eftfingularis , qua</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>5</td><td>neque <mark>de subjecto</mark> alio dicitur; neque</td><td class=o>neque <mark>defubjecto</mark> alio dicitur; neque</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>in subjecto</mark> ullo <mark>inest,</mark> tanquam acci-</td><td class=o><mark>infubje&amp;o</mark> ullo <mark>1neft,</mark> tanquam acci¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>7</td><td>dens illius.</td><td class=o>dens illius.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>SECUNDA</mark> substantia, <mark>est universa-</mark></td><td class=o><mark>4</mark> fubftantia, <mark>eftuniverfa¬</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>lis, quæ de</mark> prima, ut <mark>subjecto suo, dici-</mark></td><td class=o><mark>lis,quede</mark> prima, ut <mark>fubjectofuo,dici¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>tur. Nempe Species</mark> &amp; <mark>Genera substan-</mark></td><td class=o><mark>tur.NempeSpecies</mark> &amp; <mark>Generafubftan¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>11</td><td>tialia.</td><td class=o>tialia.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>QUANTITAS, est accidens substan-</mark></td><td class=o><mark>QuasriTA seftaccidensfubftan¬</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>tiæ, a</mark> quo illa <mark>quanta denominatur;</mark> &amp;</td><td class=o><mark>tx,à</mark> quo illa <mark>quantadenominatur;</mark> &amp;</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>14</td><td>in partes integrantes est dividua.</td><td class=o>in partes integrantes eft dividua, <mark>24</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Ut: Magnitudo, &amp; Numerus.</mark></td><td class=o><mark>vMagnititdo,c IN mnerus.</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>QUALITAS, est accidens substan-</mark></td><td class=o><mark>UA LI TAS, Oft accidensfubftan¬</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>tiæ, a quo illa</mark> qualis denominatur; &amp;</td><td class=o><mark>tiz, àquoilla</mark> qualis denominatur; &amp;</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>18</td><td>activa <mark>aut passiva exsistit. Ut: Virtus; Va-</mark></td><td class=o>activa <mark>autpasfivaexfiftit. 244: zrtus;V a¬</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>letudo; Rubor; Pulcritudo.</mark></td><td class=o><mark>letudoyRuborsPulcritudo.</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>RELATIO,</mark> est respectus mutuus</td><td class=o>eft refpectus mutuus</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>21</td><td>duarum rerum; ob quem <mark>illæ ad</mark> invi-</td><td class=o>duarum rerum; ob quem <mark>illead</mark> invi¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>22</td><td>cem <mark>relatæ</mark> dicuntur. <mark>Ut: Pater &amp;</mark> Filius;</td><td class=o>cem <mark>relate</mark> dicuntur. <mark>27:Pazere</mark> Filius</td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>Magistratus &amp;</mark> Subditus.</td><td class=o><mark>CMagtfirat usc</mark> subditus.</td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Actio,</mark> est <mark>actus substantiæ, quo illa,</mark></td><td class=o><mark>ctio ,</mark> eft <mark>a&amp;tus fubftantizquoilla,</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>secundùm qualitatem suam,</mark> in subje-</td><td class=o><mark>fecundüm qualitatemfuam,</mark> in fubje¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>ctum</mark> patiens agere dicitur. <mark>Ut: Urere;</mark></td><td class=o><mark>&amp;um</mark> patiens agere dicitur, <mark>7: Vlrere;</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>Docere.</mark></td><td class=o><mark>Docereo.</mark></td><td class=s>92%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=49' target=_blank>scan 49</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>Distichon cujus singulæ voces aliquā categoriam, seu prædicamentum deno- tant. XB. Arbor sex servos refrige- ratos Ruri eras Stabo, nec Tunicatus ero. Item in campo magno pugnabat for- liter olim. Filius Arnolphi, stans &amp; cale- factus in armis.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>2</td><td>Quid intelligis per orationem unam. Quæ unam sententiam integram reddit. oratio) oratio est vox significativa cujus pars aliqua se juncta separataq; significat ut dictio. sed non ut affirmā- tio vel negatio. hoc est oratio &amp; vox una seu unicus sensus ex instituto signifi- cans cujus aliqua pars separata</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=50' target=_blank>scan 50</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Passio, est</mark> receptio <mark>actionis in subje-</mark></td><td class=o><mark>Pasfío, cft</mark> receptio <mark>actionisinfübje¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>cto</mark> patiente, <mark>quâ</mark> novus <mark>in illo effectus</mark></td><td class=o><mark>.. &amp;o</mark> patiente, <mark>quà</mark> novus <mark>inillo cffe&amp;tus</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>3</td><td>producitur. <mark>Ut: Uri, Doceri.</mark></td><td class=o>.producitur, <mark>277: Vra Docerz.</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>Quando, est circumstātia tēporis. h. e.</mark></td><td class=o><mark>- Quaudo,cftcircumftatiatéporis.h.c.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>affectio rei, à consideratione temporis</mark></td><td class=o><mark>affedio rei;à confiderationetemporis</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>6</td><td>proveniens. <mark>Ut: Heri, Hodie, Cras.</mark></td><td class=o><mark>.</mark> proveniens.</td><td class=s>57%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Ubi, est circumstantia loci: hoc est,</mark></td><td class=o><mark>—— UA, eftcircumftantialoci: hoceft,</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>affectio rei, à consideratione</mark> loci pro-</td><td class=o><mark>, àconfideratione</mark> loci pro¬</td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>veniens. <mark>Ut: Suprà, Infrà; Antè, Retrò;</mark> Ad</td><td class=o>veniens. <mark>tz: Supra Ifras Ant Retró</mark> Ad</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>dextram, Ad sinistram.</mark></td><td class=o><mark>dextram,tdfiuisivam,</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>11</td><td>Situs, est <mark>affectio substantiæ, ex posi-</mark></td><td class=o>Situs, eft <mark>affe&amp;tio fubftantizsexpoft¬</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>tu partium</mark> illius proveniens. <mark>Ut: Stare,</mark></td><td class=o><mark>tupartium</mark> illius proveniens. <mark>f4/:S74re,</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>Sedere, Jacere.</mark></td><td class=o><mark>&amp;edere,)acére</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>14</td><td>Habitus, est <mark>affectio substantiæ,</mark> ab</td><td class=o><mark>-—</mark> Habitus, eft <mark>affe&amp;io fübftantiz ,</mark> ab</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>15</td><td>externo <mark>adjacente, indumento</mark> vel or-</td><td class=o>externo <mark>adjacenteindumento</mark> vel or¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>namento, proveniens. <mark>Ut: Vestitum,</mark></td><td class=o>namento <mark>,</mark> proveniens. <mark>4/£: F&#x27;eifzmm,</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>17</td><td>Calceatum, Armatum, Torquatum <mark>esse.</mark></td><td class=o>Calceatum <mark>,</mark> Armatum Torquatum <mark>esfeo¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Hæc etiam</mark> de <mark>Prædicamentis.</mark></td><td class=o><mark>Hecetiam</mark> de <mark>Predicamentis.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>19</td><td>Sequitur</td><td class=o>Sequitur</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>DE ENUNTIATIONE.</mark></td><td class=o><mark>EN4NTIATIONEF.</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>ENUNTIATIO, est oratio</mark> una, cui</td><td class=o><mark>ExuxriArto,eftoratio</mark> una, cui</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>22</td><td>verum aut falsum dicere convenit.</td><td class=o>verum aut falfum dicere convenit.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Ut:</mark> Deus <mark>est justus.</mark> Mundus <mark>est</mark> aeternus.</td><td class=o><mark>2t:</mark> Deus <mark>estjustus.</mark> Mundus <mark>esi</mark> aeternus.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>24</td><td>[Vocatur <mark>etiam Enuntiatum, Pronūtia-</mark></td><td class=o>[Vocatur <mark>etiamEguztiatum,Pronatia¬</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>tum, Proloquium,</mark> Effatum: <mark>&amp; nonnullis</mark></td><td class=o><mark>zum,Proloquium ,</mark> Effatum:</td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>26</td><td><mark>græco</mark> nomine, <mark>Axioma.]</mark></td><td class=o><mark>grico</mark> nomine <mark>C4x42724-]</mark></td><td class=s>71%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=51' target=_blank>scan 51</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Partes enuntiationis sunt <mark>duæ:</mark></td><td class=o>Partes enuntiationis funt <mark>dua: u</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Subjectum,</mark> &amp; <mark>Prædicatum.</mark></td><td class=o>&amp; <mark>Predicatum.</mark></td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>SUBJECTUM, est prior</mark></td><td class=o><mark>Susjscruw, eftprior €</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>enuntiationis pars,</mark> de <mark>quâ</mark> prædicatum dicitur. <mark>[Vo-</mark></td><td class=o><mark>pats.</mark> de <mark>quà</mark> praedicatum dicitur.</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>catur etiam Antecedens pars enuntia-</mark></td><td class=o><mark>caturctiam cAztecedenspars enunti</mark></td><td class=s>90%</td></tr>
+<tr class=geen><td class=n>6</td><td>tionis.] Ut: Deus; Mundus.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>PRÆDICATUM, est posterior enun-</mark></td><td class=o><mark>PrRADicATUM,eÍtpoflerior</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>tiationis pars, quæ de subjecto</mark> dicitur.</td><td class=o><mark>tiationispars,quadefubjeéto</mark> dicitur.</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>9</td><td>[Appellatur <mark>etiam Attributum; item</mark></td><td class=o>[Appellatur <mark>criam cArriburamsiem.</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>Consequens pars enuntiationis.] Ut:</mark></td><td class=o><mark>PEIUSparsenuntiationis.] 2£z:»</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>Justum; Aeternum esse.</mark></td><td class=o><mark>flums «Iteteraum esfes.</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Enuntiatio dividitur quadriviariàm:</mark></td><td class=o><mark>Enuntiatiodividitur quadrivariàm:</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>13</td><td>ratione vel <mark>essentiæ,</mark> vel <mark>qualitatis, vel</mark></td><td class=o>ratione vel <mark>esfentiz, velqualitatis,</mark> vel.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>quantitatis, <mark>vel affectionis materiæ.</mark></td><td class=o>quantitatis, <mark>velaffectionismaterim.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>15</td><td>Ratione <mark>essentiæ, Enuntiatio vel est</mark></td><td class=o>Ratione <mark>esfentia,;Enuntiatio veleft</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>simplex, vel composita.</td><td class=o>fimplex. vel compofita.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>SIMPLEX (vulgò Categorica) enũtia-</mark></td><td class=o><mark>SimpPLEx(vulgo Ceregorica) enütia¬</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>18</td><td>tio <mark>est, quæ simpliciter</mark> &amp; asseveranter</td><td class=o>tio <mark>cft, quz fii pliciter</mark> &amp; asfeveranter</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>19</td><td>prædicatum <mark>subjecto</mark> attribuit; vi Ver-</td><td class=o>praedicatum <mark>fubje&amp;o</mark> attribuit; vi Ver¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>bi substantivi intercedentis. Ut:</mark> Omnia</td><td class=o><mark>bifubftantiviinter cedentis,74:</mark> Omnia</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Dei opera sunt</mark> bona.</td><td class=o><mark>Dezoperafunt</mark> bona,</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Deus creavit Mundum: quod idem est,</mark></td><td class=o><mark>Deuscreavit Mundum:quodidemej,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>ac si dicas; Deus fuit creans</mark> Mundum.</td><td class=o><mark>acftdicasy Deusfastcreans</mark> Mundum.</td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>COMPOSITA (vulgò Hypothetica)</mark> e-</td><td class=o><mark>ConrosirA (vulgo Zyperbetica)</mark> e«</td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>25</td><td>nuntiatio <mark>est, quæ ex duabus pluribús-</mark></td><td class=o>nuntiatio <mark>cf; quzexduabuspluribus¬</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>26</td><td>ve simplicibus, vi <mark>Conjunctionis, in</mark></td><td class=o>ve fimplicibus <mark>,</mark> vi</td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>unam sententiam</mark> coaluit.</td><td class=o><mark>unamlententiam</mark> coaluit.</td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=52' target=_blank>scan 52</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>nec verum nec falsum signific. ut Deus est iustus : sic singulæ partes cui seu aut falsum dicere convenit. Hæc est illa oratio dicitur enunciatio in qua aliquid de aliquo verè affirmatur</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>2</td><td>seu negatur. Hac differentia excluduntur orationis impera optativæ rerum aut falsum non significant subjectum aut prædicatum admittunt : quædam vocabula quæ vocantur. συγκατεγορήματα.</td><td class=o></td><td class=s>geen</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=54' target=_blank>scan 54</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Estq;</mark> quadruplex <mark>:</mark> Conditionalis,</td><td class=o><mark>-Eftá;</mark> quadruplex: Conditionalis,</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>Disjunctiva, Copulativa, &amp;</mark> Discretiva.</td><td class=o><mark>DisjunctivaiCopulativa;&amp;</mark> Discretiva.</td><td class=s>99%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>CONDITIONALIS</mark> enuntiatio <mark>cō-</mark></td><td class=o><mark>CoNbirziOoNALIS</mark> enuntiatio <mark>có¬</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>4</td><td>posita est, cujus pars antecedens &amp; <mark>cō-</mark></td><td class=o>pofita eft, cujus pars antecedens &amp; <mark>có- :</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>5</td><td>sequens,</td><td class=o>fequens,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>6</td><td>vi Conjunctionis <mark>cōditiona-</mark></td><td class=o>vi Conjunctionis <mark>códitiona¬</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>lis cohærent. Ut</mark> : <mark>Si Deus est spiritus,</mark></td><td class=o><mark>Jiscoherent.</mark> 74:52 <mark>Deas eifpiritus[pi¬</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>spiritualiter quoq; est colendus. Si gratis à</mark> Deo</td><td class=o><mark>vittaliter quan, estcolédus, Sigratis</mark> Deo</td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>justificamur; non jam ex operibus nostri-</mark></td><td class=o><mark>quiltficamurs 2n fam exoperibus nosirias,</mark></td><td class=s>78%</td></tr>
+<tr><td class=n>10</td><td>s.</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>DISJUNCTIVA enūtiatio cōposit-</mark></td><td class=o><mark>Disjuwcriva enütiatto cópofita</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>a est, cujus antecedens</mark> &amp; <mark>consequens, vi</mark></td><td class=o><mark>eftcujus autecedeus</mark> &amp; <mark>confe quens,vi</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Conjunctionis</mark> disjunctivę, <mark>cohærent.</mark></td><td class=o><mark>Conjun&amp;ionis</mark> disjunctive, <mark>cohzrent.</mark></td><td class=s>92%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>Ut : Servus</mark> proprio <mark>domino stat, aut cadit.</mark></td><td class=o><mark>ME: Serm</mark> proprio <mark>dominoflat,attcadit.</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>15</td><td>Animus <mark>hominis,</mark> aut <mark>est corporeus, aut</mark> in-</td><td class=o>(Animus <mark>Llominrs</mark> aut <mark>esl corporeus,ant</mark> in¬</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>corporeus.</mark></td><td class=o><mark>corporeum.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>COPULATIVA</mark> enuntiatio est, cu-</td><td class=o><mark>Corurar:vA</mark> enuntiatio eft, cu¬</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>jus antecedens</mark> &amp; <mark>consequens, vi Con-</mark></td><td class=o><mark>jusantecedens</mark> &amp; <mark>confequens,viCon¬</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>junctionis copulativæ cohærent.</mark></td><td class=o><mark>jun&amp;ionis copulauve cohzrent, 7:</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>Ut:</mark> Christus <mark>&amp; filius</mark> Davidis <mark>est, &amp; dominus</mark></td><td class=o>Christus <mark>cifils</mark> Davidis <mark>esto domnus</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>illius.</mark></td><td class=o><mark>zllius.</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>Et prodesse volunt, &amp; delectare, Poëtæ.</mark></td><td class=o><mark>Etprodesfevolunt, ey deletlave, Patte.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>DISCRETIVA</mark> enuntiatio est, cu-</td><td class=o><mark>DiscaET)vA</mark> enuntiatio eft, cu¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>jus antecedens &amp; consequens, vi</mark> Con-</td><td class=o><mark>jusantecedens&amp; confequens,vi</mark> Con¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>junctionis discretivæ, cohærent. Ut:</mark></td><td class=o><mark>jun&amp;ionis discretivz, coherent.</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>26</td><td>Christus mortificatus quidem <mark>est</mark> carne;</td><td class=o>Christus mortificatus quidem <mark>esi</mark> carne»</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td><mark>sed vivificatus spiritu.</mark></td><td class=o><mark>[id vivificatusfpiritu.</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>28</td><td><mark>Etsi ambulavero in valle umbrosâ</mark></td><td class=o><mark>Etfiambulaverain valleumbrofa mer¬</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>29</td><td><mark>mortis; tamen non</mark> timebo.</td><td class=o><mark>gistamennon</mark> timebo,</td><td class=s>86%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=55' target=_blank>scan 55</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>Atque ità, ratione <mark>essentiæ, divi-</mark></td><td class=o>Atque ità, ratione <mark>esfentize,divia</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>ditur Enuntiatio.</mark></td><td class=o><mark>diturEnuntiatio.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>Secundò, ratione qualitatis,</mark> Enun-</td><td class=o><mark>Secundo, rationequalitatis,</mark> Enun-.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>4</td><td>tiatio <mark>est vel affirmativa,</mark> vel negativa.</td><td class=o>tiatio <mark>eftvelaftirmativa,</mark> vel negativa,</td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>AFFIRMATIVA enuntiatio est, quæ</mark></td><td class=o><mark>ArriRMATIVAOCDUDtI2Oeft, que</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>6</td><td>aliquid de aliquo enuntiat; vi Verbi</td><td class=o>aliquid de aliquo enuntiat; vi Verbi.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>7</td><td>aut <mark>Conjunctionis affirmatæ. Ut:</mark></td><td class=o>aut <mark>Conjun&amp;ionis affirmatz.. 24: Cz¬</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Cæ- lum movetur. Ignis est calidus. Si Deus est</mark></td><td class=o><mark>A lummovetur. Ieuiseitcalidus. $àDeusest.</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>9</td><td>pro <mark>nobis; nemo contra nos.</mark></td><td class=o>pro <mark>uobis nemocontranos,</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>NEGATIVA enuntiatio est, quæ ali-</mark></td><td class=o><mark>Nscarivaenuntiatioeft, quzali¬</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>11</td><td>quid ab aliquo enuntiat; vi <mark>Verbi aut</mark></td><td class=o>quid ab aliquo enuntiat; vi <mark>Verbiaut</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Conjunctionis negatæ. Ut:</mark> Homo <mark>non</mark></td><td class=o><mark>ConjunGionis negata, 24:</mark> Homo <mark>gon ¬</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>justificatur</mark> ex operibus Legis. <mark>Deus non</mark></td><td class=o><mark>Jsfificatur</mark> ex. operibus Legis.</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>potest</mark> mentiri. Non, si <mark>homo</mark> dives <mark>est;</mark></td><td class=o><mark>poteit</mark> mentiri. (Non <mark>,</mark> fi <mark>bomo</mark> dives <mark>eif;</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>propterea etiam est</mark> beatus.</td><td class=o><mark>proptereaetiames</mark> beatus.</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>16</td><td>Sequitur <mark>divisio Enuntiationis</mark> se-</td><td class=o>Sequitur <mark>divifioEnuntiadionis</mark> fe¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>cundùm</mark> quantitatem.</td><td class=o><mark>cundüm</mark> quantitatem.</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Tertiò, quantitatis ratione, Enuntia-</mark></td><td class=o><mark>&quot;Tertio, quantitatisratione, Enütia-</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>tio est vel universalis,</mark> vel particularis,</td><td class=o><mark>tioeftveluniverfalis,</mark> vel particularis,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>vel indefinita, vel singularis.</mark></td><td class=o><mark>velindefinitvelfingularis ,</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>UNIVERSALIS enuntiatio est, in quâ</mark></td><td class=o><mark>UwivERsALIsenütiatioeft,inquà</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>prædicatum subjecto communi, cum</mark></td><td class=o><mark>przdicatum fubje&amp;ocommuni,cum</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>23</td><td>signo universali posito, universaliter</td><td class=o>figno univerfali pofito <mark>,</mark> univerfaliter</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>tribuitur. <mark>Ut: Omnis arbor bona fert</mark> fru-</td><td class=o>tribuitur. <mark>74: Oni arborbonafert</mark> fru¬</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>ctus</mark> bonos. Nullus <mark>nostrûm sibi-ipsi vivit</mark></td><td class=o><mark>dus</mark> bonos, Nullus <mark>nosirámJibi-ipfivivit</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>26</td><td>aut moritur.</td><td class=o>aut moritur.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=58' target=_blank>scan 58</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>[Signa universalia sunt, vel affirmā-</mark></td><td class=o><mark>. [Signauniverfaliafunt, velaffirma¬</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>tia: Ut; Omnis, Quilibet, Quicunq;, Quis-</mark></td><td class=o><mark>a: 45 omnts,Quilibet,Quicung,,Quis¬</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>3</td><td>quis, Quotquot, <mark>&amp; similia. Vel negantia:Ut;</mark></td><td class=o>(quis, Quotquot, <mark>cofimilia, N el negantia:</mark></td><td class=s>88%</td></tr>
+<tr class=geen><td class=n>4</td><td>Nullus, Nemo, Nihil, &amp;c.]</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>PARTICULARIS</mark> enuntiatio est, in-</td><td class=o><mark>Panricurazis</mark> enuntiatio eft <mark>,</mark> in</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>quâ prædicatum subjecto</mark> communi,</td><td class=o><mark>.quà predicatum fübjecto</mark> communi,</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>7</td><td>cum signo particulari posito, particu-</td><td class=o>cum figno particulari pofito, particu¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>lariter tribuitur. Ut: Quidam homines-</mark></td><td class=o><mark>laritertribuitur.</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>deficiẽt à fide. Non omnis</mark> dicens Do-</td><td class=o><mark>deficient àfide». Nom emuts</mark> dicens Do¬</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>mine, Domine, intrabit in regnum cælorum.</mark></td><td class=o><mark>une» Domine»,intrabit inve</mark></td><td class=s>69%</td></tr>
+<tr class=goed><td class=n>11</td><td>[Signa particularia sunt: Aliquis,</td><td class=o><mark>.</mark> [Signa particularia funt <mark>:</mark> Aliquis,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>Quidã, Nonnullus, Nonnemo, Non</mark></td><td class=o><mark>Quida, Nonuullus, Nommemo,Nonm omms,</mark></td><td class=s>75%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>omnis,Nonnihil,</mark> &amp;c.]</td><td class=o><mark>NNonuibil,</mark> &amp;c.)</td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>INDEFINITA enuntiatio est, in quâp-</mark></td><td class=o><mark>INpE5riNITAOnuntiatioeft,in quá</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>rædicatum</mark> subjecto communi, abs-</td><td class=o><mark>predicatum</mark> fubjecto communi, abs¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>16</td><td>que signo posito, <mark>indefinitè</mark> tribuitur.</td><td class=o>que figno pofito, <mark>indefinite</mark> tribuitur.</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Ut:</mark> Homo <mark>est</mark> ad <mark>imaginem Dei</mark> conditus.</td><td class=o><mark>24t:</mark> Homo <mark>esi</mark> ad <mark>imaginemDei</mark> conditus,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>Cretenfes sunt mendaces.</mark></td><td class=o><mark>Cretenfesfantssendaces.</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>SINGULARIS</mark> denique enuntiatio-</td><td class=o><mark>SiNcuranars</mark> denique enuntiatio</td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>20</td><td>est, in <mark>quâ prædicatum subjecto in-</mark></td><td class=o>eft, in <mark>quà przdicatum fubje&amp;to inz</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>21</td><td>dividuo singulariter attribuitur.</td><td class=o><mark>-</mark> dividuo fingulariter attribuitur. <mark>2/7</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>Ut:Jesus Christus est</mark> unicus mediator inter-</td><td class=o><mark>3efus Chrislus eit</mark> unicus mediator inter</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>23</td><td>Deum <mark>&amp;</mark> Homines.</td><td class=o>Deum <mark>cr</mark> Homines.</td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Johannes</mark> baptizavit <mark>aquâ</mark> ad resi-</td><td class=o><mark>Jobannes</mark> baptizavit <mark>aqud</mark> ad refi</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>25</td><td>pifcentiam.</td><td class=o>pifcentiam.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=59' target=_blank>scan 59</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Restat quarta Enuntiationis divisio.</mark></td><td class=o><mark>ReflatquartaEnuntiationis divifi</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Quartò, ratione affectionis</mark></td><td class=o><mark>Quarto,rationca</mark></td><td class=s>63%</td></tr>
+<tr class=geen><td class=n>3</td><td>materiæ, verę aut falsæ, Enuntiatio est vel necessaria,</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>4</td><td>vel contingens; vel impossibilis, vel possibilis.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=geen><td class=n>5</td><td>NECESSARIA, est enuntiatio</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>vera, quæ nunquam falsa esse potest. Ut:</mark></td><td class=o><mark>ra,quxznunquamíalfaesfepoteft. 44:</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>Deus est verax. Qui peccat,</mark> eum <mark>mori est</mark></td><td class=o><mark>Deuseitverax. Quipeccat</mark> eum <mark>morieit</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>8</td><td>necesse.</td><td class=o>necesfe5.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>CONTINGENS</mark> enuntiatio est, <mark>quæ</mark></td><td class=o><mark>Cownrisczus</mark> enuntiatio eft, <mark>que</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>10</td><td>sic vera est; ut falsa tamen aliquando</td><td class=o>fic vera eft <mark>;</mark> ut falfa tamen aliquando</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>fuerit, aut esse</mark> possit. <mark>Ut: Homo est</mark></td><td class=o><mark>fueritautes(íe</mark> posfit.</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>doctus. Divitem servari contingit.</mark></td><td class=o><mark>eus. Divitemfervari coutingit.</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>IMPOSSIBILIS, est enuntiatio sal-</mark></td><td class=o><mark>IurossisiLI:s,eftenuntiatiofal¬</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>sa, quæ nunquam vera esse potest. Ut:</mark></td><td class=o><mark>fa,quznunquamveraesfepoteft,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>15</td><td>Deus <mark>irascens iniquitati, est</mark> iniquus. Deum</td><td class=o>Deus <mark>irafcesintquitatt,est</mark> iniquus. Deum</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>16</td><td>mentiri, <mark>est impossibile.</mark></td><td class=o>mentiri <mark>el imposfrbile</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>POSSIBILIS denique, est enuntia-</mark></td><td class=o><mark>Possrisirisdenique,eftenuntia¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>tio falsa; sic tamen,</mark> ut aliquando ve-</td><td class=o><mark>tiofalfa; fictamen ,</mark> ut aliquando ve¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>ra fuerit,</mark> aut esse possit. <mark>Ut: Mater</mark></td><td class=o><mark>rafuerit,</mark> aut esfe posfit..</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>non diligit suam</mark> prolem. <mark>Peccatorem ser-</mark></td><td class=o><mark>uon diligitfuam</mark> prolem. <mark>Peccatoretfer¬</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>vari, est possibile.</mark></td><td class=o><mark>vari,estposfrbile</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>22</td><td>Hactenus de Dispositione</td><td class=o>Hactenus de Dispofitione</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>enuntiativâ.</mark></td><td class=o><mark>enuntiativàá.</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>24</td><td><mark>DISPOSITIO</mark> RATIOCINATIVA</td><td class=o>RATIOCINATIVA</td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>25</td><td>sequitur: <mark>quâ argumentum</mark> cum parti-</td><td class=o>fequitur: <mark>quàargumentum</mark> cum parti¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>26</td><td><mark>bus quæstionis conjunctæ</mark> ità disponi-</td><td class=o><mark>busquaftionisconjuncta</mark> ità disponi¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>27</td><td>tur;</td><td class=o>tur</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=62' target=_blank>scan 62</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>tur; <mark>ut indè</mark> certa oratio ratiocinativa</td><td class=o>tur; <mark>utindé</mark> certa oratio ratiocinativa</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>exsistat, quæ</mark> communiter Syllogismus</td><td class=o><mark>exfiftatque</mark> communiter Syllogifmus</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>3</td><td>appellatur.</td><td class=o>appellatur.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>DE SYLLOGISMO.</mark></td><td class=o><mark>STLLOGISMO,</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>SYLLOGISMUS (latinè Argumenta-</mark></td><td class=o><mark>(latine A4rgumentaz</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>tio,</mark> sive <mark>Ratiocinatio) est oratio,</mark> in <mark>quâ</mark></td><td class=o><mark>(sio,</mark> five <mark>Ratiocimatio) eftoratio,</mark> in <mark>quá</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>7</td><td>positis quibusdam, <mark>aliud quiddam ab</mark></td><td class=o>pofitis quibusdam. <mark>aliudquiddamab</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>iis quæ</mark> posita sunt, <mark>necessariò</mark> conse-</td><td class=o><mark>iisque</mark> pofita funt <mark>, necesfarió</mark> confe¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>9</td><td>quitur; <mark>eò quòd ista sint. Ut:</mark></td><td class=o>—quitur; <mark>eo quodiftafint.</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>10</td><td>Virtuti <mark>est studendum.</mark></td><td class=o>Virtuti <mark>estfludendum,</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>11</td><td>Pietas <mark>est virtus.</mark></td><td class=o>Pietas <mark>eidvirtus,</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>Pietati igitur est studendum.</mark></td><td class=o><mark>Prietatiigitureitf&#x27;udendum.</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>13</td><td>Partes Syllogismi materiales, sunt</td><td class=o>Partes Syllogifmi materiales <mark>,</mark> funt</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>Propositiones, &amp;</mark> Termini.</td><td class=o><mark>Propofitiones,&amp;</mark> Termini,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>PROPOSITIO,</mark> est enuntiatio affir-</td><td class=o><mark>PRorosiTI0,</mark> eft enuntiatio affir¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>16</td><td>mans <mark>aut negãs,</mark> in <mark>Syllogismo</mark> posita.</td><td class=o>mans <mark>autnegás,</mark> in <mark>$yllogifmo</mark> pofita.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>17</td><td>Propositiones cujusq; Syllogismi,</td><td class=o>Propofitiones cujusq; Syllogifmi,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>sunt tres: Præmissæ duæ,</mark> &amp; Conclusio.</td><td class=o><mark>funttres: Premisfe due,</mark> &amp; Conclufio.</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>PRÆMISSÆ, sunt propositiones, in</mark></td><td class=o><mark>PRAMISsA.funt propofitiones,in</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>quibus argumentũ</mark> cum partibus <mark>quæ-</mark></td><td class=o><mark>quibusargumentü</mark> cum partibus <mark>que¬</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>stionis disponitur,</mark> ad conclusionem</td><td class=o><mark>ftionisdisponitur ,</mark> ad conclufionem</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>ritè</mark> inferendam.</td><td class=o><mark>rite</mark> inferendam.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>23</td><td>[Harum prior, <mark>etiã simpliciter Pro-</mark></td><td class=o>[Harum prior <mark>, ctiá fimpliciterP7o¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>positio</mark> dicitur: <mark>item Major</mark> propositio; ob</td><td class=o><mark>pofirio</mark> dicitur: <mark>itém cCMafor</mark> propofitio ob</td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>25</td><td>majorem terminum, quem continet.</td><td class=o>majorem terminum <mark>,</mark> quem continet.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Posterior, <mark>Assumtio appellatur:</mark> itemq;</td><td class=o>Pofterior <mark>, A4sfaumtíoappellatur:</mark> itemq;</td><td class=s>95%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=63' target=_blank>scan 63</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>Minor propositio; à minore</mark> termino,</td><td class=o><mark>«Minorpropofitio ;àminore</mark> termino,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>2</td><td>quem continet.]</td><td class=o>quem continet.]</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>CONCLUSIO, est propositio</mark> ultima</td><td class=o><mark>CoNncrusio,eftpropofitio</mark> ultima,</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>4</td><td>Syllogismi, <mark>quæstionē affirmatam</mark> aut</td><td class=o>Syllogifmi, <mark>quzftionéafürmatam</mark> aut.</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>5</td><td>negatam <mark>ex præmissis ritè</mark> inferens.</td><td class=o>negatam <mark>cx premisfis rit&amp;</mark> inferens,</td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>[Vocatur etiam Complexio.]</mark></td><td class=o><mark>IVocaturetiam Cemplexzo.)</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>TERMINUS, est pars propositionis,</mark></td><td class=o><mark>Tsawiwus,eftparspropofitionis,</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>in quam illa resolvitur. [Nempe, vel</mark></td><td class=o><mark>inquam illarefolvitur.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>subjectum,</mark> vel <mark>prædicatum</mark> illius.]</td><td class=o><mark>fubje&amp;um ,</mark> vel <mark>przdicatum</mark> illius.]</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>10</td><td>Termini cujusque <mark>Syllogismi, sunt</mark></td><td class=o>&quot;Termini cujusque <mark>Syllogifmi,funt |</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>11</td><td>tres: Major, Minor, <mark>&amp; Medius.</mark></td><td class=o>tres: Major, Minor,</td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>MAJOR</mark> terminus, est <mark>prædicatum</mark></td><td class=o>terminus <mark>,</mark> eft <mark>przdicatum</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>quæstionis,</mark> sive conclusionis. [Voca-</td><td class=o><mark>quzftionis,</mark> five conclufionis, <mark>L</mark> Voca¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td>tur etiam <mark>Majus</mark> extremum.]</td><td class=o>tur etiam <mark>Majfats</mark> extremum.)</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>MINOR</mark> terminus, <mark>est subjectū</mark></td><td class=o>terminus, <mark>eftfubje&amp;üquz¬</mark></td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>quæstionis,</mark> sive conclusionis. <mark>[Vocatur</mark></td><td class=o><mark>füonis ,</mark> five conclufionis. <mark>LVocatur</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>etiam Minus extremum.]</mark></td><td class=o><mark>ctiam Mzziuts extremum-l</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>MEDIUS terminus, est argumētum,</mark></td><td class=o><mark>Mz 1usterminus, cftarsumétum,</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>in præmissis</mark> cum partibus <mark>quæstionis</mark></td><td class=o><mark>inpraemisfis</mark> cum partibus <mark>quzftionis</mark></td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>dispositum,</mark> ad <mark>quæstionem con-</mark></td><td class=o><mark>,</mark> ad <mark>quaftionem</mark></td><td class=s>63%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>cludendam. [Vocatur etiam</mark> absolu-</td><td class=o><mark>cudendam. LVocaturetiam</mark> abfolu¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>tè</mark> Medium.]</td><td class=o><mark>té</mark> Medium.)</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>Hæc</mark> de partibus integrantibus</td><td class=o><mark>Hac</mark> de partibus integrantibus</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>Syllogismi: sequuntur</mark></td><td class=o><mark>Syllogifmi:fequuntur</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>species illius.</td><td class=o>fpecies illius.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>Syllogismus alius est simplex, alius</td><td class=o>Syllogifmus alius eft fimplex, alius</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>27</td><td>compositus.</td><td class=o>compofitus.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=66' target=_blank>scan 66</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>Simplex (vulgò Categoricus)</mark> syllo-</td><td class=o><mark>Simrzx (vulgo Cafegerzcus)</mark> fyllo¬</td><td class=s>76%</td></tr>
+<tr class=goed><td class=n>2</td><td>gismus est, qui ex omnibus <mark>proposi-</mark></td><td class=o>gifmus eft <mark>,</mark> qui ex omnibus <mark>propofr¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>tionibus simplicibus</mark> constat.</td><td class=o><mark>tionibusfimplicibus</mark> conftat.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>Illius</mark> dispositio, <mark>communiter ap-</mark></td><td class=o><mark>Hllius</mark> dispofitio</td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>pellatur Figura.</mark></td><td class=o><mark>pellaturZigzrz.</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Figura syllogistica, est</mark> legi-</td><td class=o><mark>Ficuna svrroaisTICA, Cft</mark> legi¬</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>7</td><td>tima trium terminorum, secundum</td><td class=o>tima trium terminorum <mark>,</mark> fecundum</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>convenientem propositionū</mark> modum,</td><td class=o><mark>convenientempropofitionü</mark> modum,</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td>dispositio.</td><td class=o>dispofitio.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>Modus, est</mark> legitima <mark>propositionū,</mark></td><td class=o><mark>Mo»us, cft</mark> legitima <mark>propofitionü,</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>in quantitate</mark> &amp; qualitate, affectio.</td><td class=o><mark>inquantitate</mark> &amp; qualitate <mark>,</mark> affectio.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>[Indigitatur vulgò Modus, vocabu-</mark></td><td class=o><mark>tIndigitatur vuleóModus,vocabu¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>13</td><td>lo artificioso trisyllabo, tribus pro-</td><td class=o>lo artificiofo trifyllabo <mark>,</mark> tribus pro¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>14</td><td>positionibus Syllogismi respondente;</td><td class=o>pofitionibus Syllogifmi refpondente;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>in</mark> quo <mark>singularum syllabarum</mark> Voca-</td><td class=o><mark>án</mark> quo <mark>fingularumfyllabarum</mark> Voca¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>les literæ, propositionum</mark> quantitatem</td><td class=o><mark>lesliterz,propofitionum</mark> quantitatem</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>17</td><td>&amp; <mark>qualitatem referunt: nempe,</mark></td><td class=o>&amp; <mark>qualitatemreferunt:nempe,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>18</td><td>A, <mark>universalem affirmantem.</mark></td><td class=o>A, <mark>univerfalemafiüirmantem.</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>19</td><td>E, universalem negantem.</td><td class=o>E, univerfalem negantem.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>I,</mark> particularem affirmantem.</td><td class=o><mark>L</mark> particularem affirmantem.</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>O, particularem</mark> negantem.</td><td class=o><mark>O,particularem</mark> negantem.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>22</td><td>Indefinita <mark>necesaria,</mark> ad universa-</td><td class=o>Indefinita <mark>necesfaria ,</mark> ad univerfa¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>lem; contingens, ad particularem per-</mark></td><td class=o><mark>lem;contingens,ad particularemper¬</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>tinet. Sic <mark>&amp; Singularis</mark> propositio, ad</td><td class=o>tinet. Sic <mark>&amp;Singularis</mark> propofitio, ad</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td><mark>particularem refertur.]</mark></td><td class=o><mark>particularemrefertur.]</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>De <mark>Primâ figurâ.</mark></td><td class=o>De <mark>Primá figurà.</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>27</td><td><mark>Prima</mark> figura Syllogismi est, <mark>quâ</mark></td><td class=o>figura Syllogifmi eft</td><td class=s>83%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=67' target=_blank>scan 67</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>medium, in majore</mark></td><td class=o><mark>mediumjinmajore</mark></td><td class=s>97%</td></tr>
+<tr class=redelijk><td class=n>2</td><td>propositione, <mark>majore</mark></td><td class=o>propofitione; <mark>m4.</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>extremo</mark> subjicitur; <mark>&amp; in</mark> minore</td><td class=o>fubjicitur; <mark>&amp;in</mark> minore</td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>propositione, de</mark> minore extremo <mark>prędicatur.</mark></td><td class=o>minore extremo <mark>pre¬</mark></td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>MODI</mark> illius <mark>sunt quatuor: Barbara,</mark></td><td class=o>illius <mark>fan: quatuor:Barbara,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>Celarent, Darii, Ferio. Ut:</mark></td><td class=o><mark>Celarent,Dari;Fério..</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>1. Bar Omnes redemti debent</mark> Deum</td><td class=o><mark>Owezes redemtidebent</mark> Deum...</td><td class=s>83%</td></tr>
+<tr class=geen><td class=n>8</td><td>glorificare.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>ba Omnes fideles sunt redemti.</mark></td><td class=o><mark>Omeesfidelesfaut vedemti.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>ra. Omnes proin fideles Deum glo-</mark></td><td class=o><mark>Omnesproinfideles Deumglo¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>rificare</mark> debent.</td><td class=o><mark>vificare</mark> debent.</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>2. Ce Nulli</mark> mortui peccato, <mark>in</mark> eo-</td><td class=o><mark>Auli</mark> mortui peccato <mark>, iz</mark> eo¬</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>13</td><td>dem <mark>vivunt.</mark></td><td class=o>dem <mark>vtivunt.</mark></td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>la Omnes qui sunt in gratia apud</mark></td><td class=o><mark>Omnesquifunt imgratidapud</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>15</td><td>Deum, <mark>mortui sunt peccato.</mark></td><td class=o>Deum, <mark>mortuis funtpec¬</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>rent. Nulli igitur, qui sunt in gratia</mark></td><td class=o><mark>rent.(442feirur, quifuntingra¬</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>17</td><td>apud Deum, vivunt</td><td class=o><mark>4</mark> apud Deum, vivunt</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>18</td><td>in peccato.</td><td class=o></td><td class=s>geen</td></tr>
+<tr><td class=n>19</td><td>3. Da</td><td class=o></td><td class=s></td></tr>
+<tr class=redelijk><td class=n>20</td><td>Omnes ingredientes <mark>arctã viã</mark></td><td class=o>Omnes ingredientes <mark>aréfa via</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>ad salutem, servantur.</mark></td><td class=o><mark>adfalutem,érvantur.</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>ri Pauci verò homines ingrediu-</mark></td><td class=o><mark>Paucivero bomtiaues ingredis¬</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>ntur arctam</mark> illam viam</td><td class=o><mark>tur arciam</mark> illam &quot;viam</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>ad salutem.</mark></td><td class=o><mark>4dfalutem,</mark></td><td class=s>94%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>i. Pauci igitur homines servantur.</mark></td><td class=o><mark>Pauciiguus bominesfervatur.</mark></td><td class=s>83%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=70' target=_blank>scan 70</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>4.</mark> Fe <mark>Nulli in precibus suis fluctuantes,</mark></td><td class=o>Fe. <mark>Nulliprecibusfinisfitéfuan¬</mark></td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>2</td><td>quicquam <mark>à</mark> Deo</td><td class=o><mark>e$,</mark> quicquam <mark>4</mark> Deo <mark>«c¬</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>accipiunt.</mark></td><td class=o><mark>piunt.</mark></td><td class=s>71%</td></tr>
+<tr class=redelijk><td class=n>4</td><td><mark>ri Multi</mark> autem homines, in pre-</td><td class=o><mark>Malu</mark> autem homines ,in pre¬</td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>cibus suis fluctuant.</mark></td><td class=o><mark>cibusfuisflatiuant.</mark></td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>O. Multi proin homines</mark> nequic-</td><td class=o><mark>AMalü prom. hemines</mark> nequic¬</td><td class=s>74%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>quam à</mark> Deo <mark>accipiunt.</mark></td><td class=o><mark>quam.à</mark> Deo <mark>ACCIPIHAT,</mark></td><td class=s>88%</td></tr>
+<tr class=redelijk><td class=n>8</td><td>De <mark>Secundâ figurâ.</mark></td><td class=o>De <mark>Secundà figusd,</mark></td><td class=s>80%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>SECUNDA</mark> figura Syllogismi est,</td><td class=o><mark>Sscuxpa</mark> figura Syllogifmi eft,</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>quâ medium, in utrâque præmissâ,</mark> de</td><td class=o><mark>quámedium,inutráquepramist,</mark> de</td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>extremis prædicatur.</mark></td><td class=o><mark>przdicatur.</mark></td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>MODI illius itidem sunt</mark> quatuor: <mark>Cesare,</mark></td><td class=o><mark>Mo»pilliusitidéfunt</mark> quatuor: <mark>Ces¬</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>13</td><td>Camestres, Festino, Baroco. <mark>Ut:</mark></td><td class=o>Camestres <mark>,</mark> Festino, Baroco. <mark>Z:</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>1.</mark> Ces <mark>Nullus</mark> veniens ad <mark>Christum,</mark></td><td class=o>Ces <mark>Aulus</mark> veniens ad <mark>Ghrisium,</mark></td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>ejicitur forâs.</mark></td><td class=o><mark>ejictturforas.</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>a Omnes</mark> autem increduli <mark>eji-</mark></td><td class=o><mark>Ones</mark> autem increduli <mark>efi¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>ciuntur forâs.</mark></td><td class=o><mark>cunturforas,</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>18</td><td>re. <mark>Nulli igitur increduli veniunt</mark></td><td class=o>re. <mark>WNullimitur increduliveniunt</mark></td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>19</td><td>ad Christum.</td><td class=o>ad Christum.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>2.</mark> Cam <mark>Qui efferet</mark> aliquid ex <mark>Mūdo,</mark></td><td class=o>Cam <mark>Q4 efferez</mark> aliquid ex <mark>Muda,</mark></td><td class=s>84%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>aliquid priùs in illum intulit.</mark></td><td class=o><mark>aliquidprids1aillusin¬</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>es At nemo nostrûm quicquam</mark></td><td class=o><mark>CAt nemauoiiram quisquam</mark></td><td class=s>67%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>in</mark> Mundum <mark>intulit.</mark></td><td class=o><mark>zn</mark> Mundum <mark>imtulit,</mark></td><td class=s>87%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=71' target=_blank>scan 71</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>tres.</td><td class=o>tres.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>Nemo igitur nostrūm quicquā</mark></td><td class=o><mark>Nemoigitur nosírim quiequa</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>3</td><td>ex <mark>Mundo secum</mark> efferet.</td><td class=o>ex <mark>Mundofecum</mark> efferet,</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>3. Fes Nullæ</mark> oves <mark>Christi pereunt</mark> in <mark>æternum.</mark></td><td class=o><mark>Nulle</mark> oves <mark>Chriftipereunt</mark> in <mark>eleraum.</mark></td><td class=s>87%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>ti Nonnulli</mark> autem profitentes</td><td class=o><mark>WWo»esulh</mark> autem profitentes</td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>Christum,</mark> pereunt <mark>in a-ternum.</mark></td><td class=o><mark>Chrisium ,</mark> pereunt <mark>tn a¬</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>7</td><td><mark>no. Nonnulli igitur</mark> profitentes</td><td class=o><mark>Wezzull deu</mark> profitentes</td><td class=s>62%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>Christum, non sunt oves illius. 4.</mark></td><td class=o><mark>Chrisium, uonfuntoves</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>Ba Omnis spiritus</mark> confitens Chri-</td><td class=o><mark>Ommritus</mark> confitens Chri.</td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>stum</mark> in <mark>carne venisse,</mark></td><td class=o><mark>Jéum</mark> in <mark>carae ventfeo,</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>est</mark> ex Deo.</td><td class=o><mark>es</mark> ex Deo.</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>roc Spiritus</mark> autem <mark>Antichristi,</mark></td><td class=o><mark>Spzritus</mark> autem. <mark>Intichrisli,</mark></td><td class=s>82%</td></tr>
+<tr class=geen><td class=n>13</td><td>non est ex Deo. o.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>Spiritus igitur Antichristi, nō</mark></td><td class=o><mark>pmitusisitur Antichrisii,no</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>15</td><td>confitetur Christum <mark>in</mark></td><td class=o>confitetur: Christum. <mark>dz</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>carne venisse.</mark></td><td class=o><mark>€ATAEventsfe</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>17</td><td>De <mark>Tertiâ figurâ.</mark></td><td class=o>De <mark>Tertià figurà.</mark></td><td class=s>86%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>TERTIA</mark> figura <mark>Syllogismi est, quâ</mark></td><td class=o>figura <mark>Syllogifimieft, qui</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>medium,</mark> in <mark>utrâque præmissâ, extremis subjicitur.</mark></td><td class=o>in <mark>utráque pramisfà, extre¬</mark></td><td class=s>62%</td></tr>
+<tr class=goed><td class=n>20</td><td><mark>MODI tertiæ figuræ sunt sex: Darapti,</mark></td><td class=o><mark>tertiefigurefuntfex:Darapti,</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Felapton,</mark> Disamis, Datisi, Bocardo, <mark>Ferison. Ut:</mark></td><td class=o>Disamis, Datisi, Bocardo, <mark>Zt:</mark></td><td class=s>71%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=74' target=_blank>scan 74</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=redelijk><td class=n>1</td><td><mark>1. Da Omnis respiscens recipitur in</mark></td><td class=o><mark>Omas refipifcens vecipzturin</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>gratiam apud Deum.</mark></td><td class=o><mark>gratam aptid Deus.</mark></td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>rap</mark> Omnis <mark>autem respiscens, est</mark></td><td class=o>Omnis <mark>antem vefrpifeens , ed</mark></td><td class=s>73%</td></tr>
+<tr class=goed><td class=n>4</td><td>peccator.</td><td class=o>peccator.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>ti. Quidam</mark> igitur peccatores</td><td class=o><mark>—Dwidam</mark> igitur peccatores <mark>ve¬</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>recipiuntur</mark> in gratiam <mark>a-</mark></td><td class=o><mark>epiuutur</mark> in gratiam <mark>ag</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>7</td><td>pud Deum.</td><td class=o>pud Deum.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>8</td><td><mark>2. Fe</mark> Nullus <mark>hypocrita servabitur.</mark></td><td class=o>Nullus <mark>bypocvitaferoabizur.</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>9</td><td><mark>lap Omnis hypocrita</mark> coram <mark>homi-</mark></td><td class=o><mark>Owmses bypocrita</mark> coram <mark>bomi¬</mark></td><td class=s>76%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>nibus sanctus apparet.</mark></td><td class=o><mark>gibusJautius apbaret.</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>ton.</mark> Quidam igitur <mark>coram</mark></td><td class=o>Quidam igitur <mark>corapbonuzt¬</mark></td><td class=s>74%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>hominibus sanctus apparens, non</mark></td><td class=o><mark>bus[antisapparensnon</mark></td><td class=s>78%</td></tr>
+<tr class=goed><td class=n>13</td><td>servabitur.</td><td class=o>fervabitur,</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>3. Dis</mark> Quidam <mark>Judæi</mark> non <mark>crediderunt</mark></td><td class=o>Quidam <mark>udai</mark> non <mark>credide¬</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>in Christum.</mark></td><td class=o><mark>YHAE£n Chriffum.</mark></td><td class=s>70%</td></tr>
+<tr><td class=n>16</td><td>am</td><td class=o></td><td class=s></td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Omnes Judæi sunt Christo</mark> co-</td><td class=o><mark>Omnes)udeifunt Chi ito</mark> co¬</td><td class=s>89%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>gnati secundum carnem.</mark></td><td class=o><mark>gnamfecumdam caruen.</mark></td><td class=s>70%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>is.</mark> Quidam igitur cognati Chri-</td><td class=o>Quidam igitur cognati Chri¬</td><td class=s>96%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>sto secundum carnem, nō</mark></td><td class=o><mark>fafecunditm cavaem ,nà</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>21</td><td>crediderunt <mark>in eum.</mark></td><td class=o>crediderunt <mark>ineum.</mark></td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>4. Da Omnis creatura Dei bona est.</mark></td><td class=o><mark>OmntsereaturaDeibonaeff,</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>tis Multæ creaturæ</mark> Dei <mark>abusæ corrumpuntur.</mark></td><td class=o><mark>Ctt creature</mark> Dei <mark>abufa eorrmpuntar,</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>i.</mark> Multa <mark>igitur, quæ abusæ</mark> cor-</td><td class=o>Multa <mark>gitur, que abufa</mark> cor¬</td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>rumpuntur, bona sunt.</mark></td><td class=o><mark>runpustur, bonafant.</mark></td><td class=s>82%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=75' target=_blank>scan 75</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>5.</mark> Boc <mark>Non omnia licita prosunt.</mark></td><td class=o>Boc <mark>YNemomnia licitaprofunt.</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>ar</mark> Omnia <mark>verò</mark> licita <mark>sunt hone-</mark></td><td class=o>Omnia <mark>vero</mark> licita <mark>fumt bone¬</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>3</td><td><mark>sta.</mark> do. <mark>Non omnia igitur honesta pro-</mark></td><td class=o><mark>ar</mark> do, <mark>Nom omuiaigitur honeitapro¬</mark></td><td class=s>84%</td></tr>
+<tr class=geen><td class=n>4</td><td>sunt.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>6.</mark> Fe <mark>Nullum</mark> abominabile <mark>ingre-</mark></td><td class=o>Fe. <mark>ullum</mark> abominabile</td><td class=s>86%</td></tr>
+<tr class=goed><td class=n>6</td><td>dietur in regnum <mark>cælo- rum.</mark></td><td class=o>dietur in regnum. <mark>calo¬</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>ris Nonnulli abominabiles prosi-</mark></td><td class=o><mark>Wonaulliabominabiles prof¬</mark></td><td class=s>85%</td></tr>
+<tr class=goed><td class=n>8</td><td>tentur Dei <mark>notitiam.</mark></td><td class=o>tentur Dei <mark>uotitiam,</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>9</td><td>on. <mark>Nonnulli igitur notitiam Dei</mark></td><td class=o>on. <mark>Noeeuulli igiturnotitiam Dé</mark></td><td class=s>85%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>profitentes, non ingre-</mark></td><td class=o><mark>profitemtes , uon Zugre¬</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>11</td><td><mark>dientur in regnum cæ-</mark></td><td class=o><mark>diegtur im</mark></td><td class=s>59%</td></tr>
+<tr class=goed><td class=n>12</td><td>lorum.</td><td class=o>lorum.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>Hactenus</mark> de Syllogismo simpli-</td><td class=o><mark>Ha&amp;enus</mark> de Syllogifmo fimpli¬</td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>14</td><td>ci: sequitur de com-</td><td class=o>ci: fequitur de com¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td>posito.</td><td class=o>pofito.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>16</td><td><mark>COMPOSITUS</mark> syllogismus est, qui</td><td class=o>fyllogifmus eft, qui</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>ex</mark> propositione <mark>compositâ</mark> constat.</td><td class=o>propofitione <mark>compofità</mark> conftat.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>18</td><td>Estq; vel conditionalis, vel disjun-</td><td class=o>Eftq; vel conditionalis, vel disjun¬</td><td class=s>100%</td></tr>
+<tr class=geen><td class=n>19</td><td>ctivus.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>CONDITIONALIS (vulgò</mark></td><td class=o><mark>CoxpiriowNaALIs ( Vulgó Zpe¬</mark></td><td class=s>68%</td></tr>
+<tr class=redelijk><td class=n>21</td><td><mark>Hypo- theticus, item Connexus)</mark> syllogismus</td><td class=o><mark>Lhericus , iem Conaexus)</mark> fyllogifmus</td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>22</td><td><mark>est,</mark> cujus propositio est conditionalis.</td><td class=o>cujus propofitio eft conditionalis.</td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>23</td><td><mark>MODI</mark> illius <mark>duo sunt: unus,</mark></td><td class=o><mark>1</mark> illius <mark>duofünt:unus,</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>24</td><td>à posi-</td><td class=o>à pofi¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>25</td><td><mark>tione</mark></td><td class=o><mark>tionc</mark></td><td class=s>80%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=78' target=_blank>scan 78</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>tione antecedentis, ad positionem <mark>cō-</mark></td><td class=o>tione antecedentis, ad pofitionem <mark>co¬</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>2</td><td>sequentis; alter, à destructione conse-</td><td class=o>fequentis; alter, à deftructione confe¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>quētis,</mark> ad <mark>destructionē</mark> antecedentis.</td><td class=o><mark>quétts,</mark> ad <mark>deftructioné</mark> antecedentis.</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>[Ponere, hic idem est, atque,</mark> partem</td><td class=o><mark>[Pozere, hicidem efl,atque,</mark> partem</td><td class=s>93%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>aliquam</mark> propositionis <mark>compositæ,</mark></td><td class=o>propofitionis.</td><td class=s>60%</td></tr>
+<tr class=goed><td class=n>6</td><td>sensu <mark>eodem repetere, quo in illâ</mark> posi-</td><td class=o>fenfu <mark>eodemrepetere, quoinillà</mark> pofi¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td>ta fuerat.</td><td class=o>ta fuerat.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Destruere contrà, sive</mark> Tollere, idem</td><td class=o><mark>Deitruere contrà,five</mark> Tollere <mark>,</mark> idem</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>est, atque, partem</mark> aliquam propositio-</td><td class=o><mark>ef;atque;partem</mark> aliquam propofitio¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>10</td><td>nis <mark>compositæ,</mark> contradictorio sensu</td><td class=o>nis <mark>compofitz,</mark> contradictorio fenfu</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>11</td><td>repetere, illi, <mark>qui in</mark> propositione po-</td><td class=o>repetere illi, <mark>quiin</mark> propofitione po¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>12</td><td><mark>situs erat. Ut:]</mark></td><td class=o><mark>fituserat. Zr]</mark></td><td class=s>82%</td></tr>
+<tr class=redelijk><td class=n>13</td><td><mark>1. Si gratiâ Dei servamur;</mark></td><td class=o><mark>I. $2grati Dezfervamurs noz Htigte</mark></td><td class=s>70%</td></tr>
+<tr class=alleen><td class=n></td><td class=gap>ontbreekt in de transcriptie?</td><td class=o><mark>exoperibts mosivts,</mark></td><td class=s>alleen OCR</td></tr>
+<tr class=geen><td class=n>14</td><td>non utique ex operibus nostris.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>Atqui gratiâ Dei servamur. Non igitur</mark> ex <mark>operibus nostris.</mark></td><td class=o><mark>Atquiarati4Deiferuamtr. ANLon toiutty</mark> ex <mark>operibusmostra.</mark></td><td class=s>78%</td></tr>
+<tr class=redelijk><td class=n>16</td><td>2. <mark>Si resurrectio</mark> mortuorum <mark>non est;</mark></td><td class=o>2. <mark>$2 refurretiio</mark> mortuorum. <mark>nom csi</mark></td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>tùm neq; Christus resurrexit.</mark></td><td class=o><mark>dm Z69, Chbritusrefurrexit.</mark></td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Nunc verò Christus resurrexit</mark> ex</td><td class=o><mark>dune vero Chrüfus refürrexit</mark> ex</td><td class=s>80%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>mortuis. Resurrectio igitur</mark> mortuorum <mark>est</mark></td><td class=o><mark>muorium-. R Refurreétzo iaitur</mark> mortuorum. <mark>cit</mark></td><td class=s>77%</td></tr>
+<tr class=redelijk><td class=n>20</td><td><mark>futura.</mark></td><td class=o><mark>fetura.</mark></td><td class=s>83%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>Hæc de Syllogismo</mark> conditionali.</td><td class=o><mark>HecdeSyllogifmo</mark> conditionali.</td><td class=s>98%</td></tr>
+<tr class=redelijk><td class=n>22</td><td><mark>DISJUNCTIVUS</mark> syllogismus <mark>est,</mark></td><td class=o><mark>Disjuxerivus</mark> fyllogifmus</td><td class=s>82%</td></tr>
+<tr class=goed><td class=n>23</td><td>qui ex propositione <mark>disjunctivâ</mark> ali-</td><td class=o>qui ex propofitione <mark>disjun&amp;ivà</mark> ali¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>24</td><td><mark>quid assumit, ut reliquum</mark> concludat.</td><td class=o><mark>quidasfumit, utreliquum</mark> concludat.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=79' target=_blank>scan 79</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td><mark>MODI</mark> illius quoq; duo sunt: prior,</td><td class=o><mark>1</mark> illius quoq; duo funt prior,</td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>2</td><td><mark>à destructione</mark> alterutrius <mark>mẽbri</mark> pro-</td><td class=o><mark>Àdeftru&amp;ione</mark> alterutrius <mark>mébri</mark> pro¬</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>positionis, ad</mark> positionem alterius; po-</td><td class=o><mark>pofitionis,ad</mark> pofitionem alterius; po¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>4</td><td>sterior, <mark>à positione</mark> unius, <mark>ad destru-</mark></td><td class=o>fterior <mark>, ápofitione</mark> unius</td><td class=s>81%</td></tr>
+<tr class=redelijk><td class=n>5</td><td><mark>ctionem alterius. Ut:</mark></td><td class=o><mark>é&amp;onemalterius. 247:</mark></td><td class=s>81%</td></tr>
+<tr class=goed><td class=n>6</td><td>1. Peccatores aut fide <mark>justificantur</mark> co-</td><td class=o>1. Peccatores aut fide <mark>pustificantur</mark> co¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>ram Deo, aut</mark> operibus.</td><td class=o><mark>vam Deosaut</mark> operibus,</td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>At</mark> nullus peccator <mark>justificatur ex</mark></td><td class=o><mark>ct</mark> nullus peccator <mark>pastvficaturex</mark></td><td class=s>87%</td></tr>
+<tr class=goed><td class=n>9</td><td>operibus.</td><td class=o>operibus.</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>10</td><td>Peccatores igitur fide <mark>justificantur</mark></td><td class=o>Peccatores igitur fide <mark>jullofcantur</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>coram</mark> Deo.</td><td class=o><mark>cora:</mark> Deo.</td><td class=s>93%</td></tr>
+<tr class=goed><td class=n>12</td><td>2. <mark>Aut</mark> ex <mark>operibus Legis consequimur</mark></td><td class=o>2. <mark>CIut</mark> ex <mark>operibusLegsconfequimr</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>13</td><td>gratiam <mark>Spiritus sancti;</mark> aut ex <mark>obedien-</mark></td><td class=o>gratiam <mark>Spzritttsfenclt s</mark> aut ex <mark>ebedten¬</mark></td><td class=s>79%</td></tr>
+<tr class=redelijk><td class=n>14</td><td><mark>tiâ fidei.</mark></td><td class=o><mark>tiafidet,</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>Atqui ex obedientiâ fidei.</mark></td><td class=o><mark>cAtquiexobedientiafider.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>16</td><td>Non igitur ex operibus <mark>Legis.</mark></td><td class=o>(Non igitur ex operibus <mark>Legts.</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>17</td><td><mark>Hactenus</mark> etiam de Dispositione</td><td class=o><mark>Hadenus</mark> etiam de Dispofitione</td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>18</td><td><mark>syllogisticâ</mark> seu <mark>ratiocinativâ:</mark></td><td class=o><mark>fyllogifticà</mark> feu <mark>ratiocina¬</mark></td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>sequitur ordi-</mark></td><td class=o><mark>Qva:fequiturordi¬</mark></td><td class=s>89%</td></tr>
+<tr class=geen><td class=n>20</td><td>nativa.</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=goed><td class=n>21</td><td>ORDINATIVA dispositio est, <mark>quâ</mark></td><td class=o>ORDINATIVA dispofitio eft, <mark>quà</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>22</td><td>plures enuntiationes aut argumenta-</td><td class=o>plures enuntiationes aut argumenta¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>23</td><td>tiones, communis alicujus <mark>traditio-</mark></td><td class=o>tiones, communis alicujus <mark>tradatio¬</mark></td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>24</td><td>nis, <mark>aptè</mark> inter se collocantur; ut illa-</td><td class=o>nis, <mark>apte</mark> inter fe collocantur; ut illa¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>25</td><td>rum ordo certus appareat.</td><td class=o>rum ordo certus appareat.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=82' target=_blank>scan 82</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=goed><td class=n>1</td><td>DE ORDINE.</td><td class=o>DE ORDINE.</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>ORDO (vulgò Methodus) est coh-</mark></td><td class=o><mark>On»o(vulgó JWerbodus) eftcohx¬</mark></td><td class=s>72%</td></tr>
+<tr class=goed><td class=n>3</td><td><mark>ærentia</mark> antecedentium &amp; consequen-</td><td class=o><mark>rentia</mark> antecedentium &amp; confequen¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>4</td><td>tium enuntiationum aut argumenta-</td><td class=o>tium enuntiationum aut argumenta¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>tionum, ad</mark> communem finem <mark>tende-</mark></td><td class=o><mark>tionum,ad</mark> communem finem <mark>tendé¬</mark></td><td class=s>96%</td></tr>
+<tr class=goed><td class=n>6</td><td><mark>ntium,</mark> cum ratione <mark>instituta; perspicui-</mark></td><td class=o><mark>tium,</mark> cum ratione <mark>inftituta;perfpicui¬</mark></td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>tatis &amp;</mark> facilioris <mark>memoriæ gratiâ.</mark></td><td class=o><mark>tatis&amp;</mark> facilioris <mark>memortz gratia.</mark></td><td class=s>89%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>Estque vel</mark> naturalis, <mark>vel artificialis.</mark></td><td class=o><mark>Eftquevel</mark> naturalis <mark>, velartificialis.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td><mark>NATURALIS</mark> ordo est, quo, in disci-</td><td class=o><mark>NarunaLrs</mark> ordo eft, quo in difci¬</td><td class=s>88%</td></tr>
+<tr class=goed><td class=n>10</td><td><mark>plinæ</mark> alicujus <mark>traditione, quidque na-</mark></td><td class=o><mark>plinz</mark> alicujus <mark>;aditione, quidquena¬</mark></td><td class=s>92%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>turâ notius</mark> ignotiori <mark>præmittitur:</mark> fa-</td><td class=o><mark>turà-notius</mark> ignotiori <mark>premittitur :</mark> fa¬</td><td class=s>95%</td></tr>
+<tr class=goed><td class=n>12</td><td><mark>cto</mark> initio ab antecedente notissimo;</td><td class=o><mark>&amp;o</mark> initio ab antecedente notisfimo;</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>&amp; progrediendo</mark> per media <mark>minùs-no-</mark></td><td class=o><mark>&amp;progrediédo</mark> per media <mark>minüs-no¬</mark></td><td class=s>91%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>ta; usque-dum ad</mark> consequétia ignotis-</td><td class=o><mark>ta;usque-dumad</mark> confequétia ignotis¬</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>15</td><td><mark>sima sit perventū: idq; doctrinæ causâ.</mark></td><td class=o><mark>fimafitperventà: idds do&amp;rine caufà.</mark></td><td class=s>84%</td></tr>
+<tr class=goed><td class=n>16</td><td><mark>Notissimum, est universalissimū in</mark></td><td class=o><mark>Notis(imum, eftuniverfalisfimüin</mark></td><td class=s>95%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>quâq; doctrinâ: nempe Subjectum</mark> il-</td><td class=o><mark>: nempeSubje&amp;um</mark> il¬</td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>18</td><td>lius, <mark>aut</mark> Finis. Cujus <mark>primò</mark> est <mark>defini-</mark></td><td class=o>lius, <mark>auc</mark> Finis. Cujus <mark>primo</mark> eft <mark>defint¬</mark></td><td class=s>90%</td></tr>
+<tr class=goed><td class=n>19</td><td><mark>tio: deinde distributio in partes</mark> &amp; spe-</td><td class=o><mark>tio:deinde distributioinpartes</mark> &amp; fpe¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>20</td><td>cies: usque-dum <mark>sic ordine, per</mark> gene-</td><td class=o>cies: usque-dum <mark>ficordine;per</mark> gene¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>21</td><td><mark>ra</mark> &amp; species intermedias, perveniatur</td><td class=o>&amp; fpecies intermedias, perveniatur</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>22</td><td>ad <mark>ultima, quæ</mark> sunt singularia seu indi-</td><td class=o>ad <mark>ultimaque</mark> funt fingularia feu indi¬</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>23</td><td><mark>vidua exempla;</mark> in quibus omnis do-</td><td class=o><mark>viduaexempla ;</mark> in quibus omnis do¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>24</td><td>cendi <mark>ordo terminatur.</mark></td><td class=o>cendi <mark>ordoterminatur.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>25</td><td>Naturalis ordo est iterum duplex:</td><td class=o>Naturalis ordo eft iterum duplex:</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>26</td><td>compositivus, &amp; resolutivus.</td><td class=o>compofitivus, &amp; refolutivus.</td><td class=s>100%</td></tr>
+</table></section>
+<section><h3><a href='file:///tmp/pdfs/W04649_Lucius_Artis_logicae_rudimenta_pro_usu_gymnasii_literarii_Basileens_1625.pdf#page=83' target=_blank>scan 83</a></h3>
+<table><tr><th>regel</th><th>transcriptie</th><th>OCR</th><th>overeenkomst</th></tr>
+<tr class=geen><td class=n>1</td><td>COMPOSITIVUS (vulgò Syntheticus)</td><td class=o></td><td class=s>geen</td></tr>
+<tr class=redelijk><td class=n>2</td><td><mark>ordo est, qui à Subjecto cognoscen-</mark></td><td class=o><mark>Subje&amp;o cognofce¬</mark></td><td class=s>68%</td></tr>
+<tr class=goed><td class=n>3</td><td>do <mark>exorsus,</mark> principia illius exponit,</td><td class=o>do <mark>exorfüus ,</mark> principia illius exponit,</td><td class=s>98%</td></tr>
+<tr class=goed><td class=n>4</td><td><mark>per quæ affectiones</mark> ejusdem <mark>propriæ</mark></td><td class=o><mark>perquzaffectiones</mark> ejusdem <mark>propria</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>5</td><td><mark>demonstrantur; scientiæ causâ.</mark></td><td class=o><mark>demonftrantur;fcientiz caufa.</mark></td><td class=s>91%</td></tr>
+<tr class=redelijk><td class=n>6</td><td><mark>RESOLUTIVUS (vulgò Analyticus)</mark></td><td class=o><mark>Rssorurivus (vulgo Azalytieu)</mark></td><td class=s>75%</td></tr>
+<tr class=goed><td class=n>7</td><td><mark>ordo est,</mark> qui <mark>à Fine</mark> acquirendo exor-</td><td class=o><mark>ordoeft,</mark> qui <mark>àFine</mark> acquirendo exor¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>8</td><td><mark>sus, media illius</mark> consequendi exponit;</td><td class=o><mark>fus,mediaillius</mark> confequendi exponit;</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>9</td><td>actionis seu <mark>usus gratiâ.</mark></td><td class=o>actionis feu <mark>ufás gratia.</mark></td><td class=s>90%</td></tr>
+<tr class=redelijk><td class=n>10</td><td><mark>ARTIFICIALIS verò</mark> ordo (qui &amp;</td><td class=o><mark>ARnrTrEICIALIS VOTO</mark> Ordo (qui &amp;</td><td class=s>77%</td></tr>
+<tr class=goed><td class=n>11</td><td><mark>Prudentiæ</mark> dicitur) est, <mark>qui in quæstio-</mark></td><td class=o><mark>Prudentie</mark> dicitur) eft, <mark>quiin quzftio¬</mark></td><td class=s>94%</td></tr>
+<tr class=goed><td class=n>12</td><td>nis unius aut alterius tractatione libe-</td><td class=o>nis unius aut alterius tractatione libe¬</td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>13</td><td><mark>râ</mark> adhibetur; ac circumstantiis perso-</td><td class=o><mark>rà</mark> adhibetur; ac circumftantiis perfo¬</td><td class=s>97%</td></tr>
+<tr class=goed><td class=n>14</td><td><mark>narum, locorum, ac temporum,</mark></td><td class=o><mark>narum,locorum, actemporum,</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>15</td><td><mark>prudenter accommoda-</mark></td><td class=o><mark>prudenteraccommoda-.</mark></td><td class=s>100%</td></tr>
+<tr class=goed><td class=n>16</td><td>tur: persuasionis</td><td class=o>tur: perfuafionis</td><td class=s>100%</td></tr>
+<tr class=redelijk><td class=n>17</td><td><mark>gratiâ.</mark></td><td class=o><mark>gratià.</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>18</td><td><mark>Rudimentorum artis Logicæ</mark></td><td class=o><mark>Rudamentorum avttisLogtce</mark></td><td class=s>83%</td></tr>
+<tr class=redelijk><td class=n>19</td><td><mark>F I N I S.</mark></td><td class=o><mark>EN I.S.</mark></td><td class=s>67%</td></tr>
+</table></section>
