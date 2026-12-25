@@ -26244,7 +26244,7 @@
    "warnings": [
     {
      "type": "missing_page",
-     "text": "page 429 was not transcribed: invalid XML: not well-formed (invalid token): line 30, column 24"
+     "text": "page 429 was not transcribed: invalid XML: not well-formed (invalid token): line 26, column 24"
     }
    ]
   },
@@ -49712,13 +49712,74 @@
   },
   {
    "n": 788,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "724",
+   "running_head": "DE BRITANNICARUM",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 788 was not transcribed: hit max_tokens (raise --max-tokens)"
+     "type": "line_split",
+     "text": "only 0% of the letters found in the OCR layer: line breaks partly missing"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "<i>Albion & Ierna.</i> Nam qui Iernam nostram Alexandri Magni temporibus ignotam fuisse autumant, illud Orphei in Argonauticis non videntur consideravisse. Πᾶς δ' ἄρα νῆσον ἄμβεν Ἰερνίδα. Argonauticorum enim scriptorem Orpheum, non Thracium illum quidem ( licèt in toto opere personam ejus Poëta induat) sed Crotoniatam, Pilistrato tyranno familiarem extitisse (eaq; ratione Cyri, & laxatæ sub eo Iudaicæ captivitatis, tempore claruisse ) ex Asclepiadæ Suidas nos docuit: cujusmodi antiquitatis ne ipse quidem Populus Romanus, nominis sui testem, proferre poterit auctorem.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "Hanc insulam <i>Britannidem olim à Iulio magno Cæsare</i> vocatam, Fabius Ethelwerdus haud rectè retulit. Non alio enim quàm <i>Hiberniæ</i> nomine à Cæsare, uti post eum à Plinio, Solino & Tacito, designatam illam invenimus. Stephano tamen Byzantio Ἰερνίαν ἢ Πρεταννὶς, Τῶν δύο ἐλάσσων, ( <i>Ibernia Britannica, è duabus minor;</i> ) Ptolemaeo Alexandrino Μικρὰ Βρεττανία & Abrahamo filio Chajx, Rabbino Hispano, מִן אַרְמַנְיָא id est, <i>Britannia parva,</i> ea est dicta. Atq; ut <i>Britannia minoris</i> nomine ab Albione, ita <i>Scotiæ majoris</i> appellatione ab Albaniâ discriminatam illam aliquando fuisse animadvertimus. Ita Sigismundus Imperator in Diplomate, quod auctori editioni Metropolis Salisburgensis Wigulei Hundij intertum legitur: <i>Sane, inquit, pro parte religiosorum Abbatis Prioris & conventus Monasterij Scotorum & Hibernorum de majori Scotiâ in Ratisbondâ devotorum nostrorum oblata nostræ Celsitudini petitio continebat, &c.</i> & ante illum Dovenaldus O-Neyl, princeps Hibernicorum Ultoniæ, in fine literarum ad Iohannem XXII. Romanum Pontificem datarum : <i>Sciat Paternitas vestra reverenda, quòd præter reges Minoris Scotiæ, qui omnes de nostrâ Majore Scotiâ originem sumpserunt, ( lineam nostram in conditiones quodammodo retinentes) Reges de sanguine nostro centum nonaginta septem in totâ Hiberniâ insulâ</i>",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "Poëta induat) sed",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "* Ὁρφεὺς Χρυσο-γονικὸς, ἱστορι-κὸς, ἢ Πυθαγό-ρας συνήθης τῷσυγγραφεῖ Ἀριστο-τέλους μαθητὴς, ἢὁ τοῦ βιβλίουτοῦ ὀρφικοῦποιητὴς ΔιονυσίουἈρεοπαγίτου, ἢἄλλος τις."
+    },
+    {
+     "side": "left",
+     "at": "vocatam, Fabius Ethelwerdus",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Suid. in Ὁρφεῖ."
+    },
+    {
+     "side": "left",
+     "at": "vocatam, Fabius Ethelwerdus",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "f Ethelwerd.Chronic. lib.4. cap. 4."
+    },
+    {
+     "side": "left",
+     "at": "Ptolemaeo Alexandrino Μικρὰ",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "g Ptole. Al-magest lib. 2.cap. 6. pag. 31.edit. Græc."
+    },
+    {
+     "side": "left",
+     "at": "Ptolemaeo Alexandrino Μικρὰ",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "h Abra-hamo filio Chajx, Rabbino Hispano,"
+    },
+    {
+     "side": "left",
+     "at": "filio Chajx, Rabbino",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "h R. Abrah.Chajah, inSphærâ Mun-dial. cap. 6."
+    }
+   ],
+   "notes": "Greek line after \"consideravisse\" is partly uncertain: \"ἄμβεν\" may be a misprint or misreading. The Hebrew phrase is uncertain. The marginal note \"Suid. in Ὁρφεῖ.\" is placed beside the line beginning \"vocatam, Fabius Ethelwerdus\"."
   },
   {
    "n": 789,
@@ -51240,13 +51301,208 @@
   },
   {
    "n": 809,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "729",
+   "running_head": "ECCLESIARUM PRIMORDIIS.",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 809 was not transcribed: hit max_tokens (raise --max-tokens)"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "s Revertuntur impudentes grassatores Hiberni domum; post non longum temporis reversuri. Picti in extrema parte Insulæ tunc primum & deinceps requieverunt. Ubi Scotos & Hibernos pro una & eâdem gente accipit: quod & à Cogitoso, tùm in Prologo tùm in Epilogo Vitæ S. Brigidæ, factitatum observatur.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "In septimo seculo literas, & è Britanniâ à Laurentio, Mellito & Iusto Anglorum Episcopis, & ex Italiâ tùm ab Honorio Pontifice tùm à Romano Clero post successoris ipsius Severini obitum, ad Scotos qui Hiberniam insulam Britanniæ proximam incolunt exaratas, Beda memorat. Eodemq; seculo, Isidorus Hispalensis scripsit: <i>Scotia, eadem & Hibernia, proxima Britanniæ insula, spatio terrarum angustior, sed situ fœcundior.</i> & Ionas abbas, in vitâ B. Columbani: <i>Columbanus, qui & Colum- ba, ortus est in Hiberniâ, insulâ in extremo Oceano sitâ. Hanc Scotorum gens incolit: gens quanquam absque reli- quarum gentium legibus, tamen in Christiani vigoris dogma- te florens, omnium vicinarum gentium fide præpollet.</i> Ita Dicuil Hibernus, in libro de mensurâ provinciarum Or- bis terræ, cùm dixisset; <i>Circum nostram insulam Hiberni- am sunt insulæ, sed aliæ parvæ atq; aliæ minimæ:</i> de Heth- landicis vel Schetlandicis (ni fallor) posteà addit. <i>Illæ insulæ sunt aliæ parvulæ, ferè cunctæ simul angustâ distantæ fretis; in quibus, in centum fermè annis, eremitæ ex nostrâ Scotiâ navigantes habitaverunt.</i> Hiberniam, & Scotiam suam, pro eâdem accipiens insulâ. Quâ etiam ratione apud Aldhelmuum abbatem Malmesburienfem, in epistolâ ad Ealfridum, <i>Hibernienses & Scoticos, Hiberniam & Scoticum solum,</i> ut synonyma usurpari; & apud Adamma-num Hyensem abbatem, de rebus S. Columbæ scribentem, in iisdem narrationibus eandem regionem <i>Scotiam</i> simul & <i>Hiberniam</i> subinde appellari animadvertimus.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Eundem Adamnanum reversum ad Scotiam, multas gentis ejusdem turbas ad Catholicam temporis Paschalis observantiam suâ prædicatione correxisse, sub initium octavi",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "right",
+     "at": "Revertuntur impudentes grassatores",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "s Ibid. pag."
+    },
+    {
+     "side": "right",
+     "at": "non longum temporis",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "603. 609,"
+    },
+    {
+     "side": "right",
+     "at": "Cogitoso, tùm in",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "t Tomo 5. An-"
+    },
+    {
+     "side": "right",
+     "at": "In septimo seculo",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "tiquæ l. 8. Henr."
+    },
+    {
+     "side": "right",
+     "at": "Mellito & Iusto",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Canisij, pag."
+    },
+    {
+     "side": "right",
+     "at": "tùm ab Honorio",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "625, 626. &"
+    },
+    {
+     "side": "right",
+     "at": "successoris ipsius Severini",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "641."
+    },
+    {
+     "side": "right",
+     "at": "insulam Britanniæ proximam",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "u Beda, histor."
+    },
+    {
+     "side": "right",
+     "at": "memorat. Eodemq; seculo,",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Eccles. lib. 2."
+    },
+    {
+     "side": "right",
+     "at": "Scotia, eadem &",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "& cap. 4."
+    },
+    {
+     "side": "right",
+     "at": "spatio terrarum angustior,",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "x Ibid. cap. 19."
+    },
+    {
+     "side": "right",
+     "at": "in vitâ B.",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Isidor. Origin."
+    },
+    {
+     "side": "right",
+     "at": "ba, ortus est",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "lib. 14. cap. 6."
+    },
+    {
+     "side": "right",
+     "at": "suam, pro eâdem",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "y Epistolar Hy-"
+    },
+    {
+     "side": "right",
+     "at": "Aldhelmuum abbatem Malmesburienfem,",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "berniæ. Syllog."
+    },
+    {
+     "side": "right",
+     "at": "ad Ealfridum, Hibernienses",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "num. 3. pag."
+    },
+    {
+     "side": "right",
+     "at": "Scoticum solum, ut",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "40. 41."
+    },
+    {
+     "side": "right",
+     "at": "Hyensem abbatem, de",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "z Ibid. pag. 38."
+    },
+    {
+     "side": "right",
+     "at": "in iisdem narrationibus",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "a Adaman."
+    },
+    {
+     "side": "right",
+     "at": "simul & Hiberniam",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Vit. Columbæ,"
+    },
+    {
+     "side": "right",
+     "at": "simul & Hiberniam",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "lib. 1. cap. 19."
+    },
+    {
+     "side": "right",
+     "at": "simul & Hiberniam",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "23. & lib. 2."
+    },
+    {
+     "side": "right",
+     "at": "simul & Hiberniam",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "cap. 25, 26 edit."
+    },
+    {
+     "side": "right",
+     "at": "simul & Hiberniam",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "H. Canisij."
+    }
+   ],
+   "catchword": "seculi",
+   "signature": "Zzzz",
+   "notes": "In the text, \"Malmesburienfem\" is printed with a long s (Malmesburiensem). The marginal note \"y Epistolar Hy- / berniæ. Syllog.\" is printed with a long s in \"Epistolar\" (Epistolar). The marginal note \"z Ibid. pag. 38.\" is printed with a long s in \"Ibid.\" (Ibid.). The marginal note \"a Adaman.\" is printed with a long s in \"Adaman.\" (Adaman.). The marginal note \"H. Canisij.\" is printed with a long s in \"Canisij.\" (Canisij.)."
   },
   {
    "n": 810,
