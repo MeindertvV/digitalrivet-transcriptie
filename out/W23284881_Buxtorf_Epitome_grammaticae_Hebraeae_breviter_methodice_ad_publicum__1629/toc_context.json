@@ -1,0 +1,445 @@
+{
+ "work": "W23284881_Buxtorf_Epitome_grammaticae_Hebraeae_breviter_methodice_ad_publicum__1629",
+ "made": "2026-12-25T16:51:25",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+ "prompt": "655260ce46aa8978",
+ "candidates": 345,
+ "cost_usd": 0.00252,
+ "dropped": [
+  "title 'Ezechielis, cap. 34. 23' kept on the number of 'cap. 34. 23. 23 וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד וְרָעָה אֶתְהֶן אֵת עַבְדִּי דָוִיד הוּא יִרְעֶה אֹתָם וְהוּא יִהְיֶה לָהֶן לְרֹעֶה׃'",
+  "title 'Esaiæ, de persona & officio Christi, cap. 9. v. 6' kept on the number of 'cap. 9. v. 6. 6 כִּי־יֶלֶד יֻלַּד־לָנוּ בֵּן נִתַּן־לָנוּ וַתְּהִי הַמִּשְׂרָה עַל־שִׁכְמוֹ וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּו 7 לְמַרְבֵּה הַמִּשְׂרָה וּלְשָׁלוֹם אֵין־קֵץ עַל־כִּסֵּא דָוִד וְעַל־מַמְלַכְתּוֹ לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁ'",
+  "order: {'ids': [308, 309, 310, 311], 'level': 1, 'title': 'Epitome grammaticae Hebraeae'}",
+  "order: {'ids': [311.5], 'level': 2, 'title': 'Caput I. De literis'}",
+  "order: {'ids': [307], 'level': 2, 'title': 'Caput II. De vocalibus'}",
+  "order: {'ids': [303, 304], 'level': 2, 'title': 'Caput III. De Dagesch & Mappik'}",
+  "order: {'ids': [301], 'level': 2, 'title': 'Caput IV. De syllaba & legendi ratione'}",
+  "order: {'ids': [297, 298], 'level': 2, 'title': 'Caput V. De accentibus'}",
+  "order: {'ids': [293, 294], 'level': 2, 'title': 'Caput VI. De notatione'}",
+  "order: {'ids': [290, 291, 292], 'level': 2, 'title': 'Caput VII. De divisione vocis in genera & species'}",
+  "order: {'ids': [286, 287], 'level': 2, 'title': 'Caput VIII. De nomine'}",
+  "order: {'ids': [283, 284], 'level': 2, 'title': 'Caput IX. De prima declinatione'}",
+  "order: {'ids': [279, 280], 'level': 2, 'title': 'Caput X. De secunda declinatione'}",
+  "order: {'ids': [274, 275], 'level': 2, 'title': 'Caput XI. De pronomine'}",
+  "order: {'ids': [272], 'level': 2, 'title': 'Caput XII. De verbo'}",
+  "order: {'ids': [267, 268, 269], 'level': 2, 'title': 'Caput XIII. De conjugationibus verborum, & earum prima Kal & Niphal'}",
+  "order: {'ids': [261, 262, 263], 'level': 2, 'title': 'Caput XIV. De conjugatione secunda Pihel, & ejus passiva Pyhal'}",
+  "order: {'ids': [256, 257, 258], 'level': 2, 'title': 'Caput XV. De conjugatione Hiphil & ejus passiva Hophal'}",
+  "order: {'ids': [248, 249], 'level': 2, 'title': 'Caput XVI. De conjugatione Hithpahel'}",
+  "order: {'ids': [237, 238, 239, 240], 'level': 2, 'title': 'Caput XVII. De defectivis prima radicali י, & prima ipsorum conjugatione Kal & Niphal'}",
+  "order: {'ids': [229], 'level': 2, 'title': 'Caput XIX. De defectivis secunda radicali, & prima ipsorum conjugatione Kal & Niphal'}",
+  "order: {'ids': [219, 220, 221], 'level': 2, 'title': 'Caput XX. De conjugatione Pihel & Pyhal defectivorum secunda'}",
+  "order: {'ids': [215, 216, 217], 'level': 2, 'title': 'Caput XXI. De Hiphil & Hophal defectivorum secundae'}",
+  "order: {'ids': [209, 210, 211], 'level': 2, 'title': 'Caput XX. De conjugatione Hithpahel defectivorum secunda'}",
+  "order: {'ids': [205, 206, 207, 208], 'level': 2, 'title': 'Caput XXIII. De verbis quiescentibus prima radicali, & prima ipsorum conjugatione Kal & Niphal'}",
+  "order: {'ids': [198, 199, 200], 'level': 2, 'title': 'Caput XXIV. De conjugatione Hiphil & Hophal quiescentium prima ו'}",
+  "order: {'ids': [187, 188], 'level': 2, 'title': 'Caput XXV. De conjugatione Hithpahel'}",
+  "order: {'ids': [190, 191, 192, 193], 'level': 2, 'title': 'Caput XXVI. De verbis quiescentibus secunda radicali ו vel י, & prima conjugatione Kal & Niphal'}",
+  "order: {'ids': [181, 182, 183], 'level': 2, 'title': 'Caput XXVII. De conjugatione Pihel & Pyhal quiescentium secunda vel'}",
+  "order: {'ids': [177, 178], 'level': 2, 'title': 'Caput XXIII. De conjugatione Hiphil & Hophal quiescentium secundae י'}",
+  "order: {'ids': [171], 'level': 2, 'title': 'Caput XXIX. De conjugatione Hithpahel, quiescentium secunda י'}",
+  "order: {'ids': [165, 166, 167, 168], 'level': 2, 'title': 'Caput XXX. De verbis quiescentibus tertia radicali, & ipsarum conjugatione Kal & Niphal'}",
+  "order: {'ids': [161], 'level': 2, 'title': 'Caput XXXI. De conjugatione Pihel & Pyhal quiescentium tertia א'}",
+  "order: {'ids': [156], 'level': 2, 'title': 'Caput XXXII. De conjugatione Hiphil & Hophal quiescentium tertiae'}",
+  "order: {'ids': [154], 'level': 2, 'title': 'Caput XXXIII. De conjugatione Hithpahel quiescentium tertia'}",
+  "order: {'ids': [147, 148, 149, 150], 'level': 2, 'title': 'Caput XXXIV. De quiescentibus tertia radicali ה, & prima ipsorum conjugatione Kal & Niphal'}",
+  "order: {'ids': [138, 139, 140], 'level': 2, 'title': 'Caput XXXV. De conjugatione Pihel & Pyhal quiescentium tertiae'}",
+  "order: {'ids': [136, 137], 'level': 2, 'title': 'Caput XXXVI. De conjugatione Hiphil & Hophal quiescentium tertia ה'}",
+  "order: {'ids': [116, 117, 118], 'level': 2, 'title': 'Caput XXXVII. De conjugatione Hithpahel quiescentium tertia'}",
+  "order: {'ids': [111, 112, 113], 'level': 2, 'title': 'Caput XXXVIII. De voce indeclinabili, & primum de adverbio'}",
+  "order: {'ids': [107, 108], 'level': 2, 'title': 'Caput XXXIX. De praepositione'}",
+  "order: {'ids': [104, 105], 'level': 2, 'title': 'Caput XL. De conjunctione'}",
+  "order: {'ids': [100, 101], 'level': 2, 'title': 'Caput XLI. De interjectione'}",
+  "order: {'ids': [95, 96], 'level': 1, 'title': 'Appendix brevis de mutatione vocum & punctorum vocalium'}",
+  "order: {'ids': [78], 'level': 1, 'title': 'Textus biblici'}",
+  "order: {'ids': [16, 17, 18, 19, 20], 'level': 1, 'title': 'Johannis Buxtorfi fil. Consilium universale de studio Hebraico methodice, compendiose & utiliter instituendo & promovendo'}",
+  "order: {'ids': [21], 'level': 2, 'title': 'Lectori benevolo S.'}",
+  "'Caput XVIII' not on scans 137-142",
+  "'Caput XXII' not on scans 125-130",
+  "'Caput XXVIII' not on scans 115-120"
+ ],
+ "toc": [
+  {
+   "scan": 42,
+   "line": 10,
+   "lines": [
+    [
+     42,
+     10
+    ],
+    [
+     42,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Decem praecepta sive Decalogus ex Exod. cap. 20"
+  },
+  {
+   "scan": 43,
+   "line": 19,
+   "lines": [
+    [
+     43,
+     19
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus CXXX"
+  },
+  {
+   "scan": 44,
+   "line": 12,
+   "lines": [
+    [
+     44,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus CXVII"
+  },
+  {
+   "scan": 44,
+   "line": 18,
+   "lines": [
+    [
+     44,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus CXXI"
+  },
+  {
+   "scan": 45,
+   "line": 9,
+   "lines": [
+    [
+     45,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus CX"
+  },
+  {
+   "scan": 46,
+   "line": 2,
+   "lines": [
+    [
+     46,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus LXVII"
+  },
+  {
+   "scan": 48,
+   "line": 17,
+   "lines": [
+    [
+     48,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus XXXII"
+  },
+  {
+   "scan": 49,
+   "line": 7,
+   "lines": [
+    [
+     49,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus XXIII"
+  },
+  {
+   "scan": 50,
+   "line": 20,
+   "lines": [
+    [
+     50,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus XV"
+  },
+  {
+   "scan": 51,
+   "line": 2,
+   "lines": [
+    [
+     51,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus XII"
+  },
+  {
+   "scan": 53,
+   "line": 13,
+   "lines": [
+    [
+     53,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus IIX"
+  },
+  {
+   "scan": 54,
+   "line": 13,
+   "lines": [
+    [
+     54,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus VI"
+  },
+  {
+   "scan": 59,
+   "line": 5,
+   "lines": [
+    [
+     59,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Haggæi, de gloria Messiæ, cap. 2. 7"
+  },
+  {
+   "scan": 60,
+   "line": 1,
+   "lines": [
+    [
+     60,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Danielis, de tempore adventus Christi, & effectis illius, cap. 9. v. 24"
+  },
+  {
+   "scan": 60,
+   "line": 6,
+   "lines": [
+    [
+     60,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Micheæ, de solo natali Christi, cap. 5. 2"
+  },
+  {
+   "scan": 61,
+   "line": 14,
+   "lines": [
+    [
+     61,
+     14
+    ],
+    [
+     61,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "Ezechielis, cap. 34. 23"
+  },
+  {
+   "scan": 62,
+   "line": 5,
+   "lines": [
+    [
+     62,
+     5
+    ],
+    [
+     62,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Esaiæ, cap. 11. vers. 1"
+  },
+  {
+   "scan": 63,
+   "line": 13,
+   "lines": [
+    [
+     63,
+     13
+    ],
+    [
+     63,
+     14
+    ],
+    [
+     63,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "Esaiæ, de persona & officio Christi, cap. 9. v. 6"
+  },
+  {
+   "scan": 66,
+   "line": 1,
+   "lines": [
+    [
+     66,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Promissiones de Messia sive de Christo: De semine mulieris benedicto, quod est Christus, Genes. 3. vers. 15"
+  },
+  {
+   "scan": 180,
+   "line": 1,
+   "lines": [
+    [
+     180,
+     1
+    ],
+    [
+     180,
+     2
+    ],
+    [
+     180,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Laurentii Phrydii de linguae Hebraeae studio monitum"
+  },
+  {
+   "scan": 182,
+   "line": 11,
+   "lines": [
+    [
+     182,
+     11
+    ],
+    [
+     182,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Regulae de themate facile investigando & cognoscendo"
+  },
+  {
+   "scan": 186,
+   "line": 1,
+   "lines": [
+    [
+     186,
+     1
+    ],
+    [
+     186,
+     2
+    ],
+    [
+     186,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Johannes Buxtorfius linguae Hebraeae studioso S."
+  },
+  {
+   "scan": 190,
+   "line": 1,
+   "lines": [
+    [
+     190,
+     1
+    ],
+    [
+     190,
+     2
+    ],
+    [
+     190,
+     3
+    ],
+    [
+     190,
+     4
+    ],
+    [
+     190,
+     5
+    ],
+    [
+     190,
+     6
+    ],
+    [
+     190,
+     7
+    ],
+    [
+     190,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "Nobilissimis, amplissimis, consultissimis viris, D. D. consulibus et senatoribus inclytae reipublicae Hammonensis in Westphalia, moderatoribus prudentissimis, gratiam & pacem a Deo Patre"
+  },
+  {
+   "scan": 191,
+   "line": 1,
+   "lines": [
+    [
+     191,
+     1
+    ],
+    [
+     191,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Summa privilegii S. Romani Imperii vicarii"
+  }
+ ],
+ "book": "A Basel-printed Hebrew grammar (Buxtorf's Epitome grammaticae Hebraeae, 8th edition, 1669) with appended treatises: a short appendix on the mutation of vowels and points, a selection of Hebrew biblical texts with Latin versions, Buxtorf's Consilium universale on Hebrew study, and Laurentius Phrydius's Monitum on Hebrew study; built as a main grammar in numbered chapters (Caput I–XLI), followed by separately titled appendices and treatises.",
+ "series": [
+  {
+   "label": "Caput",
+   "first": "I",
+   "last": "XLI",
+   "count": 41,
+   "level": 2,
+   "found": 20
+  },
+  {
+   "label": "Appendix",
+   "first": "Appendix brevis de mutatione vocum & punctorum vocalium",
+   "last": "Appendix de mutatione punctorum",
+   "count": 2,
+   "level": 1,
+   "found": 4
+  }
+ ],
+ "taste": 50,
+ "doubt": "20 of 41 of series 'Caput'",
+ "input": 37372,
+ "output": 2245
+}
