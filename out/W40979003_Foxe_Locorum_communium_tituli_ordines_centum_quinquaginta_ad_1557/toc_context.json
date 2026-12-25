@@ -1,0 +1,1776 @@
+{
+ "work": "W40979003_Foxe_Locorum_communium_tituli_ordines_centum_quinquaginta_ad_1557",
+ "made": "2026-12-25T20:36:49",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+ "prompt": "655260ce46aa8978",
+ "candidates": 275,
+ "cost_usd": 0.00216,
+ "dropped": [
+  "title 'Locus II. Spiritus: Angeli, eorumque partitio, ordo & officia' is not in 'II.': to the scan",
+  "title 'Locus IIII. Caelum, sphaerae caelestes, planetae, stellae fixae' is not in 'Substantiæ. IIII.': to the scan",
+  "title 'Locus V. Elementa: Ignis, aer, aqua, terra' is not in 'Substantiæ, V.': to the scan",
+  "title 'Locus VI. Corporis compositi partes essentiales' is not in 'VI.': to the scan",
+  "title 'Locus VII. Ignea, aeria, aquosa, ex radiorum apparitione' is not in 'VII.': to the scan",
+  "title 'Locus IX. Minus preciosus naturalis et coctus' is not in 'Substantiæ.': to the scan",
+  "title 'Locus X. Metalla ductilia et fluentia' is not in 'Substantiae.': to the scan",
+  "title 'Locus XI. Inanima extra terram fluentia' is not in 'XI.': to the scan",
+  "title 'Locus XIII. A natura posita: Montes, promontoria, portus, sinus, insulae' is not in 'Substantiæ.XIII.': to the scan",
+  "title 'Locus XV. Vestimenta varia' is not in 'XV.': to the scan",
+  "title 'Locus XVI. Arma, organa musica, fabrilia, vascula' is not in 'XVI.': to the scan",
+  "title 'Locus XIX. Plantae: Arbores, frutices, flores, fructus' is not in 'XIX.': to the scan",
+  "title 'Locus XX. Media, quae dicuntur ζωόφυτα' is not in 'XX.': to the scan",
+  "title 'Locus XXI. Gressibilia: bestia, belluae, ferae, cum catulis' is not in 'Substantiæ. XXI.': to the scan",
+  "title 'Locus XXIII. Aquatilia: pisces squammosi, sine squammis' is not in 'Substantiæ. XXIII.': to the scan",
+  "title 'Locus XXVI. Punctus, unitas, momentum, linea, superficies' is not in 'PRAEDICAMENTVM QVANTITATIS. XXVI.': to the scan",
+  "title 'Locus XXX. Accidentalis, cuius species quatuor: habitus, affectio' is not in 'Qualitatis. XXX.': to the scan",
+  "title 'Locus XXXI. Intellectus falsi et veri, voluntatis et medii' is not in 'Qualitatis, XXXI.': to the scan",
+  "title 'Locus XLI. Logica, rhetorica, dialectica, grammatica' is not in 'XLI.': to the scan",
+  "title 'Locus XLV. Pietas erga dominos, parentes, filios, servos, praeceptores; amicitia, misericordia' is not in 'XLV.': to the scan",
+  "title 'Locus L. Fortitudo, magnanimitas, audacia, stratagemata, victoria, labor' is not in 'L.': to the scan",
+  "title 'Locus LI. Patientia, constantia, moderatio irae, gravitas, contemptus mortis' is not in 'LI.': to the scan",
+  "title 'Locus LII. Temperantia, mediocritas, modestia, humilitas, castitas, sobrietas, ieiunium' is not in 'L 11.': to the scan",
+  "title 'Locus LV. Superstitio, idololatria, temeritas, error, curiositas, contentio' is not in 'LV.': to the scan",
+  "title 'Locus LVI. Iniuria, proditio, coniuratio, tyrannis, seditio, crudelitas, discordia' is not in 'LVI.': to the scan",
+  "title 'Locus LIX. Elatio animi, superbia, insolentia, ambitio, philautia' is not in 'LIX.': to the scan",
+  "title 'Locus LX. Incontinentia, impudentia, luxuria, libido, adulterium, ebrietas, gula' is not in 'LX.': to the scan",
+  "title 'Locus LXI. Ignorantia, imprudentia, stupor, scrupulositas, insicitia' is not in 'LXI.': to the scan",
+  "title 'Locus LXV. Habitus corporis, velocitas, dexteritas, robur' is not in 'LXV.': to the scan",
+  "title 'Locus LXVI. Divitiae, paupertas: dives, pauper' is not in 'Qualitatis. LXVI.': to the scan",
+  "title 'Locus LXIX. Sapientia Dei, providentia, scientia, prophetia, praedestinatio, gubernatio' is not in 'Qualitatis. LXIX.': to the scan",
+  "title 'Locus LXX. Iustitia Dei, lex divina, vindicta scelerum, virtutum retributio, sanctitas' is not in 'LXX.': to the scan",
+  "title 'Locus LXXIX. Motiva vitalis et spiritualis, oratio' is not in 'LXXIX. Oratio: Vox, Pronunciatio.': to the scan",
+  "title 'Locus LXXXI. Naturalis potentia in rebus inanimatis' is not in 'Qualitatis, LXXXI.': to the scan",
+  "title 'Locus XCI. Forma & figura in partibus et membris animantium et in artificialibus' is not in 'XCI.': to the scan",
+  "title 'Locus XCII. Relatio in personis pro ratione generationis: Pater, Filius' is not in 'PRAEDICAMENTVM RELATIONIS. XCII.': to the scan",
+  "title 'Locus XCV. Ordinis & dignitatis: rex, subditi, magistratus, privati, domini, servi, insignia' is not in 'XCV.': to the scan",
+  "title 'Locus CII. Actionis et passionis: motus, quies, labor, ocium, docere, doceri' is not in 'CII.': to the scan",
+  "title 'Locus CV. Situs: statio, sessio, pronum, supinum' is not in 'CV.': to the scan",
+  "title 'Locus CVI. Loci: sursum, deorsum, dexter, sinister, patria, exilium' is not in 'CVI.': to the scan",
+  "title 'Locus CIX. Actio naturalis: motus, labor, agitatio animi & corporis' is not in 'PRAEDICAMENTVM ACTIONIS, CIX.': to the scan",
+  "title 'Locus CX. Quae circa motum: actus, ἐντελέχεια, potentia, continuum, infinitum, motor' is not in 'CX.': to the scan",
+  "title 'Locus CXI. In substantia: generatio, vita, corruptio, mors, privatio' is not in 'CXI.': to the scan",
+  "title 'Locus CXIII. In qualitate: alteratio, fortuna, commutatio rerum, imperiorum vicissitudo' is not in 'Actionis. CXIII.': to the scan",
+  "title 'Locus CXV. Exilium, proscriptio, excommunicatio, peregrinatio, legati, nuncii' is not in 'Actionis. CXV.': to the scan",
+  "title 'Locus CXVIII. In intellectu: discernere, reminisci, consequentia coniungere, discrimen honestorum & turpium' is not in 'Actionis. CXVIII.': to the scan",
+  "title 'Locus CXIX. In ratione: dictare, dominari, regere' is not in 'Actionis. CXIX.': to the scan",
+  "title 'Locus CXX. In voluntate: obtemperare, exequi, velle, liberum arbitrium' is not in 'CXX.': to the scan",
+  "title 'Locus CXXIII. Operari: bona opera, fructus fidei, charitatis officia' is not in 'Actionis. CXXIII.': to the scan",
+  "title 'Locus CXXIIII. Administrare sacramenta: baptismus, coena, absolutio, excommunicatio' is not in 'Actionis. CXXIIII.': to the scan",
+  "title 'Locus CXXXIII. Epistromata, pigmenta, unguenta, aes caelatum, vasa argentea, aurea' is not in 'Actionis. CXXXIII.': to the scan",
+  "title 'Locus CXXXIIII. Ioci, lepores, facetiae, facete dicta' is not in 'Actionis. CXXXIIII.': to the scan",
+  "title 'Locus CXXXVII. Passio animi: tentationes, tentator, sollicitudo & vexatio mentis, poenitentia' is not in 'PRAEDICAMENTVM PASSIONIS. CXXXVII.': to the scan",
+  "title 'Locus CXLVII. Annus magnus, mundanus, civilis, solaris; anni partes: ver, aestas, autumnus, hyems' is not in 'Temporis Loci. CXLVII.': to the scan",
+  "title 'Locus CLI. Iacere, sedere, stare: extra, intra, prope, longe, insulae, peninsulae, isthmus, paludes' is not in 'CLI.': to the scan",
+  "title 'Titulorum omnium, qui hoc libro continentur, elenchus' is not in 'TITVLO[illegible] RVM OMNIUM,': to the scan",
+  "title 'Locus CXXXIX. Locus communis omnium: aer, terra, oceanus, forum, templum, porticus, via' is not in 'PRAEDICAMENTVM'",
+  "order: {'ids': [81], 'level': 2, 'title': 'Locus XXII. Reptilia, adhaesa, vermes'}",
+  "order: {'ids': [84], 'level': 2, 'title': 'Locus XXIIII. Volucria: aves, vermes'}",
+  "'Locus II. Spiritus: Angeli, eorumque partitio, ordo & officia' found on scan 49",
+  "'Locus IIII. Caelum, sphaerae caelestes, planetae, stellae fixae' found on scan 57",
+  "'Locus V. Elementa: Ignis, aer, aqua, terra' found on scan 61",
+  "'Locus VI. Corporis compositi partes essentiales' found on scan 65",
+  "'Locus VII. Ignea, aeria, aquosa, ex radiorum apparitione' found on scan 69",
+  "'Locus IX. Minus preciosus naturalis et coctus' found on scan 77",
+  "'Locus X. Metalla ductilia et fluentia' not on scans 81-81",
+  "'Locus XI. Inanima extra terram fluentia' found on scan 85",
+  "'Locus XIII. A natura posita: Montes, promontoria, portus, sinus, insulae' found on scan 93",
+  "'Locus XV. Vestimenta varia' found on scan 101",
+  "'Locus XVI. Arma, organa musica, fabrilia, vascula' found on scan 105",
+  "'Locus XIX. Plantae: Arbores, frutices, flores, fructus' found on scan 117"
+ ],
+ "toc": [
+  {
+   "scan": 5,
+   "line": 0,
+   "lines": [
+    [
+     5,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Lectori"
+  },
+  {
+   "scan": 7,
+   "line": 1,
+   "lines": [
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Inclytae academiae Basiliensis tyronibus, & iuventuti literariae, Ioannes Foxus Anglus gratiam in Christo, & vitam aeternam"
+  },
+  {
+   "scan": 13,
+   "line": 1,
+   "lines": [
+    [
+     13,
+     1
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     13,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "De tota ratione, consilio et praxi locorum communium, ad studiosam iuventutem praefatio"
+  },
+  {
+   "scan": 15,
+   "line": 1,
+   "lines": [
+    [
+     15,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Praefatio"
+  },
+  {
+   "scan": 21,
+   "line": 32,
+   "lines": [
+    [
+     21,
+     32
+    ],
+    [
+     21,
+     33
+    ]
+   ],
+   "level": 2,
+   "title": "Cui usui subserviunt communes loci, quaeque hinc paratur utilitas"
+  },
+  {
+   "scan": 25,
+   "line": 29,
+   "lines": [
+    [
+     25,
+     29
+    ],
+    [
+     25,
+     30
+    ]
+   ],
+   "level": 2,
+   "title": "Quo pacto singulis artibus loci communes subserviant"
+  },
+  {
+   "scan": 28,
+   "line": 11,
+   "lines": [
+    [
+     28,
+     11
+    ],
+    [
+     28,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "De exercitatione locorum communium"
+  },
+  {
+   "scan": 35,
+   "line": 1,
+   "lines": [
+    [
+     35,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Tabula"
+  },
+  {
+   "scan": 40,
+   "line": 1,
+   "lines": [
+    [
+     40,
+     1
+    ],
+    [
+     40,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Cautiones aliquot ad lectorem"
+  },
+  {
+   "scan": 41,
+   "line": 2,
+   "lines": [
+    [
+     41,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Schema foliorum, quae adiectitia charta supplenda sunt"
+  },
+  {
+   "scan": 41,
+   "line": 19,
+   "lines": [
+    [
+     41,
+     19
+    ]
+   ],
+   "level": 2,
+   "title": "Errata"
+  },
+  {
+   "scan": 42,
+   "line": 1,
+   "lines": [
+    [
+     42,
+     1
+    ],
+    [
+     42,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Ioannes Foxus ad lectorem"
+  },
+  {
+   "scan": 42,
+   "line": 9,
+   "lines": [
+    [
+     42,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Του αυτου"
+  },
+  {
+   "scan": 43,
+   "line": 1,
+   "lines": [
+    [
+     43,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Pro studiis foeliciter provehendis, ad Christum precatio"
+  },
+  {
+   "scan": 45,
+   "line": 1,
+   "lines": [
+    [
+     45,
+     1
+    ],
+    [
+     45,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Praedicamentum substantiae"
+  },
+  {
+   "scan": 45,
+   "line": 3,
+   "lines": [
+    [
+     45,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Locus I. Creator, Deus solus & unus, natura universalis & prima"
+  },
+  {
+   "scan": 49,
+   "line": 0,
+   "lines": [],
+   "level": 2,
+   "title": "11. Spiritus: Angeli, eorumque partitio, ordo & officia"
+  },
+  {
+   "scan": 57,
+   "line": 2,
+   "lines": [
+    [
+     57,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "IIII. Caelum, sphaerae caelestes, planetae, stellae fixae"
+  },
+  {
+   "scan": 61,
+   "line": 2,
+   "lines": [
+    [
+     61,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "V. Elementa: ignis, aer, aqua, terra."
+  },
+  {
+   "scan": 65,
+   "line": 1,
+   "lines": [
+    [
+     65,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "VI. Corp. compos. partes essentiales verius quam principia"
+  },
+  {
+   "scan": 69,
+   "line": 1,
+   "lines": [
+    [
+     69,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "VII. Ignea: stipulae ardentes, eges, dali, sidus volans, trabes, candelae, globi, exhalatio."
+  },
+  {
+   "scan": 73,
+   "line": 1,
+   "lines": [
+    [
+     73,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus VIII. Inanima: Gemmae candidae, nigrae, rubentes, virides, coeruleae"
+  },
+  {
+   "scan": 77,
+   "line": 2,
+   "lines": [
+    [
+     77,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "IX. Minus preciosus naturalis: marmor, silex, etc. coctus: lateres, tegulæ, vitrum."
+  },
+  {
+   "scan": 85,
+   "line": 1,
+   "lines": [
+    [
+     85,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "XI. Inanima extra terram fluentia"
+  },
+  {
+   "scan": 93,
+   "line": 0,
+   "lines": [],
+   "level": 2,
+   "title": "Substantiae. XIII. A natura posita: Montes, promontoria, portus, sinus, insulae, scopuli, rupes, deserta, nemora."
+  },
+  {
+   "scan": 97,
+   "line": 1,
+   "lines": [
+    [
+     97,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XIIII. Artificialia, domus, currus, navigia"
+  },
+  {
+   "scan": 101,
+   "line": 1,
+   "lines": [
+    [
+     101,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "XV. Vestimenta varia: toga, tunica, zona, calceus, &c."
+  },
+  {
+   "scan": 105,
+   "line": 1,
+   "lines": [
+    [
+     105,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "XVI. Arma: hasta, gladius, culter: organa musica. Fabrilia, ut malleus, serra, &c. Vascula, patera, peluis, &c."
+  },
+  {
+   "scan": 109,
+   "line": 1,
+   "lines": [
+    [
+     109,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XVII. Inventa: Typi chalcographici, bombardae, campanae, horologia"
+  },
+  {
+   "scan": 113,
+   "line": 1,
+   "lines": [
+    [
+     113,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XVIII. Imperfecta animata: Monstra, errores naturae"
+  },
+  {
+   "scan": 117,
+   "line": 1,
+   "lines": [
+    [
+     117,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "XIX. Plantae: Arbores, frutices, suffrutices, flores, fructus."
+  },
+  {
+   "scan": 125,
+   "line": 1,
+   "lines": [
+    [
+     125,
+     1
+    ],
+    [
+     125,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXV. Homo, eiusque partes: vir, foemina"
+  },
+  {
+   "scan": 129,
+   "line": 1,
+   "lines": [
+    [
+     129,
+     1
+    ],
+    [
+     129,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Praedicamentum quantitatis"
+  },
+  {
+   "scan": 133,
+   "line": 1,
+   "lines": [
+    [
+     133,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXVII. Corpus, pondera, mensurae, numismata, locus, motus, tempus"
+  },
+  {
+   "scan": 137,
+   "line": 1,
+   "lines": [
+    [
+     137,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXVIII. Numerus: oratio, syllabarum & carminum dimensiones"
+  },
+  {
+   "scan": 157,
+   "line": 1,
+   "lines": [
+    [
+     157,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Praedicamentum qualitatis"
+  },
+  {
+   "scan": 157,
+   "line": 1,
+   "lines": [
+    [
+     157,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXIX. Qualitatis"
+  },
+  {
+   "scan": 169,
+   "line": 1,
+   "lines": [
+    [
+     169,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXXII. Fides, spes, fiducia, πληροφορία"
+  },
+  {
+   "scan": 173,
+   "line": 1,
+   "lines": [
+    [
+     173,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXXIII. Notitia Dei & principiorum, experientia, scientia, sapientia"
+  },
+  {
+   "scan": 177,
+   "line": 1,
+   "lines": [
+    [
+     177,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXXIIII. Ars, cognitio, disciplinae, literae, doctrina, praeceptores, discipuli"
+  },
+  {
+   "scan": 181,
+   "line": 1,
+   "lines": [
+    [
+     181,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXXV. Divina: Theologia, scriptura, prophetia, apostoli"
+  },
+  {
+   "scan": 185,
+   "line": 1,
+   "lines": [
+    [
+     185,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXXVI. Physica, metaphysica, astrologia, magia, alchimica"
+  },
+  {
+   "scan": 189,
+   "line": 1,
+   "lines": [
+    [
+     189,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXXVII. Mathematica, musica, arithmetica, geometria, geographia"
+  },
+  {
+   "scan": 193,
+   "line": 1,
+   "lines": [
+    [
+     193,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXXVIII. Ethica, oeconomia, historia, poesis, iurisprudentia"
+  },
+  {
+   "scan": 197,
+   "line": 1,
+   "lines": [
+    [
+     197,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XXXIX. Politica: Ecclesia, hierarchia, monarchia, respublica, leges"
+  },
+  {
+   "scan": 201,
+   "line": 1,
+   "lines": [
+    [
+     201,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XL. Therapeutica, medicina, chirurgia"
+  },
+  {
+   "scan": 209,
+   "line": 1,
+   "lines": [
+    [
+     209,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XLII. Mechanica, architectura, pictura, optica, ars militaris, mercatura, agricultura"
+  },
+  {
+   "scan": 213,
+   "line": 1,
+   "lines": [
+    [
+     213,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XLIII. Virtus: conscientia, in honestis delectatio, bonorum consortium"
+  },
+  {
+   "scan": 217,
+   "line": 1,
+   "lines": [
+    [
+     217,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XLIIII. Pietas in Deum, religio, cultus Dei, obedientia, fides, spes, dilectio Dei"
+  },
+  {
+   "scan": 225,
+   "line": 1,
+   "lines": [
+    [
+     225,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XLVI. Iustitia circa fidem, fidelitas, constantia, silentium, iusiurandum"
+  },
+  {
+   "scan": 229,
+   "line": 1,
+   "lines": [
+    [
+     229,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XLVII. Iudicia, iudices, supplicia, vindicta Dei, innocentia, simplicitas"
+  },
+  {
+   "scan": 233,
+   "line": 1,
+   "lines": [
+    [
+     233,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XLVIII. Liberalitas, gratitudo, hospitalitas, benignitas, eleemosyna, clementia"
+  },
+  {
+   "scan": 237,
+   "line": 1,
+   "lines": [
+    [
+     237,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XLIX. Amor & studium patriae, concordia, pax, tranquillitas"
+  },
+  {
+   "scan": 253,
+   "line": 1,
+   "lines": [
+    [
+     253,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LIII. Decorum in personis"
+  },
+  {
+   "scan": 257,
+   "line": 1,
+   "lines": [
+    [
+     257,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LIIII. Impietas, malitia, ingratitudo, inimicitia, odium, invidia"
+  },
+  {
+   "scan": 269,
+   "line": 1,
+   "lines": [
+    [
+     269,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LVII. Fraus, mendacium, hypocrisis, furtum, periurium, calumnia"
+  },
+  {
+   "scan": 273,
+   "line": 1,
+   "lines": [
+    [
+     273,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LVIII. Temeritas, confidentia, ira, furor, caedes"
+  },
+  {
+   "scan": 289,
+   "line": 1,
+   "lines": [
+    [
+     289,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXII. Indulgentia in malis, impunitas, dissimulatio, adulatio, avaritia, usura"
+  },
+  {
+   "scan": 293,
+   "line": 1,
+   "lines": [
+    [
+     293,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXIII. Timiditas, vecordia, ocium, ignavia, pusillanimitas, impatientia, metus, desperatio"
+  },
+  {
+   "scan": 297,
+   "line": 1,
+   "lines": [
+    [
+     297,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXIIII. Vitiosa verecundia, rusticitas, nimia corporis maceratio"
+  },
+  {
+   "scan": 309,
+   "line": 1,
+   "lines": [
+    [
+     309,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXVII. Affectio, calor, frigus, morbi, bona valetudo, sanitas, complexio corporis"
+  },
+  {
+   "scan": 313,
+   "line": 1,
+   "lines": [
+    [
+     313,
+     1
+    ],
+    [
+     313,
+     2
+    ],
+    [
+     313,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXVIII. Secunda species qualitatis: Naturalis potentia in Deo & divinis rebus"
+  },
+  {
+   "scan": 325,
+   "line": 1,
+   "lines": [
+    [
+     325,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXI. Misericordia Dei, Christus, redemptio, evangelium, gratia, salus, remissio"
+  },
+  {
+   "scan": 329,
+   "line": 1,
+   "lines": [
+    [
+     329,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXII. Promissiones divinae, novi testamenti sacramenta, regnum Dei, fides, spes, charitas, vita aeterna"
+  },
+  {
+   "scan": 333,
+   "line": 2,
+   "lines": [
+    [
+     333,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXIII. Aeternitas Dei viventis"
+  },
+  {
+   "scan": 337,
+   "line": 1,
+   "lines": [
+    [
+     337,
+     1
+    ],
+    [
+     337,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXIIII. Oratio, vox, lingua, risus in homine, velocitas, robur, tarditas, garrulitas"
+  },
+  {
+   "scan": 341,
+   "line": 1,
+   "lines": [
+    [
+     341,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXV. Potentiae animae: vegetativa, augmentatio, generatio"
+  },
+  {
+   "scan": 345,
+   "line": 1,
+   "lines": [
+    [
+     345,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXVI. Sensus exteriores: visus, auditus, olfactus, gustus, tactus"
+  },
+  {
+   "scan": 349,
+   "line": 1,
+   "lines": [
+    [
+     349,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXVII. Sensus interior, communis sensus, phantasia, cogitatio, memoria, oblivio"
+  },
+  {
+   "scan": 353,
+   "line": 1,
+   "lines": [
+    [
+     353,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXVIII. Appetitiva, concupiscibilis, irascibilis, voluntas"
+  },
+  {
+   "scan": 361,
+   "line": 1,
+   "lines": [
+    [
+     361,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXX. Intellectiva: apprehensio, collatio, discursus, ratiocinatio, iudicium"
+  },
+  {
+   "scan": 369,
+   "line": 1,
+   "lines": [
+    [
+     369,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXXII. Naturalis impotentia & imbecillitas ad agendum"
+  },
+  {
+   "scan": 373,
+   "line": 1,
+   "lines": [
+    [
+     373,
+     1
+    ],
+    [
+     373,
+     2
+    ],
+    [
+     373,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXXIIII. Qualitatis tertia species: patibilis qualitas animum movens"
+  },
+  {
+   "scan": 377,
+   "line": 1,
+   "lines": [
+    [
+     377,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXXIIII. Patibilis qualitas sensum movens videndi et audiendi"
+  },
+  {
+   "scan": 381,
+   "line": 1,
+   "lines": [
+    [
+     381,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXXV. Olfaciendi, gustandi, tangendi qualitates"
+  },
+  {
+   "scan": 385,
+   "line": 1,
+   "lines": [
+    [
+     385,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXXVI. Affectus quatuor: laetitia, risus, delectatio, ἐπιχαιρεκακία"
+  },
+  {
+   "scan": 389,
+   "line": 1,
+   "lines": [
+    [
+     389,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXXVII. Spes: desiderium, amor, expectatio, cupiditas"
+  },
+  {
+   "scan": 393,
+   "line": 1,
+   "lines": [
+    [
+     393,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXXVIII. Tristitia: aegritudo, dolor, pudor, odium, ira, invidentia, zelus, desperatio"
+  },
+  {
+   "scan": 397,
+   "line": 1,
+   "lines": [
+    [
+     397,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus LXXXIX. Metus: pigritia, fuga, trepidatio, ignavia, pallor, timor"
+  },
+  {
+   "scan": 401,
+   "line": 1,
+   "lines": [
+    [
+     401,
+     1
+    ],
+    [
+     401,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XC. Qualitatis quarta species: figura & forma in magnitudine et numeris"
+  },
+  {
+   "scan": 409,
+   "line": 1,
+   "lines": [
+    [
+     409,
+     1
+    ],
+    [
+     409,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Praedicamentum relationis"
+  },
+  {
+   "scan": 413,
+   "line": 1,
+   "lines": [
+    [
+     413,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XCIII. Coniunctionis: maritus, uxor, matrimonium, coniugium, caelibatus"
+  },
+  {
+   "scan": 417,
+   "line": 1,
+   "lines": [
+    [
+     417,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XCIIII. Cognitionis: avus, nepos, socer, gener, affinitatum gradus"
+  },
+  {
+   "scan": 425,
+   "line": 1,
+   "lines": [
+    [
+     425,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XCVI. Conditionis & sexus: servus, liber, sacerdos, laicus, monachus, civis, rusticus, mas, foemina"
+  },
+  {
+   "scan": 429,
+   "line": 1,
+   "lines": [
+    [
+     429,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XCVII. Electionis seu vocationis: patronus, cliens, praeceptor, discipulus, episcopus, dux, miles"
+  },
+  {
+   "scan": 433,
+   "line": 1,
+   "lines": [
+    [
+     433,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XCVIII. Relationis altera pars in collatione rerum, respectu substantiae"
+  },
+  {
+   "scan": 437,
+   "line": 1,
+   "lines": [
+    [
+     437,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus XCIX. Quantitatis: par, impar, aequale, inaequale, primus, secundus, magnus, parvus"
+  },
+  {
+   "scan": 453,
+   "line": 1,
+   "lines": [
+    [
+     453,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CIII. Causa, effectus, fortuna, fatum, principium, finis, somnus, vigilia"
+  },
+  {
+   "scan": 457,
+   "line": 1,
+   "lines": [
+    [
+     457,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CIIII. Venditio, emptio, locatio, conductio, datum, acceptum, furtum, tutela"
+  },
+  {
+   "scan": 469,
+   "line": 1,
+   "lines": [
+    [
+     469,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CVII. Temporis: dies, nox, mane, vesperi, antiqui, recentes, vetus, novum"
+  },
+  {
+   "scan": 473,
+   "line": 1,
+   "lines": [
+    [
+     473,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CVIII. Habere: vestitus, nuditas, mundicies, squallor"
+  },
+  {
+   "scan": 477,
+   "line": 1,
+   "lines": [
+    [
+     477,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Praedicamentum actionis"
+  },
+  {
+   "scan": 489,
+   "line": 1,
+   "lines": [
+    [
+     489,
+     1
+    ],
+    [
+     489,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXII. In quantitate: augmentatio, diminutio"
+  },
+  {
+   "scan": 497,
+   "line": 1,
+   "lines": [
+    [
+     497,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXIIII. Loci mutatio: caeli & astrorum conversiones, elementorum fluxus, maris accessus"
+  },
+  {
+   "scan": 505,
+   "line": 1,
+   "lines": [
+    [
+     505,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXVI. In rebus inanimatis: ignis calefactio, solis lux, magnetis ferrum"
+  },
+  {
+   "scan": 509,
+   "line": 1,
+   "lines": [
+    [
+     509,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXVII. In brutis: tueri vitam, conservare se & sobolem, formicarum industria, apum politia"
+  },
+  {
+   "scan": 525,
+   "line": 1,
+   "lines": [
+    [
+     525,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXI. In affectibus: tumultuari, rebellare, affectuum impotentia"
+  },
+  {
+   "scan": 529,
+   "line": 1,
+   "lines": [
+    [
+     529,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXII. Actio libera & voluntaria circa res animi: ecclesiastica, religio, cultus Dei, episcopi, papa"
+  },
+  {
+   "scan": 541,
+   "line": 1,
+   "lines": [
+    [
+     541,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXV. Sacrificare, sacrificia, missa papistica"
+  },
+  {
+   "scan": 545,
+   "line": 1,
+   "lines": [
+    [
+     545,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXVI. Orare, orationes, invocationes divorum, imagines, cantus ecclesiastici, dies festi"
+  },
+  {
+   "scan": 549,
+   "line": 1,
+   "lines": [
+    [
+     549,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXVII. Ieiunare, vovere, vota monastica, delectus ciborum, ceremoniae, traditiones"
+  },
+  {
+   "scan": 553,
+   "line": 1,
+   "lines": [
+    [
+     553,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXVIII. Actio politica: coherctio scelerum, rempublicam gerere, iudicia, belli administratio, pax"
+  },
+  {
+   "scan": 557,
+   "line": 1,
+   "lines": [
+    [
+     557,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXIX. Respublica, civitas, lex, potestas; actio oeconomica, matrimonium, educatio liberorum"
+  },
+  {
+   "scan": 561,
+   "line": 1,
+   "lines": [
+    [
+     561,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXX. Actio literaria: scribere, scriptores illustres, studia literarum, exercitatio, assiduitas"
+  },
+  {
+   "scan": 565,
+   "line": 1,
+   "lines": [
+    [
+     565,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXXI. Actio circa res corporis: venatus, cursus, iaculatio, gymnastica, saltatio"
+  },
+  {
+   "scan": 569,
+   "line": 1,
+   "lines": [
+    [
+     569,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXXII. Aut voluptatem: magnificae structurae, porticus, ambulara, amoeni horti, conuiuia"
+  },
+  {
+   "scan": 581,
+   "line": 1,
+   "lines": [
+    [
+     581,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXXV. Aut otium: lusus chartarum, talorum, cantilenae, musica, recreatio"
+  },
+  {
+   "scan": 585,
+   "line": 1,
+   "lines": [
+    [
+     585,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXXVI. Aut necessitatem, utilitatemque vitae: terram colere, edere, dormire, belligerari"
+  },
+  {
+   "scan": 589,
+   "line": 1,
+   "lines": [
+    [
+     589,
+     1
+    ],
+    [
+     589,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Praedicamentum passionis"
+  },
+  {
+   "scan": 593,
+   "line": 1,
+   "lines": [
+    [
+     593,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXXXVIII. Passio corporis: persecutio, crux, eculei, rota, carceres, martyres, mors"
+  },
+  {
+   "scan": 597,
+   "line": 1,
+   "lines": [
+    [
+     597,
+     1
+    ],
+    [
+     597,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Praedicamentum loci"
+  },
+  {
+   "scan": 601,
+   "line": 1,
+   "lines": [
+    [
+     601,
+     1
+    ],
+    [
+     601,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXL. Locus frequens multorum: senatus, aula principum, tonstrina, gymnasia"
+  },
+  {
+   "scan": 605,
+   "line": 1,
+   "lines": [
+    [
+     605,
+     1
+    ],
+    [
+     605,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXLI. Locus privatus & proprius unius: domus, familia, lares, thalamus, villae, fundi"
+  },
+  {
+   "scan": 609,
+   "line": 1,
+   "lines": [
+    [
+     609,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXLII. Loci sex positiones physici: supra, caelum, sublimia, excelsa, montes, turres"
+  },
+  {
+   "scan": 613,
+   "line": 1,
+   "lines": [
+    [
+     613,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXLIII. Infra: mundus, infernus, purgatorium papisticum, abyssus, profunda"
+  },
+  {
+   "scan": 617,
+   "line": 1,
+   "lines": [
+    [
+     617,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXLIIII. Ante, retro, dextrum, sinistrum, eurus, occidens, notus, boreas, zonae"
+  },
+  {
+   "scan": 621,
+   "line": 1,
+   "lines": [
+    [
+     621,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXLV. Temporis loci"
+  },
+  {
+   "scan": 625,
+   "line": 1,
+   "lines": [
+    [
+     625,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXLVI. Temporis partes: heri, cras, hodie, biennium, lustrum, aetas, infantia, pueritia, senectus"
+  },
+  {
+   "scan": 633,
+   "line": 1,
+   "lines": [
+    [
+     633,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CXLVIII. Temporis qualitates: nubilum, serenum, pluvium, dies fasti, nefasti, nuptiae, tempus belli, pacis"
+  },
+  {
+   "scan": 641,
+   "line": 1,
+   "lines": [
+    [
+     641,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Praedicamentum situs"
+  },
+  {
+   "scan": 641,
+   "line": 1,
+   "lines": [
+    [
+     641,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CL. Situs"
+  },
+  {
+   "scan": 649,
+   "line": 1,
+   "lines": [
+    [
+     649,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CLII. Situs partium: gestus in oratore, aspera, lenia, tersa, scabra, hiulca, limata, polita"
+  },
+  {
+   "scan": 653,
+   "line": 1,
+   "lines": [
+    [
+     653,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Praedicamentum habitus"
+  },
+  {
+   "scan": 653,
+   "line": 1,
+   "lines": [
+    [
+     653,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CLIII. Habitus"
+  },
+  {
+   "scan": 657,
+   "line": 1,
+   "lines": [
+    [
+     657,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Locus CLIIII. Armorum variae formae & species"
+  },
+  {
+   "scan": 664,
+   "line": 1,
+   "lines": [
+    [
+     664,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index"
+  },
+  {
+   "scan": 666,
+   "line": 1,
+   "lines": [
+    [
+     666,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index"
+  },
+  {
+   "scan": 667,
+   "line": 1,
+   "lines": [
+    [
+     667,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index"
+  },
+  {
+   "scan": 673,
+   "line": 1,
+   "lines": [
+    [
+     673,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index"
+  },
+  {
+   "scan": 687,
+   "line": 1,
+   "lines": [
+    [
+     687,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index"
+  },
+  {
+   "scan": 688,
+   "line": 1,
+   "lines": [
+    [
+     688,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index"
+  }
+ ],
+ "book": "A Latin commonplace-book of 150 loci communes arranged under the ten Aristotelian predicaments, preceded by a dedication, a long preface on the method of commonplaces, a table, cautions to the reader, verses and a prayer, and followed by an alphabetical index; the volume is one work.",
+ "series": [
+  {
+   "label": "Praedicamentum",
+   "first": "Substantiae",
+   "last": "Habitus",
+   "count": 10,
+   "level": 1,
+   "found": 22
+  },
+  {
+   "label": "Locus",
+   "first": "I",
+   "last": "CLIIII",
+   "count": 154,
+   "level": 2,
+   "found": 109
+  }
+ ],
+ "taste": 50,
+ "doubt": "",
+ "input": 16415,
+ "output": 6304
+}
