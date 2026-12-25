@@ -1,0 +1,4405 @@
+{
+ "work": "W02260_Erpenius_Arabicae_linguae_Tyrociniu_1656",
+ "made": "2026-12-25T16:43:59",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+ "prompt": "655260ce46aa8978",
+ "candidates": 1105,
+ "cost_usd": 0.00767,
+ "dropped": [
+  "title 'Leo et taurus' moved from 'أَسَدٌ وَثَوْرٌ ،' to 'LEO ET VULPES.'",
+  "title 'Adagium I' moved from 'I.' to 'IAC. GOLII'",
+  "title 'Adagium II' moved from 'II.' to 'ADAGIA ARABICA.'",
+  "title 'Adagium III' moved from 'III.' to 'ADAGIA ARABICA.'",
+  "title 'Adagium IV' moved from 'IV.' to 'ADAGIA ARABICA.'",
+  "title 'Adagium V' moved from 'V.' to 'ADAGIA ARABICA.'",
+  "title 'Adagium VI' moved from 'VI.' to 'ADAGIA ARABICA.'",
+  "title 'Adagium VII' moved from 'VII.' to 'ADAGIA ARABICA.'",
+  "title 'Adagium IX' moved from 'IX.' to 'ADAGIA ARABICA.'",
+  "title 'Adagium X' moved from 'X.' to 'ADAGIA'",
+  "title 'Adagium XI' moved from 'XI.' to 'ADAGIA'",
+  "title 'Adagium XII' moved from 'XII.' to 'ADAGIA'",
+  "title 'Adagium XIV' moved from 'XIV.' to 'ADAGIA'",
+  "title 'Adagium XV' is not in 'XV.': to the scan",
+  "title 'Adagium XVI' is not in 'XVI.': to the scan",
+  "title 'Adagium XIX' is not in 'XIX.': to the scan",
+  "title 'Adagium XX' is not in 'XX.': to the scan",
+  "title 'Adagium XXI' is not in 'XXI.': to the scan",
+  "title 'Adagium XXV' is not in 'XXV.': to the scan",
+  "title 'Adagium XXX' is not in 'XXX.': to the scan",
+  "title 'Adagium XL' is not in 'XL.': to the scan",
+  "title 'Adagium XLI' is not in 'XLI.': to the scan",
+  "title 'Adagium XLV' is not in 'XLV.': to the scan",
+  "title 'Adagium L' is not in 'L.': to the scan",
+  "title 'Adagium LI' is not in 'LI.': to the scan",
+  "title 'Adagium LII' is not in 'LII.': to the scan",
+  "title 'Adagium LIV' is not in 'LIV.': to the scan",
+  "title 'Adagium LV' is not in 'LV.': to the scan",
+  "title 'Adagium LVI' is not in 'LVI.': to the scan",
+  "title 'Adagium LIX' is not in 'LIX.': to the scan",
+  "title 'Adagium LX' is not in 'LX.': to the scan",
+  "title 'Adagium LXI' is not in 'LXI.': to the scan",
+  "title 'Adagium LXV' is not in 'LXV.': to the scan",
+  "title 'Adagium LXX' is not in 'LXX.': to the scan",
+  "title 'Adagium XC' is not in 'XC.': to the scan",
+  "title 'Adagium XCI' is not in 'XCI.': to the scan",
+  "title 'Adagium XCV' is not in 'XCV.': to the scan",
+  "title 'Adagium C' is not in 'C.': to the scan",
+  "title 'Adagium XXI' is not in 'XXI.': to the scan",
+  "title 'Adagium XXV' is not in 'XXV.': to the scan",
+  "title 'Adagium XL' is not in 'XL.': to the scan",
+  "title 'Adagium XLI' is not in 'XLI.': to the scan",
+  "title 'Adagium XLV' is not in 'XLV.': to the scan",
+  "title 'Adagium L' is not in 'L.': to the scan",
+  "title 'Adagium LI' is not in 'LI.': to the scan",
+  "title 'Adagium LII' is not in 'LII.': to the scan",
+  "title 'Adagium LX' is not in 'LX.': to the scan",
+  "title 'Adagium LXI' is not in 'LXI.': to the scan",
+  "title 'Adagium LXV' is not in 'LXV.': to the scan",
+  "title 'Adagium LXX' is not in 'LXX.': to the scan",
+  "title 'Adagium XC' is not in 'XC.': to the scan",
+  "title 'Adagium XCI' is not in 'XCI.': to the scan",
+  "title 'Adagium XCV' is not in 'XCV.': to the scan",
+  "title 'Adagium C' is not in 'C.': to the scan",
+  "title 'Adagium CI' is not in 'CI.': to the scan",
+  "title 'Adagium CII' is not in 'CII.': to the scan",
+  "title 'Adagium CIV' is not in 'CIV.': to the scan",
+  "title 'Adagium CV' is not in 'CV.': to the scan",
+  "title 'Adagium CVI' is not in 'CVI.': to the scan",
+  "title 'Adagium CIX' is not in 'CIX.': to the scan",
+  "title 'Adagium CX' is not in 'CX.': to the scan",
+  "title 'Adagium CXI' is not in 'CXI.': to the scan",
+  "'Adagium CXIII' off the catchword 'CXIII.'",
+  "title 'Adagia hemisticha II' moved from 'II.' to 'Adagia Hemisticha,'",
+  "title 'Adagia hemisticha III' moved from 'III.' to 'Adagia Hemisticha,'",
+  "title 'Adagia hemisticha IV' moved from 'IV.' to 'Adagia Hemisticha,'",
+  "title 'Adagia hemisticha V' moved from 'V.' to 'Adagia Hemisticha,'",
+  "title 'Adagia hemisticha VI' moved from 'VI.' to 'Adagia Hemisticha,'",
+  "title 'Adagia hemisticha VI' is not in 'VI.': to the scan",
+  "title 'Adagia hemisticha VII' is not in 'VII.': to the scan",
+  "title 'Adagia hemisticha IX' is not in 'IX.': to the scan",
+  "title 'Adagia hemisticha X' is not in 'X.': to the scan",
+  "title 'Adagia hemisticha XI' is not in 'XI.': to the scan",
+  "title 'Adagia hemisticha XII' is not in 'XII.': to the scan",
+  "title 'Adagia monosticha XX' is not in 'XX.': to the scan",
+  "title 'Adagia monosticha XXI' is not in 'XXI.': to the scan",
+  "title 'Adagia monosticha XXV' is not in 'XXV.': to the scan",
+  "title 'Adagia monosticha XXX' moved from 'XXX.' to 'Adagia monosticha, integri & unius versus.'",
+  "title 'Adagia monosticha XL' moved from 'XL.' to 'Adagia monosticha, integri & unius versus.'",
+  "title 'Adagia monosticha XLI' moved from 'XLI.' to 'Adagia monosticha, integri & unius versus.'",
+  "title 'Adagia monosticha XLV' is not in 'XLV.': to the scan",
+  "title 'Adagia monosticha L' is not in 'L.': to the scan",
+  "title 'Adagia monosticha LI' is not in 'LI.': to the scan",
+  "title 'Adagia monosticha LII' is not in 'LII.': to the scan",
+  "title 'Adagia monosticha LIV' is not in 'LIV.': to the scan",
+  "title 'Adagia monosticha LV' is not in 'LV.': to the scan",
+  "title 'Adagia monosticha LVI' is not in 'LVI.': to the scan",
+  "title 'Adagia monosticha LIX' is not in 'LIX.': to the scan",
+  "title 'Adagia monosticha LX' is not in 'LX.': to the scan",
+  "title 'Adagia monosticha LXI' is not in 'LXI.': to the scan",
+  "title 'Adagia monosticha LXV' is not in 'LXV.': to the scan",
+  "title 'Γνῶμαι ἡμίστιχοι VI' moved from 'VI.' to 'Γνῶμαι ἡμίστιχοι.'",
+  "title 'Γνῶμαι ἡμίστιχοι VII' moved from 'VII.' to 'Γνῶμαι ἡμίστιχοι.'",
+  "title 'Γνῶμαι ἡμίστιχοι IX' moved from 'IX.' to 'Γνῶμαι ἡμίστιχοι.'",
+  "title 'Γνῶμαι ἡμίστιχοι X' moved from 'X.' to 'Γνῶμαι ἡμίστιχοι.'",
+  "title 'Γνῶμαι ἡμίστιχοι XI' moved from 'XI.' to 'Γνῶμαι ἡμίστιχοι.'",
+  "title 'Γνῶμαι μονόστιχοι XIV' moved from 'XIV.' to 'Γνῶμαι ἡμίστιχοι.'",
+  "title 'Γνῶμαι μονόστιχοι XV' moved from 'XV.' to 'Γνῶμαι ἡμίστιχοι.'",
+  "title 'Γνῶμαι μονόστιχοι XVI' moved from 'XVI.' to 'Γνῶμαι ἡμίστιχοι.'",
+  "title 'Sententiae XXX' moved from 'XXX.' to 'SENTENTIÆ'",
+  "title 'Sententiae XL' moved from 'XL.' to 'SENTENTIÆ QUÆDAM.'",
+  "title 'Sententiae XLI' is not in 'XLI.': to the scan",
+  "title 'Sententiae XLV' is not in 'XLV.': to the scan",
+  "title 'Sententiae L' is not in 'L.': to the scan",
+  "title 'Sententiae LI' is not in 'LI.': to the scan",
+  "title 'Sententiae LII' is not in 'LII.': to the scan",
+  "title 'Sententiae LIV' is not in 'LIV.': to the scan",
+  "title 'Sententiae LV' is not in 'LV.': to the scan",
+  "title 'Sententiae LVI' is not in 'LVI.': to the scan",
+  "title 'Sententiae LIX' moved from 'LIX.' to 'lib. 1. cap. 2. perire contingeret aut corrumpi, collegit omnia &'",
+  "order: {'ids': [570], 'level': 2, 'title': 'Adagium I'}",
+  "order: {'ids': [572.5], 'level': 2, 'title': 'Adagium IV'}",
+  "order: {'ids': [572.5], 'level': 2, 'title': 'Adagium V'}",
+  "order: {'ids': [572.5], 'level': 2, 'title': 'Adagium VI'}",
+  "order: {'ids': [572.5], 'level': 2, 'title': 'Adagium VII'}",
+  "order: {'ids': [586], 'level': 2, 'title': 'Adagium VIII'}",
+  "order: {'ids': [572.5], 'level': 2, 'title': 'Adagium IX'}",
+  "order: {'ids': [584.5], 'level': 2, 'title': 'Adagium XII'}",
+  "order: {'ids': [584.5], 'level': 2, 'title': 'Adagium XIV'}",
+  "order: {'ids': [872.5], 'level': 2, 'title': 'Adagia hemisticha III'}",
+  "order: {'ids': [872.5], 'level': 2, 'title': 'Adagia hemisticha IV'}",
+  "order: {'ids': [872.5], 'level': 2, 'title': 'Adagia hemisticha V'}",
+  "order: {'ids': [872.5], 'level': 2, 'title': 'Adagia hemisticha VI'}",
+  "order: {'ids': [918], 'level': 2, 'title': 'Adagia monosticha XXX'}",
+  "order: {'ids': [918.5], 'level': 2, 'title': 'Adagia monosticha XL'}",
+  "order: {'ids': [918.5], 'level': 2, 'title': 'Adagia monosticha XLI'}",
+  "order: {'ids': [953.5], 'level': 2, 'title': 'Γνῶμαι ἡμίστιχοι VII'}",
+  "order: {'ids': [953.5], 'level': 2, 'title': 'Γνῶμαι ἡμίστιχοι IX'}",
+  "order: {'ids': [953.5], 'level': 2, 'title': 'Γνῶμαι ἡμίστιχοι X'}",
+  "order: {'ids': [953.5], 'level': 2, 'title': 'Γνῶμαι ἡμίστιχοι XI'}",
+  "order: {'ids': [953.5], 'level': 2, 'title': 'Γνῶμαι μονόστιχοι XIV'}",
+  "order: {'ids': [953.5], 'level': 2, 'title': 'Γνῶμαι μονόστιχοι XV'}",
+  "order: {'ids': [953.5], 'level': 2, 'title': 'Γνῶμαι μονόστιχοι XVI'}",
+  "order: {'ids': [970], 'level': 2, 'title': 'Sententiae XXX'}",
+  "order: {'ids': [982], 'level': 2, 'title': 'Sententiae XL'}",
+  "'Adagium XV' found on scan 255",
+  "'Adagium XVI' found on scan 255",
+  "'Adagium XIX' found on scan 257",
+  "'Adagium XX' found on scan 258",
+  "'Adagium XXI' found on scan 258",
+  "'Adagium XXV' found on scan 260",
+  "'Adagium XXX' found on scan 262",
+  "'Adagium XL' found on scan 269",
+  "'Adagium XLI' found on scan 269",
+  "'Adagium XLV' found on scan 271",
+  "'Adagium L' found on scan 274",
+  "'Adagium LI' found on scan 275"
+ ],
+ "toc": [
+  {
+   "scan": 7,
+   "line": 1,
+   "lines": [
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Lectori philarabi Jacobus Golius S.D.P."
+  },
+  {
+   "scan": 8,
+   "line": 0,
+   "lines": [
+    [
+     8,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Praefatio"
+  },
+  {
+   "scan": 9,
+   "line": 0,
+   "lines": [
+    [
+     9,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Ad lectorem"
+  },
+  {
+   "scan": 10,
+   "line": 0,
+   "lines": [
+    [
+     10,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Praefatio ad lectorem"
+  },
+  {
+   "scan": 12,
+   "line": 1,
+   "lines": [
+    [
+     12,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Continentur hoc opere"
+  },
+  {
+   "scan": 13,
+   "line": 1,
+   "lines": [
+    [
+     13,
+     1
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     13,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Thomae Erpenii consilium, brevi introductione huic grammaticae aptatum"
+  },
+  {
+   "scan": 15,
+   "line": 19,
+   "lines": [
+    [
+     15,
+     19
+    ]
+   ],
+   "level": 1,
+   "title": "Errata vel omissa"
+  },
+  {
+   "scan": 17,
+   "line": 1,
+   "lines": [
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     17,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Thomae Erpenii Grammaticae Arabicae Liber primus, de orthographia"
+  },
+  {
+   "scan": 17,
+   "line": 6,
+   "lines": [
+    [
+     17,
+     6
+    ],
+    [
+     17,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Caput primum. De literis"
+  },
+  {
+   "scan": 21,
+   "line": 1,
+   "lines": [
+    [
+     21,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "De nominibus literarum"
+  },
+  {
+   "scan": 21,
+   "line": 12,
+   "lines": [
+    [
+     21,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "De ordine"
+  },
+  {
+   "scan": 22,
+   "line": 5,
+   "lines": [
+    [
+     22,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "De figuris literarum"
+  },
+  {
+   "scan": 27,
+   "line": 21,
+   "lines": [
+    [
+     27,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Παρεργον"
+  },
+  {
+   "scan": 28,
+   "line": 13,
+   "lines": [
+    [
+     28,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "De potestate figurarum"
+  },
+  {
+   "scan": 31,
+   "line": 16,
+   "lines": [
+    [
+     31,
+     16
+    ],
+    [
+     31,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Caput secundum. De divisionibus literarum"
+  },
+  {
+   "scan": 34,
+   "line": 7,
+   "lines": [
+    [
+     34,
+     7
+    ],
+    [
+     34,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Caput tertium. De vocalibus"
+  },
+  {
+   "scan": 36,
+   "line": 19,
+   "lines": [
+    [
+     36,
+     19
+    ],
+    [
+     36,
+     20
+    ],
+    [
+     36,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Caput quartum. De syllabis, ubi de Gjezm & Tesdid"
+  },
+  {
+   "scan": 40,
+   "line": 12,
+   "lines": [
+    [
+     40,
+     12
+    ],
+    [
+     40,
+     13
+    ],
+    [
+     40,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Caput quintum. De reliquis notis orthographicis; ubi de Hamza, Wesla, & Medda"
+  },
+  {
+   "scan": 40,
+   "line": 15,
+   "lines": [
+    [
+     40,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Hamza"
+  },
+  {
+   "scan": 41,
+   "line": 6,
+   "lines": [
+    [
+     41,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Wesla"
+  },
+  {
+   "scan": 41,
+   "line": 13,
+   "lines": [
+    [
+     41,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Annotatio"
+  },
+  {
+   "scan": 44,
+   "line": 4,
+   "lines": [
+    [
+     44,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Medda"
+  },
+  {
+   "scan": 44,
+   "line": 10,
+   "lines": [
+    [
+     44,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "De accentibus"
+  },
+  {
+   "scan": 45,
+   "line": 1,
+   "lines": [
+    [
+     45,
+     1
+    ],
+    [
+     45,
+     2
+    ],
+    [
+     45,
+     3
+    ],
+    [
+     45,
+     4
+    ],
+    [
+     45,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Libri primi appendix, vere aurea, seu canones de literarum natura & permutatione"
+  },
+  {
+   "scan": 45,
+   "line": 6,
+   "lines": [
+    [
+     45,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Canones generales"
+  },
+  {
+   "scan": 46,
+   "line": 1,
+   "lines": [
+    [
+     46,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Exceptio"
+  },
+  {
+   "scan": 46,
+   "line": 19,
+   "lines": [
+    [
+     46,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Canones speciales"
+  },
+  {
+   "scan": 46,
+   "line": 20,
+   "lines": [
+    [
+     46,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Elif"
+  },
+  {
+   "scan": 48,
+   "line": 18,
+   "lines": [
+    [
+     48,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Canones Waw"
+  },
+  {
+   "scan": 50,
+   "line": 10,
+   "lines": [
+    [
+     50,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Canones Ie"
+  },
+  {
+   "scan": 52,
+   "line": 1,
+   "lines": [
+    [
+     52,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Canones Waw & Ie"
+  },
+  {
+   "scan": 55,
+   "line": 1,
+   "lines": [
+    [
+     55,
+     1
+    ],
+    [
+     55,
+     2
+    ],
+    [
+     55,
+     3
+    ],
+    [
+     55,
+     4
+    ],
+    [
+     55,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Thomae Erpenii Grammaticae Arabicae Liber secundus, de verbo"
+  },
+  {
+   "scan": 55,
+   "line": 6,
+   "lines": [
+    [
+     55,
+     6
+    ],
+    [
+     55,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Caput primum. De verbo in genere"
+  },
+  {
+   "scan": 65,
+   "line": 7,
+   "lines": [
+    [
+     65,
+     7
+    ],
+    [
+     65,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Caput secundum. De prima triliteri conjugatione"
+  },
+  {
+   "scan": 78,
+   "line": 1,
+   "lines": [
+    [
+     78,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Caput tertium. De quadriliteris & conjugationibus derivativis primae classis"
+  },
+  {
+   "scan": 80,
+   "line": 7,
+   "lines": [
+    [
+     80,
+     7
+    ],
+    [
+     80,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Caput quartum. De reliquis derivativis"
+  },
+  {
+   "scan": 83,
+   "line": 15,
+   "lines": [
+    [
+     83,
+     15
+    ],
+    [
+     83,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Caput quintum. De verbo surdo, seu geminante secundam radicalem"
+  },
+  {
+   "scan": 90,
+   "line": 6,
+   "lines": [
+    [
+     90,
+     6
+    ],
+    [
+     90,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Caput sextum. De verbo hamzato"
+  },
+  {
+   "scan": 93,
+   "line": 20,
+   "lines": [
+    [
+     93,
+     20
+    ],
+    [
+     93,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Caput septimum. De verbo quiescente Phe و & ي"
+  },
+  {
+   "scan": 96,
+   "line": 17,
+   "lines": [
+    [
+     96,
+     17
+    ],
+    [
+     96,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Caput octavum. De quiescente Ain"
+  },
+  {
+   "scan": 106,
+   "line": 11,
+   "lines": [
+    [
+     106,
+     11
+    ],
+    [
+     106,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Caput nonum. De verbo quiescente ل"
+  },
+  {
+   "scan": 115,
+   "line": 8,
+   "lines": [
+    [
+     115,
+     8
+    ],
+    [
+     115,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Caput decimum. De verbo dupliciter imperfecto"
+  },
+  {
+   "scan": 122,
+   "line": 1,
+   "lines": [
+    [
+     122,
+     1
+    ],
+    [
+     122,
+     2
+    ],
+    [
+     122,
+     3
+    ],
+    [
+     122,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Thomae Erpenii Grammaticae Arabicae Liber tertius, de nomine"
+  },
+  {
+   "scan": 122,
+   "line": 8,
+   "lines": [
+    [
+     122,
+     8
+    ],
+    [
+     122,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Caput primum. De qualitate"
+  },
+  {
+   "scan": 123,
+   "line": 18,
+   "lines": [
+    [
+     123,
+     18
+    ],
+    [
+     123,
+     19
+    ]
+   ],
+   "level": 2,
+   "title": "Caput secundum. De specie"
+  },
+  {
+   "scan": 132,
+   "line": 1,
+   "lines": [
+    [
+     132,
+     1
+    ],
+    [
+     132,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Caput tertium. De forma nominum"
+  },
+  {
+   "scan": 133,
+   "line": 10,
+   "lines": [
+    [
+     133,
+     10
+    ],
+    [
+     133,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Caput quartum. De genere nominum"
+  },
+  {
+   "scan": 135,
+   "line": 1,
+   "lines": [
+    [
+     135,
+     1
+    ],
+    [
+     135,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Caput quintum. De motione nominum"
+  },
+  {
+   "scan": 137,
+   "line": 11,
+   "lines": [
+    [
+     137,
+     11
+    ],
+    [
+     137,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Caput sextum. De numero"
+  },
+  {
+   "scan": 153,
+   "line": 8,
+   "lines": [
+    [
+     153,
+     8
+    ],
+    [
+     153,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Caput septimum. De casu"
+  },
+  {
+   "scan": 161,
+   "line": 11,
+   "lines": [
+    [
+     161,
+     11
+    ],
+    [
+     161,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Caput octavum. De declinatione"
+  },
+  {
+   "scan": 162,
+   "line": 12,
+   "lines": [
+    [
+     162,
+     12
+    ],
+    [
+     162,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Caput nonum. De comparatione"
+  },
+  {
+   "scan": 163,
+   "line": 2,
+   "lines": [
+    [
+     163,
+     2
+    ],
+    [
+     163,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Caput decimum. De numeralibus"
+  },
+  {
+   "scan": 165,
+   "line": 13,
+   "lines": [
+    [
+     165,
+     13
+    ],
+    [
+     165,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Caput undecimum. De pronomine"
+  },
+  {
+   "scan": 171,
+   "line": 0,
+   "lines": [
+    [
+     171,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Thomae Erpenii Grammaticae Arabicae Liber quartus, de particulis"
+  },
+  {
+   "scan": 171,
+   "line": 1,
+   "lines": [
+    [
+     171,
+     1
+    ],
+    [
+     171,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Caput primum. De particulis conjunctis"
+  },
+  {
+   "scan": 175,
+   "line": 1,
+   "lines": [
+    [
+     175,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Caput secundum. De particulis separatis"
+  },
+  {
+   "scan": 181,
+   "line": 1,
+   "lines": [
+    [
+     181,
+     1
+    ],
+    [
+     181,
+     2
+    ],
+    [
+     181,
+     3
+    ],
+    [
+     181,
+     4
+    ],
+    [
+     181,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Thomae Erpenii Grammaticae Arabicae Liber quintus, de syntaxi"
+  },
+  {
+   "scan": 181,
+   "line": 6,
+   "lines": [
+    [
+     181,
+     6
+    ],
+    [
+     181,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Caput primum. De syntaxi nominum"
+  },
+  {
+   "scan": 185,
+   "line": 1,
+   "lines": [
+    [
+     185,
+     1
+    ],
+    [
+     185,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Fabulae Locmani sapientis"
+  },
+  {
+   "scan": 186,
+   "line": 1,
+   "lines": [
+    [
+     186,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Leo et duo tauri"
+  },
+  {
+   "scan": 187,
+   "line": 2,
+   "lines": [
+    [
+     187,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Cervus"
+  },
+  {
+   "scan": 188,
+   "line": 4,
+   "lines": [
+    [
+     188,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Cervus"
+  },
+  {
+   "scan": 189,
+   "line": 3,
+   "lines": [
+    [
+     189,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Leo et vulpes"
+  },
+  {
+   "scan": 189,
+   "line": 3,
+   "lines": [
+    [
+     189,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Leo et taurus"
+  },
+  {
+   "scan": 190,
+   "line": 5,
+   "lines": [
+    [
+     190,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Leo et taurus"
+  },
+  {
+   "scan": 192,
+   "line": 4,
+   "lines": [
+    [
+     192,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Leo et vulpes"
+  },
+  {
+   "scan": 194,
+   "line": 1,
+   "lines": [
+    [
+     194,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Leo et homo"
+  },
+  {
+   "scan": 195,
+   "line": 1,
+   "lines": [
+    [
+     195,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Cervus et leo"
+  },
+  {
+   "scan": 196,
+   "line": 1,
+   "lines": [
+    [
+     196,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Cervus et vulpes"
+  },
+  {
+   "scan": 197,
+   "line": 1,
+   "lines": [
+    [
+     197,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Lepores et vulpes"
+  },
+  {
+   "scan": 197,
+   "line": 17,
+   "lines": [
+    [
+     197,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Lepus et laena"
+  },
+  {
+   "scan": 198,
+   "line": 6,
+   "lines": [
+    [
+     198,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Mulier et gallina"
+  },
+  {
+   "scan": 199,
+   "line": 6,
+   "lines": [
+    [
+     199,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Culex et taurus"
+  },
+  {
+   "scan": 200,
+   "line": 5,
+   "lines": [
+    [
+     200,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Homo et mors"
+  },
+  {
+   "scan": 201,
+   "line": 5,
+   "lines": [
+    [
+     201,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Hortulanus"
+  },
+  {
+   "scan": 202,
+   "line": 4,
+   "lines": [
+    [
+     202,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Homo et idolum"
+  },
+  {
+   "scan": 203,
+   "line": 3,
+   "lines": [
+    [
+     203,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homo niger"
+  },
+  {
+   "scan": 204,
+   "line": 3,
+   "lines": [
+    [
+     204,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Homo et equuleus"
+  },
+  {
+   "scan": 206,
+   "line": 1,
+   "lines": [
+    [
+     206,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Homo et porcus"
+  },
+  {
+   "scan": 207,
+   "line": 3,
+   "lines": [
+    [
+     207,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Testudo et lepus"
+  },
+  {
+   "scan": 208,
+   "line": 9,
+   "lines": [
+    [
+     208,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Lupus"
+  },
+  {
+   "scan": 209,
+   "line": 6,
+   "lines": [
+    [
+     209,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Rubus"
+  },
+  {
+   "scan": 211,
+   "line": 1,
+   "lines": [
+    [
+     211,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Niger"
+  },
+  {
+   "scan": 212,
+   "line": 3,
+   "lines": [
+    [
+     212,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Aranea et apes"
+  },
+  {
+   "scan": 213,
+   "line": 7,
+   "lines": [
+    [
+     213,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Puer"
+  },
+  {
+   "scan": 215,
+   "line": 1,
+   "lines": [
+    [
+     215,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Puer et scorpio"
+  },
+  {
+   "scan": 216,
+   "line": 3,
+   "lines": [
+    [
+     216,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Columba"
+  },
+  {
+   "scan": 217,
+   "line": 2,
+   "lines": [
+    [
+     217,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Felis"
+  },
+  {
+   "scan": 218,
+   "line": 5,
+   "lines": [
+    [
+     218,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Faber et canis"
+  },
+  {
+   "scan": 220,
+   "line": 1,
+   "lines": [
+    [
+     220,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Canes et vulpes"
+  },
+  {
+   "scan": 220,
+   "line": 9,
+   "lines": [
+    [
+     220,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Canis et lepus"
+  },
+  {
+   "scan": 221,
+   "line": 8,
+   "lines": [
+    [
+     221,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Venter et pedes"
+  },
+  {
+   "scan": 222,
+   "line": 11,
+   "lines": [
+    [
+     222,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Furones et gallinae"
+  },
+  {
+   "scan": 224,
+   "line": 3,
+   "lines": [
+    [
+     224,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Sol et ventus"
+  },
+  {
+   "scan": 225,
+   "line": 4,
+   "lines": [
+    [
+     225,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Duo galli"
+  },
+  {
+   "scan": 227,
+   "line": 1,
+   "lines": [
+    [
+     227,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Lupi"
+  },
+  {
+   "scan": 228,
+   "line": 3,
+   "lines": [
+    [
+     228,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Anser et hirundo"
+  },
+  {
+   "scan": 229,
+   "line": 1,
+   "lines": [
+    [
+     229,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Sententiae quaedam Arabicae"
+  },
+  {
+   "scan": 249,
+   "line": 1,
+   "lines": [
+    [
+     249,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Monitio ad lectorem"
+  },
+  {
+   "scan": 250,
+   "line": 0,
+   "lines": [
+    [
+     250,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium II"
+  },
+  {
+   "scan": 250,
+   "line": 0,
+   "lines": [
+    [
+     250,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium III"
+  },
+  {
+   "scan": 252,
+   "line": 0,
+   "lines": [
+    [
+     252,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium X"
+  },
+  {
+   "scan": 252,
+   "line": 0,
+   "lines": [
+    [
+     252,
+     0
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XI"
+  },
+  {
+   "scan": 254,
+   "line": 1,
+   "lines": [
+    [
+     254,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XIII"
+  },
+  {
+   "scan": 255,
+   "line": 6,
+   "lines": [
+    [
+     255,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "XV."
+  },
+  {
+   "scan": 255,
+   "line": 16,
+   "lines": [
+    [
+     255,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "XVI."
+  },
+  {
+   "scan": 256,
+   "line": 3,
+   "lines": [
+    [
+     256,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XVII"
+  },
+  {
+   "scan": 256,
+   "line": 17,
+   "lines": [
+    [
+     256,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XVIII"
+  },
+  {
+   "scan": 257,
+   "line": 4,
+   "lines": [
+    [
+     257,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "XIX."
+  },
+  {
+   "scan": 258,
+   "line": 0,
+   "lines": [],
+   "level": 2,
+   "title": "Adagium XX"
+  },
+  {
+   "scan": 258,
+   "line": 12,
+   "lines": [
+    [
+     258,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "XXI."
+  },
+  {
+   "scan": 258,
+   "line": 21,
+   "lines": [
+    [
+     258,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXII"
+  },
+  {
+   "scan": 259,
+   "line": 6,
+   "lines": [
+    [
+     259,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXIII"
+  },
+  {
+   "scan": 259,
+   "line": 21,
+   "lines": [
+    [
+     259,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXIV"
+  },
+  {
+   "scan": 260,
+   "line": 24,
+   "lines": [
+    [
+     260,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "XXV."
+  },
+  {
+   "scan": 261,
+   "line": 1,
+   "lines": [
+    [
+     261,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXVI"
+  },
+  {
+   "scan": 261,
+   "line": 8,
+   "lines": [
+    [
+     261,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXVII"
+  },
+  {
+   "scan": 261,
+   "line": 18,
+   "lines": [
+    [
+     261,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXVIII"
+  },
+  {
+   "scan": 262,
+   "line": 1,
+   "lines": [
+    [
+     262,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXIX"
+  },
+  {
+   "scan": 262,
+   "line": 6,
+   "lines": [
+    [
+     262,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "XXX."
+  },
+  {
+   "scan": 262,
+   "line": 20,
+   "lines": [
+    [
+     262,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXI"
+  },
+  {
+   "scan": 264,
+   "line": 6,
+   "lines": [
+    [
+     264,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXII"
+  },
+  {
+   "scan": 264,
+   "line": 21,
+   "lines": [
+    [
+     264,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXIII"
+  },
+  {
+   "scan": 265,
+   "line": 5,
+   "lines": [
+    [
+     265,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXIV"
+  },
+  {
+   "scan": 266,
+   "line": 4,
+   "lines": [
+    [
+     266,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXV"
+  },
+  {
+   "scan": 266,
+   "line": 18,
+   "lines": [
+    [
+     266,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXVI"
+  },
+  {
+   "scan": 267,
+   "line": 26,
+   "lines": [
+    [
+     267,
+     26
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXVII"
+  },
+  {
+   "scan": 268,
+   "line": 18,
+   "lines": [
+    [
+     268,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXVIII"
+  },
+  {
+   "scan": 269,
+   "line": 3,
+   "lines": [
+    [
+     269,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXIX"
+  },
+  {
+   "scan": 269,
+   "line": 11,
+   "lines": [
+    [
+     269,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "XL."
+  },
+  {
+   "scan": 269,
+   "line": 17,
+   "lines": [
+    [
+     269,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "XLI."
+  },
+  {
+   "scan": 270,
+   "line": 3,
+   "lines": [
+    [
+     270,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLII"
+  },
+  {
+   "scan": 270,
+   "line": 13,
+   "lines": [
+    [
+     270,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLIII"
+  },
+  {
+   "scan": 270,
+   "line": 21,
+   "lines": [
+    [
+     270,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLIV"
+  },
+  {
+   "scan": 271,
+   "line": 4,
+   "lines": [
+    [
+     271,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "XLV."
+  },
+  {
+   "scan": 271,
+   "line": 14,
+   "lines": [
+    [
+     271,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLVI"
+  },
+  {
+   "scan": 272,
+   "line": 14,
+   "lines": [
+    [
+     272,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLVII"
+  },
+  {
+   "scan": 272,
+   "line": 20,
+   "lines": [
+    [
+     272,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLVIII"
+  },
+  {
+   "scan": 274,
+   "line": 6,
+   "lines": [
+    [
+     274,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "L."
+  },
+  {
+   "scan": 275,
+   "line": 3,
+   "lines": [
+    [
+     275,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "LI."
+  },
+  {
+   "scan": 275,
+   "line": 23,
+   "lines": [
+    [
+     275,
+     23
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LIII"
+  },
+  {
+   "scan": 278,
+   "line": 10,
+   "lines": [
+    [
+     278,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LVII"
+  },
+  {
+   "scan": 278,
+   "line": 20,
+   "lines": [
+    [
+     278,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LVIII"
+  },
+  {
+   "scan": 281,
+   "line": 10,
+   "lines": [
+    [
+     281,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXII"
+  },
+  {
+   "scan": 281,
+   "line": 18,
+   "lines": [
+    [
+     281,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXIII"
+  },
+  {
+   "scan": 282,
+   "line": 9,
+   "lines": [
+    [
+     282,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXIV"
+  },
+  {
+   "scan": 282,
+   "line": 25,
+   "lines": [
+    [
+     282,
+     25
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXVI"
+  },
+  {
+   "scan": 283,
+   "line": 10,
+   "lines": [
+    [
+     283,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXVII"
+  },
+  {
+   "scan": 283,
+   "line": 25,
+   "lines": [
+    [
+     283,
+     25
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXVIII"
+  },
+  {
+   "scan": 284,
+   "line": 12,
+   "lines": [
+    [
+     284,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXIX"
+  },
+  {
+   "scan": 285,
+   "line": 7,
+   "lines": [
+    [
+     285,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXI"
+  },
+  {
+   "scan": 285,
+   "line": 16,
+   "lines": [
+    [
+     285,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXII"
+  },
+  {
+   "scan": 286,
+   "line": 6,
+   "lines": [
+    [
+     286,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXIII"
+  },
+  {
+   "scan": 286,
+   "line": 14,
+   "lines": [
+    [
+     286,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXIV"
+  },
+  {
+   "scan": 287,
+   "line": 1,
+   "lines": [
+    [
+     287,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXV"
+  },
+  {
+   "scan": 287,
+   "line": 6,
+   "lines": [
+    [
+     287,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXVI"
+  },
+  {
+   "scan": 287,
+   "line": 18,
+   "lines": [
+    [
+     287,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXVII"
+  },
+  {
+   "scan": 288,
+   "line": 1,
+   "lines": [
+    [
+     288,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXVIII"
+  },
+  {
+   "scan": 288,
+   "line": 12,
+   "lines": [
+    [
+     288,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXIX"
+  },
+  {
+   "scan": 288,
+   "line": 21,
+   "lines": [
+    [
+     288,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXX"
+  },
+  {
+   "scan": 289,
+   "line": 5,
+   "lines": [
+    [
+     289,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXI"
+  },
+  {
+   "scan": 289,
+   "line": 12,
+   "lines": [
+    [
+     289,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXII"
+  },
+  {
+   "scan": 289,
+   "line": 20,
+   "lines": [
+    [
+     289,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXIII"
+  },
+  {
+   "scan": 290,
+   "line": 5,
+   "lines": [
+    [
+     290,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXIV"
+  },
+  {
+   "scan": 290,
+   "line": 16,
+   "lines": [
+    [
+     290,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXV"
+  },
+  {
+   "scan": 291,
+   "line": 2,
+   "lines": [
+    [
+     291,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXVI"
+  },
+  {
+   "scan": 291,
+   "line": 13,
+   "lines": [
+    [
+     291,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXVII"
+  },
+  {
+   "scan": 292,
+   "line": 4,
+   "lines": [
+    [
+     292,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXVIII"
+  },
+  {
+   "scan": 292,
+   "line": 18,
+   "lines": [
+    [
+     292,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXIX"
+  },
+  {
+   "scan": 294,
+   "line": 1,
+   "lines": [
+    [
+     294,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCII"
+  },
+  {
+   "scan": 294,
+   "line": 15,
+   "lines": [
+    [
+     294,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCIII"
+  },
+  {
+   "scan": 295,
+   "line": 7,
+   "lines": [
+    [
+     295,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCIV"
+  },
+  {
+   "scan": 296,
+   "line": 4,
+   "lines": [
+    [
+     296,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCVI"
+  },
+  {
+   "scan": 296,
+   "line": 13,
+   "lines": [
+    [
+     296,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCVII"
+  },
+  {
+   "scan": 296,
+   "line": 21,
+   "lines": [
+    [
+     296,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCVIII"
+  },
+  {
+   "scan": 297,
+   "line": 7,
+   "lines": [
+    [
+     297,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCIX"
+  },
+  {
+   "scan": 302,
+   "line": 4,
+   "lines": [
+    [
+     302,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXII"
+  },
+  {
+   "scan": 302,
+   "line": 7,
+   "lines": [
+    [
+     302,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXIII"
+  },
+  {
+   "scan": 302,
+   "line": 10,
+   "lines": [
+    [
+     302,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXIV"
+  },
+  {
+   "scan": 302,
+   "line": 15,
+   "lines": [
+    [
+     302,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXVI"
+  },
+  {
+   "scan": 302,
+   "line": 17,
+   "lines": [
+    [
+     302,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXVII"
+  },
+  {
+   "scan": 302,
+   "line": 20,
+   "lines": [
+    [
+     302,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXVIII"
+  },
+  {
+   "scan": 302,
+   "line": 22,
+   "lines": [
+    [
+     302,
+     22
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXIX"
+  },
+  {
+   "scan": 304,
+   "line": 1,
+   "lines": [
+    [
+     304,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXVII"
+  },
+  {
+   "scan": 304,
+   "line": 3,
+   "lines": [
+    [
+     304,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXVIII"
+  },
+  {
+   "scan": 304,
+   "line": 5,
+   "lines": [
+    [
+     304,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XXXIX"
+  },
+  {
+   "scan": 304,
+   "line": 11,
+   "lines": [
+    [
+     304,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLII"
+  },
+  {
+   "scan": 304,
+   "line": 13,
+   "lines": [
+    [
+     304,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLIII"
+  },
+  {
+   "scan": 304,
+   "line": 15,
+   "lines": [
+    [
+     304,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLIV"
+  },
+  {
+   "scan": 305,
+   "line": 3,
+   "lines": [
+    [
+     305,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLVI"
+  },
+  {
+   "scan": 305,
+   "line": 5,
+   "lines": [
+    [
+     305,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLVII"
+  },
+  {
+   "scan": 305,
+   "line": 7,
+   "lines": [
+    [
+     305,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLVIII"
+  },
+  {
+   "scan": 305,
+   "line": 9,
+   "lines": [
+    [
+     305,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XLIX"
+  },
+  {
+   "scan": 307,
+   "line": 5,
+   "lines": [
+    [
+     307,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXII"
+  },
+  {
+   "scan": 307,
+   "line": 7,
+   "lines": [
+    [
+     307,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXIII"
+  },
+  {
+   "scan": 307,
+   "line": 9,
+   "lines": [
+    [
+     307,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXIV"
+  },
+  {
+   "scan": 307,
+   "line": 13,
+   "lines": [
+    [
+     307,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXVI"
+  },
+  {
+   "scan": 307,
+   "line": 15,
+   "lines": [
+    [
+     307,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXVII"
+  },
+  {
+   "scan": 308,
+   "line": 1,
+   "lines": [
+    [
+     308,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXVIII"
+  },
+  {
+   "scan": 308,
+   "line": 4,
+   "lines": [
+    [
+     308,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXIX"
+  },
+  {
+   "scan": 308,
+   "line": 10,
+   "lines": [
+    [
+     308,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXI"
+  },
+  {
+   "scan": 308,
+   "line": 13,
+   "lines": [
+    [
+     308,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXII"
+  },
+  {
+   "scan": 308,
+   "line": 16,
+   "lines": [
+    [
+     308,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXIII"
+  },
+  {
+   "scan": 308,
+   "line": 19,
+   "lines": [
+    [
+     308,
+     19
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXIV"
+  },
+  {
+   "scan": 309,
+   "line": 1,
+   "lines": [
+    [
+     309,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXV"
+  },
+  {
+   "scan": 309,
+   "line": 6,
+   "lines": [
+    [
+     309,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXVI"
+  },
+  {
+   "scan": 309,
+   "line": 8,
+   "lines": [
+    [
+     309,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXVII"
+  },
+  {
+   "scan": 309,
+   "line": 11,
+   "lines": [
+    [
+     309,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXVIII"
+  },
+  {
+   "scan": 309,
+   "line": 14,
+   "lines": [
+    [
+     309,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXIX"
+  },
+  {
+   "scan": 309,
+   "line": 17,
+   "lines": [
+    [
+     309,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXX"
+  },
+  {
+   "scan": 309,
+   "line": 20,
+   "lines": [
+    [
+     309,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXI"
+  },
+  {
+   "scan": 310,
+   "line": 1,
+   "lines": [
+    [
+     310,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXII"
+  },
+  {
+   "scan": 310,
+   "line": 3,
+   "lines": [
+    [
+     310,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXIII"
+  },
+  {
+   "scan": 310,
+   "line": 5,
+   "lines": [
+    [
+     310,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXIV"
+  },
+  {
+   "scan": 310,
+   "line": 7,
+   "lines": [
+    [
+     310,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXV"
+  },
+  {
+   "scan": 310,
+   "line": 9,
+   "lines": [
+    [
+     310,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXVI"
+  },
+  {
+   "scan": 310,
+   "line": 11,
+   "lines": [
+    [
+     310,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXVII"
+  },
+  {
+   "scan": 311,
+   "line": 1,
+   "lines": [
+    [
+     311,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXVIII"
+  },
+  {
+   "scan": 311,
+   "line": 3,
+   "lines": [
+    [
+     311,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium LXXXIX"
+  },
+  {
+   "scan": 311,
+   "line": 9,
+   "lines": [
+    [
+     311,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCII"
+  },
+  {
+   "scan": 311,
+   "line": 11,
+   "lines": [
+    [
+     311,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCIII"
+  },
+  {
+   "scan": 312,
+   "line": 1,
+   "lines": [
+    [
+     312,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCIV"
+  },
+  {
+   "scan": 312,
+   "line": 7,
+   "lines": [
+    [
+     312,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCVI"
+  },
+  {
+   "scan": 312,
+   "line": 12,
+   "lines": [
+    [
+     312,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCVII"
+  },
+  {
+   "scan": 312,
+   "line": 14,
+   "lines": [
+    [
+     312,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCVIII"
+  },
+  {
+   "scan": 312,
+   "line": 17,
+   "lines": [
+    [
+     312,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium XCIX"
+  },
+  {
+   "scan": 313,
+   "line": 11,
+   "lines": [
+    [
+     313,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CIII"
+  },
+  {
+   "scan": 314,
+   "line": 4,
+   "lines": [
+    [
+     314,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CVII"
+  },
+  {
+   "scan": 314,
+   "line": 7,
+   "lines": [
+    [
+     314,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CVIII"
+  },
+  {
+   "scan": 314,
+   "line": 18,
+   "lines": [
+    [
+     314,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CXII"
+  },
+  {
+   "scan": 315,
+   "line": 1,
+   "lines": [
+    [
+     315,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CXIII"
+  },
+  {
+   "scan": 317,
+   "line": 1,
+   "lines": [
+    [
+     317,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CXXVIII"
+  },
+  {
+   "scan": 317,
+   "line": 3,
+   "lines": [
+    [
+     317,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CXXIX"
+  },
+  {
+   "scan": 317,
+   "line": 5,
+   "lines": [
+    [
+     317,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CXXX"
+  },
+  {
+   "scan": 317,
+   "line": 7,
+   "lines": [
+    [
+     317,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CXXXI"
+  },
+  {
+   "scan": 317,
+   "line": 9,
+   "lines": [
+    [
+     317,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CXXXII"
+  },
+  {
+   "scan": 317,
+   "line": 12,
+   "lines": [
+    [
+     317,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CXXXIII"
+  },
+  {
+   "scan": 317,
+   "line": 14,
+   "lines": [
+    [
+     317,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Adagium CXXXIV"
+  },
+  {
+   "scan": 319,
+   "line": 19,
+   "lines": [
+    [
+     319,
+     19
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia hemisticha I"
+  },
+  {
+   "scan": 319,
+   "line": 19,
+   "lines": [
+    [
+     319,
+     19
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia hemisticha II"
+  },
+  {
+   "scan": 323,
+   "line": 18,
+   "lines": [
+    [
+     323,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia hemisticha VIII"
+  },
+  {
+   "scan": 327,
+   "line": 5,
+   "lines": [
+    [
+     327,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXII"
+  },
+  {
+   "scan": 327,
+   "line": 7,
+   "lines": [
+    [
+     327,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXIII"
+  },
+  {
+   "scan": 327,
+   "line": 9,
+   "lines": [
+    [
+     327,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXIV"
+  },
+  {
+   "scan": 327,
+   "line": 13,
+   "lines": [
+    [
+     327,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXVI"
+  },
+  {
+   "scan": 328,
+   "line": 1,
+   "lines": [
+    [
+     328,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXVII"
+  },
+  {
+   "scan": 328,
+   "line": 3,
+   "lines": [
+    [
+     328,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXVIII"
+  },
+  {
+   "scan": 328,
+   "line": 5,
+   "lines": [
+    [
+     328,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXIX"
+  },
+  {
+   "scan": 328,
+   "line": 9,
+   "lines": [
+    [
+     328,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXXI"
+  },
+  {
+   "scan": 328,
+   "line": 11,
+   "lines": [
+    [
+     328,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXXII"
+  },
+  {
+   "scan": 328,
+   "line": 13,
+   "lines": [
+    [
+     328,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXXIII"
+  },
+  {
+   "scan": 329,
+   "line": 2,
+   "lines": [
+    [
+     329,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXXIV"
+  },
+  {
+   "scan": 329,
+   "line": 4,
+   "lines": [
+    [
+     329,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXXV"
+  },
+  {
+   "scan": 329,
+   "line": 6,
+   "lines": [
+    [
+     329,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXXVI"
+  },
+  {
+   "scan": 329,
+   "line": 8,
+   "lines": [
+    [
+     329,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXXVII"
+  },
+  {
+   "scan": 329,
+   "line": 10,
+   "lines": [
+    [
+     329,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXXVIII"
+  },
+  {
+   "scan": 330,
+   "line": 1,
+   "lines": [
+    [
+     330,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha, integri & unius versus"
+  },
+  {
+   "scan": 330,
+   "line": 2,
+   "lines": [
+    [
+     330,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XXXIX"
+  },
+  {
+   "scan": 332,
+   "line": 7,
+   "lines": [
+    [
+     332,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XLII"
+  },
+  {
+   "scan": 332,
+   "line": 16,
+   "lines": [
+    [
+     332,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XLII"
+  },
+  {
+   "scan": 332,
+   "line": 21,
+   "lines": [
+    [
+     332,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XLIII"
+  },
+  {
+   "scan": 333,
+   "line": 1,
+   "lines": [
+    [
+     333,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XLIV"
+  },
+  {
+   "scan": 333,
+   "line": 8,
+   "lines": [
+    [
+     333,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XLVI"
+  },
+  {
+   "scan": 333,
+   "line": 12,
+   "lines": [
+    [
+     333,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XLVII"
+  },
+  {
+   "scan": 333,
+   "line": 16,
+   "lines": [
+    [
+     333,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XLVIII"
+  },
+  {
+   "scan": 334,
+   "line": 1,
+   "lines": [
+    [
+     334,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha XLIX"
+  },
+  {
+   "scan": 334,
+   "line": 17,
+   "lines": [
+    [
+     334,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha LIII"
+  },
+  {
+   "scan": 335,
+   "line": 10,
+   "lines": [
+    [
+     335,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha LVII"
+  },
+  {
+   "scan": 335,
+   "line": 13,
+   "lines": [
+    [
+     335,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha LVIII"
+  },
+  {
+   "scan": 336,
+   "line": 10,
+   "lines": [
+    [
+     336,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha LXII"
+  },
+  {
+   "scan": 336,
+   "line": 13,
+   "lines": [
+    [
+     336,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha LXIII"
+  },
+  {
+   "scan": 337,
+   "line": 1,
+   "lines": [
+    [
+     337,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha LXIV"
+  },
+  {
+   "scan": 337,
+   "line": 5,
+   "lines": [
+    [
+     337,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Adagia monosticha LXVI"
+  },
+  {
+   "scan": 338,
+   "line": 8,
+   "lines": [
+    [
+     338,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Γνῶμαι ἡμίστιχοι"
+  },
+  {
+   "scan": 338,
+   "line": 8,
+   "lines": [
+    [
+     338,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Γνῶμαι ἡμίστιχοι VI"
+  },
+  {
+   "scan": 339,
+   "line": 6,
+   "lines": [
+    [
+     339,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Γνῶμαι ἡμίστιχοι VIII"
+  },
+  {
+   "scan": 340,
+   "line": 1,
+   "lines": [
+    [
+     340,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Γνῶμαι μονόστιχοι"
+  },
+  {
+   "scan": 340,
+   "line": 2,
+   "lines": [
+    [
+     340,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Γνῶμαι μονόστιχοι XIII"
+  },
+  {
+   "scan": 343,
+   "line": 2,
+   "lines": [
+    [
+     343,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXVI"
+  },
+  {
+   "scan": 343,
+   "line": 5,
+   "lines": [
+    [
+     343,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXVII"
+  },
+  {
+   "scan": 343,
+   "line": 8,
+   "lines": [
+    [
+     343,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXVIII"
+  },
+  {
+   "scan": 343,
+   "line": 11,
+   "lines": [
+    [
+     343,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXIX"
+  },
+  {
+   "scan": 344,
+   "line": 4,
+   "lines": [
+    [
+     344,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXXI"
+  },
+  {
+   "scan": 344,
+   "line": 7,
+   "lines": [
+    [
+     344,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXXII"
+  },
+  {
+   "scan": 344,
+   "line": 10,
+   "lines": [
+    [
+     344,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXXIII"
+  },
+  {
+   "scan": 345,
+   "line": 1,
+   "lines": [
+    [
+     345,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Et quae pluribus versibus constant"
+  },
+  {
+   "scan": 345,
+   "line": 2,
+   "lines": [
+    [
+     345,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXXIV"
+  },
+  {
+   "scan": 345,
+   "line": 5,
+   "lines": [
+    [
+     345,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXXV"
+  },
+  {
+   "scan": 345,
+   "line": 8,
+   "lines": [
+    [
+     345,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXXVI"
+  },
+  {
+   "scan": 346,
+   "line": 2,
+   "lines": [
+    [
+     346,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXXVII"
+  },
+  {
+   "scan": 346,
+   "line": 5,
+   "lines": [
+    [
+     346,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXXVIII"
+  },
+  {
+   "scan": 347,
+   "line": 7,
+   "lines": [
+    [
+     347,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XXXIX"
+  },
+  {
+   "scan": 348,
+   "line": 7,
+   "lines": [
+    [
+     348,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XLII"
+  },
+  {
+   "scan": 349,
+   "line": 2,
+   "lines": [
+    [
+     349,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XLIII"
+  },
+  {
+   "scan": 349,
+   "line": 5,
+   "lines": [
+    [
+     349,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XLIV"
+  },
+  {
+   "scan": 350,
+   "line": 5,
+   "lines": [
+    [
+     350,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XLVI"
+  },
+  {
+   "scan": 350,
+   "line": 9,
+   "lines": [
+    [
+     350,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XLVII"
+  },
+  {
+   "scan": 351,
+   "line": 1,
+   "lines": [
+    [
+     351,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XLVIII"
+  },
+  {
+   "scan": 351,
+   "line": 3,
+   "lines": [
+    [
+     351,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae XLIX"
+  },
+  {
+   "scan": 353,
+   "line": 3,
+   "lines": [
+    [
+     353,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae LIII"
+  },
+  {
+   "scan": 355,
+   "line": 3,
+   "lines": [
+    [
+     355,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae LVII"
+  },
+  {
+   "scan": 356,
+   "line": 1,
+   "lines": [
+    [
+     356,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae LVIII"
+  },
+  {
+   "scan": 359,
+   "line": 5,
+   "lines": [
+    [
+     359,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Sententiae LIX"
+  },
+  {
+   "scan": 368,
+   "line": 1,
+   "lines": [
+    [
+     368,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "سورة المؤمنون مكية ثلاثون وأربع آيات"
+  },
+  {
+   "scan": 369,
+   "line": 1,
+   "lines": [
+    [
+     369,
+     1
+    ],
+    [
+     369,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXI, in quo mentio fit Locmani, in urbe Mecca traditum, & constans triginta quatuor versibus"
+  },
+  {
+   "scan": 379,
+   "line": 1,
+   "lines": [
+    [
+     379,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Caput XXXI"
+  },
+  {
+   "scan": 384,
+   "line": 2,
+   "lines": [
+    [
+     384,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "سورة الصف أربع عشرة آية"
+  },
+  {
+   "scan": 385,
+   "line": 21,
+   "lines": [
+    [
+     385,
+     21
+    ]
+   ],
+   "level": 1,
+   "title": "Caput ACIEI, quatuordecim versuum"
+  },
+  {
+   "scan": 390,
+   "line": 11,
+   "lines": [
+    [
+     390,
+     11
+    ],
+    [
+     390,
+     12
+    ],
+    [
+     390,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Caput ASSAFFI, i.e. Aciei, traditum Medinae, versibus quatuordecim constans"
+  },
+  {
+   "scan": 398,
+   "line": 1,
+   "lines": [
+    [
+     398,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "المقامة الأولى الصنعانية"
+  },
+  {
+   "scan": 399,
+   "line": 1,
+   "lines": [
+    [
+     399,
+     1
+    ],
+    [
+     399,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Consessus primus Sananensis"
+  },
+  {
+   "scan": 413,
+   "line": 1,
+   "lines": [
+    [
+     413,
+     1
+    ],
+    [
+     413,
+     2
+    ],
+    [
+     413,
+     3
+    ],
+    [
+     413,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Infit V. Rev. Abu 'lola, Ahmed, fil. Abdallae, fil. Soliman, more encomiastico"
+  },
+  {
+   "scan": 414,
+   "line": 11,
+   "lines": [
+    [
+     414,
+     11
+    ]
+   ],
+   "level": 1,
+   "title": "قصيدة أبي العلى المعري"
+  },
+  {
+   "scan": 416,
+   "line": 4,
+   "lines": [
+    [
+     416,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "قصيدة أبي العلى المعري"
+  },
+  {
+   "scan": 437,
+   "line": 1,
+   "lines": [
+    [
+     437,
+     1
+    ],
+    [
+     437,
+     2
+    ],
+    [
+     437,
+     3
+    ],
+    [
+     437,
+     4
+    ],
+    [
+     437,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Exegesis sive homilia in festum Natalis Benedicti (Dominici sive Salutiferi), autore Patre Sancto, Catholico, Patriarcha, D. Elia Tertio, vulgo dicto Ibn Haditi"
+  },
+  {
+   "scan": 450,
+   "line": 0,
+   "lines": [
+    [
+     450,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Proverbia seu sententiae"
+  },
+  {
+   "scan": 459,
+   "line": 1,
+   "lines": [
+    [
+     459,
+     1
+    ],
+    [
+     459,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Sententiae petitae ex poetis. Versus dimidiati"
+  },
+  {
+   "scan": 461,
+   "line": 1,
+   "lines": [
+    [
+     461,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Versus integri & singulares"
+  },
+  {
+   "scan": 463,
+   "line": 1,
+   "lines": [
+    [
+     463,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Plurium versuum dicta"
+  },
+  {
+   "scan": 465,
+   "line": 1,
+   "lines": [
+    [
+     465,
+     1
+    ],
+    [
+     465,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Caput secundum. De syntaxi verborum"
+  },
+  {
+   "scan": 467,
+   "line": 1,
+   "lines": [
+    [
+     467,
+     1
+    ],
+    [
+     467,
+     2
+    ],
+    [
+     467,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Caput Corani XXXII"
+  },
+  {
+   "scan": 470,
+   "line": 2,
+   "lines": [
+    [
+     470,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "في الهمزة المضمومة مع الباء والطويل الثالث"
+  },
+  {
+   "scan": 471,
+   "line": 8,
+   "lines": [
+    [
+     471,
+     8
+    ],
+    [
+     471,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Caput tertium. De syntaxi particularum"
+  }
+ ],
+ "book": "A collected volume of Erpenius's Arabic grammar (five books, with an appendix of canons), followed by Golius's edition of Locman's fables, a set of Arabic sentences and adagia, and further Arabic texts (Qur'anic chapters, maqamat, poems, a homily, proverbs), the whole built as a series of numbered books, chapters and sections.",
+ "series": [
+  {
+   "label": "Liber",
+   "first": "I",
+   "last": "V",
+   "count": 5,
+   "level": 1,
+   "found": 33
+  },
+  {
+   "label": "Caput",
+   "first": "I",
+   "last": "XI",
+   "count": 37,
+   "level": 2,
+   "found": 274
+  },
+  {
+   "label": "Fabulae Locmani",
+   "first": "I",
+   "last": "XL",
+   "count": 40,
+   "level": 1,
+   "found": 33
+  },
+  {
+   "label": "Sententiae",
+   "first": "I",
+   "last": "C",
+   "count": 100,
+   "level": 1,
+   "found": 33
+  },
+  {
+   "label": "Adagia Arabica",
+   "first": "I",
+   "last": "CXXXIV",
+   "count": 134,
+   "level": 1,
+   "found": 163
+  },
+  {
+   "label": "Adagia hemisticha",
+   "first": "I",
+   "last": "XII",
+   "count": 12,
+   "level": 2,
+   "found": 274
+  },
+  {
+   "label": "Adagia monosticha",
+   "first": "XXXIX",
+   "last": "LXVI",
+   "count": 28,
+   "level": 2,
+   "found": 274
+  },
+  {
+   "label": "Gnome hemistichae",
+   "first": "I",
+   "last": "XII",
+   "count": 12,
+   "level": 2,
+   "found": 274
+  },
+  {
+   "label": "Gnome monostichae",
+   "first": "XIII",
+   "last": "XXXIII",
+   "count": 21,
+   "level": 2,
+   "found": 274
+  },
+  {
+   "label": "Sententiae plurium versuum",
+   "first": "XXXIV",
+   "last": "LIX",
+   "count": 26,
+   "level": 2,
+   "found": 274
+  }
+ ],
+ "taste": 25,
+ "doubt": "33 of 100 of series 'Sententiae'",
+ "input": 70073,
+ "output": 25284
+}
