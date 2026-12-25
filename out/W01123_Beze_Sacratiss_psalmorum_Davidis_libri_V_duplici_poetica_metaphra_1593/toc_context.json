@@ -1,0 +1,13434 @@
+{
+ "work": "W01123_Beze_Sacratiss_psalmorum_Davidis_libri_V_duplici_poetica_metaphra_1593",
+ "made": "2026-12-25T21:01:35",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+ "prompt": "655260ce46aa8978",
+ "candidates": 1911,
+ "cost_usd": 0.00695,
+ "dropped": [
+  "title 'Psalmus secundus, Quare fremuerunt gentes' is not in 'PSAL. II.': to the scan",
+  "title 'Psalmus decimus nonus, Caeli enarrant gloriam Dei' is not in 'PSAL. XIX.': to the scan",
+  "title 'Idem Psalmus vicesimus primus monocolos' moved from 'PSAL. XXI. caput Regis corona illustre deuncis tui.' to 'Psalmus vicesimusprimus,'",
+  "title 'Psalmus vicesimus primus, Domine in virtute tua laetabitur rex' is not in 'PSAL. XXI.': to the scan",
+  "title 'Psalmus vicesimus secundus, Deus Deus meus respice in me' moved from 'PSAL. XXII.' to 'Idem Psalmus vicesimus secundus monoco-'",
+  "title 'Psalmus vicesimus quintus, Ad te Domine levavi animam meam' is not in 'PSAL. XXV.': to the scan",
+  "title 'Psalmus vicesimus septimus, Dominus illuminatio mea' is not in 'PSAL. XXVII.': to the scan",
+  "title 'Psalmus vicesimus nonus, Afferte Domino filii Dei' moved from 'PSAL. XXIX.' to 'Psalmus tricesimus, ὁ χαρμὸς, Davidis.'",
+  "title 'Psalmus tricesimus, Exaltabo te Domine' moved from 'PSAL. XXX.' to 'Psalmus tricesimusprimus εὐκτικός, Davidis.'",
+  "title 'Psalmus tricesimus primus, In te Domine speravi' moved from 'PSAL. XXXI.' to 'Eiusdem Psalmi tricesimiprimi'",
+  "title 'Psalmus tricesimus secundus, Beati quorum remissae sunt' moved from 'PSAL. XXXII.' to 'Psalmus tricesimustertius, ὁ χαρακτηρικὸς, Davidis.'",
+  "title 'Psalmus tricesimus quartus, Benedicam Dominum' moved from 'PSAL. XXXIIII.' to 'Eiusdem Psalmi tricesimiquarti-'",
+  "title 'Psalmus tricesimus quintus, Iudica Domine nocentes' moved from 'PSAL. XXXV.' to 'Idem Psalmus tricesimusquintus monocolos,'",
+  "title 'Psalmus tricesimus septimus, Noli aemulari in' is not in 'PSAL. XXXVII.': to the scan",
+  "title 'Psalmus tricesimus octavus, Domine ne in furore tuo arguas' moved from 'PSAL. XXXVIII.' to 'Psalmus tricesimus octavus dicolos tetrastrophos: primus'",
+  "title 'Psalmus tricesimus nonus, Dixi custodiam vias meas' moved from 'PSAL. XXXIX.' to 'Eiusdem Psalmi tricesiminoni INTERPRETATIO.'",
+  "title 'Psalmus quadragesimus secundus' moved from 'PSAL. XLII.' to 'Eiusdem Psalmi quadragesimisecundi'",
+  "title 'Psalmus quadragesimus tertius, Iudica me Deus' moved from 'PSAL. XLIII.' to 'Psalmus quadragesimustertius, ἀκτικὸς, Davidis.'",
+  "title 'Psalmus quadragesimus quintus, Eructavit cor meum verbum' is not in 'PSAL. XLV.': to the scan",
+  "title 'Psalmus quadragesimus septimus, Omnes gentes plaudite' moved from 'PSAL. XLVII.' to 'Eiusdem Psalmi quadragesimiseptimi'",
+  "title 'Psalmus quadragesimus octavus, Magnus Dominus' moved from 'PSAL. XLVIII.' to 'Eiusdem Psalmi quadragesimioctaui'",
+  "title 'Psalmus quadragesimus nonus, Audite haec omnes' moved from 'PSAL. XLIX.' to 'Eiusdem Psalmi quadragesiminoni'",
+  "title 'Psalmus quinquagesimus quartus, Deus in nomine tuo salvum' moved from 'PSAL. LIIII.' to 'Eiusdem Psalmi quinquagesimiquarti'",
+  "title 'Psalmus quinquagesimus nonus, Eripe me de inimicis meis' moved from 'PSAL. LIX.' to 'Psalmus quinquagesimus nonus, dicolos distrophos, ut deci-'",
+  "title 'Psalmus sexagesimus tertius, Deus Deus meus ad te' moved from 'PSAL. LXIII.' to 'Eiusdem Psalmi sexagesimiter tij'",
+  "title 'Psalmus sexagesimus sextus, Iubilate Deo omnis terra' is not in 'PSAL. LXVI.': to the scan",
+  "title 'Psalmus sexagesimus nonus, Salvum me fac Deus' moved from 'PSAL. LXIX.' to 'Idem Psalmus sexagesimusnonus, monocolos ut'",
+  "title 'Psalmus septuagesimus, Deus in adiutorium meum' moved from 'PSAL. LXX.' to 'Idem Psalmus septuagesimus monocolos, ut secundus.'",
+  "title 'Psalmus septuagesimus primus, In te Domine speravi' moved from 'PSAL. LXXI.' to 'Eiusdem Psalmi septuagesimiprimi'",
+  "title 'Psalmus septuagesimus secundus, Deus iudicium tuum regi' moved from 'PSAL. LXXIII.' to 'Eiusdem Psalmi septuagesimisecundi'",
+  "title 'Psalmus septuagesimus tertius' moved from 'PSAL. LXXIII.' to 'Eiusdem Psalmi septuagesimiter tij'",
+  "title 'Psalmus septuagesimus quartus, Ut quid Deus repulisti' is not in 'PSAL. LXXIIII.': to the scan",
+  "title 'Psalmus septuagesimus quintus, Confitebimur tibi Deus' moved from 'PSAL. LXXV.' to 'Eiusdem Psalmi septuagesimiquinti'",
+  "title 'Psalmus septuagesimus sextus, Notus in Iudaea Deus' moved from 'PSAL. LXXVI.' to 'Psalmus septuagesimus sextus, ἀχειρικός, Asaphi.'",
+  "title 'Psalmus septuagesimus septimus, Voce mea ad Dominum' moved from 'PSAL. LXXVII.' to 'Eiusdem Psalmi septuagesimiseptimi-'",
+  "title 'Psalmus septuagesimus octavus, Attendite popule meus' is not in 'PSAL. LXXVII.': to the scan",
+  "title 'Psalmus septuagesimus nonus, Deus venerunt gentes' moved from 'PSAL. LXXIX.' to 'Idem Psalmus septuagesimusnonus, dicolos'",
+  "title 'Psalmus octuagesimus, Qui regis Israel intende' is not in 'PSAL. LXXX.': to the scan",
+  "title 'Psalmus octuagesimus primus, Exultate Deo adiutori' moved from 'PSAL. LXXXI.' to 'Eiusdem Psalmi octuagesimiprimi'",
+  "title 'Psalmus octuagesimus tertius, Deus quis similis erit tibi' moved from 'PSAL. LXXXIIII.' to 'Psalmus octuagesimus quartus θυμικός, Coribarum. Argumentum & usus.'",
+  "title 'Psalmus octuagesimus quartus, Quam dilecta tabernacula' moved from 'PSAL. LXXXIIII.' to 'Psalmus octuagesimus quintus, ὀγδοηκοστὸς, Coritarum.'",
+  "title 'Psalmus octuagesimus sextus, Inclina Domine aurem tuam' is not in 'PSAL. LXXXVI.': to the scan",
+  "title 'Psalmus octuagesimus septimus, Fundamenta eius in montibus sanctis' moved from 'PSAL. LXXXVII.Fundament. eius in, &c.Carm. gen. III.' to 'Psalmus octuagesimus septimus διὰ'",
+  "title 'Psalmus octuagesimus octavus, Domine Deus salutis meae' is not in 'PSAL. LXXXVIII.': to the scan",
+  "title 'Psalmus octuagesimus nonus, Misericordias Domini in aeternum cantabo' moved from 'PSAL. LXXXIX.' to 'Idem Psalmus octuagesimusnonus, monocolos, vt'",
+  "title 'Psalmus nonagesimus' moved from 'PSAL. XC.' to 'Idem Psalmus nonagesimus, dicolos distrophos,'",
+  "title 'Psalmus nonagesimus primus, Qui habitat in adiutorio altissimi' is not in 'PSAL. XCI.': to the scan",
+  "title 'Psalmus nonagesimus quartus, Deus ultionum Dominus' moved from 'PSAL. XCIIII.' to 'Eiusdem Psalmi nonagesimiquarti'",
+  "title 'Psalmus nonagesimus septimus, Dominus regnavit exultet terra' moved from 'PSAL. XCVII.' to 'Idem Psalmus nonagesimusseptimus, monocolos, ut'",
+  "title 'Psalmus nonagesimus octavus, Cantate Domino canticum novum' is not in 'PSAL. XCVIII.': to the scan",
+  "title 'Psalmus nonagesimus nonus, Dominus regnavit irascantur populi' is not in 'PSAL. XCIX.': to the scan",
+  "title 'Psalmus centesimus octavus, Paratum cor meum Deus' moved from 'PSAL. CVIII.' to 'Psalmus centesimus nonus, עֵדוּת, Davidis.'",
+  "title 'Psalmus centesimus vicesimus primus, Levavi oculos meos in montes' moved from 'PSAL. CXXI.' to 'Psalmus centesimus vicesimus secundus, qui est Ascensio-'",
+  "title 'Psalmus centesimus vicesimus secundus, Laetatus sum in his quae dicta sunt' moved from 'PSAL. CXXII.Lætatus sum in his quæ, &c. Carm. gen. xxv.' to 'Psalmus centesimus vicesimus secundus, qui est Ascensio-'",
+  "title 'Psalmus centesimus vicesimus sextus, In convertendo Dominus captivitatem Sion' moved from 'PSAL. CXXVI.' to 'Psalmus centesimus vicesimus septimus, qui est'",
+  "title 'Psalmus centesimus vicesimus nonus, Saepe expugnaverunt me' moved from 'PSAL. CXXIX. Sæpe expugnauerunt, &c. Carm. gen. xxvi.' to 'Psalmus centesimus vicesimusnonus, qui est'",
+  "title 'Psalmus centesimus tricesimus secundus, Memento Domine David' moved from 'PSAL. CXXXII.' to 'Eiusdem Psalmi centesimi tricesimisecundi'",
+  "title 'Psalmus centesimus tricesimus tertius, Ecce quam bonum' moved from 'PSAL. CXXXIII.' to 'Eiusdem Psalmi centesimi tricesimiter tij'",
+  "title 'Psalmus centesimus tricesimus quartus, Ecce nunc benedicite' moved from 'PSAL. CXXXIIII.' to 'Eiusdem Psalmi centesimi tricesimiquarti-'",
+  "title 'Psalmus centesimus tricesimus quintus, Laudate nomen Domini' moved from 'PSAL. CXXXV.' to 'Eiusdem Psalmi centesimi tricesimiquinti-'",
+  "title 'Psalmus centesimus tricesimus septimus, Super flumina Babylonis' moved from 'PSAL. CXXXVII.' to 'Eiusdem Psalmi centesimi tricesimiseptimi'",
+  "title 'Psalmus centesimus tricesimus octavus, Confitebor tibi Domine' moved from 'PSAL. CXXXVIII.' to 'Eiusdem Psalmi centesimi tricesimi octaui'",
+  "title 'Psalmus centesimus tricesimus nonus, Domine probasti me' moved from 'PSAL. CXXXIX.' to 'Eiusdem Psalmi centesimi tricesimi noni'",
+  "title 'Psalmus centesimus quadragesimus primus, Domine clamavi ad te exaudi' moved from 'PSAL. CXLII.' to 'Eiusdem Psalmi centesimi quadragesimi primi'",
+  "title 'Psalmus centesimus quadragesimus octavus, Laudate Dominum de caelis' moved from 'PSAL. CXLVIIII.' to 'Eiusdem Psalmi centesimi quadragesimioctaui'",
+  "title 'Psalmus centesimus quadragesimus nonus, Cantate Domino canticum novum' moved from 'PSAL. CXLIX.' to 'Eiusdem Psalmi centesimi quadragesiminoni'",
+  "title 'Canticum Isaiae paracleticum et propheticum, Esa. 26' moved from 'Canticum Isaiæ παράκλητικὸν καὶ προφητικὸν, Esa. 26. 1.' to 'Canticum Ifaiæ [illegible, ~10 letters] προφητικὸν, Efai. 5.'",
+  "title 'Storge, Nuntius' moved from 'FEDITHES.' to 'STORGE. NVNCIVS.'",
+  "order: {'ids': [225.5], 'level': 3, 'title': 'Idem Psalmus vicesimus primus monocolos'}",
+  "order: {'ids': [361.5], 'level': 3, 'title': 'Psalmus tricesimus quartus, Benedicam Dominum'}",
+  "order: {'ids': [440.5], 'level': 2, 'title': 'Psalmus quadragesimus secundus'}",
+  "order: {'ids': [447.5], 'level': 3, 'title': 'Psalmus quadragesimus tertius, Iudica me Deus'}",
+  "order: {'ids': [561.5], 'level': 3, 'title': 'Psalmus quinquagesimus quartus, Deus in nomine tuo salvum'}",
+  "order: {'ids': [640.5], 'level': 3, 'title': 'Psalmus sexagesimus tertius, Deus Deus meus ad te'}",
+  "order: {'ids': [716.5], 'level': 3, 'title': 'Psalmus septuagesimus, Deus in adiutorium meum'}",
+  "order: {'ids': [733.5], 'level': 3, 'title': 'Psalmus septuagesimus secundus, Deus iudicium tuum regi'}",
+  "order: {'ids': [746.5], 'level': 2, 'title': 'Psalmus septuagesimus tertius'}",
+  "order: {'ids': [764.5], 'level': 3, 'title': 'Psalmus septuagesimus quintus, Confitebimur tibi Deus'}",
+  "order: {'ids': [772.5], 'level': 3, 'title': 'Psalmus septuagesimus sextus, Notus in Iudaea Deus'}",
+  "order: {'ids': [826.5], 'level': 3, 'title': 'Psalmus octuagesimus primus, Exultate Deo adiutori'}",
+  "order: {'ids': [877.5], 'level': 3, 'title': 'Psalmus octuagesimus septimus, Fundamenta eius in montibus sanctis'}",
+  "order: {'ids': [912.5], 'level': 2, 'title': 'Psalmus nonagesimus'}",
+  "order: {'ids': [949.5], 'level': 3, 'title': 'Psalmus nonagesimus quartus, Deus ultionum Dominus'}",
+  "order: {'ids': [1399.5], 'level': 3, 'title': 'Psalmus centesimus vicesimus secundus, Laetatus sum in his quae dicta sunt'}",
+  "order: {'ids': [1467.5], 'level': 3, 'title': 'Psalmus centesimus vicesimus nonus, Saepe expugnaverunt me'}",
+  "order: {'ids': [1509.5], 'level': 3, 'title': 'Psalmus centesimus tricesimus tertius, Ecce quam bonum'}",
+  "order: {'ids': [1516.5], 'level': 3, 'title': 'Psalmus centesimus tricesimus quartus, Ecce nunc benedicite'}",
+  "order: {'ids': [1547.5], 'level': 3, 'title': 'Psalmus centesimus tricesimus octavus, Confitebor tibi Domine'}",
+  "order: {'ids': [1638.5], 'level': 3, 'title': 'Psalmus centesimus quadragesimus octavus, Laudate Dominum de caelis'}",
+  "order: {'ids': [1717.5], 'level': 2, 'title': 'Canticum Isaiae paracleticum et propheticum, Esa. 26'}",
+  "'Psalmus secundus, Quare fremuerunt gentes' found on scan 28",
+  "'Psalmus decimus nonus, Caeli enarrant gloriam Dei' found on scan 110",
+  "'Psalmus vicesimus primus, Domine in virtute tua laetabitur rex' found on scan 120",
+  "'Psalmus vicesimus quintus, Ad te Domine levavi animam meam' found on scan 142",
+  "'Psalmus vicesimus septimus, Dominus illuminatio mea' found on scan 154",
+  "'Psalmus tricesimus septimus, Noli aemulari in' found on scan 220",
+  "'Psalmus quadragesimus quintus, Eructavit cor meum verbum' found on scan 278",
+  "'Psalmus sexagesimus sextus, Iubilate Deo omnis terra' found on scan 388",
+  "'Psalmus septuagesimus quartus, Ut quid Deus repulisti' found on scan 448",
+  "'Psalmus septuagesimus octavus, Attendite popule meus' found on scan 476",
+  "'Psalmus octuagesimus, Qui regis Israel intende' found on scan 494",
+  "'Psalmus octuagesimus sextus, Inclina Domine aurem tuam' found on scan 522"
+ ],
+ "toc": [
+  {
+   "scan": 6,
+   "line": 0,
+   "lines": [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Sacratissimorum Psalmorum Davidis libri V"
+  },
+  {
+   "scan": 7,
+   "line": 1,
+   "lines": [
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Ad Mariam illustrissimam Scotorum reginam"
+  },
+  {
+   "scan": 8,
+   "line": 1,
+   "lines": [
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Illustrissimae nobilitatis domino D. Henrico Huntingtoniae comiti"
+  },
+  {
+   "scan": 9,
+   "line": 0,
+   "lines": [
+    [
+     9,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Praefatio"
+  },
+  {
+   "scan": 14,
+   "line": 1,
+   "lines": [
+    [
+     14,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "In sacros Psalmos"
+  },
+  {
+   "scan": 14,
+   "line": 13,
+   "lines": [
+    [
+     14,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "In eosdem"
+  },
+  {
+   "scan": 15,
+   "line": 1,
+   "lines": [
+    [
+     15,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Theodoro Bezae P. L."
+  },
+  {
+   "scan": 17,
+   "line": 1,
+   "lines": [
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Index seu tabella continens propositiones et argumenta singulorum Psalmorum Davidis"
+  },
+  {
+   "scan": 18,
+   "line": 1,
+   "lines": [
+    [
+     18,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Alii pertinent ad genus demonstrativum"
+  },
+  {
+   "scan": 18,
+   "line": 18,
+   "lines": [
+    [
+     18,
+     18
+    ]
+   ],
+   "level": 1,
+   "title": "Alii pertinent ad genus suasorium"
+  },
+  {
+   "scan": 20,
+   "line": 1,
+   "lines": [
+    [
+     20,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Brevis index Psalmorum genera ostendens"
+  },
+  {
+   "scan": 22,
+   "line": 0,
+   "lines": [
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Psalmorum Davidis et aliorum prophetarum libri quinque"
+  },
+  {
+   "scan": 23,
+   "line": 1,
+   "lines": [
+    [
+     23,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Liber primus"
+  },
+  {
+   "scan": 23,
+   "line": 2,
+   "lines": [
+    [
+     23,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus primus"
+  },
+  {
+   "scan": 23,
+   "line": 3,
+   "lines": [
+    [
+     23,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus Psalmi primi"
+  },
+  {
+   "scan": 23,
+   "line": 13,
+   "lines": [
+    [
+     23,
+     13
+    ],
+    [
+     23,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi primi paraphrasis"
+  },
+  {
+   "scan": 24,
+   "line": 14,
+   "lines": [
+    [
+     24,
+     14
+    ],
+    [
+     24,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi primi interpretatio"
+  },
+  {
+   "scan": 24,
+   "line": 28,
+   "lines": [
+    [
+     24,
+     28
+    ],
+    [
+     24,
+     29
+    ],
+    [
+     24,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus primus, Beatus vir qui non abiit in consilio"
+  },
+  {
+   "scan": 25,
+   "line": 21,
+   "lines": [
+    [
+     25,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus secundus"
+  },
+  {
+   "scan": 25,
+   "line": 22,
+   "lines": [
+    [
+     25,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 25,
+   "line": 29,
+   "lines": [
+    [
+     25,
+     29
+    ],
+    [
+     25,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi secundi paraphrasis"
+  },
+  {
+   "scan": 26,
+   "line": 28,
+   "lines": [
+    [
+     26,
+     28
+    ],
+    [
+     26,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi secundi interpretatio"
+  },
+  {
+   "scan": 28,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psal. II. Quare fremuerunt gentes?"
+  },
+  {
+   "scan": 29,
+   "line": 27,
+   "lines": [
+    [
+     29,
+     27
+    ],
+    [
+     29,
+     28
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tertius"
+  },
+  {
+   "scan": 29,
+   "line": 29,
+   "lines": [
+    [
+     29,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 29,
+   "line": 33,
+   "lines": [
+    [
+     29,
+     33
+    ],
+    [
+     29,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tertii paraphrasis"
+  },
+  {
+   "scan": 30,
+   "line": 24,
+   "lines": [
+    [
+     30,
+     24
+    ],
+    [
+     30,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tertii interpretatio"
+  },
+  {
+   "scan": 32,
+   "line": 9,
+   "lines": [
+    [
+     32,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus tertius, Domine quid multiplicati"
+  },
+  {
+   "scan": 33,
+   "line": 10,
+   "lines": [
+    [
+     33,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quartus"
+  },
+  {
+   "scan": 33,
+   "line": 11,
+   "lines": [
+    [
+     33,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 33,
+   "line": 14,
+   "lines": [
+    [
+     33,
+     14
+    ],
+    [
+     33,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quarti paraphrasis"
+  },
+  {
+   "scan": 34,
+   "line": 12,
+   "lines": [
+    [
+     34,
+     12
+    ],
+    [
+     34,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quarti interpretatio"
+  },
+  {
+   "scan": 34,
+   "line": 30,
+   "lines": [
+    [
+     34,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quartus, Cum invocarem exaudivit"
+  },
+  {
+   "scan": 37,
+   "line": 1,
+   "lines": [
+    [
+     37,
+     1
+    ],
+    [
+     37,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quintus"
+  },
+  {
+   "scan": 37,
+   "line": 3,
+   "lines": [
+    [
+     37,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 37,
+   "line": 8,
+   "lines": [
+    [
+     37,
+     8
+    ],
+    [
+     37,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinti paraphrasis"
+  },
+  {
+   "scan": 37,
+   "line": 35,
+   "lines": [
+    [
+     37,
+     35
+    ],
+    [
+     37,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus quintus, monocolos"
+  },
+  {
+   "scan": 38,
+   "line": 8,
+   "lines": [
+    [
+     38,
+     8
+    ],
+    [
+     38,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinti interpretatio"
+  },
+  {
+   "scan": 38,
+   "line": 36,
+   "lines": [
+    [
+     38,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quintus, Verba mea auribus percipe"
+  },
+  {
+   "scan": 41,
+   "line": 8,
+   "lines": [
+    [
+     41,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sextus"
+  },
+  {
+   "scan": 41,
+   "line": 9,
+   "lines": [
+    [
+     41,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 41,
+   "line": 19,
+   "lines": [
+    [
+     41,
+     19
+    ],
+    [
+     41,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexti paraphrasis"
+  },
+  {
+   "scan": 42,
+   "line": 19,
+   "lines": [
+    [
+     42,
+     19
+    ],
+    [
+     42,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexti interpretatio"
+  },
+  {
+   "scan": 43,
+   "line": 1,
+   "lines": [
+    [
+     43,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus sextus, monocolos"
+  },
+  {
+   "scan": 44,
+   "line": 1,
+   "lines": [
+    [
+     44,
+     1
+    ],
+    [
+     44,
+     2
+    ],
+    [
+     44,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus sextus, Domine ne in furore tuo arguas me"
+  },
+  {
+   "scan": 45,
+   "line": 8,
+   "lines": [
+    [
+     45,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septimus"
+  },
+  {
+   "scan": 45,
+   "line": 9,
+   "lines": [
+    [
+     45,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 45,
+   "line": 16,
+   "lines": [
+    [
+     45,
+     16
+    ],
+    [
+     45,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septimi paraphrasis"
+  },
+  {
+   "scan": 46,
+   "line": 17,
+   "lines": [
+    [
+     46,
+     17
+    ],
+    [
+     46,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septimi interpretatio"
+  },
+  {
+   "scan": 48,
+   "line": 12,
+   "lines": [
+    [
+     48,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus septimus, Domine Deus meus in te"
+  },
+  {
+   "scan": 49,
+   "line": 31,
+   "lines": [
+    [
+     49,
+     31
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octavus"
+  },
+  {
+   "scan": 49,
+   "line": 32,
+   "lines": [
+    [
+     49,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 51,
+   "line": 6,
+   "lines": [
+    [
+     51,
+     6
+    ],
+    [
+     51,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octavi paraphrasis"
+  },
+  {
+   "scan": 52,
+   "line": 6,
+   "lines": [
+    [
+     52,
+     6
+    ],
+    [
+     52,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octavi interpretatio"
+  },
+  {
+   "scan": 52,
+   "line": 25,
+   "lines": [
+    [
+     52,
+     25
+    ],
+    [
+     52,
+     26
+    ],
+    [
+     52,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus octavus, Domine Dominus noster"
+  },
+  {
+   "scan": 53,
+   "line": 17,
+   "lines": [
+    [
+     53,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonus"
+  },
+  {
+   "scan": 53,
+   "line": 18,
+   "lines": [
+    [
+     53,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 53,
+   "line": 21,
+   "lines": [
+    [
+     53,
+     21
+    ],
+    [
+     53,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi noni paraphrasis"
+  },
+  {
+   "scan": 54,
+   "line": 28,
+   "lines": [
+    [
+     54,
+     28
+    ],
+    [
+     54,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi noni interpretatio"
+  },
+  {
+   "scan": 56,
+   "line": 32,
+   "lines": [
+    [
+     56,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus nonus, Confitebor tibi Domine"
+  },
+  {
+   "scan": 59,
+   "line": 17,
+   "lines": [
+    [
+     59,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus decimus"
+  },
+  {
+   "scan": 61,
+   "line": 1,
+   "lines": [
+    [
+     61,
+     1
+    ],
+    [
+     61,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi paraphrasis"
+  },
+  {
+   "scan": 62,
+   "line": 1,
+   "lines": [
+    [
+     62,
+     1
+    ],
+    [
+     62,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi interpretatio"
+  },
+  {
+   "scan": 64,
+   "line": 1,
+   "lines": [
+    [
+     64,
+     1
+    ],
+    [
+     64,
+     2
+    ],
+    [
+     64,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus decimus, Ut quid Domine recessisti longe"
+  },
+  {
+   "scan": 67,
+   "line": 6,
+   "lines": [
+    [
+     67,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus undecimus"
+  },
+  {
+   "scan": 67,
+   "line": 7,
+   "lines": [
+    [
+     67,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 67,
+   "line": 12,
+   "lines": [
+    [
+     67,
+     12
+    ],
+    [
+     67,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi undecimi paraphrasis"
+  },
+  {
+   "scan": 68,
+   "line": 19,
+   "lines": [
+    [
+     68,
+     19
+    ],
+    [
+     68,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi undecimi interpretatio"
+  },
+  {
+   "scan": 68,
+   "line": 34,
+   "lines": [
+    [
+     68,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus undecimus, In Domino confido"
+  },
+  {
+   "scan": 69,
+   "line": 25,
+   "lines": [
+    [
+     69,
+     25
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus duodecimus"
+  },
+  {
+   "scan": 69,
+   "line": 26,
+   "lines": [
+    [
+     69,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 69,
+   "line": 29,
+   "lines": [
+    [
+     69,
+     29
+    ],
+    [
+     69,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi duodecimi paraphrasis"
+  },
+  {
+   "scan": 70,
+   "line": 35,
+   "lines": [
+    [
+     70,
+     35
+    ],
+    [
+     70,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi duodecimi interpretatio"
+  },
+  {
+   "scan": 71,
+   "line": 15,
+   "lines": [
+    [
+     71,
+     15
+    ],
+    [
+     71,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus duodecimus monocolos"
+  },
+  {
+   "scan": 72,
+   "line": 15,
+   "lines": [
+    [
+     72,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus duodecimus, Salvum me fac Domine"
+  },
+  {
+   "scan": 73,
+   "line": 7,
+   "lines": [
+    [
+     73,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus decimus tertius"
+  },
+  {
+   "scan": 73,
+   "line": 8,
+   "lines": [
+    [
+     73,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 73,
+   "line": 10,
+   "lines": [
+    [
+     73,
+     10
+    ],
+    [
+     73,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi tertii paraphrasis"
+  },
+  {
+   "scan": 73,
+   "line": 23,
+   "lines": [
+    [
+     73,
+     23
+    ],
+    [
+     73,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus decimus tertius monocolos"
+  },
+  {
+   "scan": 74,
+   "line": 16,
+   "lines": [
+    [
+     74,
+     16
+    ],
+    [
+     74,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi tertii interpretatio"
+  },
+  {
+   "scan": 74,
+   "line": 28,
+   "lines": [
+    [
+     74,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus decimus tertius, Usquequo Domine oblivisceris"
+  },
+  {
+   "scan": 75,
+   "line": 21,
+   "lines": [
+    [
+     75,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus decimus quartus"
+  },
+  {
+   "scan": 75,
+   "line": 27,
+   "lines": [
+    [
+     75,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Paraphrasis"
+  },
+  {
+   "scan": 76,
+   "line": 27,
+   "lines": [
+    [
+     76,
+     27
+    ],
+    [
+     76,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi quarti interpretatio"
+  },
+  {
+   "scan": 78,
+   "line": 10,
+   "lines": [
+    [
+     78,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus decimus quartus, Dixit insipiens in corde"
+  },
+  {
+   "scan": 79,
+   "line": 7,
+   "lines": [
+    [
+     79,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus decimus quintus"
+  },
+  {
+   "scan": 79,
+   "line": 8,
+   "lines": [
+    [
+     79,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 79,
+   "line": 20,
+   "lines": [
+    [
+     79,
+     20
+    ],
+    [
+     79,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi quinti paraphrasis"
+  },
+  {
+   "scan": 80,
+   "line": 28,
+   "lines": [
+    [
+     80,
+     28
+    ],
+    [
+     80,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi quinti interpretatio"
+  },
+  {
+   "scan": 81,
+   "line": 20,
+   "lines": [
+    [
+     81,
+     20
+    ],
+    [
+     81,
+     21
+    ],
+    [
+     81,
+     22
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus decimus sextus"
+  },
+  {
+   "scan": 83,
+   "line": 4,
+   "lines": [
+    [
+     83,
+     4
+    ],
+    [
+     83,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi sexti paraphrasis"
+  },
+  {
+   "scan": 83,
+   "line": 30,
+   "lines": [
+    [
+     83,
+     30
+    ],
+    [
+     83,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus decimus sextus monocolos"
+  },
+  {
+   "scan": 84,
+   "line": 4,
+   "lines": [
+    [
+     84,
+     4
+    ],
+    [
+     84,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi sexti interpretatio"
+  },
+  {
+   "scan": 84,
+   "line": 28,
+   "lines": [
+    [
+     84,
+     28
+    ],
+    [
+     84,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus decimus sextus, Conserva me Domine"
+  },
+  {
+   "scan": 85,
+   "line": 32,
+   "lines": [
+    [
+     85,
+     32
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus decimus septimus"
+  },
+  {
+   "scan": 85,
+   "line": 33,
+   "lines": [
+    [
+     85,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 87,
+   "line": 1,
+   "lines": [
+    [
+     87,
+     1
+    ],
+    [
+     87,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi septimi paraphrasis"
+  },
+  {
+   "scan": 88,
+   "line": 1,
+   "lines": [
+    [
+     88,
+     1
+    ],
+    [
+     88,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi septimi interpretatio"
+  },
+  {
+   "scan": 88,
+   "line": 35,
+   "lines": [
+    [
+     88,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus decimus septimus, Exaudi Domine iustitiam"
+  },
+  {
+   "scan": 91,
+   "line": 28,
+   "lines": [
+    [
+     91,
+     28
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus decimus octavus"
+  },
+  {
+   "scan": 93,
+   "line": 9,
+   "lines": [
+    [
+     93,
+     9
+    ],
+    [
+     93,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi octavi paraphrasis"
+  },
+  {
+   "scan": 94,
+   "line": 9,
+   "lines": [
+    [
+     94,
+     9
+    ],
+    [
+     94,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi octavi interpretatio"
+  },
+  {
+   "scan": 98,
+   "line": 29,
+   "lines": [
+    [
+     98,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus decimus octavus, Diligam te Domine"
+  },
+  {
+   "scan": 107,
+   "line": 3,
+   "lines": [
+    [
+     107,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus decimus nonus"
+  },
+  {
+   "scan": 107,
+   "line": 4,
+   "lines": [
+    [
+     107,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 107,
+   "line": 14,
+   "lines": [
+    [
+     107,
+     14
+    ],
+    [
+     107,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi noni paraphrasis"
+  },
+  {
+   "scan": 108,
+   "line": 15,
+   "lines": [
+    [
+     108,
+     15
+    ],
+    [
+     108,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi decimi noni interpretatio"
+  },
+  {
+   "scan": 110,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psalm. XIX. Caeli enarrant gloriam Dei, &c."
+  },
+  {
+   "scan": 113,
+   "line": 13,
+   "lines": [
+    [
+     113,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus vicesimus"
+  },
+  {
+   "scan": 113,
+   "line": 14,
+   "lines": [
+    [
+     113,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 113,
+   "line": 19,
+   "lines": [
+    [
+     113,
+     19
+    ],
+    [
+     113,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi paraphrasis"
+  },
+  {
+   "scan": 114,
+   "line": 19,
+   "lines": [
+    [
+     114,
+     19
+    ],
+    [
+     114,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi interpretatio"
+  },
+  {
+   "scan": 115,
+   "line": 1,
+   "lines": [
+    [
+     115,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus vicesimus monocolos"
+  },
+  {
+   "scan": 116,
+   "line": 1,
+   "lines": [
+    [
+     116,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus vicesimus, Exaudiat te Dominus"
+  },
+  {
+   "scan": 117,
+   "line": 4,
+   "lines": [
+    [
+     117,
+     4
+    ],
+    [
+     117,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus vicesimus primus"
+  },
+  {
+   "scan": 117,
+   "line": 6,
+   "lines": [
+    [
+     117,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 117,
+   "line": 8,
+   "lines": [
+    [
+     117,
+     8
+    ],
+    [
+     117,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi primi paraphrasis"
+  },
+  {
+   "scan": 118,
+   "line": 11,
+   "lines": [
+    [
+     118,
+     11
+    ],
+    [
+     118,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi primi interpretatio"
+  },
+  {
+   "scan": 120,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psalm. XXI. Domine in virtute tua laetabitur Rex."
+  },
+  {
+   "scan": 121,
+   "line": 8,
+   "lines": [
+    [
+     121,
+     8
+    ],
+    [
+     121,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus vicesimus secundus"
+  },
+  {
+   "scan": 121,
+   "line": 10,
+   "lines": [
+    [
+     121,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 121,
+   "line": 18,
+   "lines": [
+    [
+     121,
+     18
+    ],
+    [
+     121,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi secundi paraphrasis"
+  },
+  {
+   "scan": 122,
+   "line": 29,
+   "lines": [
+    [
+     122,
+     29
+    ],
+    [
+     122,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi secundi interpretatio"
+  },
+  {
+   "scan": 125,
+   "line": 13,
+   "lines": [
+    [
+     125,
+     13
+    ],
+    [
+     125,
+     14
+    ],
+    [
+     125,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus vicesimus secundus monocolos"
+  },
+  {
+   "scan": 125,
+   "line": 13,
+   "lines": [
+    [
+     125,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus vicesimus secundus, Deus Deus meus respice in me"
+  },
+  {
+   "scan": 131,
+   "line": 17,
+   "lines": [
+    [
+     131,
+     17
+    ],
+    [
+     131,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus vicesimus tertius"
+  },
+  {
+   "scan": 131,
+   "line": 19,
+   "lines": [
+    [
+     131,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 131,
+   "line": 25,
+   "lines": [
+    [
+     131,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi tertii paraphrasis"
+  },
+  {
+   "scan": 132,
+   "line": 36,
+   "lines": [
+    [
+     132,
+     36
+    ],
+    [
+     132,
+     37
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi tertii interpretatio"
+  },
+  {
+   "scan": 134,
+   "line": 12,
+   "lines": [
+    [
+     134,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus vicesimus tertius, Dominus regit me"
+  },
+  {
+   "scan": 135,
+   "line": 14,
+   "lines": [
+    [
+     135,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus vicesimus quartus"
+  },
+  {
+   "scan": 135,
+   "line": 15,
+   "lines": [
+    [
+     135,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 135,
+   "line": 22,
+   "lines": [
+    [
+     135,
+     22
+    ],
+    [
+     135,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi quarti paraphrasis"
+  },
+  {
+   "scan": 136,
+   "line": 17,
+   "lines": [
+    [
+     136,
+     17
+    ],
+    [
+     136,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi quarti interpretatio"
+  },
+  {
+   "scan": 138,
+   "line": 6,
+   "lines": [
+    [
+     138,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus vicesimus quartus, Domini est terra"
+  },
+  {
+   "scan": 139,
+   "line": 4,
+   "lines": [
+    [
+     139,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus vicesimus quintus"
+  },
+  {
+   "scan": 139,
+   "line": 5,
+   "lines": [
+    [
+     139,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 139,
+   "line": 9,
+   "lines": [
+    [
+     139,
+     9
+    ],
+    [
+     139,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi quinti paraphrasis"
+  },
+  {
+   "scan": 140,
+   "line": 12,
+   "lines": [
+    [
+     140,
+     12
+    ],
+    [
+     140,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi quinti interpretatio"
+  },
+  {
+   "scan": 142,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psal. XXV. Ad te Domine levavi animam meam."
+  },
+  {
+   "scan": 145,
+   "line": 23,
+   "lines": [
+    [
+     145,
+     23
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus vicesimus sextus"
+  },
+  {
+   "scan": 145,
+   "line": 24,
+   "lines": [
+    [
+     145,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 147,
+   "line": 3,
+   "lines": [
+    [
+     147,
+     3
+    ],
+    [
+     147,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi sexti paraphrasis"
+  },
+  {
+   "scan": 147,
+   "line": 25,
+   "lines": [
+    [
+     147,
+     25
+    ],
+    [
+     147,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus vicesimus sextus monocolos"
+  },
+  {
+   "scan": 148,
+   "line": 3,
+   "lines": [
+    [
+     148,
+     3
+    ],
+    [
+     148,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi sexti interpretatio"
+  },
+  {
+   "scan": 148,
+   "line": 27,
+   "lines": [
+    [
+     148,
+     27
+    ],
+    [
+     148,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus vicesimus sextus, Iudica me Domine"
+  },
+  {
+   "scan": 151,
+   "line": 10,
+   "lines": [
+    [
+     151,
+     10
+    ],
+    [
+     151,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus vicesimus septimus"
+  },
+  {
+   "scan": 151,
+   "line": 15,
+   "lines": [
+    [
+     151,
+     15
+    ],
+    [
+     151,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi septimi paraphrasis"
+  },
+  {
+   "scan": 152,
+   "line": 16,
+   "lines": [
+    [
+     152,
+     16
+    ],
+    [
+     152,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi septimi interpretatio"
+  },
+  {
+   "scan": 154,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psalm. XXVII. Dominus illuminatio mea, &c."
+  },
+  {
+   "scan": 157,
+   "line": 20,
+   "lines": [
+    [
+     157,
+     20
+    ],
+    [
+     157,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus vicesimus octavus"
+  },
+  {
+   "scan": 157,
+   "line": 22,
+   "lines": [
+    [
+     157,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 157,
+   "line": 25,
+   "lines": [
+    [
+     157,
+     25
+    ],
+    [
+     157,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi octavi paraphrasis"
+  },
+  {
+   "scan": 158,
+   "line": 23,
+   "lines": [
+    [
+     158,
+     23
+    ],
+    [
+     158,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi octavi interpretatio"
+  },
+  {
+   "scan": 160,
+   "line": 12,
+   "lines": [
+    [
+     160,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus vicesimus octavus, Ad te Domine clamabo"
+  },
+  {
+   "scan": 161,
+   "line": 15,
+   "lines": [
+    [
+     161,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus vicesimus nonus"
+  },
+  {
+   "scan": 161,
+   "line": 16,
+   "lines": [
+    [
+     161,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 161,
+   "line": 23,
+   "lines": [
+    [
+     161,
+     23
+    ],
+    [
+     161,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi noni paraphrasis"
+  },
+  {
+   "scan": 162,
+   "line": 21,
+   "lines": [
+    [
+     162,
+     21
+    ],
+    [
+     162,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi vicesimi noni interpretatio"
+  },
+  {
+   "scan": 165,
+   "line": 11,
+   "lines": [
+    [
+     165,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus vicesimus nonus, Afferte Domino filii Dei"
+  },
+  {
+   "scan": 165,
+   "line": 11,
+   "lines": [
+    [
+     165,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tricesimus"
+  },
+  {
+   "scan": 165,
+   "line": 12,
+   "lines": [
+    [
+     165,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 165,
+   "line": 18,
+   "lines": [
+    [
+     165,
+     18
+    ],
+    [
+     165,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi paraphrasis"
+  },
+  {
+   "scan": 166,
+   "line": 20,
+   "lines": [
+    [
+     166,
+     20
+    ],
+    [
+     166,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi interpretatio"
+  },
+  {
+   "scan": 169,
+   "line": 18,
+   "lines": [
+    [
+     169,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus tricesimus, Exaltabo te Domine"
+  },
+  {
+   "scan": 169,
+   "line": 18,
+   "lines": [
+    [
+     169,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tricesimus primus"
+  },
+  {
+   "scan": 169,
+   "line": 19,
+   "lines": [
+    [
+     169,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 171,
+   "line": 7,
+   "lines": [
+    [
+     171,
+     7
+    ],
+    [
+     171,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi primi paraphrasis"
+  },
+  {
+   "scan": 172,
+   "line": 7,
+   "lines": [
+    [
+     172,
+     7
+    ],
+    [
+     172,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi primi interpretatio"
+  },
+  {
+   "scan": 172,
+   "line": 7,
+   "lines": [
+    [
+     172,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus tricesimus primus, In te Domine speravi"
+  },
+  {
+   "scan": 179,
+   "line": 6,
+   "lines": [
+    [
+     179,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tricesimus secundus"
+  },
+  {
+   "scan": 179,
+   "line": 7,
+   "lines": [
+    [
+     179,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 179,
+   "line": 17,
+   "lines": [
+    [
+     179,
+     17
+    ],
+    [
+     179,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi secundi paraphrasis"
+  },
+  {
+   "scan": 180,
+   "line": 24,
+   "lines": [
+    [
+     180,
+     24
+    ],
+    [
+     180,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi secundi interpretatio"
+  },
+  {
+   "scan": 183,
+   "line": 29,
+   "lines": [
+    [
+     183,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus tricesimus secundus, Beati quorum remissae sunt"
+  },
+  {
+   "scan": 183,
+   "line": 29,
+   "lines": [
+    [
+     183,
+     29
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tricesimus tertius"
+  },
+  {
+   "scan": 183,
+   "line": 30,
+   "lines": [
+    [
+     183,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 185,
+   "line": 9,
+   "lines": [
+    [
+     185,
+     9
+    ],
+    [
+     185,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi tertii paraphrasis"
+  },
+  {
+   "scan": 186,
+   "line": 10,
+   "lines": [
+    [
+     186,
+     10
+    ],
+    [
+     186,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi tertii interpretatio"
+  },
+  {
+   "scan": 187,
+   "line": 36,
+   "lines": [
+    [
+     187,
+     36
+    ],
+    [
+     187,
+     37
+    ],
+    [
+     187,
+     38
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus tricesimus tertius, tricolos tetrastrophos"
+  },
+  {
+   "scan": 188,
+   "line": 21,
+   "lines": [
+    [
+     188,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus tricesimus tertius, Exultate iusti in Domino"
+  },
+  {
+   "scan": 193,
+   "line": 5,
+   "lines": [
+    [
+     193,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tricesimus quartus"
+  },
+  {
+   "scan": 193,
+   "line": 6,
+   "lines": [
+    [
+     193,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 193,
+   "line": 15,
+   "lines": [
+    [
+     193,
+     15
+    ],
+    [
+     193,
+     16
+    ],
+    [
+     193,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi quarti paraphrasis"
+  },
+  {
+   "scan": 194,
+   "line": 15,
+   "lines": [
+    [
+     194,
+     15
+    ],
+    [
+     194,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi quarti interpretatio"
+  },
+  {
+   "scan": 195,
+   "line": 28,
+   "lines": [
+    [
+     195,
+     28
+    ],
+    [
+     195,
+     29
+    ],
+    [
+     195,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus tricesimus quartus, dicolos distrophos"
+  },
+  {
+   "scan": 199,
+   "line": 9,
+   "lines": [
+    [
+     199,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tricesimus quintus"
+  },
+  {
+   "scan": 199,
+   "line": 10,
+   "lines": [
+    [
+     199,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 199,
+   "line": 15,
+   "lines": [
+    [
+     199,
+     15
+    ],
+    [
+     199,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi quinti paraphrasis"
+  },
+  {
+   "scan": 200,
+   "line": 20,
+   "lines": [
+    [
+     200,
+     20
+    ],
+    [
+     200,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi quinti interpretatio"
+  },
+  {
+   "scan": 203,
+   "line": 3,
+   "lines": [
+    [
+     203,
+     3
+    ],
+    [
+     203,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus tricesimus quintus monocolos"
+  },
+  {
+   "scan": 203,
+   "line": 3,
+   "lines": [
+    [
+     203,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus tricesimus quintus, Iudica Domine nocentes"
+  },
+  {
+   "scan": 209,
+   "line": 1,
+   "lines": [
+    [
+     209,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tricesimus sextus"
+  },
+  {
+   "scan": 209,
+   "line": 10,
+   "lines": [
+    [
+     209,
+     10
+    ],
+    [
+     209,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi sexti paraphrasis"
+  },
+  {
+   "scan": 210,
+   "line": 12,
+   "lines": [
+    [
+     210,
+     12
+    ],
+    [
+     210,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi sexti interpretatio"
+  },
+  {
+   "scan": 211,
+   "line": 8,
+   "lines": [
+    [
+     211,
+     8
+    ],
+    [
+     211,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus tricesimus sextus"
+  },
+  {
+   "scan": 212,
+   "line": 6,
+   "lines": [
+    [
+     212,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus tricesimus sextus, Dixit iniustus ut delinquat"
+  },
+  {
+   "scan": 213,
+   "line": 12,
+   "lines": [
+    [
+     213,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tricesimus septimus"
+  },
+  {
+   "scan": 213,
+   "line": 13,
+   "lines": [
+    [
+     213,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 213,
+   "line": 22,
+   "lines": [
+    [
+     213,
+     22
+    ],
+    [
+     213,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi septimi paraphrasis"
+  },
+  {
+   "scan": 214,
+   "line": 34,
+   "lines": [
+    [
+     214,
+     34
+    ],
+    [
+     214,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi septimi interpretatio"
+  },
+  {
+   "scan": 220,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psalm. XXXVII. Noli aemulari in, &c."
+  },
+  {
+   "scan": 227,
+   "line": 8,
+   "lines": [
+    [
+     227,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tricesimus octavus"
+  },
+  {
+   "scan": 227,
+   "line": 9,
+   "lines": [
+    [
+     227,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 227,
+   "line": 19,
+   "lines": [
+    [
+     227,
+     19
+    ],
+    [
+     227,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi octavi paraphrasis"
+  },
+  {
+   "scan": 228,
+   "line": 23,
+   "lines": [
+    [
+     228,
+     23
+    ],
+    [
+     228,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi octavi interpretatio"
+  },
+  {
+   "scan": 229,
+   "line": 32,
+   "lines": [
+    [
+     229,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus tricesimus octavus, dicolos tetrastrophos"
+  },
+  {
+   "scan": 229,
+   "line": 32,
+   "lines": [
+    [
+     229,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus tricesimus octavus, Domine ne in furore tuo arguas"
+  },
+  {
+   "scan": 235,
+   "line": 5,
+   "lines": [
+    [
+     235,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus tricesimus nonus"
+  },
+  {
+   "scan": 235,
+   "line": 6,
+   "lines": [
+    [
+     235,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 235,
+   "line": 19,
+   "lines": [
+    [
+     235,
+     19
+    ],
+    [
+     235,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi noni paraphrasis"
+  },
+  {
+   "scan": 236,
+   "line": 20,
+   "lines": [
+    [
+     236,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi tricesimi noni interpretatio"
+  },
+  {
+   "scan": 236,
+   "line": 20,
+   "lines": [
+    [
+     236,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus tricesimus nonus, Dixi custodiam vias meas"
+  },
+  {
+   "scan": 241,
+   "line": 3,
+   "lines": [
+    [
+     241,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quadragesimus"
+  },
+  {
+   "scan": 241,
+   "line": 4,
+   "lines": [
+    [
+     241,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 241,
+   "line": 22,
+   "lines": [
+    [
+     241,
+     22
+    ],
+    [
+     241,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi paraphrasis"
+  },
+  {
+   "scan": 242,
+   "line": 28,
+   "lines": [
+    [
+     242,
+     28
+    ],
+    [
+     242,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi interpretatio"
+  },
+  {
+   "scan": 244,
+   "line": 28,
+   "lines": [
+    [
+     244,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quadragesimus, Expectans expectavi Dominum"
+  },
+  {
+   "scan": 249,
+   "line": 1,
+   "lines": [
+    [
+     249,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quadragesimus primus"
+  },
+  {
+   "scan": 249,
+   "line": 2,
+   "lines": [
+    [
+     249,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 249,
+   "line": 18,
+   "lines": [
+    [
+     249,
+     18
+    ],
+    [
+     249,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi primi paraphrasis"
+  },
+  {
+   "scan": 250,
+   "line": 21,
+   "lines": [
+    [
+     250,
+     21
+    ],
+    [
+     250,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi primi interpretatio"
+  },
+  {
+   "scan": 252,
+   "line": 9,
+   "lines": [
+    [
+     252,
+     9
+    ],
+    [
+     252,
+     10
+    ],
+    [
+     252,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quadragesimus primus, Beatus vir qui intelligit"
+  },
+  {
+   "scan": 255,
+   "line": 1,
+   "lines": [
+    [
+     255,
+     1
+    ],
+    [
+     255,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Liber secundus"
+  },
+  {
+   "scan": 255,
+   "line": 3,
+   "lines": [
+    [
+     255,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quadragesimus secundus"
+  },
+  {
+   "scan": 255,
+   "line": 4,
+   "lines": [
+    [
+     255,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 255,
+   "line": 11,
+   "lines": [
+    [
+     255,
+     11
+    ],
+    [
+     255,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi secundi paraphrasis"
+  },
+  {
+   "scan": 256,
+   "line": 13,
+   "lines": [
+    [
+     256,
+     13
+    ],
+    [
+     256,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi secundi interpretatio"
+  },
+  {
+   "scan": 258,
+   "line": 5,
+   "lines": [
+    [
+     258,
+     5
+    ],
+    [
+     258,
+     6
+    ],
+    [
+     258,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Georgii Buchanani paraphrasis in secundum librum Psalmorum"
+  },
+  {
+   "scan": 261,
+   "line": 1,
+   "lines": [
+    [
+     261,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quadragesimus tertius"
+  },
+  {
+   "scan": 261,
+   "line": 2,
+   "lines": [
+    [
+     261,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 261,
+   "line": 5,
+   "lines": [
+    [
+     261,
+     5
+    ],
+    [
+     261,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi tertii paraphrasis"
+  },
+  {
+   "scan": 262,
+   "line": 1,
+   "lines": [
+    [
+     262,
+     1
+    ],
+    [
+     262,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi tertii interpretatio"
+  },
+  {
+   "scan": 263,
+   "line": 13,
+   "lines": [
+    [
+     263,
+     13
+    ],
+    [
+     263,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quadragesimus quartus"
+  },
+  {
+   "scan": 263,
+   "line": 31,
+   "lines": [
+    [
+     263,
+     31
+    ],
+    [
+     263,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi quarti paraphrasis"
+  },
+  {
+   "scan": 264,
+   "line": 30,
+   "lines": [
+    [
+     264,
+     30
+    ],
+    [
+     264,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi quarti interpretatio"
+  },
+  {
+   "scan": 267,
+   "line": 13,
+   "lines": [
+    [
+     267,
+     13
+    ],
+    [
+     267,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus quadragesimus quartus monocolos"
+  },
+  {
+   "scan": 268,
+   "line": 11,
+   "lines": [
+    [
+     268,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quadragesimus quartus, Deus auribus nostris audivimus"
+  },
+  {
+   "scan": 271,
+   "line": 15,
+   "lines": [
+    [
+     271,
+     15
+    ],
+    [
+     271,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quadragesimus quintus"
+  },
+  {
+   "scan": 271,
+   "line": 17,
+   "lines": [
+    [
+     271,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 275,
+   "line": 7,
+   "lines": [
+    [
+     275,
+     7
+    ],
+    [
+     275,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi quinti paraphrasis"
+  },
+  {
+   "scan": 276,
+   "line": 8,
+   "lines": [
+    [
+     276,
+     8
+    ],
+    [
+     276,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi quinti interpretatio"
+  },
+  {
+   "scan": 278,
+   "line": 12,
+   "lines": [
+    [
+     278,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus XLV. Eructavit cor meum verbum, &c."
+  },
+  {
+   "scan": 281,
+   "line": 3,
+   "lines": [
+    [
+     281,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quadragesimus sextus"
+  },
+  {
+   "scan": 281,
+   "line": 4,
+   "lines": [
+    [
+     281,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 281,
+   "line": 9,
+   "lines": [
+    [
+     281,
+     9
+    ],
+    [
+     281,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi sexti paraphrasis"
+  },
+  {
+   "scan": 282,
+   "line": 11,
+   "lines": [
+    [
+     282,
+     11
+    ],
+    [
+     282,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi sexti interpretatio"
+  },
+  {
+   "scan": 284,
+   "line": 3,
+   "lines": [
+    [
+     284,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quadragesimus sextus, Deus noster refugium"
+  },
+  {
+   "scan": 285,
+   "line": 10,
+   "lines": [
+    [
+     285,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quadragesimus septimus"
+  },
+  {
+   "scan": 285,
+   "line": 11,
+   "lines": [
+    [
+     285,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 285,
+   "line": 18,
+   "lines": [
+    [
+     285,
+     18
+    ],
+    [
+     285,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi septimi paraphrasis"
+  },
+  {
+   "scan": 286,
+   "line": 23,
+   "lines": [
+    [
+     286,
+     23
+    ],
+    [
+     286,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi septimi interpretatio"
+  },
+  {
+   "scan": 286,
+   "line": 23,
+   "lines": [
+    [
+     286,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quadragesimus septimus, Omnes gentes plaudite"
+  },
+  {
+   "scan": 289,
+   "line": 13,
+   "lines": [
+    [
+     289,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quadragesimus octavus"
+  },
+  {
+   "scan": 289,
+   "line": 14,
+   "lines": [
+    [
+     289,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 289,
+   "line": 18,
+   "lines": [
+    [
+     289,
+     18
+    ],
+    [
+     289,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi octavi paraphrasis"
+  },
+  {
+   "scan": 290,
+   "line": 23,
+   "lines": [
+    [
+     290,
+     23
+    ],
+    [
+     290,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi octavi interpretatio"
+  },
+  {
+   "scan": 290,
+   "line": 23,
+   "lines": [
+    [
+     290,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quadragesimus octavus, Magnus Dominus"
+  },
+  {
+   "scan": 293,
+   "line": 23,
+   "lines": [
+    [
+     293,
+     23
+    ],
+    [
+     293,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quadragesimus nonus"
+  },
+  {
+   "scan": 293,
+   "line": 25,
+   "lines": [
+    [
+     293,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 295,
+   "line": 1,
+   "lines": [
+    [
+     295,
+     1
+    ],
+    [
+     295,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi noni paraphrasis"
+  },
+  {
+   "scan": 296,
+   "line": 1,
+   "lines": [
+    [
+     296,
+     1
+    ],
+    [
+     296,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quadragesimi noni interpretatio"
+  },
+  {
+   "scan": 296,
+   "line": 1,
+   "lines": [
+    [
+     296,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quadragesimus nonus, Audite haec omnes"
+  },
+  {
+   "scan": 301,
+   "line": 16,
+   "lines": [
+    [
+     301,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quinquagesimus"
+  },
+  {
+   "scan": 301,
+   "line": 17,
+   "lines": [
+    [
+     301,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 301,
+   "line": 33,
+   "lines": [
+    [
+     301,
+     33
+    ],
+    [
+     301,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi paraphrasis"
+  },
+  {
+   "scan": 302,
+   "line": 38,
+   "lines": [
+    [
+     302,
+     38
+    ],
+    [
+     302,
+     39
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi interpretatio"
+  },
+  {
+   "scan": 303,
+   "line": 1,
+   "lines": [
+    [
+     303,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus Asaph"
+  },
+  {
+   "scan": 304,
+   "line": 1,
+   "lines": [
+    [
+     304,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus Asaph"
+  },
+  {
+   "scan": 305,
+   "line": 25,
+   "lines": [
+    [
+     305,
+     25
+    ],
+    [
+     305,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus, dicolos distrophos"
+  },
+  {
+   "scan": 306,
+   "line": 15,
+   "lines": [
+    [
+     306,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus, Deus deorum Dominus loquutus"
+  },
+  {
+   "scan": 309,
+   "line": 27,
+   "lines": [
+    [
+     309,
+     27
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quinquagesimus primus"
+  },
+  {
+   "scan": 309,
+   "line": 28,
+   "lines": [
+    [
+     309,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 311,
+   "line": 22,
+   "lines": [
+    [
+     311,
+     22
+    ],
+    [
+     311,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi primi paraphrasis"
+  },
+  {
+   "scan": 312,
+   "line": 24,
+   "lines": [
+    [
+     312,
+     24
+    ],
+    [
+     312,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi primi interpretatio"
+  },
+  {
+   "scan": 314,
+   "line": 29,
+   "lines": [
+    [
+     314,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus primus, Miserere mei Deus"
+  },
+  {
+   "scan": 319,
+   "line": 6,
+   "lines": [
+    [
+     319,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quinquagesimus secundus"
+  },
+  {
+   "scan": 319,
+   "line": 7,
+   "lines": [
+    [
+     319,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 319,
+   "line": 16,
+   "lines": [
+    [
+     319,
+     16
+    ],
+    [
+     319,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi secundi paraphrasis"
+  },
+  {
+   "scan": 320,
+   "line": 20,
+   "lines": [
+    [
+     320,
+     20
+    ],
+    [
+     320,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi secundi interpretatio"
+  },
+  {
+   "scan": 322,
+   "line": 5,
+   "lines": [
+    [
+     322,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus secundus, Quid gloriaris in malitia"
+  },
+  {
+   "scan": 323,
+   "line": 23,
+   "lines": [
+    [
+     323,
+     23
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quinquagesimus tertius"
+  },
+  {
+   "scan": 323,
+   "line": 24,
+   "lines": [
+    [
+     323,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 323,
+   "line": 26,
+   "lines": [
+    [
+     323,
+     26
+    ],
+    [
+     323,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi tertii paraphrasis"
+  },
+  {
+   "scan": 324,
+   "line": 20,
+   "lines": [
+    [
+     324,
+     20
+    ],
+    [
+     324,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi tertii interpretatio"
+  },
+  {
+   "scan": 326,
+   "line": 5,
+   "lines": [
+    [
+     326,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus tertius, Dixit insipiens in corde"
+  },
+  {
+   "scan": 327,
+   "line": 16,
+   "lines": [
+    [
+     327,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quinquagesimus quartus"
+  },
+  {
+   "scan": 327,
+   "line": 17,
+   "lines": [
+    [
+     327,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 327,
+   "line": 23,
+   "lines": [
+    [
+     327,
+     23
+    ],
+    [
+     327,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi quarti paraphrasis"
+  },
+  {
+   "scan": 328,
+   "line": 26,
+   "lines": [
+    [
+     328,
+     26
+    ],
+    [
+     328,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi quarti interpretatio"
+  },
+  {
+   "scan": 329,
+   "line": 32,
+   "lines": [
+    [
+     329,
+     32
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quinquagesimus quintus"
+  },
+  {
+   "scan": 331,
+   "line": 6,
+   "lines": [
+    [
+     331,
+     6
+    ],
+    [
+     331,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi quinti paraphrasis"
+  },
+  {
+   "scan": 332,
+   "line": 5,
+   "lines": [
+    [
+     332,
+     5
+    ],
+    [
+     332,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi quinti interpretatio"
+  },
+  {
+   "scan": 333,
+   "line": 17,
+   "lines": [
+    [
+     333,
+     17
+    ],
+    [
+     333,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus quinquagesimus quintus monocolos"
+  },
+  {
+   "scan": 334,
+   "line": 14,
+   "lines": [
+    [
+     334,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus quintus, Exaudi Deus orationem meam"
+  },
+  {
+   "scan": 337,
+   "line": 29,
+   "lines": [
+    [
+     337,
+     29
+    ],
+    [
+     337,
+     30
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quinquagesimus sextus"
+  },
+  {
+   "scan": 337,
+   "line": 31,
+   "lines": [
+    [
+     337,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 339,
+   "line": 1,
+   "lines": [
+    [
+     339,
+     1
+    ],
+    [
+     339,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi sexti paraphrasis"
+  },
+  {
+   "scan": 340,
+   "line": 1,
+   "lines": [
+    [
+     340,
+     1
+    ],
+    [
+     340,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi sexti interpretatio"
+  },
+  {
+   "scan": 340,
+   "line": 24,
+   "lines": [
+    [
+     340,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus sextus, Miserere mei Deus quoniam"
+  },
+  {
+   "scan": 343,
+   "line": 5,
+   "lines": [
+    [
+     343,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quinquagesimus septimus"
+  },
+  {
+   "scan": 343,
+   "line": 6,
+   "lines": [
+    [
+     343,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 343,
+   "line": 10,
+   "lines": [
+    [
+     343,
+     10
+    ],
+    [
+     343,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi septimi paraphrasis"
+  },
+  {
+   "scan": 344,
+   "line": 14,
+   "lines": [
+    [
+     344,
+     14
+    ],
+    [
+     344,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi septimi interpretatio"
+  },
+  {
+   "scan": 346,
+   "line": 7,
+   "lines": [
+    [
+     346,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus septimus, Miserere mei Deus miserere"
+  },
+  {
+   "scan": 347,
+   "line": 7,
+   "lines": [
+    [
+     347,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quinquagesimus octavus"
+  },
+  {
+   "scan": 347,
+   "line": 14,
+   "lines": [
+    [
+     347,
+     14
+    ],
+    [
+     347,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi octavi paraphrasis"
+  },
+  {
+   "scan": 348,
+   "line": 16,
+   "lines": [
+    [
+     348,
+     16
+    ],
+    [
+     348,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi octavi interpretatio"
+  },
+  {
+   "scan": 350,
+   "line": 5,
+   "lines": [
+    [
+     350,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus octavus, Si vere utique iustitiam"
+  },
+  {
+   "scan": 351,
+   "line": 6,
+   "lines": [
+    [
+     351,
+     6
+    ],
+    [
+     351,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus quinquagesimus nonus"
+  },
+  {
+   "scan": 351,
+   "line": 8,
+   "lines": [
+    [
+     351,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 351,
+   "line": 11,
+   "lines": [
+    [
+     351,
+     11
+    ],
+    [
+     351,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi noni paraphrasis"
+  },
+  {
+   "scan": 352,
+   "line": 18,
+   "lines": [
+    [
+     352,
+     18
+    ],
+    [
+     352,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi quinquagesimi noni interpretatio"
+  },
+  {
+   "scan": 353,
+   "line": 27,
+   "lines": [
+    [
+     353,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus nonus, dicolos distrophos"
+  },
+  {
+   "scan": 353,
+   "line": 27,
+   "lines": [
+    [
+     353,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus quinquagesimus nonus, Eripe me de inimicis meis"
+  },
+  {
+   "scan": 357,
+   "line": 21,
+   "lines": [
+    [
+     357,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sexagesimus"
+  },
+  {
+   "scan": 357,
+   "line": 22,
+   "lines": [
+    [
+     357,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 357,
+   "line": 28,
+   "lines": [
+    [
+     357,
+     28
+    ],
+    [
+     357,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi paraphrasis"
+  },
+  {
+   "scan": 358,
+   "line": 34,
+   "lines": [
+    [
+     358,
+     34
+    ],
+    [
+     358,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi interpretatio"
+  },
+  {
+   "scan": 359,
+   "line": 29,
+   "lines": [
+    [
+     359,
+     29
+    ],
+    [
+     359,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus sexagesimus monocolos"
+  },
+  {
+   "scan": 360,
+   "line": 19,
+   "lines": [
+    [
+     360,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus sexagesimus, Deus repulisti nos"
+  },
+  {
+   "scan": 361,
+   "line": 32,
+   "lines": [
+    [
+     361,
+     32
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sexagesimus primus"
+  },
+  {
+   "scan": 361,
+   "line": 33,
+   "lines": [
+    [
+     361,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 363,
+   "line": 5,
+   "lines": [
+    [
+     363,
+     5
+    ],
+    [
+     363,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi primi paraphrasis"
+  },
+  {
+   "scan": 364,
+   "line": 6,
+   "lines": [
+    [
+     364,
+     6
+    ],
+    [
+     364,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi primi interpretatio"
+  },
+  {
+   "scan": 364,
+   "line": 22,
+   "lines": [
+    [
+     364,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus sexagesimus primus, Exaudi Deus deprecationem meam"
+  },
+  {
+   "scan": 365,
+   "line": 16,
+   "lines": [
+    [
+     365,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sexagesimus secundus"
+  },
+  {
+   "scan": 365,
+   "line": 22,
+   "lines": [
+    [
+     365,
+     22
+    ],
+    [
+     365,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi secundi paraphrasis"
+  },
+  {
+   "scan": 366,
+   "line": 24,
+   "lines": [
+    [
+     366,
+     24
+    ],
+    [
+     366,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi secundi interpretatio"
+  },
+  {
+   "scan": 367,
+   "line": 25,
+   "lines": [
+    [
+     367,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus sexagesimus secundus, dicolos distrophos"
+  },
+  {
+   "scan": 368,
+   "line": 17,
+   "lines": [
+    [
+     368,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus sexagesimus secundus, Nonne Deo subiecta erit"
+  },
+  {
+   "scan": 369,
+   "line": 29,
+   "lines": [
+    [
+     369,
+     29
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sexagesimus tertius"
+  },
+  {
+   "scan": 369,
+   "line": 30,
+   "lines": [
+    [
+     369,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 371,
+   "line": 1,
+   "lines": [
+    [
+     371,
+     1
+    ],
+    [
+     371,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi tertii paraphrasis"
+  },
+  {
+   "scan": 371,
+   "line": 36,
+   "lines": [
+    [
+     371,
+     36
+    ],
+    [
+     371,
+     37
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus sexagesimus tertius monocolos"
+  },
+  {
+   "scan": 372,
+   "line": 1,
+   "lines": [
+    [
+     372,
+     1
+    ],
+    [
+     372,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi tertii interpretatio"
+  },
+  {
+   "scan": 375,
+   "line": 4,
+   "lines": [
+    [
+     375,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sexagesimus quartus"
+  },
+  {
+   "scan": 375,
+   "line": 5,
+   "lines": [
+    [
+     375,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 375,
+   "line": 7,
+   "lines": [
+    [
+     375,
+     7
+    ],
+    [
+     375,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi quarti paraphrasis"
+  },
+  {
+   "scan": 376,
+   "line": 7,
+   "lines": [
+    [
+     376,
+     7
+    ],
+    [
+     376,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi quarti interpretatio"
+  },
+  {
+   "scan": 376,
+   "line": 29,
+   "lines": [
+    [
+     376,
+     29
+    ],
+    [
+     376,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus sexagesimus quartus, Exaudi Deus orationem"
+  },
+  {
+   "scan": 379,
+   "line": 1,
+   "lines": [
+    [
+     379,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sexagesimus quintus"
+  },
+  {
+   "scan": 379,
+   "line": 2,
+   "lines": [
+    [
+     379,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 379,
+   "line": 7,
+   "lines": [
+    [
+     379,
+     7
+    ],
+    [
+     379,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi quinti paraphrasis"
+  },
+  {
+   "scan": 380,
+   "line": 8,
+   "lines": [
+    [
+     380,
+     8
+    ],
+    [
+     380,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi quinti interpretatio"
+  },
+  {
+   "scan": 382,
+   "line": 1,
+   "lines": [
+    [
+     382,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus sexagesimus quintus, Te decet hymnus Deus in Sion"
+  },
+  {
+   "scan": 385,
+   "line": 1,
+   "lines": [
+    [
+     385,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sexagesimus sextus"
+  },
+  {
+   "scan": 385,
+   "line": 2,
+   "lines": [
+    [
+     385,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 385,
+   "line": 4,
+   "lines": [
+    [
+     385,
+     4
+    ],
+    [
+     385,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi sexti paraphrasis"
+  },
+  {
+   "scan": 386,
+   "line": 5,
+   "lines": [
+    [
+     386,
+     5
+    ],
+    [
+     386,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi sexti interpretatio"
+  },
+  {
+   "scan": 388,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psalm. LXVI. Iubilate Deo omnis terra, &c."
+  },
+  {
+   "scan": 391,
+   "line": 11,
+   "lines": [
+    [
+     391,
+     11
+    ],
+    [
+     391,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sexagesimus septimus"
+  },
+  {
+   "scan": 391,
+   "line": 15,
+   "lines": [
+    [
+     391,
+     15
+    ],
+    [
+     391,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi septimi paraphrasis"
+  },
+  {
+   "scan": 392,
+   "line": 22,
+   "lines": [
+    [
+     392,
+     22
+    ],
+    [
+     392,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi septimi interpretatio"
+  },
+  {
+   "scan": 393,
+   "line": 19,
+   "lines": [
+    [
+     393,
+     19
+    ],
+    [
+     393,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sexagesimus octavus"
+  },
+  {
+   "scan": 393,
+   "line": 21,
+   "lines": [
+    [
+     393,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 394,
+   "line": 1,
+   "lines": [
+    [
+     394,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus sexagesimus septimus, Deus misereatur nostri"
+  },
+  {
+   "scan": 395,
+   "line": 8,
+   "lines": [
+    [
+     395,
+     8
+    ],
+    [
+     395,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi octavi paraphrasis"
+  },
+  {
+   "scan": 396,
+   "line": 8,
+   "lines": [
+    [
+     396,
+     8
+    ],
+    [
+     396,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi octavi interpretatio"
+  },
+  {
+   "scan": 399,
+   "line": 14,
+   "lines": [
+    [
+     399,
+     14
+    ],
+    [
+     399,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus sexagesimus octavus monocolos"
+  },
+  {
+   "scan": 400,
+   "line": 11,
+   "lines": [
+    [
+     400,
+     11
+    ],
+    [
+     400,
+     12
+    ],
+    [
+     400,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus sexagesimus octavus, Exurgat Deus et dissipentur"
+  },
+  {
+   "scan": 405,
+   "line": 23,
+   "lines": [
+    [
+     405,
+     23
+    ],
+    [
+     405,
+     24
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus sexagesimus nonus"
+  },
+  {
+   "scan": 405,
+   "line": 25,
+   "lines": [
+    [
+     405,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 407,
+   "line": 5,
+   "lines": [
+    [
+     407,
+     5
+    ],
+    [
+     407,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi noni paraphrasis"
+  },
+  {
+   "scan": 408,
+   "line": 4,
+   "lines": [
+    [
+     408,
+     4
+    ],
+    [
+     408,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi sexagesimi noni interpretatio"
+  },
+  {
+   "scan": 411,
+   "line": 14,
+   "lines": [
+    [
+     411,
+     14
+    ],
+    [
+     411,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus sexagesimus nonus monocolos"
+  },
+  {
+   "scan": 411,
+   "line": 14,
+   "lines": [
+    [
+     411,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus sexagesimus nonus, Salvum me fac Deus"
+  },
+  {
+   "scan": 415,
+   "line": 23,
+   "lines": [
+    [
+     415,
+     23
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septuagesimus"
+  },
+  {
+   "scan": 415,
+   "line": 24,
+   "lines": [
+    [
+     415,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 415,
+   "line": 27,
+   "lines": [
+    [
+     415,
+     27
+    ],
+    [
+     415,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi paraphrasis"
+  },
+  {
+   "scan": 416,
+   "line": 29,
+   "lines": [
+    [
+     416,
+     29
+    ],
+    [
+     416,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi interpretatio"
+  },
+  {
+   "scan": 417,
+   "line": 8,
+   "lines": [
+    [
+     417,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus septuagesimus monocolos"
+  },
+  {
+   "scan": 417,
+   "line": 29,
+   "lines": [
+    [
+     417,
+     29
+    ],
+    [
+     417,
+     30
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septuagesimus primus"
+  },
+  {
+   "scan": 417,
+   "line": 31,
+   "lines": [
+    [
+     417,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 419,
+   "line": 1,
+   "lines": [
+    [
+     419,
+     1
+    ],
+    [
+     419,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi primi paraphrasis"
+  },
+  {
+   "scan": 420,
+   "line": 1,
+   "lines": [
+    [
+     420,
+     1
+    ],
+    [
+     420,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi primi interpretatio"
+  },
+  {
+   "scan": 420,
+   "line": 1,
+   "lines": [
+    [
+     420,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus septuagesimus primus, In te Domine speravi"
+  },
+  {
+   "scan": 425,
+   "line": 25,
+   "lines": [
+    [
+     425,
+     25
+    ],
+    [
+     425,
+     26
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septuagesimus secundus"
+  },
+  {
+   "scan": 425,
+   "line": 27,
+   "lines": [
+    [
+     425,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 427,
+   "line": 1,
+   "lines": [
+    [
+     427,
+     1
+    ],
+    [
+     427,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi secundi paraphrasis"
+  },
+  {
+   "scan": 428,
+   "line": 1,
+   "lines": [
+    [
+     428,
+     1
+    ],
+    [
+     428,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi secundi interpretatio"
+  },
+  {
+   "scan": 429,
+   "line": 6,
+   "lines": [
+    [
+     429,
+     6
+    ],
+    [
+     429,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus septuagesimus secundus monocolos"
+  },
+  {
+   "scan": 433,
+   "line": 10,
+   "lines": [
+    [
+     433,
+     10
+    ],
+    [
+     433,
+     11
+    ]
+   ],
+   "level": 1,
+   "title": "Liber tertius Psalmorum"
+  },
+  {
+   "scan": 433,
+   "line": 12,
+   "lines": [
+    [
+     433,
+     12
+    ],
+    [
+     433,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septuagesimus tertius"
+  },
+  {
+   "scan": 433,
+   "line": 14,
+   "lines": [
+    [
+     433,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 435,
+   "line": 1,
+   "lines": [
+    [
+     435,
+     1
+    ],
+    [
+     435,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi tertii paraphrasis"
+  },
+  {
+   "scan": 436,
+   "line": 1,
+   "lines": [
+    [
+     436,
+     1
+    ],
+    [
+     436,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi tertii interpretatio"
+  },
+  {
+   "scan": 438,
+   "line": 20,
+   "lines": [
+    [
+     438,
+     20
+    ],
+    [
+     438,
+     21
+    ],
+    [
+     438,
+     22
+    ]
+   ],
+   "level": 1,
+   "title": "Georgii Buchanani paraphrasis in tertium librum Psalmorum"
+  },
+  {
+   "scan": 443,
+   "line": 19,
+   "lines": [
+    [
+     443,
+     19
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septuagesimus quartus"
+  },
+  {
+   "scan": 443,
+   "line": 20,
+   "lines": [
+    [
+     443,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 443,
+   "line": 29,
+   "lines": [
+    [
+     443,
+     29
+    ],
+    [
+     443,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi quarti paraphrasis"
+  },
+  {
+   "scan": 444,
+   "line": 36,
+   "lines": [
+    [
+     444,
+     36
+    ],
+    [
+     444,
+     37
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi quarti interpretatio"
+  },
+  {
+   "scan": 448,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psal. LXXIIII. Vt quid Deus repulisti, &c."
+  },
+  {
+   "scan": 451,
+   "line": 33,
+   "lines": [
+    [
+     451,
+     33
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septuagesimus quintus"
+  },
+  {
+   "scan": 451,
+   "line": 34,
+   "lines": [
+    [
+     451,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 453,
+   "line": 1,
+   "lines": [
+    [
+     453,
+     1
+    ],
+    [
+     453,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi quinti paraphrasis"
+  },
+  {
+   "scan": 453,
+   "line": 26,
+   "lines": [
+    [
+     453,
+     26
+    ],
+    [
+     453,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus septuagesimus quintus monocolos"
+  },
+  {
+   "scan": 454,
+   "line": 1,
+   "lines": [
+    [
+     454,
+     1
+    ],
+    [
+     454,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi quinti interpretatio"
+  },
+  {
+   "scan": 457,
+   "line": 1,
+   "lines": [
+    [
+     457,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septuagesimus sextus"
+  },
+  {
+   "scan": 457,
+   "line": 2,
+   "lines": [
+    [
+     457,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 457,
+   "line": 6,
+   "lines": [
+    [
+     457,
+     6
+    ],
+    [
+     457,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi sexti paraphrasis"
+  },
+  {
+   "scan": 457,
+   "line": 37,
+   "lines": [
+    [
+     457,
+     37
+    ],
+    [
+     457,
+     38
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus septuagesimus sextus monocolos"
+  },
+  {
+   "scan": 458,
+   "line": 7,
+   "lines": [
+    [
+     458,
+     7
+    ],
+    [
+     458,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi sexti interpretatio"
+  },
+  {
+   "scan": 461,
+   "line": 4,
+   "lines": [
+    [
+     461,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septuagesimus septimus"
+  },
+  {
+   "scan": 461,
+   "line": 5,
+   "lines": [
+    [
+     461,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 461,
+   "line": 13,
+   "lines": [
+    [
+     461,
+     13
+    ],
+    [
+     461,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi septimi paraphrasis"
+  },
+  {
+   "scan": 462,
+   "line": 14,
+   "lines": [
+    [
+     462,
+     14
+    ],
+    [
+     462,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi septimi interpretatio"
+  },
+  {
+   "scan": 462,
+   "line": 14,
+   "lines": [
+    [
+     462,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus septuagesimus septimus, Voce mea ad Dominum"
+  },
+  {
+   "scan": 467,
+   "line": 31,
+   "lines": [
+    [
+     467,
+     31
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septuagesimus octavus"
+  },
+  {
+   "scan": 469,
+   "line": 4,
+   "lines": [
+    [
+     469,
+     4
+    ],
+    [
+     469,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi octavi paraphrasis"
+  },
+  {
+   "scan": 470,
+   "line": 4,
+   "lines": [
+    [
+     470,
+     4
+    ],
+    [
+     470,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi octavi interpretatio"
+  },
+  {
+   "scan": 476,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psal. LXXVIII. Attendite popule meus."
+  },
+  {
+   "scan": 485,
+   "line": 15,
+   "lines": [
+    [
+     485,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus septuagesimus nonus"
+  },
+  {
+   "scan": 485,
+   "line": 16,
+   "lines": [
+    [
+     485,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 485,
+   "line": 18,
+   "lines": [
+    [
+     485,
+     18
+    ],
+    [
+     485,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi noni paraphrasis"
+  },
+  {
+   "scan": 486,
+   "line": 17,
+   "lines": [
+    [
+     486,
+     17
+    ],
+    [
+     486,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi septuagesimi noni interpretatio"
+  },
+  {
+   "scan": 487,
+   "line": 15,
+   "lines": [
+    [
+     487,
+     15
+    ],
+    [
+     487,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus septuagesimus nonus, dicolos tetrastrophos"
+  },
+  {
+   "scan": 487,
+   "line": 15,
+   "lines": [
+    [
+     487,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus septuagesimus nonus, Deus venerunt gentes"
+  },
+  {
+   "scan": 491,
+   "line": 1,
+   "lines": [
+    [
+     491,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octuagesimus"
+  },
+  {
+   "scan": 491,
+   "line": 2,
+   "lines": [
+    [
+     491,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 491,
+   "line": 5,
+   "lines": [
+    [
+     491,
+     5
+    ],
+    [
+     491,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi paraphrasis"
+  },
+  {
+   "scan": 492,
+   "line": 7,
+   "lines": [
+    [
+     492,
+     7
+    ],
+    [
+     492,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi interpretatio"
+  },
+  {
+   "scan": 494,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psal. LXXX. Qui regis Israel, intende, &c."
+  },
+  {
+   "scan": 497,
+   "line": 9,
+   "lines": [
+    [
+     497,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octuagesimus primus"
+  },
+  {
+   "scan": 497,
+   "line": 10,
+   "lines": [
+    [
+     497,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 497,
+   "line": 16,
+   "lines": [
+    [
+     497,
+     16
+    ],
+    [
+     497,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi primi paraphrasis"
+  },
+  {
+   "scan": 498,
+   "line": 17,
+   "lines": [
+    [
+     498,
+     17
+    ],
+    [
+     498,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi primi interpretatio"
+  },
+  {
+   "scan": 499,
+   "line": 13,
+   "lines": [
+    [
+     499,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus octuagesimus primus monocolos"
+  },
+  {
+   "scan": 501,
+   "line": 27,
+   "lines": [
+    [
+     501,
+     27
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octuagesimus secundus"
+  },
+  {
+   "scan": 501,
+   "line": 28,
+   "lines": [
+    [
+     501,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 503,
+   "line": 9,
+   "lines": [
+    [
+     503,
+     9
+    ],
+    [
+     503,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi secundi paraphrasis"
+  },
+  {
+   "scan": 504,
+   "line": 9,
+   "lines": [
+    [
+     504,
+     9
+    ],
+    [
+     504,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi secundi interpretatio"
+  },
+  {
+   "scan": 504,
+   "line": 25,
+   "lines": [
+    [
+     504,
+     25
+    ],
+    [
+     504,
+     26
+    ],
+    [
+     504,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus octuagesimus secundus, Deus stetit in synagoga"
+  },
+  {
+   "scan": 505,
+   "line": 17,
+   "lines": [
+    [
+     505,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octuagesimus tertius"
+  },
+  {
+   "scan": 505,
+   "line": 22,
+   "lines": [
+    [
+     505,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Paraphrasis"
+  },
+  {
+   "scan": 506,
+   "line": 30,
+   "lines": [
+    [
+     506,
+     30
+    ],
+    [
+     506,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi tertii interpretatio"
+  },
+  {
+   "scan": 509,
+   "line": 34,
+   "lines": [
+    [
+     509,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus octuagesimus tertius, Deus quis similis erit tibi"
+  },
+  {
+   "scan": 509,
+   "line": 34,
+   "lines": [
+    [
+     509,
+     34
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octuagesimus quartus"
+  },
+  {
+   "scan": 511,
+   "line": 6,
+   "lines": [
+    [
+     511,
+     6
+    ],
+    [
+     511,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi quarti paraphrasis"
+  },
+  {
+   "scan": 512,
+   "line": 7,
+   "lines": [
+    [
+     512,
+     7
+    ],
+    [
+     512,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi quarti interpretatio"
+  },
+  {
+   "scan": 515,
+   "line": 12,
+   "lines": [
+    [
+     515,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus octuagesimus quartus, Quam dilecta tabernacula"
+  },
+  {
+   "scan": 515,
+   "line": 12,
+   "lines": [
+    [
+     515,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octuagesimus quintus"
+  },
+  {
+   "scan": 515,
+   "line": 13,
+   "lines": [
+    [
+     515,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 515,
+   "line": 20,
+   "lines": [
+    [
+     515,
+     20
+    ],
+    [
+     515,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi quinti paraphrasis"
+  },
+  {
+   "scan": 516,
+   "line": 25,
+   "lines": [
+    [
+     516,
+     25
+    ],
+    [
+     516,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi quinti interpretatio"
+  },
+  {
+   "scan": 518,
+   "line": 11,
+   "lines": [
+    [
+     518,
+     11
+    ],
+    [
+     518,
+     12
+    ],
+    [
+     518,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus octuagesimus quintus, Benedixisti Domine terram"
+  },
+  {
+   "scan": 519,
+   "line": 14,
+   "lines": [
+    [
+     519,
+     14
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octuagesimus sextus"
+  },
+  {
+   "scan": 519,
+   "line": 15,
+   "lines": [
+    [
+     519,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 519,
+   "line": 21,
+   "lines": [
+    [
+     519,
+     21
+    ],
+    [
+     519,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi sexti paraphrasis"
+  },
+  {
+   "scan": 520,
+   "line": 25,
+   "lines": [
+    [
+     520,
+     25
+    ],
+    [
+     520,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi sexti interpretatio"
+  },
+  {
+   "scan": 522,
+   "line": 0,
+   "lines": [],
+   "level": 3,
+   "title": "Psal. LXXXVI. Inclina Domine aurem tuam, &c."
+  },
+  {
+   "scan": 525,
+   "line": 6,
+   "lines": [
+    [
+     525,
+     6
+    ],
+    [
+     525,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octuagesimus septimus"
+  },
+  {
+   "scan": 525,
+   "line": 8,
+   "lines": [
+    [
+     525,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 525,
+   "line": 14,
+   "lines": [
+    [
+     525,
+     14
+    ],
+    [
+     525,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi septimi paraphrasis"
+  },
+  {
+   "scan": 525,
+   "line": 29,
+   "lines": [
+    [
+     525,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus octuagesimus septimus, dicolos distrophos"
+  },
+  {
+   "scan": 526,
+   "line": 15,
+   "lines": [
+    [
+     526,
+     15
+    ],
+    [
+     526,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi septimi interpretatio"
+  },
+  {
+   "scan": 527,
+   "line": 16,
+   "lines": [
+    [
+     527,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octuagesimus octavus"
+  },
+  {
+   "scan": 527,
+   "line": 23,
+   "lines": [
+    [
+     527,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Paraphrasis"
+  },
+  {
+   "scan": 528,
+   "line": 28,
+   "lines": [
+    [
+     528,
+     28
+    ],
+    [
+     528,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi octavi interpretatio"
+  },
+  {
+   "scan": 533,
+   "line": 2,
+   "lines": [
+    [
+     533,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus octuagesimus nonus"
+  },
+  {
+   "scan": 533,
+   "line": 3,
+   "lines": [
+    [
+     533,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 533,
+   "line": 32,
+   "lines": [
+    [
+     533,
+     32
+    ],
+    [
+     533,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi noni paraphrasis"
+  },
+  {
+   "scan": 534,
+   "line": 34,
+   "lines": [
+    [
+     534,
+     34
+    ],
+    [
+     534,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi octuagesimi noni interpretatio"
+  },
+  {
+   "scan": 539,
+   "line": 26,
+   "lines": [
+    [
+     539,
+     26
+    ],
+    [
+     539,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus octuagesimus nonus monocolos"
+  },
+  {
+   "scan": 539,
+   "line": 26,
+   "lines": [
+    [
+     539,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus octuagesimus nonus, Misericordias Domini in aeternum cantabo"
+  },
+  {
+   "scan": 547,
+   "line": 1,
+   "lines": [
+    [
+     547,
+     1
+    ],
+    [
+     547,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Liber quartus Psalmorum"
+  },
+  {
+   "scan": 547,
+   "line": 3,
+   "lines": [
+    [
+     547,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonagesimus"
+  },
+  {
+   "scan": 547,
+   "line": 4,
+   "lines": [
+    [
+     547,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 547,
+   "line": 30,
+   "lines": [
+    [
+     547,
+     30
+    ],
+    [
+     547,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi paraphrasis"
+  },
+  {
+   "scan": 548,
+   "line": 34,
+   "lines": [
+    [
+     548,
+     34
+    ],
+    [
+     548,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi interpretatio"
+  },
+  {
+   "scan": 551,
+   "line": 1,
+   "lines": [
+    [
+     551,
+     1
+    ],
+    [
+     551,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus nonagesimus, dicolos distrophos"
+  },
+  {
+   "scan": 552,
+   "line": 1,
+   "lines": [
+    [
+     552,
+     1
+    ],
+    [
+     552,
+     2
+    ],
+    [
+     552,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Georgii Buchanani paraphrasis in quartum librum Psalmorum"
+  },
+  {
+   "scan": 555,
+   "line": 10,
+   "lines": [
+    [
+     555,
+     10
+    ],
+    [
+     555,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonagesimus primus"
+  },
+  {
+   "scan": 555,
+   "line": 28,
+   "lines": [
+    [
+     555,
+     28
+    ],
+    [
+     555,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi primi paraphrasis"
+  },
+  {
+   "scan": 556,
+   "line": 32,
+   "lines": [
+    [
+     556,
+     32
+    ],
+    [
+     556,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi primi interpretatio"
+  },
+  {
+   "scan": 561,
+   "line": 9,
+   "lines": [
+    [
+     561,
+     9
+    ],
+    [
+     561,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonagesimus secundus"
+  },
+  {
+   "scan": 561,
+   "line": 21,
+   "lines": [
+    [
+     561,
+     21
+    ],
+    [
+     561,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi secundi paraphrasis"
+  },
+  {
+   "scan": 562,
+   "line": 23,
+   "lines": [
+    [
+     562,
+     23
+    ],
+    [
+     562,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi secundi interpretatio"
+  },
+  {
+   "scan": 564,
+   "line": 14,
+   "lines": [
+    [
+     564,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus nonagesimus secundus, Bonum est confiteri Domino"
+  },
+  {
+   "scan": 567,
+   "line": 3,
+   "lines": [
+    [
+     567,
+     3
+    ],
+    [
+     567,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonagesimus tertius"
+  },
+  {
+   "scan": 567,
+   "line": 8,
+   "lines": [
+    [
+     567,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi tertii paraphrasis"
+  },
+  {
+   "scan": 567,
+   "line": 31,
+   "lines": [
+    [
+     567,
+     31
+    ],
+    [
+     567,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus nonagesimus tertius monocolos"
+  },
+  {
+   "scan": 568,
+   "line": 7,
+   "lines": [
+    [
+     568,
+     7
+    ],
+    [
+     568,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi tertii interpretatio"
+  },
+  {
+   "scan": 568,
+   "line": 18,
+   "lines": [
+    [
+     568,
+     18
+    ],
+    [
+     568,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus nonagesimus tertius, Dominus regnavit decorem indutus est"
+  },
+  {
+   "scan": 569,
+   "line": 10,
+   "lines": [
+    [
+     569,
+     10
+    ],
+    [
+     569,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonagesimus quartus"
+  },
+  {
+   "scan": 569,
+   "line": 18,
+   "lines": [
+    [
+     569,
+     18
+    ],
+    [
+     569,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi quarti paraphrasis"
+  },
+  {
+   "scan": 570,
+   "line": 16,
+   "lines": [
+    [
+     570,
+     16
+    ],
+    [
+     570,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi quarti interpretatio"
+  },
+  {
+   "scan": 571,
+   "line": 34,
+   "lines": [
+    [
+     571,
+     34
+    ],
+    [
+     571,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus nonagesimus quartus, dicolos distrophos"
+  },
+  {
+   "scan": 575,
+   "line": 19,
+   "lines": [
+    [
+     575,
+     19
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonagesimus quintus"
+  },
+  {
+   "scan": 575,
+   "line": 20,
+   "lines": [
+    [
+     575,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 575,
+   "line": 30,
+   "lines": [
+    [
+     575,
+     30
+    ],
+    [
+     575,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi quinti paraphrasis"
+  },
+  {
+   "scan": 576,
+   "line": 30,
+   "lines": [
+    [
+     576,
+     30
+    ],
+    [
+     576,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi quinti interpretatio"
+  },
+  {
+   "scan": 578,
+   "line": 15,
+   "lines": [
+    [
+     578,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus nonagesimus quintus, Venite exultemus Domino"
+  },
+  {
+   "scan": 579,
+   "line": 20,
+   "lines": [
+    [
+     579,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonagesimus sextus"
+  },
+  {
+   "scan": 579,
+   "line": 21,
+   "lines": [
+    [
+     579,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 579,
+   "line": 27,
+   "lines": [
+    [
+     579,
+     27
+    ],
+    [
+     579,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi sexti paraphrasis"
+  },
+  {
+   "scan": 580,
+   "line": 26,
+   "lines": [
+    [
+     580,
+     26
+    ],
+    [
+     580,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi sexti interpretatio"
+  },
+  {
+   "scan": 581,
+   "line": 20,
+   "lines": [
+    [
+     581,
+     20
+    ],
+    [
+     581,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus nonagesimus sextus monocolos"
+  },
+  {
+   "scan": 582,
+   "line": 19,
+   "lines": [
+    [
+     582,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus nonagesimus sextus, Cantate Domino canticum novum"
+  },
+  {
+   "scan": 585,
+   "line": 3,
+   "lines": [
+    [
+     585,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonagesimus septimus"
+  },
+  {
+   "scan": 585,
+   "line": 18,
+   "lines": [
+    [
+     585,
+     18
+    ],
+    [
+     585,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi septimi paraphrasis"
+  },
+  {
+   "scan": 586,
+   "line": 23,
+   "lines": [
+    [
+     586,
+     23
+    ],
+    [
+     586,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi septimi interpretatio"
+  },
+  {
+   "scan": 587,
+   "line": 19,
+   "lines": [
+    [
+     587,
+     19
+    ],
+    [
+     587,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus nonagesimus septimus monocolos"
+  },
+  {
+   "scan": 587,
+   "line": 19,
+   "lines": [
+    [
+     587,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus nonagesimus septimus, Dominus regnavit exultet terra"
+  },
+  {
+   "scan": 589,
+   "line": 19,
+   "lines": [
+    [
+     589,
+     19
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonagesimus octavus"
+  },
+  {
+   "scan": 589,
+   "line": 26,
+   "lines": [
+    [
+     589,
+     26
+    ],
+    [
+     589,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi octavi paraphrasis"
+  },
+  {
+   "scan": 590,
+   "line": 36,
+   "lines": [
+    [
+     590,
+     36
+    ],
+    [
+     590,
+     37
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi nonagesimi octavi interpretatio"
+  },
+  {
+   "scan": 593,
+   "line": 27,
+   "lines": [
+    [
+     593,
+     27
+    ],
+    [
+     593,
+     28
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus nonagesimus nonus"
+  },
+  {
+   "scan": 595,
+   "line": 1,
+   "lines": [
+    [
+     595,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Paraphrasis"
+  },
+  {
+   "scan": 596,
+   "line": 1,
+   "lines": [
+    [
+     596,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 597,
+   "line": 22,
+   "lines": [
+    [
+     597,
+     22
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus"
+  },
+  {
+   "scan": 597,
+   "line": 23,
+   "lines": [
+    [
+     597,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 597,
+   "line": 27,
+   "lines": [
+    [
+     597,
+     27
+    ],
+    [
+     597,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi paraphrasis"
+  },
+  {
+   "scan": 598,
+   "line": 34,
+   "lines": [
+    [
+     598,
+     34
+    ],
+    [
+     598,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi interpretatio"
+  },
+  {
+   "scan": 599,
+   "line": 8,
+   "lines": [
+    [
+     599,
+     8
+    ],
+    [
+     599,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus monocolos"
+  },
+  {
+   "scan": 600,
+   "line": 7,
+   "lines": [
+    [
+     600,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus, Iubilate Deo omnis terra"
+  },
+  {
+   "scan": 601,
+   "line": 4,
+   "lines": [
+    [
+     601,
+     4
+    ],
+    [
+     601,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus primus"
+  },
+  {
+   "scan": 601,
+   "line": 27,
+   "lines": [
+    [
+     601,
+     27
+    ],
+    [
+     601,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi primi paraphrasis"
+  },
+  {
+   "scan": 602,
+   "line": 29,
+   "lines": [
+    [
+     602,
+     29
+    ],
+    [
+     602,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi primi interpretatio"
+  },
+  {
+   "scan": 603,
+   "line": 6,
+   "lines": [
+    [
+     603,
+     6
+    ],
+    [
+     603,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus primus monocolos"
+  },
+  {
+   "scan": 604,
+   "line": 5,
+   "lines": [
+    [
+     604,
+     5
+    ],
+    [
+     604,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus primus, Misericordiam et iudicium cantabo"
+  },
+  {
+   "scan": 605,
+   "line": 8,
+   "lines": [
+    [
+     605,
+     8
+    ],
+    [
+     605,
+     9
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus secundus"
+  },
+  {
+   "scan": 605,
+   "line": 18,
+   "lines": [
+    [
+     605,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi secundi paraphrasis"
+  },
+  {
+   "scan": 606,
+   "line": 24,
+   "lines": [
+    [
+     606,
+     24
+    ],
+    [
+     606,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi secundi interpretatio"
+  },
+  {
+   "scan": 610,
+   "line": 1,
+   "lines": [
+    [
+     610,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus secundus, Domine exaudi orationem meam"
+  },
+  {
+   "scan": 613,
+   "line": 16,
+   "lines": [
+    [
+     613,
+     16
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tertius"
+  },
+  {
+   "scan": 613,
+   "line": 17,
+   "lines": [
+    [
+     613,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 615,
+   "line": 1,
+   "lines": [
+    [
+     615,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tertii paraphrasis"
+  },
+  {
+   "scan": 616,
+   "line": 1,
+   "lines": [
+    [
+     616,
+     1
+    ],
+    [
+     616,
+     2
+    ],
+    [
+     616,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tertii interpretatio"
+  },
+  {
+   "scan": 617,
+   "line": 13,
+   "lines": [
+    [
+     617,
+     13
+    ],
+    [
+     617,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus tertius monocolos"
+  },
+  {
+   "scan": 618,
+   "line": 10,
+   "lines": [
+    [
+     618,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus tertius, Benedic anima mea Domino"
+  },
+  {
+   "scan": 621,
+   "line": 7,
+   "lines": [
+    [
+     621,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quartus"
+  },
+  {
+   "scan": 621,
+   "line": 8,
+   "lines": [
+    [
+     621,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 621,
+   "line": 11,
+   "lines": [
+    [
+     621,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quarti paraphrasis"
+  },
+  {
+   "scan": 622,
+   "line": 22,
+   "lines": [
+    [
+     622,
+     22
+    ],
+    [
+     622,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quarti interpretatio"
+  },
+  {
+   "scan": 625,
+   "line": 24,
+   "lines": [
+    [
+     625,
+     24
+    ],
+    [
+     625,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus quartus monocolos"
+  },
+  {
+   "scan": 626,
+   "line": 16,
+   "lines": [
+    [
+     626,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quartus, Benedic anima mea Domino"
+  },
+  {
+   "scan": 633,
+   "line": 4,
+   "lines": [
+    [
+     633,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quintus"
+  },
+  {
+   "scan": 633,
+   "line": 10,
+   "lines": [
+    [
+     633,
+     10
+    ],
+    [
+     633,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quinti paraphrasis"
+  },
+  {
+   "scan": 634,
+   "line": 13,
+   "lines": [
+    [
+     634,
+     13
+    ],
+    [
+     634,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quinti interpretatio"
+  },
+  {
+   "scan": 638,
+   "line": 20,
+   "lines": [
+    [
+     638,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quintus, Confitemini Domino et invocate"
+  },
+  {
+   "scan": 643,
+   "line": 5,
+   "lines": [
+    [
+     643,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus sextus"
+  },
+  {
+   "scan": 643,
+   "line": 6,
+   "lines": [
+    [
+     643,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 643,
+   "line": 14,
+   "lines": [
+    [
+     643,
+     14
+    ],
+    [
+     643,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi sexti paraphrasis"
+  },
+  {
+   "scan": 644,
+   "line": 14,
+   "lines": [
+    [
+     644,
+     14
+    ],
+    [
+     644,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi sexti interpretatio"
+  },
+  {
+   "scan": 648,
+   "line": 29,
+   "lines": [
+    [
+     648,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus sextus, Confitemini Domino quoniam bonus"
+  },
+  {
+   "scan": 657,
+   "line": 1,
+   "lines": [
+    [
+     657,
+     1
+    ],
+    [
+     657,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Liber quintus Psalmorum"
+  },
+  {
+   "scan": 657,
+   "line": 3,
+   "lines": [
+    [
+     657,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus septimus"
+  },
+  {
+   "scan": 657,
+   "line": 4,
+   "lines": [
+    [
+     657,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 657,
+   "line": 10,
+   "lines": [
+    [
+     657,
+     10
+    ],
+    [
+     657,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi septimi paraphrasis"
+  },
+  {
+   "scan": 658,
+   "line": 10,
+   "lines": [
+    [
+     658,
+     10
+    ],
+    [
+     658,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi septimi interpretatio"
+  },
+  {
+   "scan": 661,
+   "line": 13,
+   "lines": [
+    [
+     661,
+     13
+    ],
+    [
+     661,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus septimus"
+  },
+  {
+   "scan": 662,
+   "line": 10,
+   "lines": [
+    [
+     662,
+     10
+    ],
+    [
+     662,
+     11
+    ],
+    [
+     662,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Georgii Buchanani paraphrasis in quintum librum Psalmorum"
+  },
+  {
+   "scan": 662,
+   "line": 13,
+   "lines": [
+    [
+     662,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus septimus"
+  },
+  {
+   "scan": 667,
+   "line": 7,
+   "lines": [
+    [
+     667,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus octavus"
+  },
+  {
+   "scan": 667,
+   "line": 8,
+   "lines": [
+    [
+     667,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 667,
+   "line": 11,
+   "lines": [
+    [
+     667,
+     11
+    ],
+    [
+     667,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi octavi paraphrasis"
+  },
+  {
+   "scan": 668,
+   "line": 9,
+   "lines": [
+    [
+     668,
+     9
+    ],
+    [
+     668,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi octavi interpretatio"
+  },
+  {
+   "scan": 671,
+   "line": 5,
+   "lines": [
+    [
+     671,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus octavus, Paratum cor meum Deus"
+  },
+  {
+   "scan": 671,
+   "line": 5,
+   "lines": [
+    [
+     671,
+     5
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus nonus"
+  },
+  {
+   "scan": 671,
+   "line": 6,
+   "lines": [
+    [
+     671,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 671,
+   "line": 35,
+   "lines": [
+    [
+     671,
+     35
+    ],
+    [
+     671,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi noni paraphrasis"
+  },
+  {
+   "scan": 672,
+   "line": 38,
+   "lines": [
+    [
+     672,
+     38
+    ],
+    [
+     672,
+     39
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi noni interpretatio"
+  },
+  {
+   "scan": 676,
+   "line": 21,
+   "lines": [
+    [
+     676,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus nonus, Deus laudem meam ne tacueris"
+  },
+  {
+   "scan": 681,
+   "line": 12,
+   "lines": [
+    [
+     681,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus decimus"
+  },
+  {
+   "scan": 681,
+   "line": 13,
+   "lines": [
+    [
+     681,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 683,
+   "line": 1,
+   "lines": [
+    [
+     683,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi paraphrasis"
+  },
+  {
+   "scan": 684,
+   "line": 1,
+   "lines": [
+    [
+     684,
+     1
+    ],
+    [
+     684,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi interpretatio"
+  },
+  {
+   "scan": 685,
+   "line": 1,
+   "lines": [
+    [
+     685,
+     1
+    ],
+    [
+     685,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus decimus monocolos"
+  },
+  {
+   "scan": 686,
+   "line": 1,
+   "lines": [
+    [
+     686,
+     1
+    ],
+    [
+     686,
+     2
+    ],
+    [
+     686,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus decimus, Dixit Dominus Domino meo"
+  },
+  {
+   "scan": 687,
+   "line": 8,
+   "lines": [
+    [
+     687,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus undecimus"
+  },
+  {
+   "scan": 687,
+   "line": 9,
+   "lines": [
+    [
+     687,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 687,
+   "line": 18,
+   "lines": [
+    [
+     687,
+     18
+    ],
+    [
+     687,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi undecimi paraphrasis"
+  },
+  {
+   "scan": 688,
+   "line": 18,
+   "lines": [
+    [
+     688,
+     18
+    ],
+    [
+     688,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi undecimi interpretatio"
+  },
+  {
+   "scan": 690,
+   "line": 5,
+   "lines": [
+    [
+     690,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus undecimus, Confitebor tibi Domine"
+  },
+  {
+   "scan": 691,
+   "line": 10,
+   "lines": [
+    [
+     691,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus duodecimus"
+  },
+  {
+   "scan": 691,
+   "line": 11,
+   "lines": [
+    [
+     691,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 693,
+   "line": 1,
+   "lines": [
+    [
+     693,
+     1
+    ],
+    [
+     693,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi duodecimi paraphrasis"
+  },
+  {
+   "scan": 693,
+   "line": 20,
+   "lines": [
+    [
+     693,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus duodecimus monocolos"
+  },
+  {
+   "scan": 694,
+   "line": 1,
+   "lines": [
+    [
+     694,
+     1
+    ],
+    [
+     694,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi duodecimi interpretatio"
+  },
+  {
+   "scan": 694,
+   "line": 23,
+   "lines": [
+    [
+     694,
+     23
+    ],
+    [
+     694,
+     24
+    ],
+    [
+     694,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus duodecimus, Beatus vir qui timet Dominum"
+  },
+  {
+   "scan": 697,
+   "line": 2,
+   "lines": [
+    [
+     697,
+     2
+    ],
+    [
+     697,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus decimus tertius"
+  },
+  {
+   "scan": 697,
+   "line": 9,
+   "lines": [
+    [
+     697,
+     9
+    ],
+    [
+     697,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi tertii paraphrasis"
+  },
+  {
+   "scan": 698,
+   "line": 11,
+   "lines": [
+    [
+     698,
+     11
+    ],
+    [
+     698,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi tertii interpretatio"
+  },
+  {
+   "scan": 698,
+   "line": 27,
+   "lines": [
+    [
+     698,
+     27
+    ],
+    [
+     698,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus decimus tertius, Laudate pueri Dominum"
+  },
+  {
+   "scan": 699,
+   "line": 13,
+   "lines": [
+    [
+     699,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus decimus quartus"
+  },
+  {
+   "scan": 699,
+   "line": 14,
+   "lines": [
+    [
+     699,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 699,
+   "line": 18,
+   "lines": [
+    [
+     699,
+     18
+    ],
+    [
+     699,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi quarti paraphrasis"
+  },
+  {
+   "scan": 700,
+   "line": 27,
+   "lines": [
+    [
+     700,
+     27
+    ],
+    [
+     700,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi quarti interpretatio"
+  },
+  {
+   "scan": 701,
+   "line": 5,
+   "lines": [
+    [
+     701,
+     5
+    ],
+    [
+     701,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus decimus quartus, dicolos distrophos"
+  },
+  {
+   "scan": 701,
+   "line": 27,
+   "lines": [
+    [
+     701,
+     27
+    ],
+    [
+     701,
+     28
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus decimus quintus"
+  },
+  {
+   "scan": 701,
+   "line": 33,
+   "lines": [
+    [
+     701,
+     33
+    ],
+    [
+     701,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi quinti paraphrasis"
+  },
+  {
+   "scan": 702,
+   "line": 4,
+   "lines": [
+    [
+     702,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus decimus quartus, In exitu Israel de Aegypto"
+  },
+  {
+   "scan": 702,
+   "line": 33,
+   "lines": [
+    [
+     702,
+     33
+    ],
+    [
+     702,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi quinti interpretatio"
+  },
+  {
+   "scan": 705,
+   "line": 1,
+   "lines": [
+    [
+     705,
+     1
+    ],
+    [
+     705,
+     2
+    ],
+    [
+     705,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus decimus quintus, dicolos distrophos"
+  },
+  {
+   "scan": 706,
+   "line": 1,
+   "lines": [
+    [
+     706,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus decimus quintus, Non nobis Domine non nobis"
+  },
+  {
+   "scan": 707,
+   "line": 16,
+   "lines": [
+    [
+     707,
+     16
+    ],
+    [
+     707,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus decimus sextus"
+  },
+  {
+   "scan": 708,
+   "line": 36,
+   "lines": [
+    [
+     708,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi sexti"
+  },
+  {
+   "scan": 709,
+   "line": 1,
+   "lines": [
+    [
+     709,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Paraphrasis"
+  },
+  {
+   "scan": 710,
+   "line": 1,
+   "lines": [
+    [
+     710,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 712,
+   "line": 1,
+   "lines": [
+    [
+     712,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus decimus sextus, Dilexi quoniam exaudiet"
+  },
+  {
+   "scan": 715,
+   "line": 1,
+   "lines": [
+    [
+     715,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus decimus septimus"
+  },
+  {
+   "scan": 715,
+   "line": 2,
+   "lines": [
+    [
+     715,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 715,
+   "line": 5,
+   "lines": [
+    [
+     715,
+     5
+    ],
+    [
+     715,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi septimi paraphrasis"
+  },
+  {
+   "scan": 715,
+   "line": 22,
+   "lines": [
+    [
+     715,
+     22
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus decimus octavus"
+  },
+  {
+   "scan": 715,
+   "line": 23,
+   "lines": [
+    [
+     715,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 715,
+   "line": 33,
+   "lines": [
+    [
+     715,
+     33
+    ],
+    [
+     715,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi octavi paraphrasis"
+  },
+  {
+   "scan": 716,
+   "line": 7,
+   "lines": [
+    [
+     716,
+     7
+    ],
+    [
+     716,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi septimi interpretatio"
+  },
+  {
+   "scan": 716,
+   "line": 12,
+   "lines": [
+    [
+     716,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus decimus septimus, Laudate Dominum omnes gentes"
+  },
+  {
+   "scan": 716,
+   "line": 36,
+   "lines": [
+    [
+     716,
+     36
+    ],
+    [
+     716,
+     37
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi octavi interpretatio"
+  },
+  {
+   "scan": 719,
+   "line": 12,
+   "lines": [
+    [
+     719,
+     12
+    ],
+    [
+     719,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus decimus octavus monocolos"
+  },
+  {
+   "scan": 720,
+   "line": 11,
+   "lines": [
+    [
+     720,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus decimus octavus, Confitemini Domino"
+  },
+  {
+   "scan": 725,
+   "line": 31,
+   "lines": [
+    [
+     725,
+     31
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus decimus nonus"
+  },
+  {
+   "scan": 725,
+   "line": 32,
+   "lines": [
+    [
+     725,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 727,
+   "line": 8,
+   "lines": [
+    [
+     727,
+     8
+    ],
+    [
+     727,
+     9
+    ],
+    [
+     727,
+     10
+    ],
+    [
+     727,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi noni octostichon primum ALEPH paraphrasis"
+  },
+  {
+   "scan": 728,
+   "line": 9,
+   "lines": [
+    [
+     728,
+     9
+    ],
+    [
+     728,
+     10
+    ],
+    [
+     728,
+     11
+    ],
+    [
+     728,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi decimi noni octostichon primum ALEPH interpretatio"
+  },
+  {
+   "scan": 728,
+   "line": 24,
+   "lines": [
+    [
+     728,
+     24
+    ],
+    [
+     728,
+     25
+    ],
+    [
+     728,
+     26
+    ],
+    [
+     728,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus decimus nonus, Beati immaculati in via, ALEPH"
+  },
+  {
+   "scan": 729,
+   "line": 25,
+   "lines": [
+    [
+     729,
+     25
+    ],
+    [
+     729,
+     26
+    ],
+    [
+     729,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon secundum BETH paraphrasis"
+  },
+  {
+   "scan": 730,
+   "line": 7,
+   "lines": [
+    [
+     730,
+     7
+    ],
+    [
+     730,
+     8
+    ],
+    [
+     730,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon secundum BETH interpretatio"
+  },
+  {
+   "scan": 731,
+   "line": 7,
+   "lines": [
+    [
+     731,
+     7
+    ],
+    [
+     731,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "BETH octostichon secundum monocolon"
+  },
+  {
+   "scan": 731,
+   "line": 25,
+   "lines": [
+    [
+     731,
+     25
+    ],
+    [
+     731,
+     26
+    ],
+    [
+     731,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon tertium GIMEL paraphrasis"
+  },
+  {
+   "scan": 732,
+   "line": 15,
+   "lines": [
+    [
+     732,
+     15
+    ],
+    [
+     732,
+     16
+    ],
+    [
+     732,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon tertium GIMEL interpretatio"
+  },
+  {
+   "scan": 733,
+   "line": 11,
+   "lines": [
+    [
+     733,
+     11
+    ],
+    [
+     733,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "GIMEL octostichon tertium monocolon"
+  },
+  {
+   "scan": 733,
+   "line": 39,
+   "lines": [
+    [
+     733,
+     39
+    ],
+    [
+     733,
+     40
+    ],
+    [
+     733,
+     41
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon quartum DALETH paraphrasis"
+  },
+  {
+   "scan": 734,
+   "line": 18,
+   "lines": [
+    [
+     734,
+     18
+    ],
+    [
+     734,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "DALETH interpretatio"
+  },
+  {
+   "scan": 735,
+   "line": 19,
+   "lines": [
+    [
+     735,
+     19
+    ],
+    [
+     735,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "DALETH octostichon quartum monocolon"
+  },
+  {
+   "scan": 737,
+   "line": 15,
+   "lines": [
+    [
+     737,
+     15
+    ],
+    [
+     737,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon quintum HE paraphrasis"
+  },
+  {
+   "scan": 738,
+   "line": 4,
+   "lines": [
+    [
+     738,
+     4
+    ],
+    [
+     738,
+     5
+    ],
+    [
+     738,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon quintum HE interpretatio"
+  },
+  {
+   "scan": 738,
+   "line": 20,
+   "lines": [
+    [
+     738,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "HE"
+  },
+  {
+   "scan": 739,
+   "line": 13,
+   "lines": [
+    [
+     739,
+     13
+    ],
+    [
+     739,
+     14
+    ],
+    [
+     739,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon sextum VAV paraphrasis"
+  },
+  {
+   "scan": 740,
+   "line": 7,
+   "lines": [
+    [
+     740,
+     7
+    ],
+    [
+     740,
+     8
+    ],
+    [
+     740,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon sextum VAV interpretatio"
+  },
+  {
+   "scan": 740,
+   "line": 22,
+   "lines": [
+    [
+     740,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "VAV"
+  },
+  {
+   "scan": 741,
+   "line": 29,
+   "lines": [
+    [
+     741,
+     29
+    ],
+    [
+     741,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon septimum ZAIN paraphrasis"
+  },
+  {
+   "scan": 742,
+   "line": 9,
+   "lines": [
+    [
+     742,
+     9
+    ],
+    [
+     742,
+     10
+    ],
+    [
+     742,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon septimum ZAIN interpretatio"
+  },
+  {
+   "scan": 744,
+   "line": 10,
+   "lines": [
+    [
+     744,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "ZAIN"
+  },
+  {
+   "scan": 745,
+   "line": 1,
+   "lines": [
+    [
+     745,
+     1
+    ],
+    [
+     745,
+     2
+    ],
+    [
+     745,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon octavum HETH paraphrasis"
+  },
+  {
+   "scan": 746,
+   "line": 1,
+   "lines": [
+    [
+     746,
+     1
+    ],
+    [
+     746,
+     2
+    ],
+    [
+     746,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon octavum HETH interpretatio"
+  },
+  {
+   "scan": 746,
+   "line": 16,
+   "lines": [
+    [
+     746,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "HETH"
+  },
+  {
+   "scan": 747,
+   "line": 15,
+   "lines": [
+    [
+     747,
+     15
+    ],
+    [
+     747,
+     16
+    ],
+    [
+     747,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon nonum TETH paraphrasis"
+  },
+  {
+   "scan": 748,
+   "line": 4,
+   "lines": [
+    [
+     748,
+     4
+    ],
+    [
+     748,
+     5
+    ],
+    [
+     748,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon nonum TETH interpretatio"
+  },
+  {
+   "scan": 748,
+   "line": 21,
+   "lines": [
+    [
+     748,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "TETH"
+  },
+  {
+   "scan": 749,
+   "line": 15,
+   "lines": [
+    [
+     749,
+     15
+    ],
+    [
+     749,
+     16
+    ],
+    [
+     749,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum IOD paraphrasis"
+  },
+  {
+   "scan": 750,
+   "line": 8,
+   "lines": [
+    [
+     750,
+     8
+    ],
+    [
+     750,
+     9
+    ],
+    [
+     750,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum IOD interpretatio"
+  },
+  {
+   "scan": 750,
+   "line": 27,
+   "lines": [
+    [
+     750,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "IOD"
+  },
+  {
+   "scan": 751,
+   "line": 31,
+   "lines": [
+    [
+     751,
+     31
+    ],
+    [
+     751,
+     32
+    ],
+    [
+     751,
+     33
+    ],
+    [
+     751,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon undecimum CAPH paraphrasis"
+  },
+  {
+   "scan": 752,
+   "line": 8,
+   "lines": [
+    [
+     752,
+     8
+    ],
+    [
+     752,
+     9
+    ],
+    [
+     752,
+     10
+    ],
+    [
+     752,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon undecimum CAPH interpretatio"
+  },
+  {
+   "scan": 753,
+   "line": 14,
+   "lines": [
+    [
+     753,
+     14
+    ],
+    [
+     753,
+     15
+    ],
+    [
+     753,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "CAPH octostichon undecimum dicolon distrophon"
+  },
+  {
+   "scan": 753,
+   "line": 33,
+   "lines": [
+    [
+     753,
+     33
+    ],
+    [
+     753,
+     34
+    ],
+    [
+     753,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon duodecimum LAMED paraphrasis"
+  },
+  {
+   "scan": 754,
+   "line": 13,
+   "lines": [
+    [
+     754,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "CAPH"
+  },
+  {
+   "scan": 754,
+   "line": 22,
+   "lines": [
+    [
+     754,
+     22
+    ],
+    [
+     754,
+     23
+    ],
+    [
+     754,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon duodecimum LAMED interpretatio"
+  },
+  {
+   "scan": 755,
+   "line": 18,
+   "lines": [
+    [
+     755,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "LAMED octostichon duodecimum dicolon distrophon"
+  },
+  {
+   "scan": 755,
+   "line": 38,
+   "lines": [
+    [
+     755,
+     38
+    ],
+    [
+     755,
+     39
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum tertium MEM"
+  },
+  {
+   "scan": 756,
+   "line": 14,
+   "lines": [
+    [
+     756,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "LAMED"
+  },
+  {
+   "scan": 757,
+   "line": 1,
+   "lines": [
+    [
+     757,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Paraphrasis"
+  },
+  {
+   "scan": 757,
+   "line": 18,
+   "lines": [
+    [
+     757,
+     18
+    ],
+    [
+     757,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "MEM octostichon decimum tertium dicolon distrophon"
+  },
+  {
+   "scan": 757,
+   "line": 37,
+   "lines": [
+    [
+     757,
+     37
+    ],
+    [
+     757,
+     38
+    ],
+    [
+     757,
+     39
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum quartum NVN paraphrasis"
+  },
+  {
+   "scan": 758,
+   "line": 1,
+   "lines": [
+    [
+     758,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 758,
+   "line": 16,
+   "lines": [
+    [
+     758,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "MEM"
+  },
+  {
+   "scan": 758,
+   "line": 25,
+   "lines": [
+    [
+     758,
+     25
+    ],
+    [
+     758,
+     26
+    ],
+    [
+     758,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum quartum NVN interpretatio"
+  },
+  {
+   "scan": 759,
+   "line": 16,
+   "lines": [
+    [
+     759,
+     16
+    ],
+    [
+     759,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "NVN octostichon decimum quartum dicolon tetrastrophon"
+  },
+  {
+   "scan": 760,
+   "line": 16,
+   "lines": [
+    [
+     760,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "NVN"
+  },
+  {
+   "scan": 761,
+   "line": 13,
+   "lines": [
+    [
+     761,
+     13
+    ],
+    [
+     761,
+     14
+    ],
+    [
+     761,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum quintum SAMECH paraphrasis"
+  },
+  {
+   "scan": 762,
+   "line": 4,
+   "lines": [
+    [
+     762,
+     4
+    ],
+    [
+     762,
+     5
+    ],
+    [
+     762,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum quintum SAMECH interpretatio"
+  },
+  {
+   "scan": 762,
+   "line": 20,
+   "lines": [
+    [
+     762,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "SAMECH"
+  },
+  {
+   "scan": 763,
+   "line": 11,
+   "lines": [
+    [
+     763,
+     11
+    ],
+    [
+     763,
+     12
+    ],
+    [
+     763,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum sextum AIN paraphrasis"
+  },
+  {
+   "scan": 764,
+   "line": 6,
+   "lines": [
+    [
+     764,
+     6
+    ],
+    [
+     764,
+     7
+    ],
+    [
+     764,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum sextum AIN interpretatio"
+  },
+  {
+   "scan": 764,
+   "line": 24,
+   "lines": [
+    [
+     764,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "AIN"
+  },
+  {
+   "scan": 765,
+   "line": 11,
+   "lines": [
+    [
+     765,
+     11
+    ],
+    [
+     765,
+     12
+    ],
+    [
+     765,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum septimum PE paraphrasis"
+  },
+  {
+   "scan": 766,
+   "line": 3,
+   "lines": [
+    [
+     766,
+     3
+    ],
+    [
+     766,
+     4
+    ],
+    [
+     766,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum septimum PE interpretatio"
+  },
+  {
+   "scan": 766,
+   "line": 21,
+   "lines": [
+    [
+     766,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "PE"
+  },
+  {
+   "scan": 767,
+   "line": 11,
+   "lines": [
+    [
+     767,
+     11
+    ],
+    [
+     767,
+     12
+    ],
+    [
+     767,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum octavum TSADE paraphrasis"
+  },
+  {
+   "scan": 768,
+   "line": 6,
+   "lines": [
+    [
+     768,
+     6
+    ],
+    [
+     768,
+     7
+    ],
+    [
+     768,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum octavum TSADE interpretatio"
+  },
+  {
+   "scan": 768,
+   "line": 23,
+   "lines": [
+    [
+     768,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "TSADE"
+  },
+  {
+   "scan": 769,
+   "line": 11,
+   "lines": [
+    [
+     769,
+     11
+    ],
+    [
+     769,
+     12
+    ],
+    [
+     769,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum nonum COPH paraphrasis"
+  },
+  {
+   "scan": 770,
+   "line": 6,
+   "lines": [
+    [
+     770,
+     6
+    ],
+    [
+     770,
+     7
+    ],
+    [
+     770,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon decimum nonum COPH interpretatio"
+  },
+  {
+   "scan": 770,
+   "line": 23,
+   "lines": [
+    [
+     770,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "COPH"
+  },
+  {
+   "scan": 771,
+   "line": 11,
+   "lines": [
+    [
+     771,
+     11
+    ],
+    [
+     771,
+     12
+    ],
+    [
+     771,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon vicesimum RESCH paraphrasis"
+  },
+  {
+   "scan": 772,
+   "line": 6,
+   "lines": [
+    [
+     772,
+     6
+    ],
+    [
+     772,
+     7
+    ],
+    [
+     772,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon vicesimum RESCH interpretatio"
+  },
+  {
+   "scan": 772,
+   "line": 24,
+   "lines": [
+    [
+     772,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "RESCH"
+  },
+  {
+   "scan": 773,
+   "line": 11,
+   "lines": [
+    [
+     773,
+     11
+    ],
+    [
+     773,
+     12
+    ],
+    [
+     773,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon vicesimum primum SCHIN paraphrasis"
+  },
+  {
+   "scan": 774,
+   "line": 7,
+   "lines": [
+    [
+     774,
+     7
+    ],
+    [
+     774,
+     8
+    ],
+    [
+     774,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon vicesimum primum SCHIN interpretatio"
+  },
+  {
+   "scan": 774,
+   "line": 21,
+   "lines": [
+    [
+     774,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "SCHIN"
+  },
+  {
+   "scan": 775,
+   "line": 11,
+   "lines": [
+    [
+     775,
+     11
+    ],
+    [
+     775,
+     12
+    ],
+    [
+     775,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon vicesimum secundum THAV paraphrasis"
+  },
+  {
+   "scan": 776,
+   "line": 6,
+   "lines": [
+    [
+     776,
+     6
+    ],
+    [
+     776,
+     7
+    ],
+    [
+     776,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Octostichon vicesimum secundum THAV interpretatio"
+  },
+  {
+   "scan": 776,
+   "line": 23,
+   "lines": [
+    [
+     776,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "THAV"
+  },
+  {
+   "scan": 777,
+   "line": 19,
+   "lines": [
+    [
+     777,
+     19
+    ],
+    [
+     777,
+     20
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus vicesimus"
+  },
+  {
+   "scan": 777,
+   "line": 21,
+   "lines": [
+    [
+     777,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 779,
+   "line": 7,
+   "lines": [
+    [
+     779,
+     7
+    ],
+    [
+     779,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi paraphrasis"
+  },
+  {
+   "scan": 779,
+   "line": 26,
+   "lines": [
+    [
+     779,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus vicesimus monocolos"
+  },
+  {
+   "scan": 780,
+   "line": 6,
+   "lines": [
+    [
+     780,
+     6
+    ],
+    [
+     780,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi interpretatio"
+  },
+  {
+   "scan": 780,
+   "line": 19,
+   "lines": [
+    [
+     780,
+     19
+    ],
+    [
+     780,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus vicesimus, Ad Dominum cum tribularer clamavi"
+  },
+  {
+   "scan": 781,
+   "line": 11,
+   "lines": [
+    [
+     781,
+     11
+    ],
+    [
+     781,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus vicesimus primus"
+  },
+  {
+   "scan": 781,
+   "line": 19,
+   "lines": [
+    [
+     781,
+     19
+    ],
+    [
+     781,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi primi paraphrasis"
+  },
+  {
+   "scan": 782,
+   "line": 20,
+   "lines": [
+    [
+     782,
+     20
+    ],
+    [
+     782,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi primi interpretatio"
+  },
+  {
+   "scan": 785,
+   "line": 4,
+   "lines": [
+    [
+     785,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus vicesimus primus, Levavi oculos meos in montes"
+  },
+  {
+   "scan": 785,
+   "line": 4,
+   "lines": [
+    [
+     785,
+     4
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus vicesimus secundus"
+  },
+  {
+   "scan": 785,
+   "line": 6,
+   "lines": [
+    [
+     785,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 785,
+   "line": 12,
+   "lines": [
+    [
+     785,
+     12
+    ],
+    [
+     785,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi secundi paraphrasis"
+  },
+  {
+   "scan": 785,
+   "line": 34,
+   "lines": [
+    [
+     785,
+     34
+    ],
+    [
+     785,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus vicesimus secundus monocolos"
+  },
+  {
+   "scan": 786,
+   "line": 10,
+   "lines": [
+    [
+     786,
+     10
+    ],
+    [
+     786,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi secundi interpretatio"
+  },
+  {
+   "scan": 787,
+   "line": 25,
+   "lines": [
+    [
+     787,
+     25
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus vicesimus tertius"
+  },
+  {
+   "scan": 787,
+   "line": 29,
+   "lines": [
+    [
+     787,
+     29
+    ],
+    [
+     787,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi tertii paraphrasis"
+  },
+  {
+   "scan": 788,
+   "line": 31,
+   "lines": [
+    [
+     788,
+     31
+    ],
+    [
+     788,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi tertii interpretatio"
+  },
+  {
+   "scan": 789,
+   "line": 23,
+   "lines": [
+    [
+     789,
+     23
+    ],
+    [
+     789,
+     24
+    ],
+    [
+     789,
+     25
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus vicesimus quartus"
+  },
+  {
+   "scan": 790,
+   "line": 10,
+   "lines": [
+    [
+     790,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus vicesimus tertius, Ad te levavi oculos"
+  },
+  {
+   "scan": 791,
+   "line": 1,
+   "lines": [
+    [
+     791,
+     1
+    ],
+    [
+     791,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi quarti paraphrasis"
+  },
+  {
+   "scan": 791,
+   "line": 19,
+   "lines": [
+    [
+     791,
+     19
+    ],
+    [
+     791,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus vicesimus quartus dicolos distrophos"
+  },
+  {
+   "scan": 791,
+   "line": 37,
+   "lines": [
+    [
+     791,
+     37
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus vicesimus quintus"
+  },
+  {
+   "scan": 792,
+   "line": 1,
+   "lines": [
+    [
+     792,
+     1
+    ],
+    [
+     792,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi quarti interpretatio"
+  },
+  {
+   "scan": 792,
+   "line": 16,
+   "lines": [
+    [
+     792,
+     16
+    ],
+    [
+     792,
+     17
+    ],
+    [
+     792,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus vicesimus quartus, Nisi quia Dominus"
+  },
+  {
+   "scan": 793,
+   "line": 1,
+   "lines": [
+    [
+     793,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 793,
+   "line": 4,
+   "lines": [
+    [
+     793,
+     4
+    ],
+    [
+     793,
+     5
+    ],
+    [
+     793,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi quinti paraphrasis"
+  },
+  {
+   "scan": 794,
+   "line": 7,
+   "lines": [
+    [
+     794,
+     7
+    ],
+    [
+     794,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi quinti interpretatio"
+  },
+  {
+   "scan": 794,
+   "line": 18,
+   "lines": [
+    [
+     794,
+     18
+    ],
+    [
+     794,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus vicesimus quintus, Qui confidunt in Domino"
+  },
+  {
+   "scan": 795,
+   "line": 11,
+   "lines": [
+    [
+     795,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus vicesimus sextus"
+  },
+  {
+   "scan": 795,
+   "line": 12,
+   "lines": [
+    [
+     795,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 795,
+   "line": 18,
+   "lines": [
+    [
+     795,
+     18
+    ],
+    [
+     795,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi sexti paraphrasis"
+  },
+  {
+   "scan": 796,
+   "line": 15,
+   "lines": [
+    [
+     796,
+     15
+    ],
+    [
+     796,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi sexti interpretatio"
+  },
+  {
+   "scan": 797,
+   "line": 23,
+   "lines": [
+    [
+     797,
+     23
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus vicesimus septimus"
+  },
+  {
+   "scan": 797,
+   "line": 23,
+   "lines": [
+    [
+     797,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus vicesimus sextus, In convertendo Dominus captivitatem Sion"
+  },
+  {
+   "scan": 799,
+   "line": 7,
+   "lines": [
+    [
+     799,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi septimi paraphrasis"
+  },
+  {
+   "scan": 800,
+   "line": 8,
+   "lines": [
+    [
+     800,
+     8
+    ],
+    [
+     800,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi septimi interpretatio"
+  },
+  {
+   "scan": 800,
+   "line": 21,
+   "lines": [
+    [
+     800,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus vicesimus septimus, Nisi Dominus aedificaverit domum"
+  },
+  {
+   "scan": 801,
+   "line": 21,
+   "lines": [
+    [
+     801,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 801,
+   "line": 30,
+   "lines": [
+    [
+     801,
+     30
+    ],
+    [
+     801,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi octavi paraphrasis"
+  },
+  {
+   "scan": 802,
+   "line": 32,
+   "lines": [
+    [
+     802,
+     32
+    ],
+    [
+     802,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi octavi interpretatio"
+  },
+  {
+   "scan": 804,
+   "line": 7,
+   "lines": [
+    [
+     804,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus vicesimus octavus, Beati omnes qui timent Dominum"
+  },
+  {
+   "scan": 805,
+   "line": 2,
+   "lines": [
+    [
+     805,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus vicesimus nonus"
+  },
+  {
+   "scan": 805,
+   "line": 6,
+   "lines": [
+    [
+     805,
+     6
+    ],
+    [
+     805,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi noni paraphrasis"
+  },
+  {
+   "scan": 806,
+   "line": 6,
+   "lines": [
+    [
+     806,
+     6
+    ],
+    [
+     806,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi vicesimi noni interpretatio"
+  },
+  {
+   "scan": 807,
+   "line": 7,
+   "lines": [
+    [
+     807,
+     7
+    ],
+    [
+     807,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tricesimus"
+  },
+  {
+   "scan": 807,
+   "line": 9,
+   "lines": [
+    [
+     807,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 807,
+   "line": 12,
+   "lines": [
+    [
+     807,
+     12
+    ],
+    [
+     807,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi paraphrasis"
+  },
+  {
+   "scan": 808,
+   "line": 16,
+   "lines": [
+    [
+     808,
+     16
+    ],
+    [
+     808,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi interpretatio"
+  },
+  {
+   "scan": 810,
+   "line": 1,
+   "lines": [
+    [
+     810,
+     1
+    ],
+    [
+     810,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus tricesimus, De profundis clamavi"
+  },
+  {
+   "scan": 811,
+   "line": 1,
+   "lines": [
+    [
+     811,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tricesimus primus"
+  },
+  {
+   "scan": 811,
+   "line": 3,
+   "lines": [
+    [
+     811,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 811,
+   "line": 6,
+   "lines": [
+    [
+     811,
+     6
+    ],
+    [
+     811,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi primi paraphrasis"
+  },
+  {
+   "scan": 812,
+   "line": 7,
+   "lines": [
+    [
+     812,
+     7
+    ],
+    [
+     812,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi primi interpretatio"
+  },
+  {
+   "scan": 812,
+   "line": 14,
+   "lines": [
+    [
+     812,
+     14
+    ],
+    [
+     812,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus tricesimus primus, Domine non est exaltatum cor meum"
+  },
+  {
+   "scan": 813,
+   "line": 8,
+   "lines": [
+    [
+     813,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tricesimus secundus"
+  },
+  {
+   "scan": 813,
+   "line": 10,
+   "lines": [
+    [
+     813,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 813,
+   "line": 24,
+   "lines": [
+    [
+     813,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi secundi paraphrasis"
+  },
+  {
+   "scan": 814,
+   "line": 31,
+   "lines": [
+    [
+     814,
+     31
+    ],
+    [
+     814,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi secundi interpretatio"
+  },
+  {
+   "scan": 814,
+   "line": 31,
+   "lines": [
+    [
+     814,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus tricesimus secundus, Memento Domine David"
+  },
+  {
+   "scan": 819,
+   "line": 11,
+   "lines": [
+    [
+     819,
+     11
+    ],
+    [
+     819,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tricesimus tertius"
+  },
+  {
+   "scan": 819,
+   "line": 13,
+   "lines": [
+    [
+     819,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 819,
+   "line": 27,
+   "lines": [
+    [
+     819,
+     27
+    ],
+    [
+     819,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi tertii paraphrasis"
+  },
+  {
+   "scan": 820,
+   "line": 29,
+   "lines": [
+    [
+     820,
+     29
+    ],
+    [
+     820,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi tertii interpretatio"
+  },
+  {
+   "scan": 821,
+   "line": 17,
+   "lines": [
+    [
+     821,
+     17
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tricesimus quartus"
+  },
+  {
+   "scan": 821,
+   "line": 19,
+   "lines": [
+    [
+     821,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 821,
+   "line": 23,
+   "lines": [
+    [
+     821,
+     23
+    ],
+    [
+     821,
+     24
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi quarti paraphrasis"
+  },
+  {
+   "scan": 822,
+   "line": 26,
+   "lines": [
+    [
+     822,
+     26
+    ],
+    [
+     822,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi quarti interpretatio"
+  },
+  {
+   "scan": 823,
+   "line": 12,
+   "lines": [
+    [
+     823,
+     12
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tricesimus quintus"
+  },
+  {
+   "scan": 823,
+   "line": 19,
+   "lines": [
+    [
+     823,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Paraphrasis"
+  },
+  {
+   "scan": 824,
+   "line": 22,
+   "lines": [
+    [
+     824,
+     22
+    ],
+    [
+     824,
+     23
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi quinti interpretatio"
+  },
+  {
+   "scan": 824,
+   "line": 22,
+   "lines": [
+    [
+     824,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus tricesimus quintus, Laudate nomen Domini"
+  },
+  {
+   "scan": 829,
+   "line": 10,
+   "lines": [
+    [
+     829,
+     10
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tricesimus sextus"
+  },
+  {
+   "scan": 829,
+   "line": 11,
+   "lines": [
+    [
+     829,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 829,
+   "line": 17,
+   "lines": [
+    [
+     829,
+     17
+    ],
+    [
+     829,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi sexti paraphrasis"
+  },
+  {
+   "scan": 830,
+   "line": 16,
+   "lines": [
+    [
+     830,
+     16
+    ],
+    [
+     830,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi sexti interpretatio"
+  },
+  {
+   "scan": 832,
+   "line": 28,
+   "lines": [
+    [
+     832,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus tricesimus sextus, Confitemini Domino quoniam bonus"
+  },
+  {
+   "scan": 835,
+   "line": 7,
+   "lines": [
+    [
+     835,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tricesimus septimus"
+  },
+  {
+   "scan": 835,
+   "line": 8,
+   "lines": [
+    [
+     835,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 835,
+   "line": 15,
+   "lines": [
+    [
+     835,
+     15
+    ],
+    [
+     835,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi septimi paraphrasis"
+  },
+  {
+   "scan": 836,
+   "line": 16,
+   "lines": [
+    [
+     836,
+     16
+    ],
+    [
+     836,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi septimi interpretatio"
+  },
+  {
+   "scan": 836,
+   "line": 16,
+   "lines": [
+    [
+     836,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus tricesimus septimus, Super flumina Babylonis"
+  },
+  {
+   "scan": 839,
+   "line": 5,
+   "lines": [
+    [
+     839,
+     5
+    ],
+    [
+     839,
+     6
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tricesimus octavus"
+  },
+  {
+   "scan": 839,
+   "line": 7,
+   "lines": [
+    [
+     839,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 839,
+   "line": 13,
+   "lines": [
+    [
+     839,
+     13
+    ],
+    [
+     839,
+     14
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi octavi paraphrasis"
+  },
+  {
+   "scan": 840,
+   "line": 15,
+   "lines": [
+    [
+     840,
+     15
+    ],
+    [
+     840,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi octavi interpretatio"
+  },
+  {
+   "scan": 841,
+   "line": 25,
+   "lines": [
+    [
+     841,
+     25
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus tricesimus nonus"
+  },
+  {
+   "scan": 843,
+   "line": 1,
+   "lines": [
+    [
+     843,
+     1
+    ],
+    [
+     843,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi noni paraphrasis"
+  },
+  {
+   "scan": 844,
+   "line": 1,
+   "lines": [
+    [
+     844,
+     1
+    ],
+    [
+     844,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi tricesimi noni interpretatio"
+  },
+  {
+   "scan": 844,
+   "line": 1,
+   "lines": [
+    [
+     844,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus tricesimus nonus, Domine probasti me"
+  },
+  {
+   "scan": 849,
+   "line": 34,
+   "lines": [
+    [
+     849,
+     34
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quadragesimus"
+  },
+  {
+   "scan": 851,
+   "line": 1,
+   "lines": [
+    [
+     851,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 851,
+   "line": 5,
+   "lines": [
+    [
+     851,
+     5
+    ],
+    [
+     851,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi paraphrasis"
+  },
+  {
+   "scan": 852,
+   "line": 5,
+   "lines": [
+    [
+     852,
+     5
+    ],
+    [
+     852,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi interpretatio"
+  },
+  {
+   "scan": 852,
+   "line": 33,
+   "lines": [
+    [
+     852,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quadragesimus, Eripe me Domine ab homine malo"
+  },
+  {
+   "scan": 853,
+   "line": 28,
+   "lines": [
+    [
+     853,
+     28
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quadragesimus primus"
+  },
+  {
+   "scan": 853,
+   "line": 29,
+   "lines": [
+    [
+     853,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 853,
+   "line": 32,
+   "lines": [
+    [
+     853,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi primi paraphrasis"
+  },
+  {
+   "scan": 854,
+   "line": 34,
+   "lines": [
+    [
+     854,
+     34
+    ],
+    [
+     854,
+     35
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi primi interpretatio"
+  },
+  {
+   "scan": 854,
+   "line": 34,
+   "lines": [
+    [
+     854,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quadragesimus primus, Domine clamavi ad te exaudi"
+  },
+  {
+   "scan": 859,
+   "line": 3,
+   "lines": [
+    [
+     859,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quadragesimus secundus"
+  },
+  {
+   "scan": 859,
+   "line": 4,
+   "lines": [
+    [
+     859,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 859,
+   "line": 7,
+   "lines": [
+    [
+     859,
+     7
+    ],
+    [
+     859,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi secundi paraphrasis"
+  },
+  {
+   "scan": 860,
+   "line": 5,
+   "lines": [
+    [
+     860,
+     5
+    ],
+    [
+     860,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi secundi interpretatio"
+  },
+  {
+   "scan": 860,
+   "line": 20,
+   "lines": [
+    [
+     860,
+     20
+    ],
+    [
+     860,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quadragesimus secundus, Voce mea ad Dominum clamavi"
+  },
+  {
+   "scan": 861,
+   "line": 13,
+   "lines": [
+    [
+     861,
+     13
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quadragesimus tertius"
+  },
+  {
+   "scan": 861,
+   "line": 14,
+   "lines": [
+    [
+     861,
+     14
+    ],
+    [
+     861,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 861,
+   "line": 26,
+   "lines": [
+    [
+     861,
+     26
+    ],
+    [
+     861,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi tertii paraphrasis"
+  },
+  {
+   "scan": 862,
+   "line": 28,
+   "lines": [
+    [
+     862,
+     28
+    ],
+    [
+     862,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi tertii interpretatio"
+  },
+  {
+   "scan": 864,
+   "line": 21,
+   "lines": [
+    [
+     864,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quadragesimus tertius, Domine exaudi orationem meam"
+  },
+  {
+   "scan": 867,
+   "line": 1,
+   "lines": [
+    [
+     867,
+     1
+    ],
+    [
+     867,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quadragesimus quartus"
+  },
+  {
+   "scan": 867,
+   "line": 3,
+   "lines": [
+    [
+     867,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 867,
+   "line": 10,
+   "lines": [
+    [
+     867,
+     10
+    ],
+    [
+     867,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi quarti paraphrasis"
+  },
+  {
+   "scan": 868,
+   "line": 11,
+   "lines": [
+    [
+     868,
+     11
+    ],
+    [
+     868,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi quarti interpretatio"
+  },
+  {
+   "scan": 870,
+   "line": 7,
+   "lines": [
+    [
+     870,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quadragesimus quartus, Benedictus Dominus Deus meus"
+  },
+  {
+   "scan": 871,
+   "line": 20,
+   "lines": [
+    [
+     871,
+     20
+    ],
+    [
+     871,
+     21
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quadragesimus quintus"
+  },
+  {
+   "scan": 871,
+   "line": 22,
+   "lines": [
+    [
+     871,
+     22
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 871,
+   "line": 25,
+   "lines": [
+    [
+     871,
+     25
+    ],
+    [
+     871,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi quinti paraphrasis"
+  },
+  {
+   "scan": 872,
+   "line": 26,
+   "lines": [
+    [
+     872,
+     26
+    ],
+    [
+     872,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi quinti interpretatio"
+  },
+  {
+   "scan": 875,
+   "line": 11,
+   "lines": [
+    [
+     875,
+     11
+    ],
+    [
+     875,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus quadragesimus quintus dicolos tetrastrophos"
+  },
+  {
+   "scan": 876,
+   "line": 8,
+   "lines": [
+    [
+     876,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quadragesimus quintus, Exaltabo te Deus meus rex"
+  },
+  {
+   "scan": 879,
+   "line": 7,
+   "lines": [
+    [
+     879,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quadragesimus sextus"
+  },
+  {
+   "scan": 879,
+   "line": 11,
+   "lines": [
+    [
+     879,
+     11
+    ],
+    [
+     879,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi sexti paraphrasis"
+  },
+  {
+   "scan": 880,
+   "line": 12,
+   "lines": [
+    [
+     880,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 880,
+   "line": 32,
+   "lines": [
+    [
+     880,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quadragesimus sextus, Lauda anima mea Dominum"
+  },
+  {
+   "scan": 883,
+   "line": 1,
+   "lines": [
+    [
+     883,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quadragesimus septimus"
+  },
+  {
+   "scan": 883,
+   "line": 2,
+   "lines": [
+    [
+     883,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 883,
+   "line": 10,
+   "lines": [
+    [
+     883,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi septimi paraphrasis"
+  },
+  {
+   "scan": 884,
+   "line": 11,
+   "lines": [
+    [
+     884,
+     11
+    ],
+    [
+     884,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi septimi interpretatio"
+  },
+  {
+   "scan": 885,
+   "line": 18,
+   "lines": [
+    [
+     885,
+     18
+    ],
+    [
+     885,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus quadragesimus septimus monocolos"
+  },
+  {
+   "scan": 886,
+   "line": 13,
+   "lines": [
+    [
+     886,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quadragesimus septimus, Laudate Dominum quoniam bonus"
+  },
+  {
+   "scan": 889,
+   "line": 25,
+   "lines": [
+    [
+     889,
+     25
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quadragesimus octavus"
+  },
+  {
+   "scan": 889,
+   "line": 31,
+   "lines": [
+    [
+     889,
+     31
+    ],
+    [
+     889,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi octavi paraphrasis"
+  },
+  {
+   "scan": 890,
+   "line": 18,
+   "lines": [
+    [
+     890,
+     18
+    ],
+    [
+     890,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi octavi interpretatio"
+  },
+  {
+   "scan": 891,
+   "line": 30,
+   "lines": [
+    [
+     891,
+     30
+    ],
+    [
+     891,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Idem Psalmus centesimus quadragesimus octavus monocolos"
+  },
+  {
+   "scan": 895,
+   "line": 11,
+   "lines": [
+    [
+     895,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quadragesimus nonus"
+  },
+  {
+   "scan": 895,
+   "line": 12,
+   "lines": [
+    [
+     895,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 895,
+   "line": 24,
+   "lines": [
+    [
+     895,
+     24
+    ],
+    [
+     895,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi noni paraphrasis"
+  },
+  {
+   "scan": 896,
+   "line": 25,
+   "lines": [
+    [
+     896,
+     25
+    ],
+    [
+     896,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quadragesimi noni interpretatio"
+  },
+  {
+   "scan": 896,
+   "line": 25,
+   "lines": [
+    [
+     896,
+     25
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quadragesimus nonus, Cantate Domino canticum novum"
+  },
+  {
+   "scan": 899,
+   "line": 10,
+   "lines": [
+    [
+     899,
+     10
+    ],
+    [
+     899,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Psalmus centesimus quinquagesimus"
+  },
+  {
+   "scan": 899,
+   "line": 16,
+   "lines": [
+    [
+     899,
+     16
+    ],
+    [
+     899,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quinquagesimi paraphrasis"
+  },
+  {
+   "scan": 900,
+   "line": 14,
+   "lines": [
+    [
+     900,
+     14
+    ],
+    [
+     900,
+     15
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Psalmi centesimi quinquagesimi interpretatio"
+  },
+  {
+   "scan": 900,
+   "line": 27,
+   "lines": [
+    [
+     900,
+     27
+    ],
+    [
+     900,
+     28
+    ],
+    [
+     900,
+     29
+    ]
+   ],
+   "level": 3,
+   "title": "Psalmus centesimus quinquagesimus, Laudate Dominum in sanctis eius"
+  },
+  {
+   "scan": 901,
+   "line": 17,
+   "lines": [
+    [
+     901,
+     17
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem"
+  },
+  {
+   "scan": 903,
+   "line": 1,
+   "lines": [
+    [
+     903,
+     1
+    ],
+    [
+     903,
+     2
+    ],
+    [
+     903,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Eiusdem Georgii Buchanani hymnus in Christum"
+  },
+  {
+   "scan": 904,
+   "line": 1,
+   "lines": [
+    [
+     904,
+     1
+    ],
+    [
+     904,
+     2
+    ],
+    [
+     904,
+     3
+    ],
+    [
+     904,
+     4
+    ],
+    [
+     904,
+     5
+    ],
+    [
+     904,
+     6
+    ],
+    [
+     904,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Cantica sacra ex veteris et novi testamenti libris selecta"
+  },
+  {
+   "scan": 904,
+   "line": 8,
+   "lines": [
+    [
+     904,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum exagogicum Mosis, ex cap. Exodi XV"
+  },
+  {
+   "scan": 904,
+   "line": 9,
+   "lines": [
+    [
+     904,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 904,
+   "line": 40,
+   "lines": [
+    [
+     904,
+     40
+    ],
+    [
+     904,
+     41
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 904,
+   "line": 43,
+   "lines": [
+    [
+     904,
+     43
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 907,
+   "line": 78,
+   "lines": [
+    [
+     907,
+     78
+    ],
+    [
+     907,
+     79
+    ]
+   ],
+   "level": 2,
+   "title": "Eiusdem Mosis carmen alterum, ex Deut. cap. 32"
+  },
+  {
+   "scan": 908,
+   "line": 33,
+   "lines": [
+    [
+     908,
+     33
+    ],
+    [
+     908,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 908,
+   "line": 43,
+   "lines": [
+    [
+     908,
+     43
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 915,
+   "line": 25,
+   "lines": [
+    [
+     915,
+     25
+    ],
+    [
+     915,
+     26
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum epinikion Debora, ex Iudicum cap. 5"
+  },
+  {
+   "scan": 915,
+   "line": 27,
+   "lines": [
+    [
+     915,
+     27
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 916,
+   "line": 28,
+   "lines": [
+    [
+     916,
+     28
+    ],
+    [
+     916,
+     29
+    ],
+    [
+     916,
+     30
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis et interpretatio"
+  },
+  {
+   "scan": 921,
+   "line": 19,
+   "lines": [
+    [
+     921,
+     19
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum Hannae matris Samuelis, I. Sam. 2"
+  },
+  {
+   "scan": 921,
+   "line": 20,
+   "lines": [
+    [
+     921,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 922,
+   "line": 19,
+   "lines": [
+    [
+     922,
+     19
+    ],
+    [
+     922,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 924,
+   "line": 1,
+   "lines": [
+    [
+     924,
+     1
+    ],
+    [
+     924,
+     2
+    ]
+   ],
+   "level": 2,
+   "title": "Lamentatio Davidis super caede Saul et Ionathan, 2. Sam. 1"
+  },
+  {
+   "scan": 924,
+   "line": 3,
+   "lines": [
+    [
+     924,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 924,
+   "line": 37,
+   "lines": [
+    [
+     924,
+     37
+    ],
+    [
+     924,
+     38
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Lamentationis paraphrasis"
+  },
+  {
+   "scan": 924,
+   "line": 40,
+   "lines": [
+    [
+     924,
+     40
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 926,
+   "line": 3,
+   "lines": [
+    [
+     926,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum threneticum Davidis, 2. Sam. 7"
+  },
+  {
+   "scan": 926,
+   "line": 4,
+   "lines": [
+    [
+     926,
+     4
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 926,
+   "line": 18,
+   "lines": [
+    [
+     926,
+     18
+    ],
+    [
+     926,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 926,
+   "line": 20,
+   "lines": [
+    [
+     926,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 928,
+   "line": 27,
+   "lines": [
+    [
+     928,
+     27
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum Isaiae propheticum, Esa. 5"
+  },
+  {
+   "scan": 928,
+   "line": 28,
+   "lines": [
+    [
+     928,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 929,
+   "line": 11,
+   "lines": [
+    [
+     929,
+     11
+    ],
+    [
+     929,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 930,
+   "line": 26,
+   "lines": [
+    [
+     930,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 931,
+   "line": 15,
+   "lines": [
+    [
+     931,
+     15
+    ],
+    [
+     931,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 931,
+   "line": 32,
+   "lines": [
+    [
+     931,
+     32
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 934,
+   "line": 18,
+   "lines": [
+    [
+     934,
+     18
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum Ezechiae regis, Esa. 38"
+  },
+  {
+   "scan": 934,
+   "line": 19,
+   "lines": [
+    [
+     934,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 935,
+   "line": 10,
+   "lines": [
+    [
+     935,
+     10
+    ],
+    [
+     935,
+     11
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 937,
+   "line": 7,
+   "lines": [
+    [
+     937,
+     7
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum Ionae, ex Iona 2"
+  },
+  {
+   "scan": 937,
+   "line": 8,
+   "lines": [
+    [
+     937,
+     8
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 937,
+   "line": 30,
+   "lines": [
+    [
+     937,
+     30
+    ],
+    [
+     937,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 937,
+   "line": 36,
+   "lines": [
+    [
+     937,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 938,
+   "line": 73,
+   "lines": [
+    [
+     938,
+     73
+    ],
+    [
+     938,
+     74
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum Habacuc prophetae, Habac. 3"
+  },
+  {
+   "scan": 939,
+   "line": 1,
+   "lines": [
+    [
+     939,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 939,
+   "line": 33,
+   "lines": [
+    [
+     939,
+     33
+    ],
+    [
+     939,
+     34
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 939,
+   "line": 47,
+   "lines": [
+    [
+     939,
+     47
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 943,
+   "line": 15,
+   "lines": [
+    [
+     943,
+     15
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum B. V. virginis Mariae, Luc. 1"
+  },
+  {
+   "scan": 943,
+   "line": 16,
+   "lines": [
+    [
+     943,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 944,
+   "line": 1,
+   "lines": [
+    [
+     944,
+     1
+    ],
+    [
+     944,
+     2
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 944,
+   "line": 43,
+   "lines": [
+    [
+     944,
+     43
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 945,
+   "line": 10,
+   "lines": [
+    [
+     945,
+     10
+    ],
+    [
+     945,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum Zachariae sacerdotis et prophetae, ex Luc. 1"
+  },
+  {
+   "scan": 945,
+   "line": 12,
+   "lines": [
+    [
+     945,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 945,
+   "line": 30,
+   "lines": [
+    [
+     945,
+     30
+    ],
+    [
+     945,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 945,
+   "line": 36,
+   "lines": [
+    [
+     945,
+     36
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 947,
+   "line": 7,
+   "lines": [
+    [
+     947,
+     7
+    ],
+    [
+     947,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Canticum Simeonis, ex Luc. 2"
+  },
+  {
+   "scan": 947,
+   "line": 9,
+   "lines": [
+    [
+     947,
+     9
+    ]
+   ],
+   "level": 3,
+   "title": "Argumentum et usus"
+  },
+  {
+   "scan": 947,
+   "line": 25,
+   "lines": [
+    [
+     947,
+     25
+    ],
+    [
+     947,
+     26
+    ]
+   ],
+   "level": 3,
+   "title": "Eiusdem Cantici paraphrasis"
+  },
+  {
+   "scan": 947,
+   "line": 44,
+   "lines": [
+    [
+     947,
+     44
+    ]
+   ],
+   "level": 3,
+   "title": "Interpretatio"
+  },
+  {
+   "scan": 948,
+   "line": 1,
+   "lines": [
+    [
+     948,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Carminum genera quibus in hoc opere poeta Buchananus usus est"
+  },
+  {
+   "scan": 952,
+   "line": 1,
+   "lines": [
+    [
+     952,
+     1
+    ],
+    [
+     952,
+     2
+    ],
+    [
+     952,
+     3
+    ],
+    [
+     952,
+     4
+    ],
+    [
+     952,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Iephthes sive Votum tragoedia"
+  },
+  {
+   "scan": 952,
+   "line": 6,
+   "lines": [
+    [
+     952,
+     6
+    ],
+    [
+     952,
+     7
+    ],
+    [
+     952,
+     8
+    ],
+    [
+     952,
+     9
+    ],
+    [
+     952,
+     10
+    ],
+    [
+     952,
+     11
+    ]
+   ],
+   "level": 2,
+   "title": "Ad illustrissimum virum Carolum Cossaeum Franciae marescallum praefatio"
+  },
+  {
+   "scan": 955,
+   "line": 1,
+   "lines": [
+    [
+     955,
+     1
+    ],
+    [
+     955,
+     2
+    ],
+    [
+     955,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Argumentum ex libro Iudicum sumptum"
+  },
+  {
+   "scan": 956,
+   "line": 1,
+   "lines": [
+    [
+     956,
+     1
+    ]
+   ],
+   "level": 2,
+   "title": "Iephthes sive Votum tragoedia"
+  },
+  {
+   "scan": 956,
+   "line": 2,
+   "lines": [
+    [
+     956,
+     2
+    ],
+    [
+     956,
+     3
+    ]
+   ],
+   "level": 3,
+   "title": "Personae"
+  },
+  {
+   "scan": 956,
+   "line": 12,
+   "lines": [
+    [
+     956,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Angelus prologus"
+  },
+  {
+   "scan": 960,
+   "line": 19,
+   "lines": [
+    [
+     960,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Chorus"
+  },
+  {
+   "scan": 968,
+   "line": 18,
+   "lines": [
+    [
+     968,
+     18
+    ]
+   ],
+   "level": 3,
+   "title": "Iephthes"
+  },
+  {
+   "scan": 970,
+   "line": 11,
+   "lines": [
+    [
+     970,
+     11
+    ],
+    [
+     970,
+     12
+    ],
+    [
+     970,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Iphis, Iephthes, Symmachus, Chorus"
+  },
+  {
+   "scan": 973,
+   "line": 5,
+   "lines": [
+    [
+     973,
+     5
+    ]
+   ],
+   "level": 3,
+   "title": "Chorus"
+  },
+  {
+   "scan": 973,
+   "line": 32,
+   "lines": [
+    [
+     973,
+     32
+    ],
+    [
+     973,
+     33
+    ]
+   ],
+   "level": 3,
+   "title": "Symmachus, Iephthes"
+  },
+  {
+   "scan": 978,
+   "line": 19,
+   "lines": [
+    [
+     978,
+     19
+    ]
+   ],
+   "level": 3,
+   "title": "Chorus"
+  },
+  {
+   "scan": 980,
+   "line": 6,
+   "lines": [
+    [
+     980,
+     6
+    ],
+    [
+     980,
+     7
+    ]
+   ],
+   "level": 3,
+   "title": "Iephthes, Sacerdos"
+  },
+  {
+   "scan": 986,
+   "line": 6,
+   "lines": [
+    [
+     986,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Chorus"
+  },
+  {
+   "scan": 988,
+   "line": 5,
+   "lines": [
+    [
+     988,
+     5
+    ],
+    [
+     988,
+     6
+    ]
+   ],
+   "level": 3,
+   "title": "Storge, Iephthes, Iphis"
+  },
+  {
+   "scan": 994,
+   "line": 28,
+   "lines": [
+    [
+     994,
+     28
+    ]
+   ],
+   "level": 3,
+   "title": "Storge, Nuntius"
+  },
+  {
+   "scan": 998,
+   "line": 1,
+   "lines": [
+    [
+     998,
+     1
+    ],
+    [
+     998,
+     2
+    ],
+    [
+     998,
+     3
+    ],
+    [
+     998,
+     4
+    ],
+    [
+     998,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Baptistes sive Calumnia tragoedia"
+  },
+  {
+   "scan": 998,
+   "line": 6,
+   "lines": [
+    [
+     998,
+     6
+    ],
+    [
+     998,
+     7
+    ],
+    [
+     998,
+     8
+    ]
+   ],
+   "level": 2,
+   "title": "Georgius Buchananus Iacobo Sexto Scotorum regi S. P. D."
+  },
+  {
+   "scan": 999,
+   "line": 12,
+   "lines": [
+    [
+     999,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Personae"
+  },
+  {
+   "scan": 999,
+   "line": 13,
+   "lines": [
+    [
+     999,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Prologus"
+  },
+  {
+   "scan": 1000,
+   "line": 1,
+   "lines": [
+    [
+     1000,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Prologus"
+  },
+  {
+   "scan": 1001,
+   "line": 19,
+   "lines": [
+    [
+     1001,
+     19
+    ],
+    [
+     1001,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Malchus et Gamaliel Rabini, Chorus"
+  },
+  {
+   "scan": 1001,
+   "line": 21,
+   "lines": [
+    [
+     1001,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Malchus"
+  },
+  {
+   "scan": 1008,
+   "line": 1,
+   "lines": [
+    [
+     1008,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Chorus"
+  },
+  {
+   "scan": 1009,
+   "line": 31,
+   "lines": [
+    [
+     1009,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Regina, Herodes"
+  },
+  {
+   "scan": 1011,
+   "line": 21,
+   "lines": [
+    [
+     1011,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Herodes, Ioannes, Chorus"
+  },
+  {
+   "scan": 1016,
+   "line": 10,
+   "lines": [
+    [
+     1016,
+     10
+    ]
+   ],
+   "level": 3,
+   "title": "Chorus"
+  },
+  {
+   "scan": 1023,
+   "line": 21,
+   "lines": [
+    [
+     1023,
+     21
+    ]
+   ],
+   "level": 3,
+   "title": "Chorus"
+  },
+  {
+   "scan": 1024,
+   "line": 16,
+   "lines": [
+    [
+     1024,
+     16
+    ]
+   ],
+   "level": 3,
+   "title": "Malchus, Chorus, Regina"
+  },
+  {
+   "scan": 1027,
+   "line": 13,
+   "lines": [
+    [
+     1027,
+     13
+    ]
+   ],
+   "level": 3,
+   "title": "Chorus"
+  },
+  {
+   "scan": 1028,
+   "line": 20,
+   "lines": [
+    [
+     1028,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Ioannes"
+  },
+  {
+   "scan": 1033,
+   "line": 1,
+   "lines": [
+    [
+     1033,
+     1
+    ]
+   ],
+   "level": 3,
+   "title": "Regina"
+  },
+  {
+   "scan": 1033,
+   "line": 20,
+   "lines": [
+    [
+     1033,
+     20
+    ]
+   ],
+   "level": 3,
+   "title": "Herodes, Puella, Regina"
+  },
+  {
+   "scan": 1035,
+   "line": 31,
+   "lines": [
+    [
+     1035,
+     31
+    ]
+   ],
+   "level": 3,
+   "title": "Chorus"
+  },
+  {
+   "scan": 1037,
+   "line": 12,
+   "lines": [
+    [
+     1037,
+     12
+    ]
+   ],
+   "level": 3,
+   "title": "Nuntius, Chorus"
+  },
+  {
+   "scan": 1039,
+   "line": 1,
+   "lines": [
+    [
+     1039,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Locorum communium index"
+  },
+  {
+   "scan": 1039,
+   "line": 3,
+   "lines": [
+    [
+     1039,
+     3
+    ]
+   ],
+   "level": 2,
+   "title": "Tabella"
+  },
+  {
+   "scan": 1039,
+   "line": 39,
+   "lines": [
+    [
+     1039,
+     39
+    ]
+   ],
+   "level": 2,
+   "title": "Communium"
+  }
+ ],
+ "book": "A collected volume of Theodore Beza's Latin verse paraphrases of the Psalms (five books, with George Buchanan's paraphrases for Books II–V), followed by Beza's Cantica sacra, Buchanan's two tragedies Iephthes and Baptistes, and indexes.",
+ "series": [
+  {
+   "label": "Liber",
+   "first": "I",
+   "last": "V",
+   "count": 5,
+   "level": 1,
+   "found": 27
+  },
+  {
+   "label": "Psalmus",
+   "first": "I",
+   "last": "CL",
+   "count": 150,
+   "level": 2,
+   "found": 282
+  },
+  {
+   "label": "Canticum",
+   "first": "1",
+   "last": "12",
+   "count": 12,
+   "level": 1,
+   "found": 27
+  },
+  {
+   "label": "Tragoedia",
+   "first": "Iephthes",
+   "last": "Baptistes",
+   "count": 2,
+   "level": 1,
+   "found": 27
+  }
+ ],
+ "taste": 6,
+ "doubt": "",
+ "input": 58380,
+ "output": 24299
+}
