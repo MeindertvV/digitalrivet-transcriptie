@@ -2312,13 +2312,123 @@
   },
   {
    "n": 37,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "I",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 37 was not transcribed: invalid XML: not well-formed (invalid token): line 7, column 354"
+     "type": "merged_lines",
+     "text": "1 line(s) contain several printed lines merged together (longest 948 chars, median 73); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "VITÆ GERMANORUM MEDICORUM.",
+     "heading": 1,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "PETRVS RAICHSPALT alis Reichspalt.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "QUANQUAM non semper à vero proculsus abic Servii Tullii regis * pronunciarum : ὃ γὰρ * Dionys. Ha- μίσος τῶν καθ’ ἡμέραν ἀναγκαίων ; aut Sa- tyrici illud in vulgus notum :",
+     "heading": 0
+    },
+    {
+     "n": 4,
+     "text": "Haud facile emergunt, quorum virtutibus obstat Res angusta domi —————— ;",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "tamen nec hoc bucolicorum apud Græcos carminum celeber- rimus auctor falso scriptum reliquit :",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "Ἀ μοῖρα, Διόφαντε, μόνα τὰς τέχνας ἐγείρει, Αὐτὰ τῷ μεχθίῳ δοσκαλῷ ——————",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "Exemplum hujus, ut principium id ducat, uri rarum ita præ- clarum habemus in Petro Reichspalt / quem alii Reichspalt / alii Richspalt, nominant. Hic enim Treveri ad Mosellam ce- lebri & * antiquissimâ Germaniæ urbe quippe mille & trecentis annis ante Romam, ut quidam tradunt, condita : parentibus vix modicis fortunîs natus ; seapse ostendit ; ad benè vivendum multò apriorem esse paupertatem, quàm largas & affluentes divitias. Puer ob indolem egregiam, quæ in optimo quoque maturè se prodit, literarum studiis addictus ; atque à parenti- bus aliquantisper, ut potarent, sustentatus ; cùm sumtibus am- pliùs ferendis non essent, ludum literarium mutare coactus est. Ad exteros igitur digressus, adolescens literarum cupidus, no à dulci Musarum commercio abstraheretur, victum ostiatim canendo quæsivit : donec eos in puerilibus disciplinis scitissimè pro- gressus ; ut teneros civium liberos iisdem imbueret, & informate ad majora posset nosseve.",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "right",
+     "at": "QUANQUAM non semper",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "Θ. 1320. d. 5. Junij."
+    },
+    {
+     "side": "right",
+     "at": "Servii Tullii regis",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "Dionys. Halicarnass. lib 4."
+    },
+    {
+     "side": "right",
+     "at": "μίσος τῶν καθ’",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "Sa-"
+    },
+    {
+     "side": "right",
+     "at": "tyrici illud in",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "paupertas"
+    },
+    {
+     "side": "right",
+     "at": "Haud facile emergunt,",
+     "line_from": 4,
+     "line_to": 4,
+     "text": "Juvenal. lib. 1."
+    },
+    {
+     "side": "right",
+     "at": "tamen nec hoc",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "Theocrit. Idyll 21."
+    },
+    {
+     "side": "right",
+     "at": "Exemplum hujus, ut",
+     "line_from": 7,
+     "line_to": 7,
+     "text": "Treveris."
+    },
+    {
+     "side": "right",
+     "at": "divitias. Puer ob",
+     "line_from": 7,
+     "line_to": 7,
+     "text": "Indoles matu- re proditur."
+    }
+   ],
+   "catchword": "A",
+   "notes": "Library stamp at upper right (\"BIBLIOTECA NAZ. ROMA VITTORIO EMANUELE\") and a round stamp at lower right are digitiser/library marks, not transcribed. Several readings are uncertain: \"proculsus\" (possibly \"proculsus\" for \"procul sit\"), \"pronunciarum\", \"uri rarum\" (possibly \"ut rarum\"), \"fortunîs\", \"informate\" (possibly \"informare\"), \"nosseve\" (possibly \"nosse\"). The marginal note \"Sa- / paupertas\" is split across two lines."
   },
   {
    "n": 38,
@@ -4064,13 +4174,44 @@
   },
   {
    "n": 53,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "17",
+   "running_head": "CORN. AGRIPPAE.",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 53 was not transcribed: hit max_tokens (raise --max-tokens)"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "additi, exemplo adhæsit : cui & aliquandiu à secretis fuit. Deinde in Italicis castris *septennium illius stipendio militavit ; & ut in oratione Papiz *habita prodit, militum fuit præfectus. Denique variis legationibus functus ; belli pacisque tempore variam est sortitum exercitum.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "Mortuo Maximiliano sub diversis & principibus & civitatum magistratibus, per Italiam, Hispaniam, Angliam, Galliam egit multaque egregia facinora designavit. Tandem laborum, terræ manque exantlatorum satur ; ac quietis & ocii cupidus, ductâ uxore, virgine nobili, sedem in Allobrogibus fixit : ut procul negotiis, sibi ac Musis viveret. Invitatus autem ab in lytâ Medicinaticum repub. munus syndici, ad-vocati, & oratoris obivit : arduisque in negotiis sæpè ablegatus, commoda illius diligenter procuravit : id quod vel oratio ad senatum Lucenburgicum, pro Dominis Metensibus dicta, ac testatur.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Posteâ à publicis munetibus se subduccens, medicinam cum multorum saluti feliciter exercuit, tum in urbe Gebenna-rum, tum Friburgi Brisgoiæ, & alibi. Inde protractus in Lugdunensem Galliam, inter cætera munera, regiæ marris physicum aliquot annis egit. Verùm nec hic diu per aulicas calumnias commorari potuit. Itaque primum à duce Bor-boniæ, deinde etiam à Mercutino cancellario evocatus, in Burgundiacam aulam se contulit; ubi paulò pòst duobus illis mortuis, omnes fœnerates ipsum deseruerunt. Hinc Mechaniam cum familiâ concessit : sed cùm nec hic ab aulâ subsidium ullum haberet, in Germaniam se subduxit, fretus illustrissimi principis Electoris & Archiepiscopi Coloniensis, Domini sui, beneficentia ; cùm esset Cæsaris Caroli V. indiciarius seu historiographus, & ab Archiviis, à principe Margarethâ Cæsaris nomine constitutus.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "Hæc in officio dum inter multiplices digladiationes ac difficultates versatur, vivis eximitur anno Christi millesimo, quingentesimo, trigesimo quarto, ætatis duodequinquagesimo, Gratianopoli in Delphinatu Galliæ, dum uxorem artis [illegible, ~10 letters] & liberorum aliquot parens. [illegible, ~10 letters] ta-[illegible, ~10 letters] non est, quod Iovius de eius obitu literis prodidit [illegible, ~2 letters] *igitur ille : excessit è vita nondum senex apud Lugdunum, [illegible, ~5 letters] & tenebris in diversorio, multis eum tanquam [illegible, ~5 letters] [illegible, ~10 letters] infamem exercentibus : quod cacodæ-[illegible, ~10 letters] [illegible, ~10 letters] : ita ut eum prætiquâ [illegible, ~5 letters] orte ad parentum [illegible, ~10 letters], cani collare literam [illegible, ~5 letters] [illegible, ~10 letters] emendatâ inscriptum notæ exsolvitur, in hac ju-",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "catchword": "in hac ju-",
+   "signature": "B",
+   "notes": "Right margin notes are printed beside the text; the lower part of the page is heavily faded and several words are illegible. The catchword repeats the final words of the last line."
   },
   {
    "n": 54,
@@ -6946,7 +7087,7 @@
    "lines": [
     {
      "n": 1,
-     "text": "ceptoribus clarissimis, inter quos & Stromerus, egregium industriæ specimen dedit. Exinde Italiam progressus variis in præceptorGygnatis per annos complusculos medicinæ operam navavit: Pfeilii.& Florentiæ quidem mænitis divitisque Nosocomii curæ si-pendio cento medicus fuit præfectus. In patriam reverso Li-psiani bidem medicinæ docendæ, & exercendæ provinciæ estdemandata. Non multò pòst in aulam Saxonicam accitus, utMauritii principis illustrissimi corporis curam ageret, tamdiueam egit, donec anno quadragesimo quarto, suprà sexquimil-lesimum Lipsiæ calculi doloribus confectus è vita discessit: sepultus ibidem ad D. Joannis cum tali epitaphio, auctore Georgio Fabricio: Postquam iubar solis reliquit Pfeilius: Apollo luget: flent boni, Musæ silent: Viget in animis hominum viri virtus; domo Mens innocentiæ fructum ætherià capit. Fuit vir magnâ auctoritate, & plurimo rerum usu; utpote àphilosophiâ, arte medicâ atque Astrologorum scientiâ præclareinstructus, linguarumque Latinæ & Græcæ insigniter doctus, nec poëseos rudis. Inpiantis autem industriâ, fuit, & anatoris est inter alia dena egregiè peritus, & causarum in morbis quibuscunque cognoscendarum desiderio, ut si quisquam alius, flagrans. Lipsiæ dum vixit, oblatus est ei civis, qui diuturno & intolerabili capitis dolore adeò fuit vexatus, ut quietè capere nunquam posset. Adhibitis ergo omnibus, quibus opus esse in tali casu constat, & sio etiam lunæ nunquàm cōparatis: operam tamen neminem tulit. Æger ergo acerbissimis doloribus superatus, vim cum morte commutavit. Hic Pfeilius bonâ defuncti medicorum veniâ caput dissecuit: inque cerebro lapidem reperit, magnitudine & formâ morti (cujus eius æger morbum se contraxisse dixerat) colore cinereo: quem deinceps multis bro reperteus. o singulari miraculo ostendit. Discipuli & auditores huius inter cæteros fuerunt præcipui,præstantes viri, D. Udalricus Stendlerius physicus Lubacen-sis; D. Joannes Sprembergius, physicus medicus reip. Uratis-viensis; D. Matthias Cornax, Cæs. Majest. medicus Viennensis; D. Wolffgangus Meurerus, philosophiæ & medicinæ professor in Academiâ Lipsensi; D. Ioan. Kentman medicus esdensis, alijq; complures tunc artium & philosophiæ magistri. Magni Melanchthonis hoc de ipso fuit judicium: PeperitMisniæ duos in hoc genere doctrinæ (Mathematum) excele-les, Petrum Apianum, & Ioannem Pfeil, quem nominare possis Phælonem: quia propter amplissimam eruditionem confa-",
+     "text": "ceptoribus clarissimis, inter quos & Stromerus, egregium industriæ specimen dedit. Exinde Italiam progressus variis in præceptorGygnatis per annos complusculos medicinæ operam navavit: Pfeilii.& Florentiæ quidem mænitis divitisque Nosocomii curæ si-pendio cento medicus fuit præfectus. In patriam reverso Li-psiani bidem medicinæ docendæ, & exercendæ provinciæ estdemandata. Non multò pòst in aulam Saxonicam accitus, utMauritii principis illustrissimi corporis curam ageret, tamdiueam egit, donec anno quadragesimo quarto, suprà sexquimillesimum Lipsiæ calculi doloribus confectus è vita discessit: sepultus ibidem ad D. Joannis cum tali epitaphio, auctore Georgio Fabricio: Postquam iubar solis reliquit Pfeilius: Apollo luget: flent boni, Musæ silent: Viget in animis hominum viri virtus; domo Mens innocentiæ fructum ætherià capit. Fuit vir magnâ auctoritate, & plurimo rerum usu; utpote àphilosophiâ, arte medicâ atque Astrologorum scientiâ præclareinstructus, linguarumque Latinæ & Græcæ insigniter doctus, nec poëseos rudis. Inpiantis autem industriâ, fuit, & anatoris est inter alia dena egregiè peritus, & causarum in morbis quibuscunque cognoscendarum desiderio, ut si quisquam alius, flagrans. Lipsiæ dum vixit, oblatus est ei civis, qui diuturno & intolerabili capitis dolore adeò fuit vexatus, ut quietè capere nunquam posset. Adhibitis ergo omnibus, quibus opus esse in tali casu constat, & sio etiam lunæ nunquàm cōparatis: operam tamen neminem tulit. Æger ergo acerbissimis doloribus superatus, vim cum morte commutavit. Hic Pfeilius bonâ defuncti medicorum veniâ caput dissecuit: inque cerebro lapidem reperit, magnitudine & formâ morti (cujus eius æger morbum se contraxisse dixerat) colore cinereo: quem deinceps multis bro reperteus. o singulari miraculo ostendit. Discipuli & auditores huius inter cæteros fuerunt præcipui,præstantes viri, D. Udalricus Stendlerius physicus Lubacen-sis; D. Joannes Sprembergius, physicus medicus reip. Uratis-viensis; D. Matthias Cornax, Cæs. Majest. medicus Viennensis; D. Wolffgangus Meurerus, philosophiæ & medicinæ professor in Academiâ Lipsensi; D. Ioan. Kentman medicus esdensis, alijq; complures tunc artium & philosophiæ magistri. Magni Melanchthonis hoc de ipso fuit judicium: PeperitMisniæ duos in hoc genere doctrinæ (Mathematum) excele-les, Petrum Apianum, & Ioannem Pfeil, quem nominare possis Phælonem: quia propter amplissimam eruditionem confa-",
      "heading": 0
     }
    ],
@@ -12049,13 +12190,113 @@
   },
   {
    "n": 134,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "83",
+   "running_head": "GRUNDLERI.",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 134 was not transcribed: hit max_tokens (raise --max-tokens)"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "solo amissæ incomparabilis exempli sociæ, ac coniugis Minervæ suæ (erat enim in omni fortunâ homo modestissimus) sed ut ex densâ hac rerum cœlestium ignoratione, in lucem traductus, aberrationibus DEUM non amplius ostenderet: hîc in spem resurrectionis quiescenti, sodali sodali, medicus medico Guilielmus Rascalonus posuit.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "August. Thuan. in hist. Cæs. in annalib. Suevicis: Monumenta Haidelbergens. Vide si libet, in vitis Philosophor. Germanor. vitam Olympiæ Fulviæ Moratæ uxoris eius.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "HENRICVS MVNZINGERVS.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "BASILEA verò multarum Germaniæ urbium regina, patria Muntzingero obvenit, anno Christi millesimo, quingentesimo, vicesimo secundo. Pòst literaturæ fundamenta sub Xysto Betuleio, felici juventutis informatore, optimè & eam rem ligione Basileæ mutaretur, de magistratus consilio, an[?] ipse in coelibem in Dominicanorum cœnobium receptus, totque quæ & Muntzingero, qui literis bonis, & præterea corporis dotibus boni[?] in quibus aliquandò Ecclesiæ ac scholæ patrum, quæ est, obtinent. Hinc ergo ipsum decennis[?] magis, et[?] in[?] ut[?] diligent[?] & s[?] fuit[?] Simonis Sulzeri, & post eum Sebastiani Lepusculi, utriusque viri docti ac pii.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "Posteà, cùm ætate & eruditione, accrescente quoque in eo animus ad medicinæ studium a lecit, inque philosophicis & medicis, quas duas inter disciplinas habundè est comparatio, plurimum profecit. Inde anno quingentesimo quinto, supra millesimum quingentesimum: philosophiæ in patria magister est titulatus, & ad tempus in schola Petrina juventuti erudiendæ præfectus.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "Quo in officio etsi nihil reliquum fecit: tamen cum juvenilis animus ad altiora contenderet, & amicitiam literis D. D. Fuggeri Mæcenatibus studiorum liberalissimi, fuit commendatus.",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "right",
+     "at": "HENRICVS MVNZINGERVS.",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "Electus ann. 1556."
+    },
+    {
+     "side": "right",
+     "at": "BASILEA verò multarum",
+     "line_from": 4,
+     "line_to": 4,
+     "text": "Xystus Betuleius"
+    },
+    {
+     "side": "right",
+     "at": "ligione Basileæ mutaretur,",
+     "line_from": 4,
+     "line_to": 4,
+     "text": "in cœnobium Dominicanorum receptus"
+    },
+    {
+     "side": "right",
+     "at": "& Muntzingero, qui",
+     "line_from": 4,
+     "line_to": 4,
+     "text": "Muntzing. Simon Sulzer."
+    },
+    {
+     "side": "right",
+     "at": "ergo ipsum decennis[?]",
+     "line_from": 4,
+     "line_to": 4,
+     "text": "Sebast. Lepuscul. Muntzing."
+    },
+    {
+     "side": "right",
+     "at": "Posteà, cùm ætate",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "med. et Phil. Magister Philosoph. creatur."
+    },
+    {
+     "side": "right",
+     "at": "quingentesimo quinto, supra",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "Ludo præf."
+    },
+    {
+     "side": "right",
+     "at": "Quo in officio",
+     "line_from": 6,
+     "line_to": 6,
+     "text": "Fuggeri Mæcenatis liberalissimum."
+    }
+   ],
+   "signature": "* 3",
+   "notes": "Several words in the middle of the first paragraph under HENRICVS MVNZINGERVS are faint and partly illegible; marked with [?]. The signature at the foot is faint."
   },
   {
    "n": 135,
@@ -18507,13 +18748,133 @@
   },
   {
    "n": 200,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "140",
+   "running_head": "V I T A",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 200 was not transcribed: hit max_tokens (raise --max-tokens)"
+     "type": "merged_lines",
+     "text": "1 line(s) contain several printed lines merged together (longest 1259 chars, median 150); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "Ergo quam genuit, quam gremio tulit:Lucem cui tribui, quem simul extuli;Ut scriptis peteret perpetuam sibiVitam: sic mihi vivensVienna dedit hanc sue.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 2,
+     "text": "Habentur de hoc eodem Lazio, quædam in vitis Philo-rum Germanorum: quæ, si quis vult, videat.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Hæc desumta sunt ex lib. 3. Prosopograph. Pansalæomi. Gesneri bibliotheca: elogijs doctorum virorum; alijs.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "I O A N N E S L A N-G I V S.",
+     "heading": 2,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "SILESIÆ civitas est Leoberga, non modo antiquitate &ædificiorum structurâ: sed & Repub. prudenter constituta, proventu denique præstantium in omnibus artibus & disciplinis ingeniorum copioso, neutiquam obscura. Eâ civitateortus ex familia medicorum complurium ferace Joannes Langius, anno octogesimo quinto supra millesimum, quadringentesimum, post patriæ scholam, ad uberiorem ingenii cultum capiendum Lipsiam fuit ablegatus. Hac in Academia multos annos & discendo & publicè privatimque docendo utiliter exegit:philosoph. & artium liberalium Magister, anno decimo quarto supra sexquimillesimum, à Petro Wirthio consobrino, creatus.Præter professionem ibi publicam, quæ Proslispharam, & reliqua Cosmographiæ rudimenta, frequenti discipulorum consessu est interpretatus; aliarum quoque functionum scholasticarum munia, ut rectoratum anno decimo octavo seculi decimiquinti, laudabiliter sustinuit, caside & diligentia: ut omnibuscarus & acceptus esset. Ibidem præter alios habuit tunc audi-duum auditorem, magnum illum Joachimum Camerariumqui doctoris sui, in explicando præsertim Plinio, quem delitiassuas appellare erat solitus, industriam & solertiam sæpissimè prolectione prædicavit; ut non parum se opera illius fuisse adjutumpublicè testaretur.",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    },
+    {
+     "n": 6,
+     "text": "Sed cùm Langius, maiorum suorum exemplo, Philosophiæcognitioni Medicinæ studium maturè adjunxisset: in Italiamabiit, augendæ in eo genere doctrinæ causâ, ac Bononiæ, claris medicis carus, Pisis Hetruriæ demum ab eodem ordinis docturæ gradum est consecutus. Audivit in Italiamedicos excellentes plerosque, rum summi nominis eo seculovitum. Nicolaum Leonicenum; Dioscoridis illustratorem, qualium",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "SILESIÆ civitas est",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "† 1 5 6 5.d. 2 Junij.æt. 80.Leobergæ."
+    },
+    {
+     "side": "left",
+     "at": "ex familia medicorum",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "Langij patria."
+    },
+    {
+     "side": "left",
+     "at": "Lipsiam fuit ablegatus.",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "Lipsiam mit-titur"
+    },
+    {
+     "side": "left",
+     "at": "& artium liberalium",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "Marcel. phislo sophiæ va-nunciatur."
+    },
+    {
+     "side": "left",
+     "at": "sticarum munia, ut",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "Docet ibi pu-blicè."
+    },
+    {
+     "side": "left",
+     "at": "auditorem, magnum illum",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "Eius auditorI. Camerar."
+    },
+    {
+     "side": "left",
+     "at": "appellare erat solitus,",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "Plinius deliciæLangij."
+    },
+    {
+     "side": "left",
+     "at": "Medicinæ studium maturè",
+     "line_from": 6,
+     "line_to": 6,
+     "text": "In Italiamabit Langius."
+    },
+    {
+     "side": "left",
+     "at": "medicis carus, Pisis",
+     "line_from": 6,
+     "line_to": 6,
+     "text": "Ubi doctor me-dic. renunciat-ur"
+    },
+    {
+     "side": "left",
+     "at": "Nicolaum Leonicenum; Dioscoridis",
+     "line_from": 6,
+     "line_to": 6,
+     "text": "Nic. Leonicen-"
+    }
+   ],
+   "catchword": "alium",
+   "notes": "Several words at the right edge of the text column are faint or partly lost in the gutter; \"Proslispharam\" and \"caside\" are transcribed as printed, though possibly printing errors for \"Proslispharam\" and \"castitate\" or similar. The catchword \"alium\" is faint at the foot right."
   },
   {
    "n": 201,
@@ -24670,13 +25031,74 @@
   },
   {
    "n": 267,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "202",
+   "running_head": "V I T A",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 267 was not transcribed: hit max_tokens (raise --max-tokens)"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "recitatis argutiis & liberalibus jocis, in discendi cursu ipsos incitaret & inflammaret. Inprimis verò Melanchthone, cuius auditor fuit assiduus, utebatur præceptore; qui & ingenium eius excolebat præclarè; & judicium formabat præcipuè. Melanchthonis enim & scholæ Wittenbergensis longo tempore, hæc laus fuit peculiaris: quod & ingenia discentium instituat cognitione multiplici; & inprimis judicia juventutis, veris de rebus ac sententiis formavit; & ad Rempub. præparavit egregiè. Inde & factum ut omnes qui <i>ζηλωταὶ</i> ac veri Melanchthonis erant discipuli, uterentur in discendo & scribendo simili ferè stylo & orationis formâ, ad imitationem Magistri aptatâ & expressâ.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "Cum itaque non solum linguas & artes dextrè didicisset Currus: sed & capita religionis rectè intelligeret; & explicare scribendo posset: anno <i>quinquagesimo quarto</i> ultimo Julij, publico testimonio renunciatus est magister Philosophiæ, decano Collegij Philosophici viro de ecclesia & Repub. ad omnem posteritatem præclarissimè merito, <i>D. Casparo Peucero</i>: qui proposuit ei, cùm audiretur in privato examine, locum <i>Lucani</i>, ex colloquio <i>Pompeii</i> cum nautâ: <i>quæ sit mensura secandi Æquatoris in cœlo.</i> Item <i>trigesimum secundum</i> propositionem primi libri <i>Euclidis.</i> Obtulit Curzus tum examinatoribus scripta duo: <i>primum</i> Latinum, historiam de naturâ & simulacris virtutum, quæ conspiciuntur in apibus. <i>Alterum</i> Græcum, historiam Sanseverini principis Neapolitani, qui cum excelleret virtute militari, non multo ante illam ætatem, ingenio usus stratagemate, salvus evasit & elusit, ut refert Pontanus, latrunculos Arabicos, cum proficisceretur in terram sanctam. Eam narrationem probavit Melanchthon maxime; dixitque formam orationis esse Xenophonteam, apiculæ illius Atticæ laudatissimæ. Mense Septembri deinde, cum sciret studia sua deberi Deo & Reipub. excurrit in patriam: ubi appertiv & adiunxit eum collegam sibi M. Erasmus Benedictus Freistadensis, qui magna cum laude juventutis studia tunc excitabat & regebat in patria. Volebant alij, ut acciperet gubernationem scholæ Boleslaviensis. Ipse tamen suam operam promisit patriæ, sæpe recitans illud sapientis Poetæ: Ὁς δὲ ἂν γνώμῃ πιθῆται [?]",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Circa brumam igitur incoavit operas scholasticas: eo cum successu: ut suo labore atque industria, ita formaret & juvaret studia adolescentiæ, ut schola Freistadensis inclaresceret; & multa præclara ingenia & tunc, & annis sequentibus educaverit: quæ Deo juvante, ecclesiæ Reip. & scholis utiliter præfuerunt. Eo in curriculo docendi cum versaretur dexteritate & felicitate singulari: aditum sibi fecit ad amicitiam magnorum & doctissimorum hominum; qui adolescentes plurimos, <i>Vrseulaviæ</i> & aliis ex lo-",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "scholæ Wittenbergensis longo",
+     "line_from": 1,
+     "line_to": 1,
+     "text": "Laus scholæ Wittenbergensis."
+    },
+    {
+     "side": "left",
+     "at": "publico testimonio renunciatus",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Renunciatur magist. Currus 1554."
+    },
+    {
+     "side": "left",
+     "at": "Obtulit Curzus tum",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Examen eius ante magistratus."
+    },
+    {
+     "side": "left",
+     "at": "historiam Sanseverini principis",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Sanseverinus princeps Neapolitanus."
+    },
+    {
+     "side": "left",
+     "at": "Erasmus Benedictus Freistadensis,",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Erasmus Benedictus Cnavanus collegam adsciscit."
+    }
+   ],
+   "catchword": "cis,",
+   "notes": "Greek word in line 11 is printed in Greek type; the reading ζηλωταὶ is slightly uncertain. Left margin note beside the second paragraph reads \"Freistadensis schola laus.\"; the Greek quotation at the end of the first paragraph is partly illegible. The word \"appertiv\" is uncertain."
   },
   {
    "n": 268,
@@ -26882,13 +27304,129 @@
   },
   {
    "n": 293,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "226",
+   "running_head": "V I T A",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 293 was not transcribed: hit max_tokens (raise --max-tokens)"
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "Fecit, & occubuit: tua quo Germania fama Nunc medico celebris gloria parta viget. Fama per ignotas gentes volat: essa recepit Terra: sed ætheriam mens colit una domum.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "Fuit vir hic vete[?] pius & doctus; pacis & tranquillitatis amans; cautus & prudens; in medendo fidelis; rei familiaris non negli- gens; φιλόπολις & φιλόπονος. Uxores habuit tres. primam fa- miliâ nobili in Galliâ natam, quam Parisiis duxit & Metis aluit; alteram è Schœrorum genere, quæ Argentorati obiit: tertiam ex Hœliænorum familiâ, quam viduam reliquit.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Doctrinæ autem & virtutis nomine à Ferdinando Augusto nobilitatis insignibus & privilegiis fuit donatus; diploma perse- rente Michaele Toxite, medico & poëta, quondâ G. autheri disci- pulo. Quod quidem summi monarchæ testimonium non ambi- tiosè expetivit; nec oblatum morosè reiecit; ne iustam gloriam, qui est fructus veræ virtutis honestissimus, repudiare videretur.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 4,
+     "text": "Ex auditorum etiam Guintherij & amicorum numero fuêre Hubertus Damius popularis, Viricus Chelius, Sebaldus & Ludo- vicus Havenreuteri, Didymus Obrechtus, Sigismundus Roth, I. Iacob Neisâmer, Andreas Planerus, alij.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "Studiosos Medicinæ ex variis potiùs auctoribꝰ inter se collatis examinatisq;, quàm ex uno quodam, etiam præstantissimo, do- cere maluit, singulasq; medicæ facultatis partes certo rectoq; or- dine persequi: sic ut rerum naturalium contemplatio, quæ Græcis φυσιολογία dicitur, præcedat: deinde affectuum causæq; super- venientium causæ explicentur: & tandem medendi modus ordine subsequatur. Hoc enim neglecto, medicinæ scientiam rectè ab- solvi non posse iudicavit; nec juventutem facilè in eâ erudiri.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "Elucubravit posteritati varia, inprimis medica. Nam Lutetiz cum medicinæ scientiam profiteretur, omnes eius scriptores, tum Græcos, tum Latinos, & Arabicos celebriores, diligenter in- ter se cōtulit examinavitq; & quicquid in ipsis juventuti erudien- dæ necessariò memoriæq; dignū deprehendit in duos cōmentarios redegit; quibꝰ titulum fecit, <i>de medicinæ veteri & novâ, tum co- gnoscendâ tum faciendâ.</i> Vertit præterea multa præsertim de Ga- leno; Pauli item Æginetæ libros sex, commentariis illustratos edidit.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "<i>Commentarios Oribasii, ut titulus habet, in Hippocratis apho- rismos,</i> ipse primus evulgavit.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "Libros <i>Alexandri Trulliani</i> duodecim è Græco in Latinum transtulit & adiectis observationibꝰ cum medicis cōmuniqavit.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 9,
+     "text": "Scripsit & <i>de balneis & aquis medicatis.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 10,
+     "text": "<i>De peste</i> libellum, cum anno sexagesimo quarto per Rheni tra- ctum lues illa grassaretur.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 11,
+     "text": "<i>De compositione medicamentorum & usu eorundem.</i>",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "Fuit vir hic",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "VirtutesGuinth."
+    },
+    {
+     "side": "left",
+     "at": "alteram è Schœrorum",
+     "line_from": 2,
+     "line_to": 2,
+     "text": "Uxores tres."
+    },
+    {
+     "side": "left",
+     "at": "Doctrinæ autem &",
+     "line_from": 3,
+     "line_to": 3,
+     "text": "Honor eid. àFerdin. Cæsa-re habitus."
+    },
+    {
+     "side": "left",
+     "at": "Ex auditorum etiam",
+     "line_from": 4,
+     "line_to": 4,
+     "text": "Auditores &amici Guinth."
+    },
+    {
+     "side": "left",
+     "at": "Studiosos Medicinæ ex",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "Ratio docendi& discendimedicinam."
+    },
+    {
+     "side": "left",
+     "at": "Elucubravit posteritati varia,",
+     "line_from": 6,
+     "line_to": 6,
+     "text": "Scripta Guin-therii."
+    }
+   ],
+   "catchword": "De",
+   "notes": "In the second paragraph, \"vete[?]\" is uncertain (possibly \"vetè\" or \"veter\"). The marginal note \"Uxores tres.\" stands beside the line beginning \"alteram è Schœrorum\", though it relates to the preceding sentence."
   },
   {
    "n": 294,
@@ -31586,7 +32124,7 @@
     },
     {
      "n": 2,
-     "text": "In Italiam ubi venit, nihil ei potius fuit; quàm ut ex professoribus cunctis eum sibi deligeret; quem totâ mente atque omni animo intueretur, adeoque etiam imitando consecraretur. Is erat <i>Ioannes Baptista Montanus</i>, medicus Veronensis, qui antiquissimorum medicorum, <i>Hippocratis, & Galeni</i> scripta non solùm rectè intellexit; sed etiam commodè, perspicuè, disertè, & ordine explicuit, illustravit, expolivit ita ut ante oculos posuisse & collocasse in quoidiano usu doctrinam eorum videatur. Hunc igitur attentè, diligenterque audivit; magnificè, coluit, amavit, illi se totum tradidit; in ipsius doctrinam mentem & cogitationem defixit; omniaque eius dictata consequi memoriâ & complecti scriptis studuit. Adi-tum verò ad Montanum patefecerat ei <i>Melanchthon</i>; qui literis suis demeliorè notâ illùm commendabat.",
+     "text": "In Italiam ubi venit, nihil ei potius fuit; quàm ut ex professoribus cunctis eum sibi deligeret; quem totâ mente atque omni animo intueretur, adeoque etiam imitando consecraretur. Is erat <i>Ioannes Baptista Montanus</i>, medicus Veronensis, qui antiquissimorum medicorum, <i>Hippocratis, & Galeni</i> scripta non solùm rectè intellexit; sed etiam commodè, perspicuè, disertè, & ordine explicuit, illustravit, expolivit ita ut ante oculos posuisse & collocasse in quoidiano usu doctrinam eorum videatur. Hunc igitur attentè, diligenterque audivit; magnificè, coluit, amavit, illi se totum tradidit; in ipsius doctrinam mentem & cogitationem defixit; omniaque eius dictata consequi memoriâ & complecti scriptis studuit. Aditum verò ad Montanum patefecerat ei <i>Melanchthon</i>; qui literis suis demeliorè notâ illùm commendabat.",
      "heading": 0,
      "para": true
     },
@@ -34788,13 +35326,94 @@
   },
   {
    "n": 370,
-   "type": "missing",
+   "type": "text",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "number": "194",
+   "running_head": "V I T A",
    "warnings": [
     {
-     "type": "missing_page",
-     "text": "page 370 was not transcribed: hit max_tokens (raise --max-tokens)"
+     "type": "merged_lines",
+     "text": "1 line(s) contain several printed lines merged together (longest 760 chars, median 214); line numbering is unreliable"
+    },
+    {
+     "type": "line_split",
+     "text": "no usable OCR layer: paragraphs could not be split into printed lines"
     }
-   ]
+   ],
+   "lines": [
+    {
+     "n": 1,
+     "text": "modum rude donandus esset: quippe qui ultra triginta annos de nullo.",
+     "heading": 0
+    },
+    {
+     "n": 2,
+     "text": "Magistratum quoque in illa litteraria respub. summum, nempe Rectoris, unum vocat[?] sæpe gessit. Atque ita stationem suam nunquam deseruit: sed sexagesimo maior, duos quotannis, unum medicam, alteram philosophicam, summa laude, nunquam alia, quam juventuti scholasticæ promovendæ, curam indulsit, obiit, dum tamen decemnio ante obitum vix dum quintas ageret, cum habuit successorem in utraque schola, quem ipse sibi successor operaverat.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 3,
+     "text": "Quanquam autem jam cæcus esset: non tamen octo se annos a quorundam indigenis homine docto voluptatibus abstrusit. Studia siquidem adhuc etiam maiore alacritate est prosecutus, & cogitatoribus & meditationibus repetens, ac quasi ruminans, quæ antea didicerat. Nec tamen passus est, cæcitatem sibi molestam esse: sed meditationibus crebro quoque intermincens ardentes præcepit, & cum Deo colloquia nihil ad summam animi delectationem sibi deesse sensit. N. porro, quos statim post mortem filij Davidis, de quo paulo ante, ad se receperat, diligenter in literis ipse instituebat, prælegens illis Terentium, Dialecticam, Physicam, & alia. Multis illis qui postea medicæ, partim philosophica dictavit, ex ipsa cæcitate tempore, quorum quædam typis extant, ut sunt,",
+     "heading": 0,
+     "para": true,
+     "merged": true
+    },
+    {
+     "n": 4,
+     "text": "Libri [illegible, ~2 words] De calido & humido nativis.De primo (sanguificationis instrumento.De febribus contra SimoniumDe occultis pharmacorum facultatibus.De CrisibusDe substantia cerebri.De læsione Apoplectico.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 5,
+     "text": "Quædam domi sunt adservata: ut libellus de modis uniuersalibus, & quæ sunt alia.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 6,
+     "text": "De cæcitate etiam tantum abest, ut conquestus unquam fuerit: ut cum ophthalmicus quidam reperius esset, qui visum se restituturum polliceretur, dixerit: <i>satius in totâ vidisse, quam in unâ non videre: optare ad nonnulla etiam jurandum fuisse.</i>",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 7,
+     "text": "Nemo itaque unquam toto illo decennio vel minimæ impatiens signum in eo animadvertere potuit. Accessit tandem etiam ad cæcitatem apoplexia. Sed ne hæc quidem in studia præcipitem eum omnino retardavit. Nam ex illa Dei beneficio & opera generosi Hieronymi Bauhini nonnihil recreatus, anno ante mortem, mense Augusto translationem physicarum & medicarum totum edidit, se[illegible] libros complectentem.",
+     "heading": 0,
+     "para": true
+    },
+    {
+     "n": 8,
+     "text": "Celebrat Græci scriptores & laudibus ad cælum usque evehit, civem",
+     "heading": 0,
+     "para": true
+    }
+   ],
+   "marginalia": [
+    {
+     "side": "left",
+     "at": "Quædam domi sunt",
+     "line_from": 5,
+     "line_to": 5,
+     "text": "Aristot."
+    },
+    {
+     "side": "left",
+     "at": "Nemo itaque unquam",
+     "line_from": 7,
+     "line_to": 7,
+     "text": "Patienter fert cæcitatem."
+    },
+    {
+     "side": "left",
+     "at": "Celebrat Græci scriptores",
+     "line_from": 8,
+     "line_to": 8,
+     "text": "Cui apoplexia accedit."
+    }
+   ],
+   "notes": "Text is faint and partly illegible in several places; the final line is cut off at the bottom of the image. Some words are faint or blurred; uncertain readings marked with [?] in the text."
   },
   {
    "n": 371,

@@ -1,0 +1,4276 @@
+{
+ "work": "W54828487_Adam_Vitae_Germanorum_medicorum_qui_seculo_superiori_et_quod_excu_1620",
+ "made": "2026-12-26T03:16:57",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+ "prompt": "655260ce46aa8978",
+ "candidates": 451,
+ "cost_usd": 0.00412,
+ "dropped": [
+  "title 'Lucianus, De patria' is not in 'Lucian. ἰχκωμ. πατρίδ.': to the scan",
+  "title 'Vita Petri Raichspalt' is not in 'VITÆ GERMANORUM MEDICORUM.': to the scan",
+  "title 'Vita Petri Raichspalt (continuatio)' is not in 'V I T A WOLFLINI.': to the scan",
+  "title 'Vita Pauli Ricii' moved from 'RICII. PAVLVS RICIVS.' to 'PAVLVS RICIVS.'",
+  "title 'Vita Antonii Nigri (continuatio)' is not in 'MEGOBACCHI.': to the scan",
+  "title 'Vita Ioannis Echtii (continuatio)' is not in 'ECHT I. / GEMMA FRISIVS.': to the scan",
+  "title 'Vita Antonii Nigri (continuatio)' is not in 'MEGOBACCHI.': to the scan",
+  "title 'Vita Hieronymi Wildenbergii (continuatio)' moved from 'RO- OLD- LO. IO: ELI- ET TUS OCT. FI- BE- O' to '1558. HIERONYMVS VVIL-DENBERGIVS.'",
+  "title 'Vita Levini Lemni (continuatio)' is not in 'BORDINGI.': to the scan",
+  "title 'Vita Nicolai Biesii (continuatio)' is not in 'TOXITÆ.': to the scan",
+  "title 'Vita Hermanni Cruserii (continuatio)' moved from 'S CRV. / IOAC / CURÆ I.' to '1573. HERMANNVS CRV-SERIVS.'",
+  "title 'Vita Ioachimi Curæi' moved from 'HIMVS CV-REVS.' to 'S CRV. / IOAC / CURÆ I.'",
+  "title 'Vita Nicolai Biesii (continuatio)' is not in 'TOXITÆ.': to the scan",
+  "title 'Deo optimo maximo' moved from 'D. O. M.' to 'VIXIT ANNOS LXXIV. M. X. D. VI. MORITUR ANNO M. D. LXXIV. M. JULII. D. VII.'",
+  "title 'Vita Ioannis Guintherii (continuatio)' is not in 'COITERI.': to the scan",
+  "title 'Vita Adami Bodenstein (continuatio)' moved from 'GASSARI.' to 'ADAMUS BODEN-STEIN.'",
+  "title 'Vita Achillis Pirminii Gassari (continuatio)' moved from 'SEIDELII.' to 'ACHILLES PIRMINIVS GASSARVS.'",
+  "title 'Vita Thomae Erasti (continuatio)' is not in 'AN SAL. cIↄ Iↄ XXCIII.PRID. KAL. JAN.': to the scan",
+  "title 'Vita Remberti Dodonaei (continuatio)' moved from 'CRATONIS.' to 'VITA CHRISTOPHORO CRAFIT, CIVI HONESTO QUI SUPRA LXXVII. ANNUM IN HAC REPUB. VIXIT: ET ANNÆ BIDERMANNÆ PARENTIB. CHARISS'",
+  "title 'Vita Jacobi Schegkii (continuatio)' is not in 'THEOD. ZUINGERI.': to the scan",
+  "title 'Vita Theodori Zvingeri (continuatio)' moved from 'MONAVII.' to 'THEODORUS BEZA AMICO CARISSIMO.'",
+  "title 'Vita Ioachimi Camerarii (continuatio)' moved from '☉ A. M. D. XGIIX. COMMENDANS SE IMMENSÆ MISERICORDIÆ DIVINÆ.' to 'Petrus Victorius S. D. Joachimo Joachimi F. Camerario.'",
+  "title 'Vita Ioachimi Camerarii (continuatio)' is not in '✠ A. M. D. XCIIX. COMMENDANS SE IMMENSÆ MISERICORDIÆ DIVINÆ.': to the scan",
+  "title 'Vita Michaelis Meureri (continuatio)' is not in 'V I X': to the scan",
+  "title 'Vita Balthasaris Brunneri (continuatio)' moved from 'BRUNNERI. / ADOLPHVS OCCO. 1605.' to 'BALTHASAR BRUNNERUS.'",
+  "title 'Vita Georgii Marii (continuatio)' is not in 'ESTHII': to the scan",
+  "title 'Vita Ioannis Munsteri (continuatio)' is not in 'MUNSTERI. / RELV S.': to the scan",
+  "title 'Vita Caroli Clusii (continuatio)' is not in 'CAROLVS CLVSIVS. 61609.': to the scan",
+  "title 'Vita Iodoci Lucii (continuatio)' is not in 'IODOCVS LVCIVS.': to the scan",
+  "title 'Epitaphium Flaminii Gastonis (continuatio)' is not in 'GOTFRID. SEBAST. FRIDER. JOH. CHRISTIAN. GEORG. RUDOLPH. CUM DOLORE SUPERSTITES.': to the scan",
+  "title 'Index verborum et rerum (continuatio)' is not in 'controversia de Eucharistia 59.': to the scan",
+  "title 'Index verborum et rerum (continuatio)' is not in 'Disputatio super morbo Gallico 7': to the scan",
+  "title 'Index verborum et rerum (continuatio)' is not in 'Epistola Bordingi ad Apinum': to the scan",
+  "title 'Index verborum et rerum (continuatio)' is not in 'controversia cum Matthiolo | ib.': to the scan",
+  "title 'Index verborum et rerum (continuatio)' is not in 'oratio eius Latina qualis | ib.': to the scan",
+  "order: {'ids': [132.5], 'level': 1, 'title': 'Vita Hieronymi Wildenbergii (continuatio)'}",
+  "order: {'ids': [268], 'level': 1, 'title': 'Vita Ioannis Cratonis a Crafftheim'}",
+  "order: {'ids': [296], 'level': 1, 'title': 'Vita Theodori Zvingeri (continuatio)'}",
+  "'Lucianus, De patria' not on scans 36-36",
+  "'Vita Petri Raichspalt' found on scan 37",
+  "'Vita Petri Raichspalt (continuatio)' not on scans 38-38",
+  "'Vita Antonii Nigri (continuatio)' not on scans 119-119",
+  "'Vita Ioannis Echtii (continuatio)' not on scans 125-125",
+  "'Vita Antonii Nigri (continuatio)' not on scans 129-129",
+  "'Vita Levini Lemni (continuatio)' not on scans 151-151",
+  "'Vita Nicolai Biesii (continuatio)' not on scans 254-254",
+  "'Vita Nicolai Biesii (continuatio)' not on scans 261-261",
+  "'Vita Ioannis Guintherii (continuatio)' not on scans 294-294",
+  "'Vita Thomae Erasti (continuatio)' not on scans 312-312",
+  "'Vita Jacobi Schegkii (continuatio)' not on scans 377-377"
+ ],
+ "toc": [
+  {
+   "scan": 7,
+   "line": 1,
+   "lines": [
+    [
+     7,
+     1
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     19,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "Dedicatio ad magnificos viros Vratislavienses"
+  },
+  {
+   "scan": 20,
+   "line": 1,
+   "lines": [
+    [
+     20,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "In vitas medicorum Germanorum a Melchiore Adamo concinnatas Iulii Guilielmi Zingcrefii Phaleuci"
+  },
+  {
+   "scan": 21,
+   "line": 1,
+   "lines": [
+    [
+     21,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "In easdem Jani Gebhardi epigramma"
+  },
+  {
+   "scan": 22,
+   "line": 1,
+   "lines": [
+    [
+     22,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index medicorum, quorum vitae hoc in volumine describuntur, juxta annorum mortalium ordinem"
+  },
+  {
+   "scan": 23,
+   "line": 1,
+   "lines": [
+    [
+     23,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index personarum"
+  },
+  {
+   "scan": 26,
+   "line": 1,
+   "lines": [
+    [
+     26,
+     1
+    ],
+    [
+     26,
+     2
+    ],
+    [
+     26,
+     3
+    ],
+    [
+     26,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "Index personarum (continuatio)"
+  },
+  {
+   "scan": 27,
+   "line": 1,
+   "lines": [
+    [
+     27,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Elenchus secundus medicorum Germanorum quorum heic vitae habentur, nomina juxta alphabetum recensens"
+  },
+  {
+   "scan": 28,
+   "line": 0,
+   "lines": [
+    [
+     28,
+     0
+    ],
+    [
+     29,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Elenchus secundus (continuatio)"
+  },
+  {
+   "scan": 34,
+   "line": 1,
+   "lines": [
+    [
+     34,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "In vitas Germanorum carmen Georgii Arbogasti"
+  },
+  {
+   "scan": 35,
+   "line": 1,
+   "lines": [
+    [
+     35,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "In easdem Jacobi Crugii epigramma"
+  },
+  {
+   "scan": 36,
+   "line": 1,
+   "lines": [
+    [
+     36,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Plutarchus"
+  },
+  {
+   "scan": 36,
+   "line": 3,
+   "lines": [
+    [
+     36,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Cicero, De oratore"
+  },
+  {
+   "scan": 37,
+   "line": 0,
+   "lines": [],
+   "level": 1,
+   "title": "Petrus Raichspalt aliis Richspalt"
+  },
+  {
+   "scan": 39,
+   "line": 6,
+   "lines": [
+    [
+     39,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Werneri Wolflini"
+  },
+  {
+   "scan": 40,
+   "line": 5,
+   "lines": [
+    [
+     40,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Richili"
+  },
+  {
+   "scan": 41,
+   "line": 0,
+   "lines": [
+    [
+     41,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Richili (continuatio)"
+  },
+  {
+   "scan": 41,
+   "line": 6,
+   "lines": [
+    [
+     41,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Theodori Meschede"
+  },
+  {
+   "scan": 42,
+   "line": 7,
+   "lines": [
+    [
+     42,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Martini Pollichii Mellerstadii"
+  },
+  {
+   "scan": 43,
+   "line": 0,
+   "lines": [
+    [
+     43,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Martini Pollichii Mellerstadii (continuatio)"
+  },
+  {
+   "scan": 45,
+   "line": 1,
+   "lines": [
+    [
+     45,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Pauli Ricii"
+  },
+  {
+   "scan": 46,
+   "line": 4,
+   "lines": [
+    [
+     46,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Stromeri"
+  },
+  {
+   "scan": 47,
+   "line": 0,
+   "lines": [
+    [
+     47,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Stromeri (continuatio)"
+  },
+  {
+   "scan": 47,
+   "line": 5,
+   "lines": [
+    [
+     47,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Guilielmi Copi"
+  },
+  {
+   "scan": 48,
+   "line": 3,
+   "lines": [
+    [
+     48,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Erasmi Stellae"
+  },
+  {
+   "scan": 49,
+   "line": 1,
+   "lines": [
+    [
+     49,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Wirth"
+  },
+  {
+   "scan": 50,
+   "line": 5,
+   "lines": [
+    [
+     50,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Weinmanni"
+  },
+  {
+   "scan": 51,
+   "line": 0,
+   "lines": [
+    [
+     51,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Weinmanni (continuatio)"
+  },
+  {
+   "scan": 51,
+   "line": 5,
+   "lines": [
+    [
+     51,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Martini Hunni"
+  },
+  {
+   "scan": 52,
+   "line": 3,
+   "lines": [
+    [
+     52,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Cornelii Agrippae"
+  },
+  {
+   "scan": 53,
+   "line": 0,
+   "lines": [
+    [
+     53,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Cornelii Agrippae (continuatio)"
+  },
+  {
+   "scan": 56,
+   "line": 4,
+   "lines": [
+    [
+     56,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Stromeri (altera)"
+  },
+  {
+   "scan": 57,
+   "line": 0,
+   "lines": [
+    [
+     57,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Stromeri (continuatio)"
+  },
+  {
+   "scan": 57,
+   "line": 5,
+   "lines": [
+    [
+     57,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Guilielmi Copi (altera)"
+  },
+  {
+   "scan": 58,
+   "line": 1,
+   "lines": [
+    [
+     58,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Wirth (altera)"
+  },
+  {
+   "scan": 59,
+   "line": 0,
+   "lines": [
+    [
+     59,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Weinmanni (altera)"
+  },
+  {
+   "scan": 59,
+   "line": 5,
+   "lines": [
+    [
+     59,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Martini Hunni (altera)"
+  },
+  {
+   "scan": 60,
+   "line": 0,
+   "lines": [
+    [
+     60,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Martini Hunni (continuatio)"
+  },
+  {
+   "scan": 60,
+   "line": 2,
+   "lines": [
+    [
+     60,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Cornelii Agrippae (altera)"
+  },
+  {
+   "scan": 61,
+   "line": 0,
+   "lines": [
+    [
+     61,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Cornelii Agrippae (continuatio)"
+  },
+  {
+   "scan": 66,
+   "line": 1,
+   "lines": [
+    [
+     66,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Othonis Brunfelsii"
+  },
+  {
+   "scan": 67,
+   "line": 0,
+   "lines": [
+    [
+     67,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Othonis Brunfelsii (continuatio)"
+  },
+  {
+   "scan": 68,
+   "line": 1,
+   "lines": [
+    [
+     68,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Euricii Cordi"
+  },
+  {
+   "scan": 69,
+   "line": 0,
+   "lines": [
+    [
+     69,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Euricii Cordi (continuatio)"
+  },
+  {
+   "scan": 71,
+   "line": 2,
+   "lines": [
+    [
+     71,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ieremiae Triveri Bracheli"
+  },
+  {
+   "scan": 72,
+   "line": 7,
+   "lines": [
+    [
+     72,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Theophrasti Paracelsi"
+  },
+  {
+   "scan": 73,
+   "line": 0,
+   "lines": [
+    [
+     73,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Theophrasti Paracelsi (continuatio)"
+  },
+  {
+   "scan": 81,
+   "line": 3,
+   "lines": [
+    [
+     81,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Theophrastus"
+  },
+  {
+   "scan": 81,
+   "line": 4,
+   "lines": [
+    [
+     81,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Responsoria Erasmi"
+  },
+  {
+   "scan": 82,
+   "line": 1,
+   "lines": [
+    [
+     82,
+     1
+    ],
+    [
+     82,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Gisberti Longolii"
+  },
+  {
+   "scan": 83,
+   "line": 6,
+   "lines": [
+    [
+     83,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Pfeil"
+  },
+  {
+   "scan": 84,
+   "line": 0,
+   "lines": [
+    [
+     84,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Pfeil (continuatio)"
+  },
+  {
+   "scan": 85,
+   "line": 3,
+   "lines": [
+    [
+     85,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Valerii Cordi"
+  },
+  {
+   "scan": 86,
+   "line": 0,
+   "lines": [
+    [
+     86,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Valerii Cordi (continuatio)"
+  },
+  {
+   "scan": 91,
+   "line": 4,
+   "lines": [
+    [
+     91,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Sturcii"
+  },
+  {
+   "scan": 93,
+   "line": 0,
+   "lines": [
+    [
+     93,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Sturcii (continuatio)"
+  },
+  {
+   "scan": 94,
+   "line": 5,
+   "lines": [
+    [
+     94,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Augustini Schurfii"
+  },
+  {
+   "scan": 95,
+   "line": 0,
+   "lines": [
+    [
+     95,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Augustini Schurfii (continuatio)"
+  },
+  {
+   "scan": 97,
+   "line": 0,
+   "lines": [
+    [
+     97,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Albani Thorini"
+  },
+  {
+   "scan": 97,
+   "line": 4,
+   "lines": [
+    [
+     97,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioachimi Vadiani"
+  },
+  {
+   "scan": 99,
+   "line": 0,
+   "lines": [
+    [
+     99,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioachimi Vadiani (continuatio)"
+  },
+  {
+   "scan": 104,
+   "line": 1,
+   "lines": [
+    [
+     104,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioachimi Vadiani (continuatio)"
+  },
+  {
+   "scan": 106,
+   "line": 5,
+   "lines": [
+    [
+     106,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Iodoci Willichii"
+  },
+  {
+   "scan": 107,
+   "line": 0,
+   "lines": [
+    [
+     107,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Iodoci Willichii (continuatio)"
+  },
+  {
+   "scan": 109,
+   "line": 5,
+   "lines": [
+    [
+     109,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Hieronymi Tragi"
+  },
+  {
+   "scan": 111,
+   "line": 0,
+   "lines": [
+    [
+     111,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Hieronymi Tragi (continuatio)"
+  },
+  {
+   "scan": 114,
+   "line": 2,
+   "lines": [
+    [
+     114,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Tragus"
+  },
+  {
+   "scan": 114,
+   "line": 7,
+   "lines": [
+    [
+     114,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Echtii"
+  },
+  {
+   "scan": 115,
+   "line": 0,
+   "lines": [
+    [
+     115,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Echtii (continuatio)"
+  },
+  {
+   "scan": 115,
+   "line": 4,
+   "lines": [
+    [
+     115,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Gemmae Frisii"
+  },
+  {
+   "scan": 117,
+   "line": 0,
+   "lines": [
+    [
+     117,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Gemmae Frisii (continuatio)"
+  },
+  {
+   "scan": 118,
+   "line": 1,
+   "lines": [
+    [
+     118,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Antonii Nigri"
+  },
+  {
+   "scan": 119,
+   "line": 2,
+   "lines": [
+    [
+     119,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Megobacchi"
+  },
+  {
+   "scan": 119,
+   "line": 10,
+   "lines": [
+    [
+     119,
+     10
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Agricolae"
+  },
+  {
+   "scan": 120,
+   "line": 0,
+   "lines": [
+    [
+     120,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Agricolae (continuatio)"
+  },
+  {
+   "scan": 121,
+   "line": 0,
+   "lines": [
+    [
+     121,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Agricolae (continuatio)"
+  },
+  {
+   "scan": 123,
+   "line": 1,
+   "lines": [
+    [
+     123,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Grundleri"
+  },
+  {
+   "scan": 124,
+   "line": 2,
+   "lines": [
+    [
+     124,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Tragus (altera)"
+  },
+  {
+   "scan": 124,
+   "line": 7,
+   "lines": [
+    [
+     124,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Echtii (altera)"
+  },
+  {
+   "scan": 127,
+   "line": 0,
+   "lines": [
+    [
+     127,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Gemmae Frisii (altera)"
+  },
+  {
+   "scan": 128,
+   "line": 1,
+   "lines": [
+    [
+     128,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Antonii Nigri (altera)"
+  },
+  {
+   "scan": 129,
+   "line": 2,
+   "lines": [
+    [
+     129,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Megobacchi (altera)"
+  },
+  {
+   "scan": 129,
+   "line": 10,
+   "lines": [
+    [
+     129,
+     10
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Agricolae (altera)"
+  },
+  {
+   "scan": 130,
+   "line": 0,
+   "lines": [
+    [
+     130,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Agricolae (continuatio)"
+  },
+  {
+   "scan": 131,
+   "line": 0,
+   "lines": [
+    [
+     131,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Agricolae (continuatio)"
+  },
+  {
+   "scan": 132,
+   "line": 1,
+   "lines": [
+    [
+     132,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Grundleri (altera)"
+  },
+  {
+   "scan": 133,
+   "line": 2,
+   "lines": [
+    [
+     133,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Deo immortali sacrum"
+  },
+  {
+   "scan": 133,
+   "line": 4,
+   "lines": [
+    [
+     133,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Deo optimo maximo trino et uni sacrum"
+  },
+  {
+   "scan": 134,
+   "line": 3,
+   "lines": [
+    [
+     134,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Munzingeri"
+  },
+  {
+   "scan": 135,
+   "line": 0,
+   "lines": [
+    [
+     135,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Reineri Solenandri"
+  },
+  {
+   "scan": 136,
+   "line": 0,
+   "lines": [
+    [
+     136,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Reineri Solenandri (continuatio)"
+  },
+  {
+   "scan": 136,
+   "line": 5,
+   "lines": [
+    [
+     136,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jani Cornarii"
+  },
+  {
+   "scan": 137,
+   "line": 0,
+   "lines": [
+    [
+     137,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jani Cornarii (continuatio)"
+  },
+  {
+   "scan": 138,
+   "line": 0,
+   "lines": [
+    [
+     138,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jani Cornarii (continuatio)"
+  },
+  {
+   "scan": 140,
+   "line": 6,
+   "lines": [
+    [
+     140,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Hieronymi Wildenbergii"
+  },
+  {
+   "scan": 141,
+   "line": 0,
+   "lines": [
+    [
+     141,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Hieronymi Wildenbergii (continuatio)"
+  },
+  {
+   "scan": 142,
+   "line": 1,
+   "lines": [
+    [
+     142,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Milichii"
+  },
+  {
+   "scan": 143,
+   "line": 0,
+   "lines": [
+    [
+     143,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Milichii (continuatio)"
+  },
+  {
+   "scan": 148,
+   "line": 4,
+   "lines": [
+    [
+     148,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Straubii"
+  },
+  {
+   "scan": 149,
+   "line": 0,
+   "lines": [
+    [
+     149,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Straubii (continuatio)"
+  },
+  {
+   "scan": 149,
+   "line": 5,
+   "lines": [
+    [
+     149,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Levini Lemni"
+  },
+  {
+   "scan": 151,
+   "line": 1,
+   "lines": [
+    [
+     151,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Bordingi"
+  },
+  {
+   "scan": 162,
+   "line": 3,
+   "lines": [
+    [
+     162,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Petri Lotichii Secundi"
+  },
+  {
+   "scan": 163,
+   "line": 0,
+   "lines": [
+    [
+     163,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Petri Lotichii Secundi (continuatio)"
+  },
+  {
+   "scan": 165,
+   "line": 0,
+   "lines": [
+    [
+     165,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Petri Lotichii Secundi (continuatio)"
+  },
+  {
+   "scan": 167,
+   "line": 4,
+   "lines": [
+    [
+     167,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Laurentii Grylli"
+  },
+  {
+   "scan": 168,
+   "line": 3,
+   "lines": [
+    [
+     168,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Sinapii"
+  },
+  {
+   "scan": 169,
+   "line": 0,
+   "lines": [
+    [
+     169,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Sinapii (continuatio)"
+  },
+  {
+   "scan": 170,
+   "line": 4,
+   "lines": [
+    [
+     170,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Moibani"
+  },
+  {
+   "scan": 171,
+   "line": 0,
+   "lines": [
+    [
+     171,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Moibani (continuatio)"
+  },
+  {
+   "scan": 177,
+   "line": 3,
+   "lines": [
+    [
+     177,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Matthaei Heusleri"
+  },
+  {
+   "scan": 178,
+   "line": 3,
+   "lines": [
+    [
+     178,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Kentmanni"
+  },
+  {
+   "scan": 179,
+   "line": 0,
+   "lines": [
+    [
+     179,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Kentmanni (continuatio)"
+  },
+  {
+   "scan": 179,
+   "line": 7,
+   "lines": [
+    [
+     179,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Vesalii"
+  },
+  {
+   "scan": 181,
+   "line": 0,
+   "lines": [
+    [
+     181,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Vesalii (continuatio)"
+  },
+  {
+   "scan": 184,
+   "line": 4,
+   "lines": [
+    [
+     184,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Melchioris Fendii"
+  },
+  {
+   "scan": 185,
+   "line": 0,
+   "lines": [
+    [
+     185,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Melchioris Fendii (continuatio)"
+  },
+  {
+   "scan": 186,
+   "line": 7,
+   "lines": [
+    [
+     186,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Huberti Fabri"
+  },
+  {
+   "scan": 187,
+   "line": 0,
+   "lines": [
+    [
+     187,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Huberti Fabri (continuatio)"
+  },
+  {
+   "scan": 187,
+   "line": 4,
+   "lines": [
+    [
+     187,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Wolfgangi Lazii"
+  },
+  {
+   "scan": 189,
+   "line": 0,
+   "lines": [
+    [
+     189,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Wolfgangi Lazii (continuatio)"
+  },
+  {
+   "scan": 189,
+   "line": 1,
+   "lines": [
+    [
+     189,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Liber solennitatum trium coronationum D. Maximiliani secundi"
+  },
+  {
+   "scan": 189,
+   "line": 5,
+   "lines": [
+    [
+     189,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vienna loquitur"
+  },
+  {
+   "scan": 190,
+   "line": 4,
+   "lines": [
+    [
+     190,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Langii"
+  },
+  {
+   "scan": 191,
+   "line": 0,
+   "lines": [
+    [
+     191,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Langii (continuatio)"
+  },
+  {
+   "scan": 195,
+   "line": 0,
+   "lines": [
+    [
+     195,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Burcardi Mithobii"
+  },
+  {
+   "scan": 195,
+   "line": 1,
+   "lines": [
+    [
+     195,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Burcardi Mithobii (continuatio)"
+  },
+  {
+   "scan": 196,
+   "line": 5,
+   "lines": [
+    [
+     196,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Conradi Gesneri"
+  },
+  {
+   "scan": 197,
+   "line": 0,
+   "lines": [
+    [
+     197,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Conradi Gesneri (continuatio)"
+  },
+  {
+   "scan": 199,
+   "line": 0,
+   "lines": [
+    [
+     199,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Wolfgangi Lazii (altera)"
+  },
+  {
+   "scan": 199,
+   "line": 1,
+   "lines": [
+    [
+     199,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Liber solennitatum trium coronationum D. Maximiliani secundi (altera)"
+  },
+  {
+   "scan": 199,
+   "line": 5,
+   "lines": [
+    [
+     199,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vienna loquitur (altera)"
+  },
+  {
+   "scan": 200,
+   "line": 4,
+   "lines": [
+    [
+     200,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Langii (altera)"
+  },
+  {
+   "scan": 201,
+   "line": 0,
+   "lines": [
+    [
+     201,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Langii (continuatio)"
+  },
+  {
+   "scan": 204,
+   "line": 0,
+   "lines": [
+    [
+     204,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Burcardi Mithobii (altera)"
+  },
+  {
+   "scan": 204,
+   "line": 1,
+   "lines": [
+    [
+     204,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Burcardi Mithobii (continuatio)"
+  },
+  {
+   "scan": 205,
+   "line": 1,
+   "lines": [
+    [
+     205,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Conradi Gesneri (altera)"
+  },
+  {
+   "scan": 206,
+   "line": 0,
+   "lines": [
+    [
+     206,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Conradi Gesneri (continuatio)"
+  },
+  {
+   "scan": 227,
+   "line": 17,
+   "lines": [
+    [
+     227,
+     17
+    ]
+   ],
+   "level": 1,
+   "title": "Prolegomena in opera Galeni, Latina"
+  },
+  {
+   "scan": 231,
+   "line": 1,
+   "lines": [
+    [
+     231,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Gesnerus loquitur"
+  },
+  {
+   "scan": 231,
+   "line": 6,
+   "lines": [
+    [
+     231,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Leonhardi Fuchsii"
+  },
+  {
+   "scan": 232,
+   "line": 0,
+   "lines": [
+    [
+     232,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Leonhardi Fuchsii (continuatio)"
+  },
+  {
+   "scan": 236,
+   "line": 0,
+   "lines": [
+    [
+     236,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Leonhardi Fuchsii (continuatio)"
+  },
+  {
+   "scan": 240,
+   "line": 0,
+   "lines": [
+    [
+     240,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Leonhardi Fuchsii (continuatio)"
+  },
+  {
+   "scan": 242,
+   "line": 5,
+   "lines": [
+    [
+     242,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Osvaldi Beri"
+  },
+  {
+   "scan": 243,
+   "line": 4,
+   "lines": [
+    [
+     243,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Gregorii Pictorii"
+  },
+  {
+   "scan": 244,
+   "line": 0,
+   "lines": [
+    [
+     244,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Gregorii Pictorii (continuatio)"
+  },
+  {
+   "scan": 245,
+   "line": 1,
+   "lines": [
+    [
+     245,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Wieri"
+  },
+  {
+   "scan": 246,
+   "line": 0,
+   "lines": [
+    [
+     246,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Wieri (continuatio)"
+  },
+  {
+   "scan": 247,
+   "line": 6,
+   "lines": [
+    [
+     247,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Huberi"
+  },
+  {
+   "scan": 248,
+   "line": 0,
+   "lines": [
+    [
+     248,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Huberi (continuatio)"
+  },
+  {
+   "scan": 249,
+   "line": 2,
+   "lines": [
+    [
+     249,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Goropii"
+  },
+  {
+   "scan": 250,
+   "line": 0,
+   "lines": [
+    [
+     250,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Goropii (continuatio)"
+  },
+  {
+   "scan": 251,
+   "line": 3,
+   "lines": [
+    [
+     251,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Curionis"
+  },
+  {
+   "scan": 252,
+   "line": 0,
+   "lines": [
+    [
+     252,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Curionis (continuatio)"
+  },
+  {
+   "scan": 253,
+   "line": 1,
+   "lines": [
+    [
+     253,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Nicolai Biesii"
+  },
+  {
+   "scan": 254,
+   "line": 1,
+   "lines": [
+    [
+     254,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Michaelis Toxitae"
+  },
+  {
+   "scan": 255,
+   "line": 1,
+   "lines": [
+    [
+     255,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Hermanni Cruserii"
+  },
+  {
+   "scan": 255,
+   "line": 1,
+   "lines": [
+    [
+     255,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Hermanni Cruserii (continuatio)"
+  },
+  {
+   "scan": 256,
+   "line": 0,
+   "lines": [
+    [
+     256,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioachimi Curæi"
+  },
+  {
+   "scan": 257,
+   "line": 0,
+   "lines": [
+    [
+     257,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioachimi Curæi (continuatio)"
+  },
+  {
+   "scan": 258,
+   "line": 2,
+   "lines": [
+    [
+     258,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Curionis (altera)"
+  },
+  {
+   "scan": 259,
+   "line": 0,
+   "lines": [
+    [
+     259,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Curionis (continuatio)"
+  },
+  {
+   "scan": 260,
+   "line": 1,
+   "lines": [
+    [
+     260,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Nicolai Biesii (altera)"
+  },
+  {
+   "scan": 261,
+   "line": 1,
+   "lines": [
+    [
+     261,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Michaelis Toxitae (altera)"
+  },
+  {
+   "scan": 262,
+   "line": 1,
+   "lines": [
+    [
+     262,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Hermanni Cruserii (altera)"
+  },
+  {
+   "scan": 263,
+   "line": 0,
+   "lines": [
+    [
+     263,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Hermanni Cruserii (continuatio)"
+  },
+  {
+   "scan": 263,
+   "line": 1,
+   "lines": [
+    [
+     263,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioachimi Curæi (altera)"
+  },
+  {
+   "scan": 269,
+   "line": 5,
+   "lines": [
+    [
+     269,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Bassiani Landi"
+  },
+  {
+   "scan": 284,
+   "line": 0,
+   "lines": [
+    [
+     284,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Bernardi Dessennii Cronenburgii"
+  },
+  {
+   "scan": 284,
+   "line": 1,
+   "lines": [
+    [
+     284,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Bernardi Dessennii Cronenburgii (continuatio)"
+  },
+  {
+   "scan": 286,
+   "line": 9,
+   "lines": [
+    [
+     286,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Casparis et Ioannis Nævii"
+  },
+  {
+   "scan": 288,
+   "line": 0,
+   "lines": [
+    [
+     288,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Casparis et Ioannis Nævii (continuatio)"
+  },
+  {
+   "scan": 289,
+   "line": 2,
+   "lines": [
+    [
+     289,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Deo optimo maximo"
+  },
+  {
+   "scan": 289,
+   "line": 2,
+   "lines": [
+    [
+     289,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vixit annos LXXIV"
+  },
+  {
+   "scan": 290,
+   "line": 0,
+   "lines": [
+    [
+     290,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Guintherii"
+  },
+  {
+   "scan": 290,
+   "line": 5,
+   "lines": [
+    [
+     290,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Guintherii (continuatio)"
+  },
+  {
+   "scan": 294,
+   "line": 4,
+   "lines": [
+    [
+     294,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Volcheri Coiteri"
+  },
+  {
+   "scan": 294,
+   "line": 9,
+   "lines": [
+    [
+     294,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Adriani Iunii"
+  },
+  {
+   "scan": 296,
+   "line": 0,
+   "lines": [
+    [
+     296,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Adriani Iunii (continuatio)"
+  },
+  {
+   "scan": 296,
+   "line": 1,
+   "lines": [
+    [
+     296,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "P. C."
+  },
+  {
+   "scan": 297,
+   "line": 9,
+   "lines": [
+    [
+     297,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Nicolai Moeglini"
+  },
+  {
+   "scan": 298,
+   "line": 0,
+   "lines": [
+    [
+     298,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Nicolai Moeglini (continuatio)"
+  },
+  {
+   "scan": 298,
+   "line": 7,
+   "lines": [
+    [
+     298,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Adami Bodenstein"
+  },
+  {
+   "scan": 298,
+   "line": 7,
+   "lines": [
+    [
+     298,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Adami Bodenstein (continuatio)"
+  },
+  {
+   "scan": 300,
+   "line": 8,
+   "lines": [
+    [
+     300,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Achillis Pirminii Gassari"
+  },
+  {
+   "scan": 300,
+   "line": 8,
+   "lines": [
+    [
+     300,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Achillis Pirminii Gassari (continuatio)"
+  },
+  {
+   "scan": 302,
+   "line": 3,
+   "lines": [
+    [
+     302,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Brunonis Seidelii"
+  },
+  {
+   "scan": 304,
+   "line": 10,
+   "lines": [
+    [
+     304,
+     10
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Gervasii Marstaller"
+  },
+  {
+   "scan": 305,
+   "line": 9,
+   "lines": [
+    [
+     305,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Cornelii Gemmae"
+  },
+  {
+   "scan": 306,
+   "line": 0,
+   "lines": [
+    [
+     306,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Cornelii Gemmae (continuatio)"
+  },
+  {
+   "scan": 306,
+   "line": 9,
+   "lines": [
+    [
+     306,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Victoris Giselini"
+  },
+  {
+   "scan": 307,
+   "line": 5,
+   "lines": [
+    [
+     307,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Ellingeri"
+  },
+  {
+   "scan": 308,
+   "line": 0,
+   "lines": [
+    [
+     308,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Ellingeri (continuatio)"
+  },
+  {
+   "scan": 309,
+   "line": 10,
+   "lines": [
+    [
+     309,
+     10
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Thomae Erasti"
+  },
+  {
+   "scan": 310,
+   "line": 0,
+   "lines": [
+    [
+     310,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Thomae Erasti (continuatio)"
+  },
+  {
+   "scan": 311,
+   "line": 3,
+   "lines": [
+    [
+     311,
+     3
+    ],
+    [
+     311,
+     5
+    ],
+    [
+     311,
+     7
+    ],
+    [
+     311,
+     8
+    ],
+    [
+     311,
+     9
+    ],
+    [
+     311,
+     10
+    ],
+    [
+     311,
+     11
+    ],
+    [
+     311,
+     12
+    ],
+    [
+     311,
+     13
+    ],
+    [
+     311,
+     14
+    ],
+    [
+     311,
+     15
+    ],
+    [
+     311,
+     16
+    ],
+    [
+     311,
+     17
+    ],
+    [
+     311,
+     18
+    ],
+    [
+     311,
+     19
+    ],
+    [
+     311,
+     20
+    ],
+    [
+     311,
+     21
+    ],
+    [
+     311,
+     22
+    ]
+   ],
+   "level": 1,
+   "title": "Epitaphium Thomae Erasti"
+  },
+  {
+   "scan": 313,
+   "line": 7,
+   "lines": [
+    [
+     313,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Leonhardi Rauwolfii"
+  },
+  {
+   "scan": 314,
+   "line": 0,
+   "lines": [
+    [
+     314,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Leonhardi Rauwolfii (continuatio)"
+  },
+  {
+   "scan": 315,
+   "line": 2,
+   "lines": [
+    [
+     315,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Wolfgangi Meureri"
+  },
+  {
+   "scan": 316,
+   "line": 0,
+   "lines": [
+    [
+     316,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Wolfgangi Meureri (continuatio)"
+  },
+  {
+   "scan": 324,
+   "line": 7,
+   "lines": [
+    [
+     324,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Samuelis Siderocratis"
+  },
+  {
+   "scan": 325,
+   "line": 2,
+   "lines": [
+    [
+     325,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Wolfgangi Meureri (altera)"
+  },
+  {
+   "scan": 333,
+   "line": 8,
+   "lines": [
+    [
+     333,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Samuelis Siderocratis (altera)"
+  },
+  {
+   "scan": 334,
+   "line": 7,
+   "lines": [
+    [
+     334,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Remberti Dodonaei"
+  },
+  {
+   "scan": 335,
+   "line": 0,
+   "lines": [
+    [
+     335,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Remberti Dodonaei (continuatio)"
+  },
+  {
+   "scan": 338,
+   "line": 1,
+   "lines": [
+    [
+     338,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Remberti Dodonaei (continuatio)"
+  },
+  {
+   "scan": 338,
+   "line": 1,
+   "lines": [
+    [
+     338,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Christophori Craft et Annae Bidermannae"
+  },
+  {
+   "scan": 343,
+   "line": 3,
+   "lines": [
+    [
+     343,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Annae et Annae Mariae filiabus dulcissimis"
+  },
+  {
+   "scan": 353,
+   "line": 0,
+   "lines": [
+    [
+     353,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Miricae"
+  },
+  {
+   "scan": 353,
+   "line": 2,
+   "lines": [
+    [
+     353,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Epistola, qua ratione Galenum legendi ostenditur"
+  },
+  {
+   "scan": 353,
+   "line": 12,
+   "lines": [
+    [
+     353,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Miricae (continuatio)"
+  },
+  {
+   "scan": 354,
+   "line": 3,
+   "lines": [
+    [
+     354,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Adami Loniceri"
+  },
+  {
+   "scan": 355,
+   "line": 0,
+   "lines": [
+    [
+     355,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Adami Loniceri (continuatio)"
+  },
+  {
+   "scan": 356,
+   "line": 4,
+   "lines": [
+    [
+     356,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Vischeri"
+  },
+  {
+   "scan": 357,
+   "line": 0,
+   "lines": [
+    [
+     357,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Vischeri (continuatio)"
+  },
+  {
+   "scan": 366,
+   "line": 2,
+   "lines": [
+    [
+     366,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Schegkii"
+  },
+  {
+   "scan": 367,
+   "line": 0,
+   "lines": [
+    [
+     367,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Schegkii (continuatio)"
+  },
+  {
+   "scan": 377,
+   "line": 12,
+   "lines": [
+    [
+     377,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Theodori Zvingeri"
+  },
+  {
+   "scan": 382,
+   "line": 1,
+   "lines": [
+    [
+     382,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Petri Monavii"
+  },
+  {
+   "scan": 382,
+   "line": 7,
+   "lines": [
+    [
+     382,
+     7
+    ],
+    [
+     382,
+     8
+    ],
+    [
+     382,
+     9
+    ],
+    [
+     382,
+     10
+    ],
+    [
+     382,
+     11
+    ],
+    [
+     382,
+     12
+    ],
+    [
+     382,
+     13
+    ],
+    [
+     382,
+     14
+    ],
+    [
+     382,
+     15
+    ],
+    [
+     382,
+     16
+    ],
+    [
+     382,
+     17
+    ],
+    [
+     382,
+     18
+    ]
+   ],
+   "level": 1,
+   "title": "Epitaphium Petri Monavii"
+  },
+  {
+   "scan": 383,
+   "line": 2,
+   "lines": [
+    [
+     383,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Theodorus Beza amico carissimo"
+  },
+  {
+   "scan": 383,
+   "line": 4,
+   "lines": [
+    [
+     383,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Nicolaus Rhedinger"
+  },
+  {
+   "scan": 383,
+   "line": 6,
+   "lines": [
+    [
+     383,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Valens Acidalius, tale epitaphium ei posuit"
+  },
+  {
+   "scan": 383,
+   "line": 8,
+   "lines": [
+    [
+     383,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "Gregor. Bersmannus"
+  },
+  {
+   "scan": 384,
+   "line": 4,
+   "lines": [
+    [
+     384,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Melchioris Guilandini"
+  },
+  {
+   "scan": 386,
+   "line": 0,
+   "lines": [
+    [
+     386,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Melchioris Guilandini (continuatio)"
+  },
+  {
+   "scan": 386,
+   "line": 3,
+   "lines": [
+    [
+     386,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Sebaldi Havenreuteri"
+  },
+  {
+   "scan": 388,
+   "line": 0,
+   "lines": [
+    [
+     388,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Sebaldi Havenreuteri (continuatio)"
+  },
+  {
+   "scan": 389,
+   "line": 3,
+   "lines": [
+    [
+     389,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Theodori Tabernæmontani"
+  },
+  {
+   "scan": 390,
+   "line": 0,
+   "lines": [
+    [
+     390,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Theodori Tabernæmontani (continuatio)"
+  },
+  {
+   "scan": 391,
+   "line": 9,
+   "lines": [
+    [
+     391,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Levini Batti"
+  },
+  {
+   "scan": 392,
+   "line": 0,
+   "lines": [
+    [
+     392,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Levini Batti (continuatio)"
+  },
+  {
+   "scan": 392,
+   "line": 7,
+   "lines": [
+    [
+     392,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Brucæi"
+  },
+  {
+   "scan": 393,
+   "line": 6,
+   "lines": [
+    [
+     393,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Schröteri"
+  },
+  {
+   "scan": 394,
+   "line": 0,
+   "lines": [
+    [
+     394,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Schröteri (continuatio)"
+  },
+  {
+   "scan": 400,
+   "line": 0,
+   "lines": [
+    [
+     400,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Opsopoei"
+  },
+  {
+   "scan": 400,
+   "line": 4,
+   "lines": [
+    [
+     400,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Opsopoei (continuatio)"
+  },
+  {
+   "scan": 403,
+   "line": 1,
+   "lines": [
+    [
+     403,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Petri Foresti"
+  },
+  {
+   "scan": 404,
+   "line": 0,
+   "lines": [
+    [
+     404,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Petri Foresti (continuatio)"
+  },
+  {
+   "scan": 405,
+   "line": 8,
+   "lines": [
+    [
+     405,
+     8
+    ]
+   ],
+   "level": 1,
+   "title": "Aliud"
+  },
+  {
+   "scan": 406,
+   "line": 0,
+   "lines": [
+    [
+     406,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Posthii"
+  },
+  {
+   "scan": 406,
+   "line": 1,
+   "lines": [
+    [
+     406,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Posthii (continuatio)"
+  },
+  {
+   "scan": 411,
+   "line": 1,
+   "lines": [
+    [
+     411,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Posthii (continuatio)"
+  },
+  {
+   "scan": 413,
+   "line": 4,
+   "lines": [
+    [
+     413,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Pauli Lutheri"
+  },
+  {
+   "scan": 414,
+   "line": 0,
+   "lines": [
+    [
+     414,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Pauli Lutheri (continuatio)"
+  },
+  {
+   "scan": 417,
+   "line": 4,
+   "lines": [
+    [
+     417,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Laubii"
+  },
+  {
+   "scan": 418,
+   "line": 0,
+   "lines": [
+    [
+     418,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Laubii (continuatio)"
+  },
+  {
+   "scan": 419,
+   "line": 6,
+   "lines": [
+    [
+     419,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioachimi Camerarii"
+  },
+  {
+   "scan": 420,
+   "line": 0,
+   "lines": [
+    [
+     420,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioachimi Camerarii (continuatio)"
+  },
+  {
+   "scan": 421,
+   "line": 3,
+   "lines": [
+    [
+     421,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Petrus Victorius S. D. Joachimo Joachimi F. Camerario"
+  },
+  {
+   "scan": 429,
+   "line": 3,
+   "lines": [
+    [
+     429,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioachimi Camerarii (continuatio)"
+  },
+  {
+   "scan": 429,
+   "line": 3,
+   "lines": [
+    [
+     429,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Petrus Victorius S. D. Joachimo Joachimi F. Camerario (altera)"
+  },
+  {
+   "scan": 439,
+   "line": 0,
+   "lines": [
+    [
+     439,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Schenckii"
+  },
+  {
+   "scan": 439,
+   "line": 1,
+   "lines": [
+    [
+     439,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Schenckii (continuatio)"
+  },
+  {
+   "scan": 441,
+   "line": 1,
+   "lines": [
+    [
+     441,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Memoriae sacrum"
+  },
+  {
+   "scan": 441,
+   "line": 3,
+   "lines": [
+    [
+     441,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Sic erat in fatis"
+  },
+  {
+   "scan": 441,
+   "line": 7,
+   "lines": [
+    [
+     441,
+     7
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Michaelis Meureri"
+  },
+  {
+   "scan": 443,
+   "line": 0,
+   "lines": [
+    [
+     443,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Michaelis Meureri (continuatio)"
+  },
+  {
+   "scan": 445,
+   "line": 0,
+   "lines": [
+    [
+     445,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Laurentii Scholtzii"
+  },
+  {
+   "scan": 445,
+   "line": 1,
+   "lines": [
+    [
+     445,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Laurentii Scholtzii (continuatio)"
+  },
+  {
+   "scan": 446,
+   "line": 0,
+   "lines": [
+    [
+     446,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Laurentii Scholtzii (continuatio)"
+  },
+  {
+   "scan": 447,
+   "line": 1,
+   "lines": [
+    [
+     447,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "J. Matthaeus Wackerus"
+  },
+  {
+   "scan": 447,
+   "line": 3,
+   "lines": [
+    [
+     447,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Janus Gruterus"
+  },
+  {
+   "scan": 447,
+   "line": 6,
+   "lines": [
+    [
+     447,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Ioannes Posthius"
+  },
+  {
+   "scan": 447,
+   "line": 10,
+   "lines": [
+    [
+     447,
+     10
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Gerardi Bontii"
+  },
+  {
+   "scan": 449,
+   "line": 0,
+   "lines": [
+    [
+     449,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Gerardi Bontii (continuatio)"
+  },
+  {
+   "scan": 449,
+   "line": 7,
+   "lines": [
+    [
+     449,
+     7
+    ],
+    [
+     449,
+     8
+    ],
+    [
+     449,
+     9
+    ],
+    [
+     449,
+     10
+    ],
+    [
+     449,
+     11
+    ]
+   ],
+   "level": 1,
+   "title": "Epitaphium Gerardi Bontii"
+  },
+  {
+   "scan": 450,
+   "line": 5,
+   "lines": [
+    [
+     450,
+     5
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Heurnii"
+  },
+  {
+   "scan": 451,
+   "line": 0,
+   "lines": [
+    [
+     451,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Heurnii (continuatio)"
+  },
+  {
+   "scan": 459,
+   "line": 0,
+   "lines": [
+    [
+     459,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Casparis Peuceri"
+  },
+  {
+   "scan": 461,
+   "line": 0,
+   "lines": [
+    [
+     461,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Casparis Peuceri (continuatio)"
+  },
+  {
+   "scan": 468,
+   "line": 4,
+   "lines": [
+    [
+     468,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Peucerus loquitur"
+  },
+  {
+   "scan": 473,
+   "line": 0,
+   "lines": [
+    [
+     473,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Balthasaris Brunneri"
+  },
+  {
+   "scan": 473,
+   "line": 4,
+   "lines": [
+    [
+     473,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Balthasaris Brunneri (continuatio)"
+  },
+  {
+   "scan": 473,
+   "line": 4,
+   "lines": [
+    [
+     473,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Balthasaris Brunneri (continuatio)"
+  },
+  {
+   "scan": 477,
+   "line": 0,
+   "lines": [
+    [
+     477,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Adolphi Occonis"
+  },
+  {
+   "scan": 477,
+   "line": 1,
+   "lines": [
+    [
+     477,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Adolphi Occonis (continuatio)"
+  },
+  {
+   "scan": 478,
+   "line": 0,
+   "lines": [
+    [
+     478,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Conradi Batti"
+  },
+  {
+   "scan": 479,
+   "line": 0,
+   "lines": [
+    [
+     479,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Conradi Batti (continuatio)"
+  },
+  {
+   "scan": 480,
+   "line": 0,
+   "lines": [
+    [
+     480,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Conradi Batti (continuatio)"
+  },
+  {
+   "scan": 480,
+   "line": 2,
+   "lines": [
+    [
+     480,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Georgii Marii"
+  },
+  {
+   "scan": 481,
+   "line": 3,
+   "lines": [
+    [
+     481,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Luberti Esthii"
+  },
+  {
+   "scan": 484,
+   "line": 4,
+   "lines": [
+    [
+     484,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Munsteri"
+  },
+  {
+   "scan": 485,
+   "line": 6,
+   "lines": [
+    [
+     485,
+     6
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Nicolai Taurelli"
+  },
+  {
+   "scan": 486,
+   "line": 9,
+   "lines": [
+    [
+     486,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Planeri"
+  },
+  {
+   "scan": 487,
+   "line": 0,
+   "lines": [
+    [
+     487,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Andreae Planeri (continuatio)"
+  },
+  {
+   "scan": 487,
+   "line": 12,
+   "lines": [
+    [
+     487,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Theses medicae physicae de divina formatione foetus humani"
+  },
+  {
+   "scan": 487,
+   "line": 14,
+   "lines": [
+    [
+     487,
+     14
+    ]
+   ],
+   "level": 1,
+   "title": "Disputatio medica de capite et cerebro hominis, ejusque temperamento"
+  },
+  {
+   "scan": 487,
+   "line": 18,
+   "lines": [
+    [
+     487,
+     18
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Theodori Planeri"
+  },
+  {
+   "scan": 489,
+   "line": 0,
+   "lines": [
+    [
+     489,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Caroli Clusii"
+  },
+  {
+   "scan": 492,
+   "line": 12,
+   "lines": [
+    [
+     492,
+     12
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Zvingeri"
+  },
+  {
+   "scan": 493,
+   "line": 0,
+   "lines": [
+    [
+     493,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Jacobi Zvingeri (continuatio)"
+  },
+  {
+   "scan": 499,
+   "line": 15,
+   "lines": [
+    [
+     499,
+     15
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Fabricii"
+  },
+  {
+   "scan": 501,
+   "line": 0,
+   "lines": [
+    [
+     501,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Iodoci Lucii"
+  },
+  {
+   "scan": 503,
+   "line": 3,
+   "lines": [
+    [
+     503,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Smetii"
+  },
+  {
+   "scan": 505,
+   "line": 0,
+   "lines": [
+    [
+     505,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Henrici Smetii (continuatio)"
+  },
+  {
+   "scan": 507,
+   "line": 2,
+   "lines": [
+    [
+     507,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Aurea mediocritas"
+  },
+  {
+   "scan": 509,
+   "line": 0,
+   "lines": [
+    [
+     509,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Felicis Plateri"
+  },
+  {
+   "scan": 509,
+   "line": 1,
+   "lines": [
+    [
+     509,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Felicis Plateri (continuatio)"
+  },
+  {
+   "scan": 510,
+   "line": 9,
+   "lines": [
+    [
+     510,
+     9
+    ],
+    [
+     510,
+     10
+    ]
+   ],
+   "level": 1,
+   "title": "Epitaphium Felicis Plateri"
+  },
+  {
+   "scan": 513,
+   "line": 0,
+   "lines": [
+    [
+     513,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ludovici Gravii"
+  },
+  {
+   "scan": 513,
+   "line": 3,
+   "lines": [
+    [
+     513,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ludovici Gravii (continuatio)"
+  },
+  {
+   "scan": 514,
+   "line": 9,
+   "lines": [
+    [
+     514,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ludovici Gravii (continuatio)"
+  },
+  {
+   "scan": 514,
+   "line": 11,
+   "lines": [
+    [
+     514,
+     11
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Petri Pavii"
+  },
+  {
+   "scan": 515,
+   "line": 0,
+   "lines": [
+    [
+     515,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Petri Pavii (continuatio)"
+  },
+  {
+   "scan": 519,
+   "line": 10,
+   "lines": [
+    [
+     519,
+     10
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Flaminii Gastonis"
+  },
+  {
+   "scan": 521,
+   "line": 0,
+   "lines": [
+    [
+     521,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Flaminii Gastonis (continuatio)"
+  },
+  {
+   "scan": 521,
+   "line": 10,
+   "lines": [
+    [
+     521,
+     10
+    ],
+    [
+     521,
+     11
+    ],
+    [
+     521,
+     12
+    ],
+    [
+     521,
+     14
+    ],
+    [
+     521,
+     15
+    ],
+    [
+     521,
+     16
+    ],
+    [
+     521,
+     17
+    ],
+    [
+     521,
+     19
+    ],
+    [
+     521,
+     20
+    ]
+   ],
+   "level": 1,
+   "title": "Epitaphium Flaminii Gastonis"
+  },
+  {
+   "scan": 524,
+   "line": 1,
+   "lines": [
+    [
+     524,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Picta"
+  },
+  {
+   "scan": 524,
+   "line": 2,
+   "lines": [
+    [
+     524,
+     2
+    ]
+   ],
+   "level": 1,
+   "title": "Scripta"
+  },
+  {
+   "scan": 524,
+   "line": 4,
+   "lines": [
+    [
+     524,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Educatio"
+  },
+  {
+   "scan": 524,
+   "line": 9,
+   "lines": [
+    [
+     524,
+     9
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Ludovici Havenreuteri"
+  },
+  {
+   "scan": 525,
+   "line": 0,
+   "lines": [
+    [
+     525,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Ludovici Havenreuteri (continuatio)"
+  },
+  {
+   "scan": 529,
+   "line": 16,
+   "lines": [
+    [
+     529,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Ingolsteteri"
+  },
+  {
+   "scan": 531,
+   "line": 0,
+   "lines": [
+    [
+     531,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Vita Ioannis Ingolsteteri (continuatio)"
+  },
+  {
+   "scan": 533,
+   "line": 4,
+   "lines": [
+    [
+     533,
+     4
+    ]
+   ],
+   "level": 1,
+   "title": "Finis Vitarum Medicorum Germanorum"
+  },
+  {
+   "scan": 534,
+   "line": 1,
+   "lines": [
+    [
+     534,
+     1
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum notatu dignarum, quae hoc in volumine occurrunt"
+  },
+  {
+   "scan": 535,
+   "line": 0,
+   "lines": [
+    [
+     535,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum (continuatio)"
+  },
+  {
+   "scan": 536,
+   "line": 0,
+   "lines": [
+    [
+     536,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum (continuatio)"
+  },
+  {
+   "scan": 538,
+   "line": 1,
+   "lines": [
+    [
+     538,
+     1
+    ],
+    [
+     538,
+     2
+    ],
+    [
+     538,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum (continuatio)"
+  },
+  {
+   "scan": 542,
+   "line": 1,
+   "lines": [
+    [
+     542,
+     1
+    ],
+    [
+     542,
+     2
+    ],
+    [
+     542,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum (continuatio)"
+  },
+  {
+   "scan": 544,
+   "line": 1,
+   "lines": [
+    [
+     544,
+     1
+    ],
+    [
+     544,
+     2
+    ],
+    [
+     544,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum (continuatio)"
+  },
+  {
+   "scan": 546,
+   "line": 0,
+   "lines": [
+    [
+     546,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum (continuatio)"
+  },
+  {
+   "scan": 549,
+   "line": 0,
+   "lines": [
+    [
+     549,
+     0
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum (continuatio)"
+  },
+  {
+   "scan": 550,
+   "line": 1,
+   "lines": [
+    [
+     550,
+     1
+    ],
+    [
+     550,
+     2
+    ],
+    [
+     550,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum (continuatio)"
+  },
+  {
+   "scan": 552,
+   "line": 1,
+   "lines": [
+    [
+     552,
+     1
+    ],
+    [
+     552,
+     2
+    ],
+    [
+     552,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum (continuatio)"
+  },
+  {
+   "scan": 556,
+   "line": 1,
+   "lines": [
+    [
+     556,
+     1
+    ],
+    [
+     556,
+     2
+    ],
+    [
+     556,
+     3
+    ]
+   ],
+   "level": 1,
+   "title": "Index verborum et rerum (continuatio)"
+  },
+  {
+   "scan": 560,
+   "line": 13,
+   "lines": [
+    [
+     560,
+     13
+    ]
+   ],
+   "level": 1,
+   "title": "Errata sic sunt emendanda"
+  },
+  {
+   "scan": 560,
+   "line": 16,
+   "lines": [
+    [
+     560,
+     16
+    ]
+   ],
+   "level": 1,
+   "title": "In vitis"
+  },
+  {
+   "scan": 560,
+   "line": 18,
+   "lines": [
+    [
+     560,
+     18
+    ]
+   ],
+   "level": 1,
+   "title": "Soli Deo sit gloria"
+  }
+ ],
+ "book": "A Latin biographical collection of German physicians who flourished in the previous century and up to 1620, compiled by Melchior Adam, with a dedication, commendatory poems, three indexes, and lives arranged in chronological order.",
+ "series": [
+  {
+   "label": "Vita",
+   "first": "Petrus Raichspalt",
+   "last": "Ioannes Ingolsteterus",
+   "count": 100,
+   "level": 1,
+   "found": 330
+  }
+ ],
+ "taste": 50,
+ "doubt": "",
+ "input": 52168,
+ "output": 7778
+}
